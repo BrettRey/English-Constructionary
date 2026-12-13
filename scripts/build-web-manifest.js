@@ -118,7 +118,15 @@ const buildLexemeSection = () => {
   const glossMap = new Map();
   const glossDoc = loadYaml(path.join(root, 'data/lexicon/glosses.yaml'));
   if (glossDoc && Array.isArray(glossDoc.glosses)) {
-    glossDoc.glosses.forEach((g) => glossMap.set(`${g.lemma}|${g.pos}`, g.senses));
+    for (const g of glossDoc.glosses) {
+      // Adapt the imported gloss for display, preserving the source dump.
+      const senses = g.lemma === 'the' && g.pos === 'det'
+        ? g.senses.map(s => s.gloss.includes('adjective that acts like a noun')
+          ? { ...s, gloss: 'Used with an adjective to refer to a group of people, as in “the poor”.' }
+          : s)
+        : g.senses;
+      glossMap.set(`${g.lemma}|${g.pos}`, senses);
+    }
   }
   const posForGoldFile = {
     'determinatives.yaml': 'det',

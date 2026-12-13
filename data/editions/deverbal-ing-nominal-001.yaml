@@ -5,29 +5,29 @@ drafted:
   model: claude-sonnet-5-5
 curious:
   title: Activity nouns ending in <i>-ing</i>
-  summary: Some words in <i>-ing</i> name an activity or its result and behave like nouns, taking words like <i>careful</i> and <i>of</i>.
+  summary: The noun <i>sorting</i> and the verb <i>sorting</i> look the same. The words around them help you tell them apart.
   body: |-
-    In <i>The careful sorting of the files took hours</i>, <i>sorting</i> names an activity, but it acts like a noun. It takes the adjective <i>careful</i> in front of it, and <i>the files</i> comes after <i>of</i>.
+    In <i>The careful sorting of the files took hours</i>, <i>sorting</i> is a noun. The adjective <i>careful</i> describes the sorting, and <i>of the files</i> tells us what was sorted.
 
-    The same idea can be said another way. <i>Carefully sorting the files</i> uses the adverb <i>carefully</i>, and <i>the files</i> follows the verb directly. Here the <i>-ing</i> word acts like a verb. This dictionary treats the two patterns as different, and the first as a noun pattern.
+    In <i>Carefully sorting the files took hours</i>, <i>sorting</i> is a verb. The adverb <i>carefully</i> tells us how someone sorted the files, and <i>the files</i> is the object of the verb.
   examples:
     - text: '[The careful sorting of the files] took hours.'
       from: entry
   try: Compare <i>careful sorting of the files</i> with <i>carefully sorting the files</i>. Which one has <i>of</i>? Which one has an adverb?
 teacher:
-  summary: Helps contrast an <i>-ing</i> noun with its nominal dependents against the verb-like -ing form.
+  summary: Compare the noun in <i>the careful sorting of the files</i> with the verb in <i>carefully sorting the files</i>.
   explain: A deverbal noun in <i>-ing</i> names an activity, result or product using nominal syntax. In <i>The careful sorting of the files took hours</i>, <i>careful</i> modifies the noun and <i>of</i> introduces what was formerly the object. A gerund-participial can say the same thing with <i>carefully</i> and take <i>the files</i> as a direct object. This dictionary’s confidence in this analysis is marked medium.
-  terms: Traditional grammars may call the noun a verbal noun and the verb-like form a gerund.
+  terms: Traditional grammars may call the noun a verbal noun and the verb form a gerund.
   examples:
     - text: '[The careful sorting of the files] took hours.'
       from: entry
   contrasts:
     - text: Carefully sorting the files took hours.
       from: constructed
-      note: The verb-like version, with an adverb and a direct object.
+      note: The verb <i>sorting</i> has an adverb modifier and a direct object.
   watch_for:
-    - A learner might use <i>careful</i> with the verb-like form, or <i>carefully</i> with the noun-like form, when each pattern takes its own kind of modifier.
-  activity: Students rewrite each noun-pattern sentence in the verb-like pattern and back, marking where <i>of</i> appears and where the adverb appears.
+    - A learner might pair the adjective <i>careful</i> with the verb or the adverb <i>carefully</i> with the noun.
+  activity: Ask students to rewrite the sentence with the noun using the verb instead. Have them explain what happens to <i>careful</i> and <i>of</i>.
 checked:
   date: '2026-11-19'
   model: codex (gpt-6.2-sol)
