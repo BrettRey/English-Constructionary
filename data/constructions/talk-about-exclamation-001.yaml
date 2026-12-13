@@ -1,0 +1,37 @@
+id: talk-about-exclamation-001
+name: <i>Talk about X!</i>
+pattern: Independent talk about plus an expression giving an evaluation or description.
+type: pragmatic
+meanings:
+  "1":
+    definition: Presents a salient situation as strongly instantiating the characterization supplied by X.
+    details: The literal directive Talk about bad timing during the debrief asks for discussion. The expressive example applies the description to the situation.
+    examples:
+      - form: The alarm went off during our sound check. [Talk about bad timing!]
+        note: Constructed illustration.
+      - form: "[Talk about bad timing] during the debrief."
+        note: Constructed comparison.
+relatedConstructions:
+  - id: imperative-clause-001
+    relationship: related-to
+    notes: The literal directive Talk about bad timing during the debrief asks for discussion. The expressive example applies the description to the situation.
+  - id: what-np-exclamative-001
+    relationship: related-to
+    notes: Both can use a nominal evaluation to characterize a situation. This one uses the fixed talk about frame.
+grounds:
+  - source: cgel-2002
+    locator: ch. 20 §2 [9i]
+    relation: discusses
+    bears-on: projection
+    note: Illustrates the expression among independent exclamations.
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=93726774
+    relation: discusses
+    bears-on: projection
+    note: The first sense illustrates the characterization use. The entry also lists a distinct quotative use.
+kind:
+  provisional: true
+  projection:
+    target: The expressive use applies the description to the salient situation. An utterance can be complete even if nobody goes on to discuss the topic.
+    evidence: The cited grammar describes or illustrates the construction. The constructed examples show the comparison.
+    confidence: medium

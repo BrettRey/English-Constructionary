@@ -1,0 +1,58 @@
+id: come-for-target-001
+name: "Targeting with <i>come for</i>"
+pattern: "VP[come + for + NP:target] in an apprehension, attack, or competitive-targeting use"
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone or something as the target of an approach, pursuit, attack, or competitive challenge.
+    details: "The intended or threatened action depends on context: someone may come to apprehend or attack a person, while a competitor or development may figuratively threaten a person, position, or possession. Literal movement is not required in the figurative use. Tense, aspect, and polarity vary; a negative use denies rather than asserts the targeting. This target interpretation is distinct from, but can be ambiguous with, a purpose or retrieval reading of <i>come for</i>."
+    examples:
+      - form: The police [came for her].
+        note: Constructed illustration; context can support an apprehension reading, but rescue or collection is also possible.
+      - form: The dog [is coming for me].
+        note: Constructed illustration; context can support an anticipated attack, though the sentence can also have a non-threatening reading.
+      - form: The new company [is coming for the market leader].
+        note: Constructed figurative illustration of competitive targeting.
+      - form: AI [is coming for your job].
+        note: Attested headline wording; the context presents AI as a potential threat to workers' jobs, without literal motion.
+        grounds:
+          - source: abril-odonovan-ai-jobs-2025
+            locator: headline and opening paragraphs, 20 June 2025
+            relation: attests
+            bears-on: attestation
+      - form: They [aren't coming for you].
+        note: Constructed illustration; in a threatening context the targeting is denied.
+      - form: I [came for the concert].
+        note: Constructed comparison; <i>for the concert</i> gives the purpose of coming rather than a target of attack or pursuit.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: "The target occurs after <i>for</i>. The extent to which this use is a selected prepositional complement is left open pending syntactic evidence."
+  - id: goal-complement-001
+    relationship: related-to
+    notes: "An approach can involve literal motion towards a person, but the target relation and possible hostile or competitive aim differ from a purely locative goal; the figurative use need not describe literal motion."
+  - id: progressive-ing-001
+    relationship: interfaces-with
+    notes: "The progressive can present targeting as ongoing or prospective; it is not required by this construction."
+grounds:
+  - source: wiktionary-en-live
+    locator: "https://en.wiktionary.org/w/index.php?title=come_for&oldid=87422534 (senses 2–3)"
+    relation: discusses
+    bears-on: projection
+    note: Records apprehension or harm and figurative competition or attack; it distinguishes ordinary uses of <i>come for</i>.
+  - source: oxford-learners-come-for
+    locator: "come for somebody, senses 1–2"
+    relation: discusses
+    bears-on: projection
+    note: Distinguishes coming to arrest someone from moving towards someone to attack.
+  - source: abril-odonovan-ai-jobs-2025
+    locator: headline and opening paragraphs
+    relation: attests
+    bears-on: attestation
+    note: Uses the frame for a potential threat to employment from AI; the wording is attributed to predictions, not adopted as a factual claim.
+kind:
+  provisional: true
+  projection:
+    target: "A target can be interpreted as exposed to apprehension, attack, competition, or a comparable challenge rather than as the reason for a visit; context and polarity affect whether any action or threat is asserted."
+    evidence: "The cited dictionaries distinguish literal hostile and figurative targeting uses; the news headline attests an inanimate initiator and a job target. The constructed examples illustrate tense, aspect, polarity, and an ordinary-purpose contrast. A distinct construction beyond the lexical sense and any more specific figurative subtype remain open."
+    confidence: medium

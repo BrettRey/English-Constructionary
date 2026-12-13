@@ -14,13 +14,15 @@ meanings:
     examples:
       - form: "the woman [who] called"
         note: Integrated relative, person sort
+      - form: "the book [which] fell"
+        note: Compare <i>the student who fell</i>.
       - form: "the reason [why] she left"
         note: Limited reason-sort relative
       - form: "I'll take [whatever] you're offering."
         note: Fused relative, <i>-ever</i> series
 constraints:
   - type: syntactic
-    description: Integrated-relative membership excludes <i>what</i> and <i>how</i>; fused relatives have their own syntax and may deserve a separate entry as coverage grows.
+    description: Integrated-relative membership excludes <i>what</i> and <i>how</i>; the fused relative NP supplies its own nominal head.
 semanticRefs:
   - variable
 formRefs:
@@ -32,9 +34,16 @@ relatedConstructions:
   - id: deitality-001
     relationship: see-also
     notes: Ignorance-reading fused relatives are deital; free-choice readings mixed (Reynolds, deitality inventory)
+  - id: interrogative-word-001
+    relationship: related-to
+    notes: Relative <i>which</i> contrasts with personal <i>who</i> in ordinary headed relatives. Interrogative <i>which</i> can select people as well as things. Both uses are determinative.
   - id: possessive-relative-whose-001
     relationship: related-to
 grounds:
+  - source: reynolds-proform-gender
+    locator: "§4.3, relative which and interrogative what"
+    relation: discusses
+    note: "The personal contrast depends on the alternatives in each construction. The account leaves independent fused-relative what open."
   - source: cgel-2002
     locator: "Ch. 12 §§3.2–3.5, 6"
     relation: discusses

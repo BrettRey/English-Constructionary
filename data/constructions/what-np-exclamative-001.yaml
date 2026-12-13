@@ -1,13 +1,18 @@
 id: what-np-exclamative-001
 name: "Phrasal Exclamation with <i>what</i>"
-pattern: independent NP[exclamative what + optional a/an + Nom]
+pattern: independent NP[what + a/an + singular count Nom] or NP[what + plural or non-count Nom]
 type: mixed
 meanings:
   '1':
     definition: Expresses an affective evaluation through an apt nominal description.
+    details: "<i>What</i> is a determinative. In <i>what a mess</i> it functions as a predeterminer modifier before <i>a</i>. The article is required with a singular count nominal and excluded with a plural or non-count nominal. Compare the position of <i>many</i> in <i>many a mess</i> and <i>both</i> in <i>both the messes</i>. The modifier function is compatible with D. CGEL assigns exclamative <i>what</i> to adjective."
     examples:
       - form: '[What a mess!]'
         note: Constructed illustration.
+      - form: '[What beautiful flowers!]'
+        note: Plural count nominal.
+      - form: '[What lovely weather!]'
+        note: Non-count nominal.
 relatedConstructions:
   - id: exclamative-word-001
     relationship: interfaces-with

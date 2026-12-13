@@ -1,0 +1,29 @@
+id: what-parenthetical-estimate-001
+name: Parenthetical <i>what</i> before an Estimate
+pattern: host utterance interrupted by what immediately before a proposed estimate
+type: pragmatic
+meanings:
+  '1':
+    definition: The speaker offers a value as a guess and may invite confirmation.
+    details: The speaker supplies the value in the same turn. Compare <i>How old was he?</i>, which leaves the age for someone else to supply. The estimate can be a precise number or an explicitly approximate phrase.
+    examples:
+      - form: He was, [what], seventeen at the time?
+        note: Constructed illustration.
+      - form: It took us, [what], about an hour to get home.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: you-know-parenthetical-001
+    relationship: related-to
+  - id: question-001
+    relationship: related-to
+grounds:
+  - source: collins-what
+    locator: COBUILD, guess about an amount or value
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Removing <i>what</i> leaves the proposed value in place. An independent marker such as <i>about</i> can still signal approximation.
+    evidence: Collins gives both a duration estimate and a duration introduced by <i>about</i>.
+    confidence: medium

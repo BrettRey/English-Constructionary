@@ -1,0 +1,37 @@
+id: speaking-of-topic-001
+name: <i>Speaking of X</i>
+pattern: Speaking of followed by a topic-denoting expression. A shorter use can recover the topic from a preceding turn.
+type: pragmatic
+meanings:
+  "1":
+    definition: Uses a salient topic to move to something related.
+    details: The topic marker can frame a question whose grammatical subject is not the speaker. The ordinary participial supplement typically recovers its subject from the anchor.
+    examples:
+      - form: "[Speaking of the deadline], has the venue confirmed?"
+        note: Constructed illustration.
+      - form: "[Speaking quietly], Pat described the deadline."
+        note: Constructed comparison.
+relatedConstructions:
+  - id: participial-clause-supplement-001
+    relationship: related-to
+    notes: The topic marker can frame a question whose grammatical subject is not the speaker. The ordinary participial supplement typically recovers its subject from the anchor.
+  - id: what-about-topic-001
+    relationship: related-to
+    notes: What about X? raises X for consideration. Speaking of X can introduce a separate question or statement about the topic.
+grounds:
+  - source: cgel-2002
+    locator: ch. 16 §2, p. 1371, topic discussion following [12]
+    relation: discusses
+    bears-on: projection
+    note: Lists speaking of among expressions that mark a change of topic.
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=89756934
+    relation: discusses
+    bears-on: projection
+    note: The editor dialogue gives a use with the topic supplied by a preceding turn.
+kind:
+  provisional: true
+  projection:
+    target: The topic shift can frame a clause with a non-speaker subject. An ordinary participial supplement like speaking quietly has a regular subject link to its anchor.
+    evidence: The cited grammar describes or illustrates the construction. The constructed examples show the comparison.
+    confidence: medium

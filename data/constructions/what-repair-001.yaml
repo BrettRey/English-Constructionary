@@ -1,0 +1,29 @@
+id: what-repair-001
+name: Conversational Repair with <i>What?</i>
+pattern: a prior turn followed by standalone What?
+type: pragmatic
+meanings:
+  '1':
+    definition: The listener asks the previous speaker to repeat or clarify what they said.
+    details: The listener need not identify the troublesome part. Compare <i>You left it where?</i>, which singles out the location. A surprised <i>What?</i> can also follow a fully understood announcement. Repetition or reformulation in the next turn supports the repair reading.
+    examples:
+      - form: 'A: Meet me by the lift. B: [What?] A: By the lift.'
+        note: Constructed illustration.
+      - form: 'A: We need a quorum. B: [What?] A: We need enough people here to vote.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: question-001
+    relationship: related-to
+  - id: echo-question-001
+    relationship: related-to
+grounds:
+  - source: collins-what
+    locator: COBUILD, request for repetition after difficulty hearing or understanding
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The previous speaker can satisfy the request by repeating the earlier words. No part of those words need be echoed in the request itself.
+    evidence: Collins distinguishes the request for repetition from answering a summons. The dialogues illustrate two possible responses.
+    confidence: medium

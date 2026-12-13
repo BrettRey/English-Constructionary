@@ -1,0 +1,50 @@
+id: without-gerund-adjunct-001
+name: "Absence <i>without</i> with a Gerund-Participial"
+pattern: PP[without + gerund-participial Clause] in adjunct function
+type: mixed
+meanings:
+  '1':
+    definition: Presents a situation in relation to the absence of another situation.
+    details: "The <i>without</i>-phrase can follow or precede the clause it modifies. The gerund-participial can have an overt subject; where it has no overt subject, its interpretation depends on the surrounding context. A negative or modal host can instead support a conditional interpretation: <i>couldn't leave without waking him</i> does not entail that anyone left or woke him."
+    examples:
+      - form: She left [without saying goodbye].
+        note: Constructed illustration. The departure took place and she did not say goodbye.
+      - form: "[Without thinking], he answered."
+        note: Constructed comparison with the adjunct in initial position.
+      - form: She left [without anyone noticing].
+        note: Constructed comparison with an overt subject in the gerund-participial.
+      - form: She hurt his feelings [without meaning to].
+        note: Constructed illustration. The <i>to</i>-infinitival within the gerund-participial has a recoverable VP; the unintended outcome is hurting his feelings.
+      - form: I couldn't open it [without breaking it].
+        note: Constructed illustration of a conditional interpretation; this does not itself report that it was opened or broken.
+relatedConstructions:
+  - id: pp-001
+    relationship: specialization-of
+    parthood: formal
+    notes: A PP headed by <i>without</i> has a gerund-participial complement and functions as an adjunct.
+  - id: means-by-gerund-001
+    relationship: related-to
+    notes: Both are adjunct PPs with a gerund-participial complement. <i>By</i> presents a means; <i>without</i> presents an absence.
+  - id: infinitival-to-stranding-001
+    relationship: interfaces-with
+    notes: The complement can itself contain <i>to</i>-stranding, as in <i>without meaning to</i>; neither construction requires the other.
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: In <i>without meaning to</i>, the person whose intention is at issue is also understood as the actor of the infinitival; the exact control analysis remains provisional.
+grounds:
+  - source: cambridge-grammar-without
+    locator: Without + -ing form
+    relation: discusses
+    bears-on: projection
+    note: Describes <i>without</i> as negative and illustrates a conditional interpretation with an -ing form.
+  - source: cgel-2002
+    locator: Ch. 17 §7.3
+    relation: discusses
+    bears-on: projection
+    note: Discusses infinitival <i>to</i>-stranding, which can occur inside this pattern; this is not a claim that CGEL treats the whole pattern as a single construction.
+kind:
+  provisional: true
+  projection:
+    target: An adjunct <i>without</i>-phrase presents the subordinate situation as absent relative to the host; its modal or negative context can affect whether either situation is asserted to occur.
+    evidence: The cited Cambridge grammar describes the negative contribution and a conditional case. The constructed examples illustrate ordinary, overt-subject, initial, and embedded-ellipsis cases; a distinct constructional profile beyond the composition of its parts remains to be established.
+    confidence: low

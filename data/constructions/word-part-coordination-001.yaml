@@ -1,0 +1,66 @@
+id: word-part-coordination-001
+name: Coordination of Word-Parts
+pattern: "A coordinator joins word-parts within a larger lexical formation, with material expressed once applying to both coordinates"
+type: mixed
+meanings:
+  '1':
+    definition: Combines alternatives or additions expressed by word-parts in a larger formation with shared material.
+    details: "The coordinates need not be whole words. In <i>five- or six-armed</i>, the numeral alternatives combine with the shared material to describe something with five or six arms. CGEL also documents coordination of selected prefixes, bases in denominal <i>-ed</i> adjectives, numerals, and elements in participial compounds. A hyphen after the first coordinate is a spelling convention, not a separately pronounced word-part. The range of possible coordinates is restricted; this entry does not claim that every pair of word-parts can coordinate."
+    examples:
+      - form: a [five- or six-armed] asterisk
+        note: Constructed illustration supplied by Brett; each alternative is interpreted with the shared arm-related material.
+      - form: "[red- or auburn-haired]"
+        note: CGEL example of coordinated bases in a denominal <i>-ed</i> adjective.
+        grounds:
+          - source: cgel-2002
+            locator: "Ch. 15 §3.1(g), p. 1325 [9ii]"
+            relation: attests
+            bears-on: attestation
+      - form: "[pre- and post-war] living conditions"
+        note: CGEL example of coordinated prefixes with a shared base.
+        grounds:
+          - source: cgel-2002
+            locator: "Ch. 15 §3.1(g), p. 1325 [9i]"
+            relation: attests
+            bears-on: attestation
+      - form: "[Sydney- or Melbourne-based] companies"
+        note: CGEL example with shared participial compound material.
+        grounds:
+          - source: cgel-2002
+            locator: "Ch. 15 §3.1(g), p. 1325"
+            relation: attests
+            bears-on: attestation
+      - form: "[four- and five-year-old] boys"
+        note: CGEL example with coordinated numerals and shared material.
+        grounds:
+          - source: cgel-2002
+            locator: "Ch. 15 §3.1(g), p. 1325 [9ii]"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: morphological
+    description: "The available coordinate types and the compatibility of shared material depend on the word-formation pattern; coordination is not unrestricted."
+  - type: semantic
+    description: "The coordinator contributes the appropriate alternative or additive relation while the shared material is interpreted with each coordinate."
+relatedConstructions:
+  - id: coordination-001
+    relationship: related-to
+    notes: "Both involve coordinates and a coordinator. This entry concerns the restricted coordination of word-parts, whereas the general entry chiefly describes syntactic coordination of words or larger constituents."
+  - id: numerative-addition-coordination-001
+    relationship: related-to
+    notes: "Both involve numerals and coordination in some cases. A <i>five- or six-armed</i> description presents alternatives, not addition within a complex numeral."
+  - id: re-iterative-prefix-001
+    relationship: related-to
+    notes: "A prefix participates in a word-formation pattern. Word-part coordination can coordinate some prefixes, but this does not establish that every prefix, including <i>re-</i>, coordinates freely."
+grounds:
+  - source: cgel-2002
+    locator: "Ch. 15 §3.1(g), p. 1325 [9]; Ch. 19 §5.8(g), p. 1709"
+    relation: discusses
+    bears-on: projection
+    note: "CGEL describes restricted coordination of word-parts and illustrates prefix, numeral, denominal <i>-ed</i>, and participial-compound cases; its word-formation chapter describes denominal <i>-ed</i>."
+kind:
+  provisional: true
+  projection:
+    target: "Recognizing a licensed word-part coordination permits shared material to be interpreted with each coordinate, while the coordinator determines whether the contributions are alternatives or additions. The construction does not predict unrestricted coordination of arbitrary affixes or bases."
+    evidence: "CGEL documents the listed word-part coordination types. The five-or-six example illustrates the proposed application. The internal analysis and the relation between the documented types remain open."
+    confidence: medium

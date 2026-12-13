@@ -1,24 +1,59 @@
 id: what-with-circumstantial-001
 name: "<i>what with</i> Circumstantial Adjunct"
-pattern: adjunct[what with + NP, non-finite or verbless predication, or coordination]
+pattern: adjunct[what + (intervening material) + with + NP, non-finite or verbless predication, or coordination]
 type: mixed
 meanings:
   '1':
     definition: Presents one or more circumstances as explaining the main situation.
-    details: <i>What with the trains being late</i> describes a reason for the delay. A plain <i>with</i> phrase can also depict an accompanying circumstance with no explanatory force, as in <i>She waited with her arms folded</i>. Adding <i>what</i> invites a reason reading. A simple NP such as <i>the weather</i> can fill the same slot.
+    details: <i>What with the trains being late</i> describes a reason for the delay. A plain <i>with</i> phrase can also depict an accompanying circumstance with no explanatory force, as in <i>She waited with her arms folded</i>. Adding <i>what</i> invites a reason reading. A simple NP such as <i>the weather</i> can fill the same slot. The parts <i>what</i> and <i>with</i> can be separated by an adverb, and <i>what all</i> also occurs before <i>with</i>. <i>What</i> is a determinative, as in its other uses. Whether its DP functions as a modifier in PP structure remains a hypothesis. Felser and Britain instead analyse a non-interrogative operator outside a <i>with</i>-introduced clause; their proposal does not itself establish the PP-modifier analysis.
     examples:
       - form: '[What with the trains being late and the roads blocked], we stayed put.'
         note: Constructed explanation using coordinated circumstances.
       - form: '[What with the weather], we never left the house.'
         note: Constructed example with a simple NP.
+      - form: "[what especially with the drastic innovations in its battle system]"
+        note: Excerpt from an internet example reported by Felser and Britain. <i>Especially</i> separates <i>what</i> from <i>with</i>.
+        grounds:
+          - source: felser-britain-2007
+            locator: "§4.1, example (38b)"
+            relation: attests
+            bears-on: attestation
+      - form: "[what all with this desk job]"
+        note: Excerpt from an internet example reported by Felser and Britain, with <i>what all</i> before <i>with</i>.
+        grounds:
+          - source: felser-britain-2007
+            locator: "§4.1, example (39a)"
+            relation: attests
+            bears-on: attestation
 relatedConstructions:
   - id: absolute-supplement-001
     relationship: related-to
     notes: Both can express circumstances with their own predication.
+  - id: incongruity-whats-doing-001
+    relationship: related-to
+    notes: "Felser and Britain compare reason-oriented <i>what</i> in <i>what with</i> with non-argumental <i>what</i> in <i>what is X doing Y?</i>; the latter asks for an explanation, while the adjunct supplies circumstances. Their shared-operator analysis is a proposal, not a category assignment adopted here."
+  - id: exclamative-clause-001
+    relationship: related-to
+    notes: "Felser and Britain compare factivity and speaker evaluation in <i>what with</i> absolutes with exclamative clauses. This dictionary treats <i>what</i> as a determinative in both uses, while their syntactic functions differ; the precise function in the adjunct remains open."
+  - id: what-np-exclamative-001
+    relationship: related-to
+    notes: "A phrasal <i>what</i> exclamation expresses evaluation, while the adjunct presents explanatory circumstances; this comparison does not establish identical syntax or category."
+  - id: whats-with-001
+    relationship: related-to
+    notes: "Both can concern circumstances calling for an explanation, but <i>what’s with X?</i> requests an account and is interrogative; <i>what with X</i> offers an account and is non-interrogative."
   - id: pp-001
     relationship: related-to
-    notes: The form includes fixed <i>with</i> and can contain an NP.
+    notes: The form contains <i>with</i> and can contain an NP; whether <i>what</i> is a modifier within the PP is not settled here.
 grounds:
+  - source: felser-britain-2007
+    locator: "§§4.1–4.3, examples (38b), (39a), (46a), (53)"
+    relation: discusses
+    bears-on: projection
+    note: "Reports material between <i>what</i> and <i>with</i>, compares factivity and evaluation with exclamatives, and proposes a connection with reason-oriented pseudo-interrogatives. Its clausal operator analysis is not the PP-modifier analysis."
+  - source: walkden-2013-hwaet
+    locator: "§§4.1–4.2"
+    relation: discusses
+    note: "Analyses Old English <i>hwæt</i> in exclamatives and draws on underspecified non-argumental wh-analysis. This is a historical comparison, not evidence of direct descent of modern <i>what with</i>."
   - source: fillmore-lee-goldman-rhomieux-2012
     locator: author draft, §4.3.1 (25–26)
     relation: discusses
@@ -33,5 +68,5 @@ kind:
   provisional: true
   projection:
     target: Adding <i>what</i> to the relevant <i>with</i> frame imposes an explanatory interpretation. Its complement can also be a simple circumstance-denoting NP.
-    evidence: FrameNet tests explanatory versus depictive interpretations. CGEL records <i>what with</i> as an idiom introducing a reason adjunct.
+    evidence: FrameNet tests explanatory versus depictive interpretations. CGEL records <i>what with</i> as an idiom introducing a reason adjunct. Felser and Britain report interveners and compare related reason-oriented and exclamative uses, while advancing a different syntactic analysis.
     confidence: high

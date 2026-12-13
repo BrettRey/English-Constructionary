@@ -1,0 +1,90 @@
+id: directional-with-directive-001
+name: Directional PP + <i>with</i>-PP Directive and Slogan
+pattern: "standalone directional PP + with-PP[with + NP]"
+type: mixed
+dimensions:
+  form: "A directional PP precedes a <i>with</i>-PP containing an NP; the expression is used independently without an overt VP. The directional PP can consist of a single preposition or include its own complement."
+  meaning: "The <i>with</i>-NP identifies the participant or thing whose removal, introduction, continuation, support, or rejection is at issue."
+  function: "Can issue a directive, express support or opposition, or mark a change; paired instances can contrast what is removed with what replaces it."
+  distribution: "Typically an independent utterance or slogan; two instances can be juxtaposed or coordinated. The construction is not freely embedded as an ordinary subordinate clause."
+meanings:
+  '1':
+    definition: "Presents a change, action, or stance concerning the referent of the <i>with</i>-NP, as directed by the first PP and the context."
+    details: "<i>Off with</i> can call for removal; <i>out with</i> and <i>in with</i> can present removal and introduction; and <i>on with</i> can call for continuation. <i>Down with</i> can reject or call for the removal of a person or institution, while <i>up with</i> can express support. A slogan need not literally instruct an addressee to move its referent. Two uses can be paired to contrast an outgoing and incoming referent, as in <i>out with the old, in with the new</i>."
+    examples:
+      - form: "[Off with those muddy boots!]"
+        note: "Constructed removal directive."
+      - form: "[Out with this garbage!]"
+        note: "Jackendoff's [16a]: removal with a one-word directional PP."
+      - form: "[Out the window with this garbage!]"
+        note: "Jackendoff's [16b]: the first PP has an NP complement."
+      - form: "[On with the rehearsal!]"
+        note: "Constructed continuation directive."
+      - form: "[Down with the new curfew!]"
+        note: "Constructed slogan rejecting a policy."
+      - form: "[Up with the workers!]"
+        note: "Constructed slogan expressing support."
+      - form: "[Out with the old], [in with the new]!"
+        note: "Paired expressions contrast removal and replacement; the interpretations of <i>the old</i> and <i>the new</i> depend on context."
+constraints:
+  - type: syntactic
+    description: "The directional PP comes before a <i>with</i>-PP whose NP identifies the entity at issue. A one-word directional PP and an expanded PP are both attested; this entry does not settle whether the <i>with</i>-PP is a dependent of the first PP or a separate constituent at a higher level."
+  - type: syntactic
+    description: "The independent construction has no overt VP. Its directive use does not by itself make it an imperative clause. Quotation can report the utterance; that differs from embedding the expression as an ordinary subordinate clause."
+  - type: semantic
+    description: "The first PP contributes a direction or a conventional extension appropriate to the situation. The frame does not license an arbitrary verb-particle idiom: the intended reading of <i>up with your lunch</i> as 'throw up your lunch' is not licensed."
+  - type: pragmatic
+    description: "The action, target and force depend on the first PP, the NP and context. Support and opposition slogans need not describe actual spatial motion."
+relatedConstructions:
+  - id: clause-analogue-001
+    relationship: related-to
+    notes: "Both permit clause-like discourse content without an overt VP. The headedness and internal attachment of the present frame remain open, so subtype status is not assumed."
+  - id: pp-001
+    relationship: contains
+    parthood: formal
+    notes: "The construction includes a directional PP and a <i>with</i>-PP; their relation at the higher level is left open."
+  - id: intransitive-preposition-001
+    relationship: related-to
+    notes: "One-word directional forms such as <i>out</i> have no NP object of their own; the <i>with</i>-NP is not treated here as the object of <i>out</i>. Expanded directional PPs are also possible."
+  - id: imperative-clause-001
+    relationship: overlaps-with
+    overlap-dimension: functional
+    notes: "Both can issue directives, but the imperative clause has a plain-form VP and this frame has no overt VP. Support and opposition slogans are not necessarily instructions."
+  - id: coordination-001
+    relationship: interfaces-with
+    notes: "Two instances can be juxtaposed or linked by <i>and</i>, as in paired removal and replacement. The construction does not require a paired or coordinated realization."
+  - id: fused-head-001
+    relationship: related-to
+    notes: "In <i>out with the old, in with the new</i>, the NPs after <i>with</i> can use adjective-based fused heads; other examples have ordinary overt noun heads."
+  - id: to-hell-with-dismissal-001
+    relationship: related-to
+    notes: "Both can reject the referent of a <i>with</i>-NP; <i>to hell with</i> has a fixed initial phrase and an emphatic dismissal meaning."
+  - id: taboo-motion-intensifier-001
+    relationship: related-to
+    notes: "<i>Get the hell out</i> is a VP with a motion verb and optional intensifier; <i>out with the garbage</i> is an independent frame without an overt VP."
+grounds:
+  - source: cgel-2002
+    locator: "Ch. 10 §10, verbless directives [4]"
+    relation: discusses
+    bears-on: projection
+    note: "Describes independent <i>off</i> and <i>on</i> forms with a <i>with</i> phrase."
+  - source: wiktionary-en-live
+    locator: "https://en.wiktionary.org/w/index.php?oldid=92112175 (English entry)"
+    relation: discusses
+    bears-on: projection
+  - source: jackendoff-syntax-lexicon-handout
+    locator: "Constructional idioms [10b]"
+    relation: discusses
+    bears-on: projection
+    note: "Groups <i>off with</i> and <i>down with</i> as full utterances and contrasts quotation with ordinary embedding."
+  - source: jackendoff-2002-particles
+    locator: "§4, pp. 75–76, [16–17]"
+    relation: discusses
+    bears-on: projection
+    note: "Contrasts one-word directional forms with expanded directional PPs and excludes an intended verb-particle idiom reading."
+kind:
+  provisional: true
+  projection:
+    target: "A directional PP followed by <i>with</i> and an NP can stand independently without an overt VP: <i>out</i> and <i>in</i> can contrast removal with introduction, while <i>down</i> and <i>up</i> can express opposition and support. The first PP may also have its own complement, as in <i>out the window with this garbage</i>."
+    evidence: "Jackendoff documents both one-word and expanded directional PPs and an idiomatic-particle boundary. The slogans and paired replacement use extend the comparison; their interpretation and internal attachment remain provisional."
+    confidence: medium

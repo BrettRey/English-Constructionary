@@ -1,0 +1,33 @@
+id: by-the-time-boundary-001
+name: Time Boundary with <i>by the time P</i>
+pattern: by the time + finite clause as temporal adjunct
+type: mixed
+meanings:
+  "1":
+    definition: Sets a reference boundary at the situation expressed in the finite clause.
+    details: The matrix situation can be completed by that boundary or already hold then. The reference situation can lie in the past or future.
+    examples:
+      - form: "[By the time we reached the platform], the train had left."
+        note: Constructed illustration.
+      - form: "[By the time the café opens], the pavement will be dry."
+        note: Constructed comparison.
+relatedConstructions:
+  - id: until-time-boundary-001
+    relationship: related-to
+    notes: Until generally bounds the continuation of a situation. This frame can place an already completed event before the boundary.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=89427985 (English entry)
+    relation: discusses
+    bears-on: projection
+  - source: cambridge-grammar-by-time
+    locator: Connecting two actions
+    relation: discusses
+    bears-on: projection
+    note: Explains the ordering that occurs in completed-event examples.
+kind:
+  provisional: true
+  projection:
+    target: The following clause supplies the time at which the matrix is evaluated. A clause such as the pavement will be dry can describe a state already holding at the boundary.
+    evidence: The cited sources document the form or use. The constructed examples illustrate the proposed interpretation and its boundary.
+    confidence: medium

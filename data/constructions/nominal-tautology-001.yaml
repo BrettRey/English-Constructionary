@@ -1,0 +1,33 @@
+id: nominal-tautology-001
+name: Nominal Tautology <i>X is X</i>
+pattern: NP + be + repetition of the same nominal material
+type: pragmatic
+meanings:
+  "1":
+    definition: Invokes a contextually relevant property, norm, or equivalence associated with the repeated expression.
+    details: The relevant inference depends on the situation. The same form can insist on a rule, accept facts as they stand, or dismiss a proposed distinction.
+    examples:
+      - form: I’d make an exception for you if I could. [Rules are rules.]
+        note: Constructed illustration.
+      - form: They want to charge less because it’s a digital copy. [A sale is a sale.]
+        note: Constructed comparison.
+relatedConstructions:
+  - id: specificational-copular-001
+    relationship: related-to
+    notes: The two nominal expressions in this frame repeat the same wording. The repeated form invites recovery of a contextual inference.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=91893054 (English entry)
+    relation: discusses
+    bears-on: projection
+  - source: ward-hirschberg-1991
+    locator: Discussion of nominal tautologies and context-dependent readings
+    relation: discusses
+    bears-on: projection
+    note: Analyzes ways a tautology can convey an inference in context.
+kind:
+  provisional: true
+  projection:
+    target: A hearer can take the repeated nominal as a reason to keep applying the normal rule. The context supplies the particular expectation.
+    evidence: The cited sources document the form or use. The constructed examples illustrate the proposed interpretation and its boundary.
+    confidence: medium

@@ -1,6 +1,6 @@
 id: incongruity-whats-doing-001
 name: "Incongruity <i>what is X doing Y?</i>"
-pattern: interrogative[what + be + Subject + doing + location or V-ing expression]
+pattern: interrogative[what + be + Subject + doing + expression predicated of the Subject]
 type: mixed
 meanings:
   '1':
@@ -8,19 +8,28 @@ meanings:
     examples:
       - form: '[What’s that ladder doing in the hall?]'
         note: Constructed illustration.
+      - form: '[What are you doing naked?]'
+        note: Kay and Fillmore’s example (31h). The adjective phrase <i>naked</i> functions as a predicative complement describing the subject <i>you</i>. On the incongruity reading, the speaker asks why you are naked.
+        grounds:
+          - source: kay-fillmore-1999
+            locator: Example (31h)
+            relation: derives-from
+            bears-on: category-assignment
 relatedConstructions:
   - id: open-interrogative-clause-001
     relationship: specialization-of
     parthood: formal
 grounds:
   - source: cgel-2002
-    locator: Ch. 10 §7.10 n. 14
+    locator: Ch. 10 §7.10, p. 913 n. 14, and Ch. 11, p. 989 n. 17
     relation: discusses
     bears-on: projection
+    note: The first note illustrates locative and gerund-participial expressions and the suggestion that the situation is out of place. The second contrasts exhaustive conditionals with fused relatives.
   - source: kay-fillmore-1999
-    locator: §§2–3, explanation and grammatical contrasts
+    locator: Example (31a–i), especially (31h)
     relation: discusses
     bears-on: projection
+    note: Y characterizes the subject and can take several forms, including an adjective phrase.
   - source: goldberg-2006
     locator: Ch. 1, inventory and inheritance
     relation: discusses
@@ -29,5 +38,5 @@ kind:
   provisional: true
   projection:
     target: A ladder in a hall need not be performing an action. The same string shape with a human subject and an activity can also support an ordinary literal <i>what</i>-question.
-    evidence: See the cited discussion and the constructed illustration.
+    evidence: CGEL discusses the locative and gerund-participial cases. Kay and Fillmore’s example (31h) illustrates the same reading with an adjective phrase.
     confidence: medium

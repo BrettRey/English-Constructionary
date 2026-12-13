@@ -9,7 +9,7 @@ curious:
   body: |-
     <i>Who</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i> all leave something open. <i>Who</i> leaves open a person, <i>where</i> a place, <i>when</i> a time. This dictionary calls them indeterminates, and the same word can serve a question, a relative phrase or an exclamation.
 
-    Compare <i>what she saw</i> with <i>who came</i>. In <i>what she saw</i>, the word stands for a thing. In <i>who came</i>, it stands for a person, and the sentence asks which one. Words ending in <i>ever</i>, such as <i>whoever</i> and <i>whenever</i>, come from the same set. Degree belongs here too: <i>how tall</i> asks about a point on a scale.
+    Compare <i>what she saw</i> with <i>who came</i>. In <i>I liked what she saw</i>, the words <i>what she saw</i> tell us what I liked. We can also ask about a person with <i>What person would do that?</i> In <i>who came</i>, it stands for a person, and the sentence asks which one. Words ending in <i>ever</i>, such as <i>whoever</i> and <i>whenever</i>, come from the same set. Degree belongs here too: <i>how tall</i> asks about a point on a scale.
   examples:
     - text: '[what] she saw'
       from: entry
@@ -22,7 +22,7 @@ curious:
   try: Take <i>who</i>, <i>where</i> and <i>when</i>. What kind of thing does each one leave open?
 teacher:
   summary: Gives the overarching idea behind <i>wh</i>-words across questions, relatives and exclamatives, and warns they don't form one word category.
-  explain: 'This dictionary treats <i>who</i>, <i>whom</i>, <i>whose</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i>, plus the <i>-ever</i> series, as one set whose members contribute an open variable restricted to a sort: person, thing, selection, possessor, place, time, reason, manner or degree. The set isn''t a CGEL lexical category, because it cross-cuts categories. Interrogative <i>what</i> is a determinative in <i>what size</i> but a pronoun when it heads an NP, as in <i>What did you see?</i>; exclamative <i>what</i> is an adjective; <i>how</i> is adverbial. The same form can occur in <i>what Jo wrote</i> after <i>admire</i> or <i>wonder</i>: after <i>admire</i> it can denote an entity or text, and after <i>wonder</i> it presents an open question. The lexical shape doesn''t determine the clause type. This analysis is provisional.'
+  explain: 'This dictionary treats <i>who</i>, <i>whom</i>, <i>whose</i>, <i>what</i>, <i>which</i>, <i>where</i>, <i>when</i>, <i>why</i> and <i>how</i>, plus the <i>-ever</i> series, as a set of words that can leave a value open. The construction helps limit the possible answers. Compare <i>What did you see?</i> with <i>What person would do that?</i> and <i>Which of the candidates did you interview?</i> The set isn''t a CGEL lexical category, because it cross-cuts categories. <i>What</i> is a determinative in every use: it can occur with a noun in <i>what size</i>, independently in an NP in <i>What did you see?</i>, or as a modifier in <i>what a mess</i>. <i>How</i> is adverbial. CGEL instead assigns independent interrogative <i>what</i> to pronoun and exclamative <i>what</i> to adjective. The same form can occur in <i>what Jo wrote</i> after <i>admire</i> or <i>wonder</i>: after <i>admire</i> it can denote an entity or text, and after <i>wonder</i> it presents an open question. The lexical shape doesn''t determine the clause type. This analysis is provisional.'
   terms: Textbooks sometimes call the interrogative uses <i>wh</i>-words or <i>question words</i>. This dictionary's term for the wider set, which also covers relative and exclamative uses and the <i>-ever</i> series, is indeterminate.
   examples:
     - text: '[what] she saw'
@@ -42,10 +42,10 @@ teacher:
       note: Presents an open question.
   watch_for:
     - A learner might assume that <i>who</i>, <i>what</i> and <i>how</i> all belong to one word class in CGEL, though this dictionary says the set cross-cuts classes.
-    - A learner might assume a form such as <i>what</i> has one category in every use, though interrogative <i>what</i> is a determinative in <i>what size</i> and a pronoun in <i>What did you see?</i>
+    - A learner might assume that because <i>what</i> is a determinative in both <i>what size</i> and <i>What did you see?</i>, it must have the same function in both.
   activity: Give sentences with <i>what</i>, <i>who</i>, <i>where</i> and <i>how</i> in questions, relatives and exclamations. Students sort the uses by clause type and name the kind of thing each word leaves open.
 checked:
-  date: '2026-11-19'
-  model: claude-sonnet-5-5 (resolving checker flags)
+  date: "2026-12-13"
+  model: codex
   result: fixed
-  note: 'Fixed: teacher.watch_for no longer presents what size and What did you see? as a change of clause type (both are interrogative; they illustrate category differing by function); teacher.terms now limits wh-word and question word to the interrogative uses and says the dictionary''s set is wider; replaced ''the entry'' with ''this dictionary''.'
+  note: "Updated category and teaching contrast to Brett’s ruling that what is always a determinative, while distinguishing CGEL’s analysis."

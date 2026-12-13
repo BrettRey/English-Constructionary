@@ -123,3 +123,3404 @@ records:
           - source: cgel-2002
             locator: "Ch. 5 §9.2"
             relation: discusses
+  - lemma: what
+    source-pos: det
+    category: determinative
+    uses:
+      - id: independent
+        label: Independent interrogative
+        example: What did you see?
+        note: Compare “Who did you see?” The personal alternative helps explain the usual non-personal reading here.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+          - construction: indeterminate-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: "§4.3"
+            relation: discusses
+      - id: dependent
+        label: Interrogative before a noun
+        example: What person would agree to that?
+        note: The noun supplies the domain. A person is possible here.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: "§4.3"
+            relation: discusses
+      - id: relative
+        label: Fused relative
+        example: I liked what she wrote.
+        note: The whole expression identifies the text. The interrogative contrast with who does not explain the full relative distribution.
+        links:
+          - construction: fused-relative-np-001
+            relationship: occurs-in
+          - construction: relative-word-001
+            relationship: occurs-in
+          - construction: pseudo-cleft-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §6.2 [11i–ii]
+            relation: cites
+      - id: quantity
+        label: Full quantity
+        example: She gave us what little food she had.
+        note: Little makes the small quantity explicit.
+        links:
+          - construction: what-quantity-fused-relative-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-what
+            locator: COBUILD sense 5, determiner use
+            relation: cites
+      - id: exclamation
+        label: Exclamative evaluation
+        example: What a mess! / What a mess we made!
+        note: What precedes the article in both the independent phrase and the clause.
+        links:
+          - construction: what-np-exclamative-001
+            relationship: occurs-in
+          - construction: exclamative-word-001
+            relationship: occurs-in
+          - construction: exclamative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§8.1.2, 8.1.4
+            relation: cites
+      - id: circumstances
+        label: Explaining a situation
+        example: What with the snow, we stayed home.
+        note: The adjunct supplies a reason. A shared evaluative meaning across this use, exclamations and questions of incongruity remains a hypothesis.
+        links:
+          - construction: what-with-circumstantial-001
+            relationship: occurs-in
+        grounds:
+          - source: felser-britain-2007
+            locator: §§4.1–4.3, examples (38b), (39a), (46a), (53)
+            relation: cites
+      - id: incongruity
+        label: Unexpected presence
+        example: What is a ladder doing in here?
+        note: The question calls for an explanation of the presence of the ladder.
+        links:
+          - construction: incongruity-whats-doing-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.10, p. 913 n. 14, and Ch. 11, p. 989 n. 17
+            relation: cites
+      - id: account
+        label: Request for an explanation
+        example: What’s with the hat?
+        note: The listener infers which feature of the hat calls for explanation.
+        links:
+          - construction: whats-with-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=91829988 (English, senses 1–3)
+            relation: cites
+      - id: topic
+        label: Raising a topic
+        example: What about the fare?
+        note: The conversation supplies the issue.
+        links:
+          - construction: what-about-topic-001
+            relationship: occurs-in
+          - construction: what-of-topic-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.8 [26i–iv]
+            relation: cites
+      - id: scenario
+        label: Considering a possibility
+        example: What if the train is late?
+        note: The speaker raises a possible situation.
+        links:
+          - construction: what-if-scenario-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.8 [26v]; §10, minor clause uses
+            relation: cites
+      - id: indifference
+        label: Dismissing a concern
+        example: What do I care?
+        note: The question conveys little or no concern.
+        links:
+          - construction: what-do-i-care-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-care-dismissal
+            locator: English, what do I care, rhetorical use
+            relation: cites
+      - id: estimate
+        label: Parenthetical estimate
+        example: It was, what, ten miles?
+        note: The speaker supplies a tentative value.
+        links:
+          - construction: what-parenthetical-estimate-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-what
+            locator: COBUILD, guess about an amount or value
+            relation: cites
+      - id: repair
+        label: Requesting repair
+        example: 'A: Turn left. B: What? A: Turn left.'
+        note: The listener asks for another attempt at the prior turn.
+        links:
+          - construction: what-repair-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-what
+            locator: COBUILD, request for repetition
+            relation: discusses
+      - id: echo
+        label: Echo targeting one expression
+        example: "A: We used a spectrometer. B: You used a what?"
+        note: The listener repeats the surrounding words to identify the source of trouble.
+        links:
+          - construction: echo-question-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10, pp. 886–890
+            relation: discusses
+      - id: dismissal
+        label: Dismissing relevance
+        example: So what if we lose?
+        note: The speaker challenges the importance of the possibility.
+        links:
+          - construction: so-what-if-dismissal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.8 [25iii]
+            relation: cites
+      - id: proposal
+        label: Making a proposal
+        example: What do you say we walk?
+        note: The question invites agreement.
+        links:
+          - construction: what-do-you-say-proposal-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=95749534 (English entry)
+            relation: cites
+      - id: urge
+        label: Urging action
+        example: What are you waiting for?
+        note: The speaker encourages action now.
+        links:
+          - construction: what-are-you-waiting-for-urge-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88123230 (English entry)
+            relation: cites
+      - id: benefit
+        label: Challenging usefulness
+        example: What’s the good of complaining?
+        note: The question suggests little benefit.
+        links:
+          - construction: whats-good-of-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=89170504 (English, sense 1)
+            relation: cites
+      - id: approval
+        label: Inviting agreement
+        example: What’s not to like?
+        note: The speaker expects no serious objection.
+        links:
+          - construction: whats-not-to-like-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=92251962 (English entry)
+            relation: cites
+      - id: problem
+        label: Asking about a problem
+        example: What’s the matter with the car?
+        note: The question seeks the source of a problem.
+        links:
+          - construction: whats-the-matter-with-001
+            relationship: occurs-in
+        grounds:
+          - source: cambridge-dictionary-what
+            locator: Question examples
+            relation: cites
+      - id: qualities
+        label: Revealing qualities
+        example: Show us what you’re made of.
+        note: The expression concerns character or ability.
+        links:
+          - construction: what-x-is-made-of-qualities-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=86847740 (English entry)
+            relation: cites
+      - id: assessment
+        label: Expressing an assessment
+        example: That’s what I call teamwork!
+        note: The description is presented as especially apt.
+        links:
+          - construction: thats-what-i-call-assessment-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88072863 (English entry)
+            relation: cites
+      - id: evaluation
+        label: Emphasizing a judgment
+        example: If that’s not luck, I don’t know what is.
+        note: The speaker treats the example as decisive.
+        links:
+          - construction: if-thats-not-evaluation-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88649562 (English entry)
+            relation: cites
+  - lemma: so
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: addition
+        label: Adding a second subject
+        example: “Jo left early.” “So did I.”
+        note: The auxiliary precedes the new subject. Both people left early.
+        links:
+          - construction: so-neither-inversion-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §2.1.2, inversion after additive so/neither; Ch. 8 §19, connective adjuncts
+            relation: cites
+      - id: confirmation
+        label: Acknowledging a reminder
+        example: “You left early.” “So I did.”
+        note: The subject precedes the auxiliary. The speaker acknowledges the very departure just mentioned.
+        links:
+          - construction: proposition-affirmation-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 16 §3.2; Ch. 17, anaphoric so
+            relation: cites
+      - id: content
+        label: Recovering a proposition
+        example: “Will Jo come?” “I think so.” / “I hope so.”
+        note: So supplies the content of the thought or hope. The speaker can hope for an outcome without expecting it.
+        links:
+          - construction: anaphoric-propositional-so-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-so
+            locator: Sense 1, reference to a prior proposition
+            relation: discusses
+      - id: predicative
+        label: Reporting an impression
+        example: “Is the shop closed?” “It seems so.”
+        note: So recalls the proposed state of affairs in predicative complement function. Compare the predicative adverb in How is Jo?
+        links:
+          - construction: subject-ascriptive-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-so
+            locator: Sense 4, following a linking verb
+            relation: discusses
+      - id: action
+        label: Recovering an action
+        example: Jo agreed to call and did so at noon.
+        note: Did so recovers the action of calling. Compare So did Jo, which adds another caller.
+        links:
+          - construction: lexical-do-so-anaphor-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 17 §§7.5–7.6, do so versus do it/that; Ch. 3 §2.1.4
+            relation: cites
+      - id: high
+        label: High degree
+        example: I never knew the trees were so tall!
+        note: So intensifies tall without an explicit result clause.
+        links:
+          - construction: subject-ascriptive-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-so
+            locator: Emphasis before an adjective or adverb
+            relation: discusses
+      - id: result
+        label: Degree and consequence
+        example: It was so dark that we missed the turn.
+        note: The missed turn indicates how dark it was. The degree word modifies dark.
+        links:
+          - construction: so-degree-result-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 11 §4.6; Ch. 8 §12.4
+            relation: cites
+      - id: nominal
+        label: A characteristic taken to a high degree
+        example: That jacket is so you.
+        note: The jacket has characteristics strongly associated with the addressee. Stress falls on so.
+        links:
+          - construction: so-nominal-predication-001
+            relationship: occurs-in
+        grounds:
+          - source: bylinina-this-is-so-np
+            locator: introductory examples and analysis
+            relation: cites
+      - id: dismiss
+        label: Dismissing an objection
+        example: So what if it rains?
+        note: The speaker challenges the relevance of the possibility.
+        links:
+          - construction: so-what-if-dismissal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.8 [25iii]
+            relation: cites
+      - id: abandon
+        label: Giving up on an expectation
+        example: So much for our quiet evening!
+        note: The speaker treats the expectation as defeated.
+        links:
+          - construction: so-much-for-dismissal-001
+            relationship: occurs-in
+        grounds:
+          - source: cambridge-dictionary-so-much-for
+            locator: https://dictionary.cambridge.org/dictionary/english/so-much-for
+            relation: cites
+      - id: pledge
+        label: Reinforcing a commitment
+        example: I’ll finish it today, so help me.
+        note: The formula strengthens the commitment. Its internal analysis remains open.
+        links:
+          - construction: so-help-me-asseveration-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88073549 (English entry)
+            relation: cites
+      - id: article
+        label: Degree before the article
+        example: It was so cold a morning that the locks froze.
+        note: Compare “such a cold morning”. The two forms place the article differently. The so pattern here is relatively formal.
+        links:
+          - construction: degree-adjective-indefinite-001
+            relationship: occurs-in
+        grounds:
+          - source: fillmore-lee-goldman-rhomieux-2012
+            locator: Author draft §§4.7.1–4.7.2, examples 49–51
+            relation: cites
+      - id: number
+        label: Intensifying a quantity
+        example: So many tickets sold that we added a show.
+        note: Use so with quantity words such as many and much. Compare such a large number.
+        links:
+          - construction: so-degree-result-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-so
+            locator: So with many and much
+            relation: discusses
+  - lemma: so
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: purpose
+        label: Introducing a purpose
+        example: I whispered so the baby could sleep.
+        note: The clause gives the intended outcome. The Constructionary lists clause-taking so among prepositions.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-so
+            locator: Sense 7, purpose
+            relation: discusses
+      - id: consequence
+        label: Introducing a consequence
+        example: It was dark, so we turned back.
+        note: The second clause reports a consequence. Compare the degree expression in so dark that we turned back.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-so
+            locator: Sense 6, result
+            relation: discusses
+  - lemma: how
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: manner
+        label: Asking about a method
+        example: How did you open it?
+        note: A description of the method answers the question.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-how
+            locator: Sense 1, manner
+            relation: discusses
+      - id: condition
+        label: Asking about a state
+        example: How is Jo?
+        note: How functions as predicative complement. An answer such as Much better describes Jo’s condition.
+        links:
+          - construction: open-interrogative-clause-001
+            relationship: occurs-in
+          - construction: subject-ascriptive-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-how
+            locator: Health and condition questions
+            relation: discusses
+      - id: degree
+        label: Asking for a degree
+        example: How deep is the lake?
+        note: The entire phrase how deep moves to the front. A measurement can answer the question.
+        links:
+          - construction: indeterminate-word-001
+            relationship: occurs-in
+          - construction: open-interrogative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7.9–7.10, 8.1; Ch. 12 §§3.2, 6
+            relation: cites
+          - source: cgel-2002
+            locator: pp. 853-57, 872-76, 902-18
+            relation: cites
+      - id: exclamation
+        label: Evaluating a degree
+        example: How lovely! / How lovely the garden looks!
+        note: The adjective phrase can stand alone or open an exclamative clause.
+        links:
+          - construction: how-adjective-exclamative-001
+            relationship: occurs-in
+          - construction: exclamative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§8.1.1, 8.1.4
+            relation: cites
+          - source: cgel-2002
+            locator: pp. 853-57, 918-23
+            relation: cites
+      - id: relative
+        label: Manner in a fused relative
+        example: I like how she tells the story.
+        note: On the manner reading, how she tells the story identifies the way she tells it. Compare I wonder how she tells it.
+        links:
+          - construction: relative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §§3.2–3.5, 6
+            relation: cites
+      - id: reason
+        label: Asking for an explanation
+        example: How come Jo left?
+        note: The subject precedes the verb. Compare Why did Jo leave?
+        links:
+          - construction: how-come-explanation-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7.6–7.7, how come
+            relation: cites
+      - id: proposal
+        label: Proposing an option
+        example: How about walking home?
+        note: The listener can accept or decline the suggestion.
+        links:
+          - construction: how-about-proposal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.7, how about
+            relation: cites
+      - id: rebuke
+        label: Challenging someone’s conduct
+        example: How dare you open my mail!
+        note: The speaker objects to the act. A description of the method would miss the point.
+        links:
+          - construction: how-dare-rebuke-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 10 §7.7(h), p. 909, [23ii], and ch. 3 §2.5.5
+            relation: cites
+      - id: assessment
+        label: Inviting an assessment
+        example: How’s that for a welcome?
+        note: The speaker offers a description of the event for the listener to evaluate.
+        links:
+          - construction: hows-that-for-assessment-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=94590125 (English entry)
+            relation: cites
+  - lemma: which
+    source-pos: det
+    category: determinative
+    uses:
+      - id: selection
+        label: Choosing among alternatives
+        example: Which candidate did you interview? / Which did you interview?
+        note: Both questions ask for a selection from a known set. Independent which can select a person because it differs from who in more than gender.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: §4, relative and interrogative forms
+            relation: discusses
+      - id: partitive
+        label: Naming the set
+        example: Which of the two routes is shorter?
+        note: The phrase after of supplies the alternatives.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§7.3–7.6, 9.2
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+      - id: relative
+        label: Linking to a nominal antecedent
+        example: The ticket which I bought was valid.
+        note: Relative which contrasts with personal who. The difference from interrogative which concerns the available alternatives.
+        links:
+          - construction: relative-word-001
+            relationship: occurs-in
+          - construction: integrated-relative-modifier-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §§3.2–3.5, 6
+            relation: cites
+          - source: casa-constructicon
+            locator: record 108
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: §4, relative and interrogative forms
+            relation: discusses
+      - id: fronted
+        label: Moving with a preposition
+        example: The desk at which I worked was tiny.
+        note: At and which occupy the front of the relative together. Compare the desk which I worked at.
+        links:
+          - construction: preposition-pied-piping-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §3.2, relative phrase formation; Ch. 7 §4.1
+            relation: cites
+      - id: dependent-relative
+        label: Before a noun in a relative
+        example: It may rain, in which case we’ll stay home.
+        note: Which determines case. The whole phrase links the plan to the possibility of rain.
+        links:
+          - construction: supplementary-relative-001
+            relationship: occurs-in
+          - construction: relative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §§2.2, 4.1–4.2
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 12 §§3.2–3.5, 6
+            relation: cites
+      - id: situation
+        label: Referring to a whole situation
+        example: Jo declined the offer, which surprised me.
+        note: What surprised me was the refusal. The nearest noun need not supply the reference.
+        links:
+          - construction: relative-clausal-which-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §4, category of the antecedent
+            relation: cites
+  - lemma: all
+    source-pos: det
+    category: determinative
+    uses:
+      - id: total
+        label: Covering a whole class
+        example: All children need sleep.
+        note: The generalization covers the entire class.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-all
+            locator: Sense 1, whole group
+            relation: discusses
+      - id: outer
+        label: Before another determiner
+        example: All the children left.
+        note: The phrase “the children” identifies the group. All includes every member.
+        links:
+          - construction: prenominal-all-the-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§7.3, 12
+            relation: cites
+      - id: part
+        label: With an explicit domain
+        example: All of the children left.
+        note: The definite NP after of supplies the domain. Compare all of them.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§7.3–7.6, 9.2
+            relation: cites
+      - id: magnitude
+        label: Highlighting a magnitude
+        example: It lasted all of five minutes.
+        note: The speaker can suggest that five minutes fell short of expectations. The numeral gives a duration.
+        links:
+          - construction: all-of-magnitude-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §11(b), p. 431
+            relation: cites
+      - id: class
+        label: Restricting membership
+        example: They fielded an all-women team.
+        note: The restriction applies to the players. A single team can satisfy it.
+        links:
+          - construction: all-class-role-modifier-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §16.3, p. 470 [45]
+            relation: cites
+      - id: comparison
+        label: Group size and agreement
+        example: All four doors were locked.
+        note: All combines with a plural here. Both specifies a pair. Every door takes singular agreement.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-every
+            locator: All with plural count nouns
+            relation: discusses
+  - lemma: all
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: extent
+        label: Complete extent
+        example: The cake is all gone.
+        note: Even a single cake can be entirely gone. Compare All the cakes are gone, where all quantifies over cakes.
+        links:
+          - construction: subject-ascriptive-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-all
+            locator: Completeness and emphasis before an adjective
+            relation: discusses
+  - lemma: some
+    source-pos: det
+    category: determinative
+    uses:
+      - id: quantity
+        label: Unspecified quantity
+        example: We bought some rice and some apples.
+        note: Some combines with a non-count or plural count nominal here.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-some
+            locator: Sense 1, unspecified quantity or number
+            relation: discusses
+      - id: identity
+        label: Unidentified individual
+        example: Some caller left a message.
+        note: With a singular count noun the identity of the caller is left open.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-some
+            locator: Unspecified person or thing
+            relation: discusses
+      - id: indifference
+        label: Identity left unresolved
+        example: Some caller or other left a message.
+        note: Or other makes the lack of identification explicit and can suggest that the identity matters little.
+        links:
+          - construction: some-n-or-other-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §7.5(c), p. 381, discussion of [29]
+            relation: cites
+      - id: part
+        label: Selecting from a group
+        example: Some of the guests stayed.
+        note: The phrase “the guests” supplies a definite domain. Compare some guests.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§7.3–7.6, 9.2
+            relation: cites
+      - id: evaluation
+        label: Stressed evaluation
+        example: That was some concert!
+        note: Stress on some presents the concert as remarkable. Context determines whether the speaker admired it.
+        links:
+          - construction: stressed-some-exclamative-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §7.5(d) [30b]
+            relation: cites
+      - id: offer
+        label: An offer inviting acceptance
+        example: Would you like some tea?
+        note: Some presents tea as available. Any is also possible, especially when checking whether the listener wants any at all.
+        links:
+          - construction: closed-interrogative-clause-001
+            relationship: occurs-in
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-some
+            locator: Questions expecting agreement
+            relation: discusses
+  - lemma: some
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: estimate
+        label: Approximating a number
+        example: Some twenty people waited outside.
+        note: Some makes the count approximate. Compare some of the twenty people, where twenty gives the size of the group.
+        links:
+          - construction: cardinal-determinative-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-some
+            locator: Sense 6, before a number
+            relation: discusses
+  - lemma: there
+    source-pos: pron
+    category: 'noun (subclass: pronoun)'
+    uses:
+      - id: existential
+        label: Introducing an entity
+        example: There is a fox in the garden.
+        note: There fills the subject position. In the question Is there a fox in the garden? it follows the auxiliary.
+        links:
+          - construction: existential-there-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 16 §§6.1–6.2
+            relation: cites
+      - id: presentation
+        label: Introducing an event or participant
+        example: There followed a long silence.
+        note: The lexical verb precedes the NP introducing the silence. There identifies no location.
+        links:
+          - construction: presentational-there-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 16 §6.3
+            relation: cites
+  - lemma: there
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: location
+        label: Pointing out a place
+        example: Leave the parcel there.
+        note: There identifies a place and can be stressed. In There is a parcel there, only the last word points to a place.
+        links:
+          - construction: intransitive-preposition-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 7 §§2, 4
+            relation: cites
+      - id: initial
+        label: Drawing attention to an arrival
+        example: There goes the bus! / There it goes!
+        note: A full NP follows the verb in the first example. A personal pronoun precedes it in the second.
+        links:
+          - construction: deictic-here-there-inversion-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 16 §5.3
+            relation: cites
+  - lemma: with
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: company
+        label: Accompaniment
+        example: Jo walked home with Pat.
+        note: Pat took part in the walk.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-with
+            locator: Joint participation
+            relation: discusses
+      - id: instrument
+        label: Naming an instrument
+        example: Jo opened the tin with a spoon.
+        note: The spoon is the tool Jo used.
+        links:
+          - construction: instrumental-with-np-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §2.2; Ch. 7, functions of PPs
+            relation: cites
+      - id: background
+        label: Background circumstance
+        example: Jo sat with her eyes closed.
+        note: Closed describes her eyes. The phrase supplies a circumstance accompanying the sitting.
+        links:
+          - construction: absolute-with-predication-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§8.3, 10(a)
+            relation: cites
+      - id: reason
+        label: Giving an explanation
+        example: What with the delays, we missed dinner.
+        note: The delays help explain the missed dinner. What can be separated from with.
+        links:
+          - construction: what-with-circumstantial-001
+            relationship: occurs-in
+        grounds:
+          - source: felser-britain-2007
+            locator: §§4.1–4.3, examples (38b), (39a), (46a), (53)
+            relation: cites
+      - id: account
+        label: Requesting an explanation
+        example: What’s with the gloves?
+        note: The gloves identify what needs explaining. Compare the reason supplied by what with the cold.
+        links:
+          - construction: whats-with-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=91829988 (English, senses 1–3)
+            relation: cites
+      - id: directive
+        label: Calling for a change
+        example: Out with the old, in with the new!
+        note: Each with phrase names what is to go or come.
+        links:
+          - construction: directional-with-directive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §10, verbless directives [4]
+            relation: cites
+      - id: reciprocal
+        label: Naming the other participant
+        example: Jo is friends with Pat.
+        note: Friends is plural even though Jo is singular.
+        links:
+          - construction: reciprocal-noun-with-001
+            relationship: occurs-in
+        grounds:
+          - source: lee-goldman-petruck-2018
+            locator: pp. 29–32
+            relation: cites
+      - id: purpose
+        label: Naming a goal
+        example: We saved the boxes with an eye to moving.
+        note: The move motivates keeping the boxes.
+        links:
+          - construction: with-an-eye-to-purpose-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=92672084 (English entry)
+            relation: cites
+  - lemma: let
+    source-pos: verb
+    category: verb
+    uses:
+      - id: permission
+        label: Granting permission
+        example: They let us leave.
+        note: Us identifies those allowed to leave. The following verb takes the plain form.
+        links:
+          - construction: let-permissive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§1.4.3, 5.4, let
+            relation: cites
+      - id: open
+        label: Issuing an instruction
+        example: Let each player draw a card.
+        note: Each player identifies the person to act. The speaker need not take part.
+        links:
+          - construction: open-let-imperative-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §9.4
+            relation: cites
+      - id: inclusive
+        label: Proposing joint action
+        example: Let’s leave.
+        note: The proposal includes the speaker. Compare Let us leave! addressed to someone blocking the exit.
+        links:
+          - construction: lets-inclusive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §9.3
+            relation: cites
+      - id: scale
+        label: Fixed expression let alone
+        example: I can’t walk a mile, let alone run one.
+        note: The second alternative is even less attainable. The link records the fixed expression and leaves its internal category analysis open.
+        links:
+          - construction: let-alone-001
+            relationship: occurs-in
+        grounds:
+          - source: fillmore-kay-oconnor-1988
+            locator: pp. 511–518, 522–529
+            relation: cites
+      - id: contrast
+        label: Permitting versus inducing
+        example: We let Jo leave.
+        note: Let permits the departure. “We got Jo to leave” suggests we brought it about. The permissive construction excludes “let Jo to leave”.
+        links:
+          - construction: let-permissive-001
+            relationship: licenses
+          - construction: object-control-infinitival-001
+            relationship: resists
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§1.4.3, 5.4, let
+            relation: cites
+  - lemma: as
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: degree
+        label: Marking the degree compared
+        example: The table is as wide as the door.
+        note: The first as modifies wide. The second introduces the standard.
+        links:
+          - construction: equative-as-as-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 13 §§1.1, 4.3
+            relation: cites
+      - id: limit
+        label: Presenting an extreme
+        example: That’s as good as it gets.
+        note: The comparison presents the quality as reaching its contextual limit.
+        links:
+          - construction: as-adjective-as-it-gets-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88122519 (English entry)
+            relation: cites
+  - lemma: as
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: standard
+        label: Introducing the standard
+        example: The table is as wide as the door.
+        note: The second as introduces the door as the standard for width.
+        links:
+          - construction: equative-as-as-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 13 §§1.1, 4.3
+            relation: cites
+      - id: same
+        label: Identifying a match
+        example: We took the same train as Jo.
+        note: Jo supplies the basis for identifying the train.
+        links:
+          - construction: same-as-comparison-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 13 §5.1
+            relation: cites
+      - id: example
+        label: Giving an example
+        example: Fruit such as pears keeps well here.
+        note: Pears illustrate the class of fruit.
+        links:
+          - construction: such-as-exemplification-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 13 §5.3, exemplification
+            relation: cites
+      - id: role
+        label: Specifying a role
+        example: Jo worked as a guide.
+        note: The noun phrase names the role Jo occupied.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-as
+            locator: Sense 4, role
+            relation: discusses
+      - id: time
+        label: Locating events in time
+        example: The bell rang as we arrived.
+        note: The ringing coincided with our arrival.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-as
+            locator: Sense 1, simultaneous events
+            relation: discusses
+      - id: reason
+        label: Giving a reason
+        example: As the road was closed, we walked.
+        note: The closure explains the decision to walk.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-as
+            locator: Sense 9, reason
+            relation: discusses
+      - id: background
+        label: Giving background for a decision
+        example: As the road was closed, we turned back.
+        note: Since can also introduce the explanation. A direct answer to “Why?” more naturally begins with because. Explanatory for normally follows the claim.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-because
+            locator: Reasons in initial clauses
+            relation: discusses
+  - lemma: one
+    source-pos: det
+    category: determinative
+    uses:
+      - id: count
+        label: Counting a single unit
+        example: Only one seat remained.
+        note: The numeral combines with a singular count nominal.
+        links:
+          - construction: numerative-single-digit-001
+            relationship: occurs-in
+          - construction: cardinal-determinative-001
+            relationship: occurs-in
+        grounds:
+          - source: reynolds-2026-numerals
+            locator: §§2–3, basic numeratives and lexical compounds
+            relation: cites
+          - source: reynolds-2026-numerals
+            locator: §5, Table 1; §4, factor versus determiner
+            relation: cites
+      - id: part
+        label: Selecting a member
+        example: One of the seats was broken.
+        note: The larger set is plural while the subject takes singular agreement.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§7.3–7.6, 9.2
+            relation: cites
+      - id: emphasis
+        label: Emphasizing a description
+        example: That was one terrific concert!
+        note: One adds emphasis to the assessment. Compare That was some concert!
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-one
+            locator: Emphatic use in place of the indefinite article
+            relation: discusses
+  - lemma: one
+    source-pos: pron
+    category: 'noun (subclass: pronoun)'
+    uses:
+      - id: generic
+        label: Generalizing about people
+        example: One can never be sure.
+        note: The generalization can include the speaker. There is no earlier noun to recover.
+        links:
+          - construction: np-pron-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-one
+            locator: Sense 16, people in general
+            relation: discusses
+  - lemma: one
+    source-pos: noun
+    category: noun
+    uses:
+      - id: anaphora
+        label: Recovering a description
+        example: I tried the black shoes but bought the brown ones.
+        note: Ones recovers the description shoes. It can take a plural ending and a new modifier.
+        links:
+          - construction: pro-nominal-one-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 17 §6.1
+            relation: cites
+      - id: number
+        label: Naming a number
+        example: One is less than two.
+        note: The subject names the number itself. Compare one ticket, where one gives a count.
+        links:
+          - construction: abstract-numeral-001
+            relationship: occurs-in
+          - construction: cardinal-noun-001
+            relationship: occurs-in
+        grounds:
+          - source: reynolds-2026-numerals
+            locator: §5, cardinal nouns as mathematical names
+            relation: cites
+          - source: reynolds-2026-numerals
+            locator: §5, Tables 1–2
+            relation: cites
+  - lemma: who
+    source-pos: pron
+    category: 'noun (subclass: pronoun)'
+    uses:
+      - id: person
+        label: Asking about a person
+        example: Who opened the gate?
+        note: Who requires a personal interpretation. A subject question needs no added do.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+          - construction: open-interrogative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+          - source: cgel-2002
+            locator: pp. 853-57, 872-76, 902-18
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: §4, relative and interrogative forms
+            relation: discusses
+      - id: object
+        label: Asking about an object
+        example: Who did you invite?
+        note: Who is common in object position. Compare the more formal Whom did you invite?
+        links:
+          - construction: open-interrogative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: pp. 853-57, 872-76, 902-18
+            relation: cites
+      - id: relative
+        label: Identifying a person
+        example: The student who called left a message.
+        note: Who links the subject of called to the student. Compare the book which fell.
+        links:
+          - construction: relative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §§3.2–3.5, 6
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: §4, relative and interrogative forms
+            relation: discusses
+      - id: emotive
+        label: Expressing surprise
+        example: Who on earth told you that?
+        note: On earth adds a reaction to the request for identification.
+        links:
+          - construction: interrogative-emotive-modifier-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.13 [46ii]
+            relation: cites
+  - lemma: whom
+    source-pos: pron
+    category: 'noun (subclass: pronoun)'
+    uses:
+      - id: question
+        label: Accusative form of who
+        example: Whom did you invite?
+        note: The object of invite appears first. Who is also possible here.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+      - id: relative
+        label: After a fronted preposition
+        example: The person to whom I spoke agreed.
+        note: To moves with whom. Compare the person who I spoke to, with to at the end.
+        links:
+          - construction: preposition-pied-piping-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §3.2, relative phrase formation; Ch. 7 §4.1
+            relation: cites
+  - lemma: whose
+    source-pos: pron
+    category: 'noun (subclass: pronoun)'
+    uses:
+      - id: dependent
+        label: Asking about a genitive relation
+        example: Whose coat did you borrow?
+        note: The entire phrase whose coat is the object of borrow.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+      - id: independent
+        label: Asking without a following noun
+        example: Whose is this?
+        note: Whose stands independently. The surrounding situation supplies what is being identified.
+        links:
+          - construction: np-pron-interrog-gen-indep-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §16.4; Ch. 10 §7.2
+            relation: cites
+      - id: relative
+        label: Linking through a genitive
+        example: The house whose roof collapsed was empty.
+        note: The house is the antecedent of whose. Relative whose also permits a personal antecedent, as in the student whose essay won.
+        links:
+          - construction: possessive-relative-whose-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §3.2.5
+            relation: cites
+          - source: reynolds-proform-gender
+            locator: §4, relative and interrogative forms
+            relation: discusses
+  - lemma: where
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: place
+        label: Asking for a place
+        example: Where did you park?
+        note: A place answers the question. Where needs no following object.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+          - construction: intransitive-preposition-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 7 §§2, 4
+            relation: cites
+      - id: relative
+        label: Locating an event
+        example: The room where we met was upstairs.
+        note: The room supplies the location. Compare the room in which we met.
+        links:
+          - construction: relative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §§3.2–3.5, 6
+            relation: cites
+      - id: embedded
+        label: Leaving the place open
+        example: I wonder where to park.
+        note: The subordinate question has an infinitival predicate and no overt subject.
+        links:
+          - construction: infinitival-open-interrogative-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 11 §5.3.5; Ch. 14 §8.5
+            relation: cites
+      - id: emotive
+        label: Expressing puzzlement
+        example: Where on earth did I put my keys?
+        note: The added phrase conveys a reaction while the question still asks for a place.
+        links:
+          - construction: interrogative-emotive-modifier-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.13 [46ii]
+            relation: cites
+  - lemma: when
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: time
+        label: Asking for a time
+        example: When did you arrive?
+        note: A time answers the question. Compare Where did you arrive?
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7–7.11; Ch. 11 §5
+            relation: cites
+      - id: relative
+        label: Identifying a time
+        example: I remember the day when we met.
+        note: The day supplies the time of the meeting.
+        links:
+          - construction: relative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 12 §§3.2–3.5, 6
+            relation: cites
+      - id: contingency
+        label: Leaving occurrence open
+        example: Call me if and when the parcel arrives.
+        note: Adding if leaves open whether the parcel will arrive at all.
+        links:
+          - construction: if-and-when-contingency-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 15 §3.3(c), n. 50, discussion of if and when
+            relation: cites
+      - id: domain
+        label: Specifying a domain
+        example: When it comes to plants, ask Jo.
+        note: Plants delimit the topic of the advice. No time is requested.
+        links:
+          - construction: when-it-comes-to-domain-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 13 §1.2, n. 3 on equal
+            relation: cites
+  - lemma: why
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: reason
+        label: Asking for a reason
+        example: Why did Jo leave?
+        note: Compare How come Jo left? The why question uses auxiliary inversion.
+        links:
+          - construction: interrogative-word-001
+            relationship: occurs-in
+          - construction: open-interrogative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-why
+            locator: Questions about reasons
+            relation: discusses
+      - id: relative
+        label: Linking a reason to a situation
+        example: The reason why Jo left remains unclear.
+        note: Relative why has a restricted range of antecedents, particularly reason.
+        links:
+          - construction: relative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-why
+            locator: Relative clause after reason
+            relation: discusses
+      - id: suggestion
+        label: Suggesting an action
+        example: Why not take the train?
+        note: The listener can accept the suggestion without supplying a reason.
+        links:
+          - construction: why-not-proposal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §§7.6, 9.6.1
+            relation: cites
+  - lemma: if
+    source-pos: conj
+    category: subordinator
+    uses:
+      - id: question
+        label: Embedding a yes or no question
+        example: I wonder if Jo knows.
+        note: Whether also works here. Both introduce a question about Jo’s knowledge.
+        links:
+          - construction: closed-interrogative-if-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: Indirect yes-no questions
+            relation: discusses
+      - id: finite
+        label: When the question has no finite verb
+        example: I wonder if I should stay.
+        note: Use “I wonder whether to stay” for the infinitive. The form “if to stay” is excluded in this question.
+        links:
+          - construction: closed-interrogative-if-001
+            relationship: occurs-in
+          - construction: closed-interrogative-whether-001
+            relationship: resists
+        grounds:
+          - source: egt-if
+            locator: Before a to-infinitive
+            relation: discusses
+      - id: position
+        label: Position of the question
+        example: It depends on whether Jo agrees. / It depends on if Jo agrees.
+        note: Whether is the safer choice after a preposition. Speakers vary on the second example. A question in subject position strongly favours whether, as in “Whether Jo agrees is unclear”.
+        links:
+          - construction: closed-interrogative-if-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: Prepositions and subject position
+            relation: discusses
+      - id: alternative
+        label: Position of or not
+        example: I wonder if Jo agrees or not.
+        note: After if the alternative comes last. For an immediate alternative use “whether or not Jo agrees”.
+        links:
+          - construction: closed-interrogative-if-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: Or not
+            relation: discusses
+  - lemma: if
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: condition
+        label: Setting a condition
+        example: I’ll go if Jo agrees.
+        note: Jo’s agreement is a condition for going. Compare “I’ll find out if Jo agrees”, where the issue is a question.
+        links:
+          - construction: if-conditional-001
+            relationship: occurs-in
+        grounds:
+          - source: casa-constructicon
+            locator: records 148–150
+            relation: cites
+      - id: concession
+        label: An obstacle that makes no difference
+        example: I’ll go even if it rains.
+        note: Rain is presented as a possible obstacle. The intention stands.
+        links:
+          - construction: even-if-concessive-conditional-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §14.1.3
+            relation: cites
+      - id: wish
+        label: Expressing a wish
+        example: If only Jo were here!
+        note: The speaker wishes Jo were present. Moving only changes the interpretation.
+        links:
+          - construction: if-only-wish-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §14.2.1; Ch. 10 §10
+            relation: cites
+      - id: restriction
+        label: Making a condition necessary
+        example: I’ll go only if Jo goes.
+        note: Jo’s going is necessary for mine. It need not be sufficient.
+        links:
+          - construction: only-if-restriction-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §14.1.3
+            relation: cites
+      - id: scenario
+        label: Raising a possibility
+        example: What if we miss the train?
+        note: The listener is invited to consider a possible outcome.
+        links:
+          - construction: what-if-scenario-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 10 §7.8 [26v]; §10, minor clause uses
+            relation: cites
+      - id: contingency
+        label: Leaving occurrence open
+        example: Call if and when it arrives.
+        note: If leaves arrival uncertain. When specifies the occasion for calling.
+        links:
+          - construction: if-and-when-contingency-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 15 §3.3(c), n. 50, discussion of if and when
+            relation: cites
+      - id: recognition
+        label: Recognizing someone
+        example: Well, if it isn’t Jo!
+        note: The speaker has recognized Jo and expresses a reaction.
+        links:
+          - construction: if-it-isnt-recognition-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 10 §10, p. 945, [3ii]
+            relation: cites
+  - lemma: whether
+    source-pos: conj
+    category: subordinator
+    uses:
+      - id: finite
+        label: Embedding a question
+        example: I wonder whether Jo knows.
+        note: If also works in this finite complement. The answer is left open.
+        links:
+          - construction: closed-interrogative-whether-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: Indirect questions
+            relation: discusses
+      - id: choice
+        label: Choosing an action
+        example: I can’t decide whether to leave.
+        note: The infinitive permits whether here. The alternative is to stay.
+        links:
+          - construction: closed-interrogative-whether-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: Before a to-infinitive
+            relation: discusses
+      - id: subject
+        label: A question as subject
+        example: Whether Jo comes is unclear.
+        note: The whole question is the subject. Compare “It is unclear whether Jo comes”.
+        links:
+          - construction: closed-interrogative-whether-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: Subject clauses
+            relation: discusses
+      - id: preposition
+        label: After a preposition
+        example: It depends on whether Jo agrees.
+        note: Whether is widely accepted here. Judgments about if vary.
+        links:
+          - construction: closed-interrogative-whether-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-if
+            locator: After prepositions
+            relation: discusses
+      - id: alternatives
+        label: Both outcomes covered
+        example: Whether or not Jo comes, we’ll start at six.
+        note: The start time holds either way. For a condition on starting, use “We’ll start if Jo comes”.
+        links:
+          - construction: exhaustive-alternative-conditional-001
+            relationship: occurs-in
+          - construction: if-conditional-001
+            relationship: resists
+        grounds:
+          - source: egt-if
+            locator: Whether or not and conditions
+            relation: discusses
+  - lemma: have
+    source-pos: verb
+    category: verb
+    uses:
+      - id: possession
+        label: Possession
+        example: Jo has a bike.
+        note: A noun phrase names what Jo has. The question can use do, as in “Does Jo have a bike?”
+        links:
+          - construction: monotransitive-vp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-have
+            locator: Possession
+            relation: discusses
+      - id: perfect
+        label: Perfect auxiliary
+        example: Jo has left.
+        note: The auxiliary takes a past participle and inverts directly in “Has Jo left?”
+        links:
+          - construction: perfect-have-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: resists
+        grounds:
+          - source: egt-do
+            locator: Auxiliary do and other auxiliaries
+            relation: discusses
+      - id: experience
+        label: Experience up to now
+        example: I’ve seen the film twice.
+        note: Twice counts occasions in a period extending to the present.
+        links:
+          - construction: experiential-perfect-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§5.3–5.3.2
+            relation: cites
+      - id: continuation
+        label: A situation continuing to the present
+        example: I’ve lived here since May.
+        note: The residence began in May and continues on this reading.
+        links:
+          - construction: continuative-perfect-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §5.2
+            relation: cites
+      - id: cause
+        label: Assigning a task
+        example: We had Jo call the office.
+        note: Jo receives the task. Compare “We got Jo to call the office”. Causative have excludes “had Jo to call” in this reading.
+        links:
+          - construction: causative-have-001
+            relationship: licenses
+          - construction: object-control-infinitival-001
+            relationship: resists
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §5.4, have
+            relation: cites
+      - id: arrangement
+        label: Commissioning work
+        example: I had my lock replaced.
+        note: I arranged the work. The locksmith can remain unnamed.
+        links:
+          - construction: affected-have-participial-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§5.4, 7, past-participial complements
+            relation: cites
+      - id: affected
+        label: Experiencing an unwanted event
+        example: I had my bike stolen.
+        note: On the usual reading I suffered the loss. The same frame also allows an arranged event.
+        links:
+          - construction: affected-have-participial-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§5.4, 7, past-participial complements
+            relation: cites
+      - id: necessity
+        label: Expressing necessity
+        example: Jo has to leave.
+        note: Compare “Does Jo have to leave?” with perfect “Has Jo left?”
+        links:
+          - construction: necessity-have-to-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §2.5.6, pp. 111–12
+            relation: cites
+      - id: insistence
+        label: Insisting on a fact
+        example: I’ll have you know I paid for that.
+        note: The speaker presents the assertion as a correction or reminder.
+        links:
+          - construction: have-you-know-emphasis-001
+            relationship: occurs-in
+        grounds:
+          - source: cambridge-dictionary-have-you-know
+            locator: Meaning and examples
+            relation: cites
+  - lemma: it
+    source-pos: pron
+    category: 'noun (subclass: pronoun)'
+    uses:
+      - id: reference
+        label: Picking up a referent
+        example: I bought a map and folded it.
+        note: It identifies the map. In “It rained” there is no comparable antecedent.
+        links:
+          - construction: np-pron-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§10, 16.2; Ch. 17 §2
+            relation: cites
+      - id: weather
+        label: Weather subject
+        example: It snowed all night.
+        note: English supplies a subject even when no participant is identified.
+        links:
+          - construction: np-pron-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-it
+            locator: Empty subject and weather
+            relation: discusses
+      - id: subject
+        label: Postponing a subject clause
+        example: It surprised us that Jo left.
+        note: Compare “That Jo left surprised us”. The clause supplies the content of the surprise.
+        links:
+          - construction: subject-extraposition-001
+            relationship: occurs-in
+        grounds:
+          - source: casa-constructicon
+            locator: records 51–52
+            relation: cites
+      - id: object
+        label: Anticipating a later clause
+        example: I found it odd that Jo left.
+        note: The pronoun occupies the object position. The later clause supplies what I found odd.
+        links:
+          - construction: complement-it-extraposition-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 11 §4.3.2; Ch. 16 §7.2
+            relation: cites
+      - id: cleft
+        label: Focusing a constituent
+        example: It was Jo who called.
+        note: The cleft identifies the caller. Jo is the focus.
+        links:
+          - construction: it-cleft-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 16 §§9.1–9.2, 9.4.1, pp. 1415–1425
+            relation: cites
+      - id: idiom
+        label: Expressing exasperation
+        example: I’ve had it up to here with the noise.
+        note: The formula needs no earlier noun for it to refer to.
+        links:
+          - construction: had-it-up-to-here-001
+            relationship: occurs-in
+        grounds:
+          - source: fau-iabdounane-up-to-here
+            locator: verbal pattern and inherited gesture variants
+            relation: cites
+      - id: clitic
+        label: Contracting is or has
+        example: It’s late. / It’s been a long day.
+        note: The following predicate helps distinguish is from has.
+        links:
+          - construction: it-auxiliary-clitic-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 18 §6.2; Ch. 5 §16.4
+            relation: cites
+  - lemma: do
+    source-pos: verb
+    category: verb
+    uses:
+      - id: lexical
+        label: Performing a task
+        example: Did Jo do the washing?
+        note: Did supports the question. The second do takes the washing as its object.
+        links:
+          - construction: monotransitive-vp-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-do
+            locator: Main verb and auxiliary
+            relation: discusses
+      - id: support
+        label: Forming a question or negative
+        example: Does Jo work here? / Jo doesn’t work here.
+        note: Does carries tense and agreement. Work stays plain. A central modal inverts directly, as in “Can Jo work here?”
+        links:
+          - construction: finite-do-support-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-do
+            locator: Auxiliary questions and negatives
+            relation: discusses
+      - id: emphasis
+        label: Insisting on a positive claim
+        example: Jo does work here.
+        note: Stress on does can correct a denial.
+        links:
+          - construction: declarative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-do
+            locator: Emphatic do
+            relation: discusses
+      - id: imperative
+        label: Negating a directive
+        example: Don’t be late.
+        note: Even be takes do in this ordinary negative imperative. Compare “You aren’t late”.
+        links:
+          - construction: imperative-negation-do-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 9 §2.2; Ch. 10 §§9.2–9.3
+            relation: cites
+      - id: anaphor
+        label: Recovering an action
+        example: Jo locked the gate and did so again later.
+        note: Did so recalls the action. In “Just do it”, it is an explicit object.
+        links:
+          - construction: lexical-do-so-anaphor-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 17 §§7.5–7.6, do so versus do it/that; Ch. 3 §2.1.4
+            relation: cites
+      - id: object
+        label: Taking a pronoun object
+        example: Jo promised to fix it and did it.
+        note: It can be replaced by a full NP, as in “did the job”.
+        links:
+          - construction: monotransitive-vp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-do
+            locator: Do as a main verb
+            relation: discusses
+      - id: ellipsis
+        label: Leaving the predicate unspoken
+        example: Jo works here and Pat does too.
+        note: Does carries agreement while the predicate is recovered from Jo’s clause.
+        links:
+          - construction: auxiliary-vp-ellipsis-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §2.1.4; Ch. 17 §7.1
+            relation: cites
+      - id: order
+        label: Adding or confirming
+        example: So did I. / So I did.
+        note: The first adds another participant. The second acknowledges a reminder.
+        links:
+          - construction: so-neither-inversion-001
+            relationship: occurs-in
+          - construction: proposition-affirmation-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §2.1.2, inversion after additive so/neither; Ch. 8 §19, connective adjuncts
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 16 §3.2; Ch. 17, anaphoric so
+            relation: cites
+  - lemma: for
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: duration
+        label: Measuring duration
+        example: We waited for an hour.
+        note: The phrase answers “How long?” Compare “in an hour” for time to completion.
+        links:
+          - construction: for-duration-adjunct-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §§7.2–7.3
+            relation: cites
+      - id: beneficiary
+        label: Naming a beneficiary
+        example: I baked a cake for Jo.
+        note: Jo is the intended beneficiary. Compare the double object in “I baked Jo a cake”.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+          - construction: ditransitive-vp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-for
+            locator: Intended recipient
+            relation: discusses
+      - id: purpose
+        label: Specifying a purpose
+        example: This brush is for cleaning boots.
+        note: The gerund-participial complement identifies the intended use.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-for
+            locator: Purpose
+            relation: discusses
+      - id: exchange
+        label: Naming a price
+        example: We bought it for ten dollars.
+        note: The amount specifies what changed hands in exchange.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-for
+            locator: Exchange
+            relation: discusses
+      - id: endorsement
+        label: Expressing support
+        example: I’m all for leaving early.
+        note: All strengthens the endorsement.
+        links:
+          - construction: be-all-for-endorsement-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=90759557 (English entry)
+            relation: cites
+      - id: life
+        label: Emphasizing inability
+        example: For the life of me, I can’t remember.
+        note: The formula intensifies the inability to recall.
+        links:
+          - construction: for-the-life-of-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=94555860 (English entry)
+            relation: cites
+  - lemma: for
+    source-pos: conj
+    category: to adjudicate
+    uses:
+      - id: explanation
+        label: Giving a supporting reason
+        example: We turned back, for the road was flooded.
+        note: This formal use normally follows the claim. Beginning with “Because the road was flooded” is much more natural than fronting the for clause. The category of explanatory for remains open.
+        links:
+          - construction: clause-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-for
+            locator: For meaning because
+            relation: discusses
+      - id: subject
+        label: Introducing an infinitival subject
+        example: For them to leave now would be awkward.
+        note: Here for is a subordinator. Them is the subject of leave. Compare “a taxi for them”, where them is the object of a preposition.
+        links:
+          - construction: for-infinitival-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§1.3–1.4.1
+            relation: cites
+  - lemma: 'no'
+    source-pos: det
+    category: determinative
+    uses:
+      - id: negative
+        label: Excluding every instance
+        example: No bus came. / No buses came. / We had no time.
+        note: No takes a nominal directly. Use none before of in “none of the buses”. The two forms belong to one paradigm on the Constructionary analysis.
+        links:
+          - construction: no-determiner-001
+            relationship: occurs-in
+          - construction: true-partitive-001
+            relationship: resists
+        grounds:
+          - source: egt-no
+            locator: No plus noun and none of
+            relation: discusses
+      - id: assessment
+        label: Rejecting a characterization
+        example: Jo is no fool.
+        note: The speaker rejects the description and may imply that Jo is quite shrewd.
+        links:
+          - construction: no-determiner-001
+            relationship: occurs-in
+          - construction: subject-ascriptive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 5 §§7, 11; Ch. 9 §§3.2.1–3.2.2
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 4 §§5.1, 5.4–5.5
+            relation: cites
+      - id: notice
+        label: Prohibiting an activity
+        example: No smoking.
+        note: On a sign the phrase directs people to refrain. Compare “There’s no stopping her”, which expresses impossibility.
+        links:
+          - construction: clause-analogue-001
+            relationship: occurs-in
+        grounds:
+          - source: cambridge-no-sign
+            locator: Official notices
+            relation: discusses
+      - id: impossible
+        label: Ruling out an action
+        example: There’s no pleasing everyone.
+        note: The construction presents universal satisfaction as impossible.
+        links:
+          - construction: existential-no-gerund-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14, p. 1189 [57ii]
+            relation: cites
+      - id: reaction
+        label: Finding a result unsurprising
+        example: No wonder the room was cold.
+        note: The speaker treats an explanation as already available.
+        links:
+          - construction: no-wonder-reaction-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 15 §5.1 [13i]
+            relation: cites
+  - lemma: 'no'
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: difference
+        label: Zero difference in degree
+        example: This route is no better than the old one.
+        note: No rules out an advantage. The routes could be equally good or the new one worse.
+        links:
+          - construction: comparative-adjective-suppletion-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-anymore
+            locator: Comparisons with no more and no less
+            relation: discusses
+      - id: quantity
+        label: Placing an upper limit
+        example: The room holds no more than ten people.
+        note: Ten is an upper bound. Compare “no more room”, where none remains.
+        links:
+          - construction: cardinal-determinative-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-anymore
+            locator: No more than
+            relation: discusses
+      - id: sequence
+        label: Immediate succession
+        example: No sooner had we sat down than the phone rang.
+        note: Fronting no sooner places the auxiliary before the subject.
+        links:
+          - construction: immediate-following-no-sooner-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §§6, 10; Ch. 9, inversion after initial negation
+            relation: cites
+  - lemma: none
+    source-pos: det
+    category: determinative
+    uses:
+      - id: independent
+        label: Supplying a negative answer
+        example: How many tickets remain? None.
+        note: The independent form corresponds to no before a noun. Use “no tickets” rather than “none tickets”.
+        links:
+          - construction: absolute-negator-determinative-001
+            relationship: occurs-in
+          - construction: no-determiner-001
+            relationship: resists
+        grounds:
+          - source: egt-no
+            locator: Independent none
+            relation: discusses
+      - id: domain
+        label: Excluding all members
+        example: None of the doors opened.
+        note: The of phrase supplies a definite set. Compare “No doors opened”.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+          - construction: absolute-negator-determinative-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-no
+            locator: None of
+            relation: discusses
+  - lemma: to
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: goal
+        label: Destination
+        example: We walked to the river.
+        note: The river is the endpoint. Compare “We walked home”, where home already expresses a goal.
+        links:
+          - construction: goal-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 4 §5.2, pp. 257-59; Ch. 8 §4.3, pp. 686-88
+            relation: cites
+      - id: recipient
+        label: Recipient
+        example: Jo sent a parcel to Pat.
+        note: Pat receives the parcel. Compare “Jo sent Pat a parcel”.
+        links:
+          - construction: transitive-to-recipient-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 4 §§4.3, 8.2.1
+            relation: cites
+      - id: toast
+        label: Proposing a toast
+        example: Here’s to the new team!
+        note: The phrase names the people being celebrated.
+        links:
+          - construction: heres-to-toast-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 17 §9.1, Other uses, p. 1550
+            relation: cites
+      - id: dismissal
+        label: Rejecting something
+        example: To hell with the budget!
+        note: The speaker dismisses a constraint.
+        links:
+          - construction: to-hell-with-dismissal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 20 §2, exclamation mark, [9i]
+            relation: cites
+  - lemma: to
+    source-pos: particle
+    category: infinitival marker
+    uses:
+      - id: infinitive
+        label: Introducing a plain verb
+        example: Jo promised to leave.
+        note: Leave is plain. The subject of promised supplies the understood subject of leave.
+        links:
+          - construction: subject-control-infinitival-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§1.7, 2.1
+            relation: cites
+      - id: purpose
+        label: Giving a purpose
+        example: Jo stopped to rest.
+        note: Resting is the purpose of stopping. Compare “Jo stopped resting”.
+        links:
+          - construction: infinitival-purpose-adjunct-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §9; Ch. 8 §12.2, purpose
+            relation: cites
+      - id: stranded
+        label: Leaving the predicate understood
+        example: I didn’t call, though I meant to.
+        note: The earlier clause supplies call. The marker survives without its VP.
+        links:
+          - construction: infinitival-to-stranding-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 17 §7.3
+            relation: cites
+      - id: surprise
+        label: Reacting to a thought
+        example: To think we nearly missed it!
+        note: The independent infinitive expresses a reaction.
+        links:
+          - construction: to-think-exclamation-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 10 §10, pp. 944–45, [2ii]
+            relation: cites
+      - id: extreme
+        label: Presenting a supreme example
+        example: It was the party to end all parties.
+        note: The repeated noun supplies a scale for the exaggeration.
+        links:
+          - construction: to-end-all-superlative-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88649536 (English entry)
+            relation: cites
+  - lemma: not
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: clause
+        label: Negating a finite clause
+        example: Jo has not left.
+        note: Not follows the finite auxiliary. Compare “Jo did not leave” with do supporting negation.
+        links:
+          - construction: primary-auxiliary-negation-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §2.1.1; Ch. 9 §2.1
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 3 §§2.1.1–2.1.2
+            relation: cites
+      - id: secondary
+        label: Negating an infinitive
+        example: Jo decided not to leave.
+        note: The decision was to stay. Compare “Jo didn’t decide to leave”, which leaves the decision open.
+        links:
+          - construction: secondary-verbal-negation-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 9 §2.3; Ch. 11 §7.1, subjunctive negation
+            relation: cites
+      - id: local
+        label: Correcting one constituent
+        example: We met on Tuesday, not Wednesday.
+        note: The correction applies to the day. The meeting is affirmed.
+        links:
+          - construction: constituent-not-negation-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 9 §3.1 [16–17]; Ch. 15 §2.6
+            relation: cites
+      - id: proposition
+        label: Recovering negative content
+        example: “Will it rain?” “I hope not.”
+        note: The speaker hopes it will stay dry. Compare “I hope so”.
+        links:
+          - construction: anaphoric-propositional-not-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 9 §7.2; Ch. 17 §7.7.2
+            relation: cites
+      - id: denial
+        label: Blocking an inference
+        example: We walked. Not that we had to.
+        note: The afterthought rejects a possible inference about necessity.
+        links:
+          - construction: not-that-denial-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 9 §3.1(k), p. 811, [15]
+            relation: cites
+      - id: knowledge
+        label: Qualifying a negative answer
+        example: “Has Jo called?” “Not that I know of.”
+        note: The answer is limited to the speaker’s knowledge.
+        links:
+          - construction: not-that-x-knows-of-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=82284222 (English entry)
+            relation: cites
+      - id: addition
+        label: Adding a further item
+        example: The job takes not only time but also money.
+        note: Both requirements hold. Only is what the speaker rejects.
+        links:
+          - construction: not-only-but-also-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 15 §2.7
+            relation: cites
+      - id: mention
+        label: Adding a consideration
+        example: We lost time, not to mention money.
+        note: The second item adds weight to the first.
+        links:
+          - construction: not-to-mention-addition-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 15 §2.9, p. 1319, n. 38
+            relation: cites
+  - lemma: would
+    source-pos: verb
+    category: verb
+    uses:
+      - id: remote
+        label: Imagining a consequence
+        example: I would walk if it were cooler.
+        note: Would marks the consequence of a remote condition.
+        links:
+          - construction: if-conditional-001
+            relationship: occurs-in
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: casa-constructicon
+            locator: records 148–150
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 3 §§2.3–2.4
+            relation: cites
+      - id: habit
+        label: Recurring past events
+        example: Every summer we would camp by the lake.
+        note: The time phrase sets a past frame. For a continuing past state, used to is often clearer.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-would
+            locator: Past habits
+            relation: discusses
+      - id: future
+        label: Looking forward from the past
+        example: Jo said she would call later.
+        note: The call is future relative to the earlier report.
+        links:
+          - construction: indirect-report-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-would
+            locator: Future in the past
+            relation: discusses
+      - id: request
+        label: Requesting action
+        example: Would you open the window?
+        note: The addressee can comply by opening it. The modal itself inverts.
+        links:
+          - construction: modal-interrogative-request-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: resists
+        grounds:
+          - source: egt-do
+            locator: Questions with modal verbs
+            relation: discusses
+      - id: preference
+        label: Expressing a preference
+        example: I’d rather stay. / I’d rather you stayed.
+        note: With a different subject, the finite clause can have a past form for a present preference.
+        links:
+          - construction: preference-would-rather-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§2.5.1, 6.1
+            relation: cites
+      - id: politeness
+        label: Making a courteous request
+        example: Would you be so kind as to wait?
+        note: The requested action follows as to.
+        links:
+          - construction: would-you-be-so-kind-request-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88123576 (English entry)
+            relation: cites
+      - id: pressure
+        label: Pressing for action
+        example: Would it kill you to call?
+        note: The speaker presents the action as a small imposition.
+        links:
+          - construction: would-it-kill-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=88123569 (English, sense 1)
+            relation: cites
+  - lemma: by
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: agent
+        label: Naming the actor
+        example: The mural was painted by Jo.
+        note: Jo is the subject in the active counterpart.
+        links:
+          - construction: be-passive-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-by
+            locator: Passives with an agent
+            relation: discusses
+      - id: means
+        label: Explaining a method
+        example: We saved money by walking.
+        note: Walking is how the saving was achieved.
+        links:
+          - construction: means-by-gerund-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §2.2; Ch. 14 §8.3
+            relation: cites
+      - id: deadline
+        label: Setting a deadline
+        example: Send it by noon.
+        note: Noon is the latest acceptable time. Compare “Wait until noon”.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-by
+            locator: Deadlines
+            relation: discusses
+      - id: boundary
+        label: Setting a reference point
+        example: By the time we arrived, the shop had closed.
+        note: Arrival fixes the point at which the closure already held.
+        links:
+          - construction: by-the-time-boundary-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=89427985 (English entry)
+            relation: cites
+      - id: place
+        label: Proximity
+        example: We sat by the window.
+        note: The window locates the seat.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-by
+            locator: Place
+            relation: discusses
+      - id: difference
+        label: Measuring a change
+        example: The price rose by two dollars.
+        note: Two dollars measures the increase. In “rose to two dollars” it gives the final price.
+        links:
+          - construction: scalar-change-by-measure-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §§5.2, 5.4
+            relation: cites
+  - lemma: much
+    source-pos: det
+    category: determinative
+    uses:
+      - id: amount
+        label: Asking about an amount
+        example: How much paper did you buy?
+        note: Paper is construed as material. How many papers asks for a count of individual items.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-much
+            locator: Non-count nouns
+            relation: discusses
+      - id: part
+        label: Part of a whole
+        example: Much of the paper was wet.
+        note: The material construal supports singular agreement. Compare “Many of the papers were wet”.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-much
+            locator: Much of and many of
+            relation: discusses
+  - lemma: many
+    source-pos: det
+    category: determinative
+    uses:
+      - id: number
+        label: Counting individuals
+        example: How many papers did you read?
+        note: Papers is plural here. For the amount of paper used, ask how much paper.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+          - construction: interrogative-word-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-much
+            locator: Plural nouns
+            relation: discusses
+      - id: part
+        label: Selecting members
+        example: Many of the papers were wet.
+        note: Of introduces the definite group. Many directly before the noun gives “many papers”.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-much
+            locator: Much of and many of
+            relation: discusses
+  - lemma: little
+    source-pos: det
+    category: determinative
+    uses:
+      - id: scarcity
+        label: Presenting an amount as small
+        example: We have little time.
+        note: The speaker emphasizes scarcity. With a plural count noun use few, as in “few minutes”.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-few
+            locator: Little and few
+            relation: discusses
+      - id: positive
+        label: Presenting an amount as available
+        example: We have a little time.
+        note: Adding a makes the message more encouraging without specifying a different number of minutes.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-few
+            locator: A little and a few
+            relation: discusses
+      - id: total
+        label: The whole of a small amount
+        example: We used what little time we had.
+        note: Little conveys scarcity. What time we had still picks out the full amount.
+        links:
+          - construction: what-quantity-fused-relative-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-what
+            locator: COBUILD sense 5, determiner use
+            relation: cites
+  - lemma: few
+    source-pos: det
+    category: determinative
+    uses:
+      - id: scarcity
+        label: Presenting a count as small
+        example: Few seats remain.
+        note: The speaker emphasizes how small the number is. Compare little space.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-few
+            locator: Little and few
+            relation: discusses
+      - id: positive
+        label: Presenting a small number as available
+        example: A few seats remain.
+        note: The speaker draws attention to the seats still available.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-few
+            locator: A little and a few
+            relation: discusses
+      - id: total
+        label: The whole of a small set
+        example: We took what few seats remained.
+        note: All the remaining seats were taken. The plural verb in “What few seats remained were broken” agrees with the set.
+        links:
+          - construction: what-quantity-fused-relative-001
+            relationship: occurs-in
+        grounds:
+          - source: collins-what
+            locator: COBUILD sense 5, determiner use
+            relation: cites
+  - lemma: each
+    source-pos: det
+    category: determinative
+    uses:
+      - id: individual
+        label: Considering members separately
+        example: Each door has a lock.
+        note: Each can distribute over a pair as well as a larger set. Compare “Both doors have locks”.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-each
+            locator: Individual members and groups
+            relation: discusses
+      - id: domain
+        label: With a definite group
+        example: Each of the doors has a lock.
+        note: Each stands directly before of. With every, insert one before of.
+        links:
+          - construction: each-of-partitive-001
+            relationship: occurs-in
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-each
+            locator: Each of and every one of
+            relation: discusses
+  - lemma: every
+    source-pos: det
+    category: determinative
+    uses:
+      - id: whole
+        label: Covering the whole group
+        example: Every door has a lock.
+        note: A singular noun follows every. Compare the plural in “All the doors have locks”.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-every
+            locator: Singular and plural nouns
+            relation: discusses
+      - id: domain
+        label: Naming the group
+        example: Every one of the doors has a lock.
+        note: One heads the partitive here. Every cannot stand directly before of here. Compare “each of the doors”.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+          - construction: true-partitive-001
+            relationship: resists
+        grounds:
+          - source: egt-each
+            locator: Every one of
+            relation: discusses
+      - id: genitive
+        label: Following a genitive
+        example: They watched her every move.
+        note: Her supplies the determiner. Every intervenes between it and the singular noun.
+        links:
+          - construction: genitive-every-001
+            relationship: occurs-in
+        grounds:
+          - source: postma-rooryck-1996
+            locator: §§2–4
+            relation: cites
+  - lemma: both
+    source-pos: det
+    category: determinative
+    uses:
+      - id: pair
+        label: Covering a pair
+        example: Both gates are open.
+        note: The pair is taken together. Compare “Each gate is open”, which gives the status of each separately.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-both
+            locator: Both with plural nouns
+            relation: discusses
+      - id: domain
+        label: Naming the pair
+        example: Both of the gates are open.
+        note: Before a personal pronoun use both of them. Before the gates, of can be omitted.
+        links:
+          - construction: true-partitive-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-both
+            locator: Both of
+            relation: discusses
+      - id: coordination
+        label: Linking two coordinates
+        example: Both the gate and the door are open.
+        note: Both anticipates and. The two coordinates supply the pair.
+        links:
+          - construction: both-and-coordination-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 15 §2.3
+            relation: cites
+  - lemma: any
+    source-pos: det
+    category: determinative
+    uses:
+      - id: question
+        label: Leaving existence open
+        example: Is there any tea left?
+        note: The question allows either answer. Some can suggest the speaker expects a positive answer.
+        links:
+          - construction: existential-there-001
+            relationship: occurs-in
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-some
+            locator: Some and any in questions
+            relation: discusses
+      - id: negative
+        label: Within the scope of negation
+        example: We didn’t see any buses.
+        note: Compare “We saw no buses”. In the first version the verb carries the negation.
+        links:
+          - construction: finite-do-support-001
+            relationship: occurs-in
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-any
+            locator: Weak any
+            relation: discusses
+      - id: choice
+        label: Allowing unrestricted choice
+        example: Choose any seat.
+        note: Every seat is eligible. “Choose a seat” leaves the range of permitted choices implicit.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-any
+            locator: Strong any
+            relation: discusses
+  - lemma: too
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: excess
+        label: Exceeding a limit
+        example: The lid is too hot to touch.
+        note: Too precedes hot. Compare “cool enough to touch”, where enough follows the adjective.
+        links:
+          - construction: too-degree-infinitival-001
+            relationship: occurs-in
+          - construction: enough-degree-infinitival-001
+            relationship: resists
+        grounds:
+          - source: egt-too
+            locator: Too before adjective and infinitive
+            relation: discusses
+      - id: noun
+        label: Before an adjective and article
+        example: It was too big a job for one person.
+        note: The adjective precedes the article. Compare “such a big job”.
+        links:
+          - construction: degree-adjective-indefinite-001
+            relationship: occurs-in
+        grounds:
+          - source: fillmore-lee-goldman-rhomieux-2012
+            locator: Author draft §§4.7.1–4.7.2, examples 49–51
+            relation: cites
+      - id: quantity
+        label: Excessive number or amount
+        example: Too many people brought too much food.
+        note: The contrast between people and food determines the choice of many or much.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-too
+            locator: Too much and too many
+            relation: discusses
+  - lemma: enough
+    source-pos: det
+    category: determinative
+    uses:
+      - id: quantity
+        label: Sufficient amount or number
+        example: We have enough food and enough chairs.
+        note: Enough precedes the noun in both the mass and plural count examples.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-enough
+            locator: Enough before nouns
+            relation: discusses
+      - id: threshold
+        label: Meeting a threshold
+        example: The lid is cool enough to touch.
+        note: Enough follows cool. “Too cool to touch” would put coolness beyond an acceptable limit.
+        links:
+          - construction: enough-degree-infinitival-001
+            relationship: occurs-in
+          - construction: too-degree-infinitival-001
+            relationship: resists
+        grounds:
+          - source: egt-enough
+            locator: After adjectives and adverbs
+            relation: discusses
+  - lemma: such
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: result
+        label: Characterizing a nominal
+        example: It was such a cold morning that the locks froze.
+        note: Such precedes the article. “Such cold a morning” fails in the adjective-before-article frame available to so.
+        links:
+          - construction: such-nominal-result-001
+            relationship: occurs-in
+          - construction: degree-adjective-indefinite-001
+            relationship: resists
+        grounds:
+          - source: egt-so
+            locator: Such with a noun phrase
+            relation: discusses
+      - id: example
+        label: Introducing examples
+        example: We grow herbs such as basil.
+        note: Basil exemplifies the class of herbs. There is no degree or consequence implied.
+        links:
+          - construction: such-as-exemplification-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 13 §5.3, exemplification
+            relation: cites
+  - lemma: still
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: persistence
+        label: Continuing a situation
+        example: Jo is still here.
+        note: Jo was here earlier and remains here. Compare “Jo is already here”, which draws attention to arrival by now.
+        links:
+          - construction: still-yet-aspectual-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-still
+            locator: Continuing situations
+            relation: discusses
+      - id: delay
+        label: Emphasizing a delay
+        example: Jo still hasn’t called.
+        note: Still precedes the negative auxiliary. The speaker often suggests that the call is overdue.
+        links:
+          - construction: still-yet-aspectual-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-still
+            locator: Still in negative clauses
+            relation: discusses
+  - lemma: yet
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: pending
+        label: An expected event remains pending
+        example: Jo hasn’t called yet.
+        note: Yet typically comes last. Compare “Jo still hasn’t called”, which can give more weight to the delay.
+        links:
+          - construction: still-yet-aspectual-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-still
+            locator: Yet with negatives
+            relation: discusses
+      - id: question
+        label: Checking progress
+        example: Has Jo called yet?
+        note: The question checks whether the call has happened by now. Already could signal surprise at an early call.
+        links:
+          - construction: closed-interrogative-clause-001
+            relationship: occurs-in
+          - construction: still-yet-aspectual-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-still
+            locator: Yet and already in questions
+            relation: discusses
+  - lemma: already
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: completion
+        label: Earlier than anticipated
+        example: Jo has already called.
+        note: The call has happened by the reference time, perhaps sooner than expected. Compare “Jo hasn’t called yet”.
+        links:
+          - construction: perfect-have-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-still
+            locator: Already
+            relation: discusses
+      - id: surprise
+        label: Questioning the timing
+        example: Has Jo left already?
+        note: The question can convey surprise at how early Jo left. Yet would ordinarily check whether departure has occurred.
+        links:
+          - construction: closed-interrogative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-still
+            locator: Already in questions
+            relation: discusses
+  - lemma: anymore
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: cessation
+        label: A former situation has ended
+        example: Jo doesn’t work here anymore.
+        note: Contrast “Jo doesn’t work here yet”. Anymore points to earlier employment, while yet suggests possible future employment. The spelling any more is also common.
+        links:
+          - construction: finite-do-support-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-anymore
+            locator: Not any more and spelling
+            relation: discusses
+      - id: distinction
+        label: Time versus additional quantity
+        example: We don’t need any more chairs. / We don’t need chairs anymore.
+        note: In the first sentence more modifies the quantity of chairs. In the second, the need has ended.
+        links:
+          - construction: finite-do-support-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-anymore
+            locator: Quantity versus time
+            relation: discusses
+  - lemma: because
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: reason
+        label: Explaining an event
+        example: We left because the room was cold.
+        note: The cold explains our departure. A because clause can also answer “Why did you leave?” on its own.
+        links:
+          - construction: content-because-adjunct-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-because
+            locator: Focus on the reason
+            relation: discusses
+      - id: evidence
+        label: Giving evidence for a conclusion
+        example: Jo must be home, because the lights are on.
+        note: The lights support the inference that Jo is home. They need not have caused Jo to arrive.
+        links:
+          - construction: evidential-because-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §12.1, act-related versus content-related cause; §18
+            relation: cites
+  - lemma: since
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: time
+        label: Setting a starting point
+        example: We’ve lived here since May.
+        note: May marks the start of the period. Compare “for six months”, which gives its length.
+        links:
+          - construction: since-time-anchor-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 8 §§6, 7; Ch. 3 §5.2
+            relation: cites
+      - id: reason
+        label: Treating a reason as background
+        example: Since you’re here, we can begin.
+        note: As is also possible. Because often gives the reason greater prominence.
+        links:
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-because
+            locator: As and since
+            relation: discusses
+      - id: challenge
+        label: Challenging an assumption
+        example: “You need my approval.” “Since when?”
+        note: The reply can challenge the requirement itself. An actual date need not be expected.
+        links:
+          - construction: since-when-001
+            relationship: occurs-in
+        grounds:
+          - source: wiktionary-en-live
+            locator: https://en.wiktionary.org/w/index.php?oldid=90169131 (English, senses 1–2)
+            relation: cites
+  - lemma: can
+    source-pos: verb
+    category: verb
+    uses:
+      - id: ability
+        label: Present ability
+        example: Jo can swim.
+        note: The plain verb follows can. After another modal use be able to, as in “Jo might be able to swim”.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+          - construction: ability-be-able-to-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§2.3–2.4
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 3 §2.5, example [45i]
+            relation: cites
+      - id: general
+        label: General possibility
+        example: This road can be dangerous in winter.
+        note: The statement describes a recurring risk. “It may be dangerous tonight” assesses a particular occasion.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-can
+            locator: Possibility
+            relation: discusses
+      - id: permission
+        label: Asking and giving permission
+        example: “Can I go?” “Yes, you can.”
+        note: Can serves both speakers. A request with could can also receive this answer.
+        links:
+          - construction: can-may-i-permission-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-can
+            locator: Permission
+            relation: discusses
+      - id: request
+        label: Asking someone to act
+        example: Can you help?
+        note: The usual request inverts can directly. “Do you can help?” is excluded in standard English.
+        links:
+          - construction: modal-interrogative-request-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: resists
+        grounds:
+          - source: egt-do
+            locator: Do with modal verbs
+            relation: discusses
+  - lemma: could
+    source-pos: verb
+    category: verb
+    uses:
+      - id: ability
+        label: Past ability
+        example: Jo could swim at five.
+        note: The sentence describes an ability over a period. A single successful effort can be expressed with managed to.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§2.3–2.4
+            relation: cites
+      - id: permission
+        label: Asking permission tentatively
+        example: Could I go?
+        note: A direct grant is normally “Yes, you can”. “You could go” can offer a suggestion instead.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-can
+            locator: Asking for and giving permission
+            relation: discusses
+      - id: request
+        label: Making a tentative request
+        example: Could you wait here?
+        note: The request concerns the present despite the past form. The modal inverts directly.
+        links:
+          - construction: modal-interrogative-request-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: resists
+        grounds:
+          - source: egt-do
+            locator: Do with modal verbs
+            relation: discusses
+      - id: possibility
+        label: Considering an explanation
+        example: Jo could have missed the bus.
+        note: The speaker presents a possible explanation for Jo’s absence.
+        links:
+          - construction: epistemic-perfect-modal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§9.3.1, 9.9
+            relation: cites
+  - lemma: may
+    source-pos: verb
+    category: verb
+    uses:
+      - id: permission
+        label: Formal permission
+        example: “May I leave?” “Yes, you may.”
+        note: The question asks permission for the speaker. To ask someone else to act, “Could you help?” is usual.
+        links:
+          - construction: can-may-i-permission-001
+            relationship: occurs-in
+          - construction: modal-interrogative-request-001
+            relationship: resists
+        grounds:
+          - source: egt-can
+            locator: Requests and permission
+            relation: discusses
+      - id: possibility
+        label: An uncertain outcome
+        example: The road may close tonight.
+        note: The speaker considers a particular possibility. Compare “This road can close in winter”.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-can
+            locator: Possibility
+            relation: discusses
+      - id: past
+        label: Considering a past event
+        example: Jo may have left.
+        note: The possibility is assessed now. The departure would be earlier.
+        links:
+          - construction: epistemic-perfect-modal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§9.3.1, 9.9
+            relation: cites
+  - lemma: might
+    source-pos: verb
+    category: verb
+    uses:
+      - id: possibility
+        label: Tentative possibility
+        example: Jo might be late.
+        note: May also fits. Context and intonation affect how tentative the speaker sounds.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-might
+            locator: Weak possibility
+            relation: discusses
+      - id: past
+        label: Uncertain past event
+        example: Jo might have missed the train.
+        note: Might precedes plain have, which takes the participle missed.
+        links:
+          - construction: epistemic-perfect-modal-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 3 §§9.3.1, 9.9
+            relation: cites
+      - id: permission
+        label: Very formal permission request
+        example: Might I ask a question?
+        note: Might inverts directly. Can I and May I are more ordinary choices.
+        links:
+          - construction: modal-plain-complement-001
+            relationship: occurs-in
+          - construction: finite-do-support-001
+            relationship: resists
+        grounds:
+          - source: egt-might
+            locator: Permission and questions
+            relation: discusses
+      - id: practical
+        label: Choosing a practical alternative
+        example: We might as well walk.
+        note: The speaker sees little reason to prefer another option. “We might walk” simply leaves walking open.
+        links:
+          - construction: modal-as-well-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: ch. 13 §4.5, pp. 1134–35, [37ii], and ch. 3 §9.3.2, n. 53
+            relation: cites
+  - lemma: make
+    source-pos: verb
+    category: verb
+    uses:
+      - id: active
+        label: Causing someone to act
+        example: We made Jo wait.
+        note: The active causative takes plain wait. “We got Jo to wait” requires to.
+        links:
+          - construction: plain-make-causative-001
+            relationship: licenses
+          - construction: object-control-infinitival-001
+            relationship: resists
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§1.4.3, 5.4, make
+            relation: cites
+      - id: passive
+        label: Reporting compulsion in the passive
+        example: Jo was made to wait.
+        note: The passive restores to. Compare the active “They made Jo wait”.
+        links:
+          - construction: plain-make-causative-001
+            relationship: occurs-in
+          - construction: be-passive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 14 §§1.4.3, 5.4, make
+            relation: cites
+          - source: cgel-2002
+            locator: Ch. 16 §10.1.1, pp. 1427–1430
+            relation: cites
+      - id: result
+        label: Causing a change of state
+        example: The noise made Jo angry.
+        note: Angry describes the resulting state of Jo. There is no following verb to mark with to.
+        links:
+          - construction: object-resultative-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 4, §§1.1, 5, pp. 217, 251–53
+            relation: cites
+  - lemma: get
+    source-pos: verb
+    category: verb
+    uses:
+      - id: cause
+        label: Inducing someone to act
+        example: We got Jo to call the office.
+        note: The infinitive takes to. The corresponding plain form in “We had Jo call” is unavailable with get in this reading.
+        links:
+          - construction: object-control-infinitival-001
+            relationship: licenses
+          - construction: causative-have-001
+            relationship: resists
+        grounds:
+          - source: egt-get
+            locator: Get meaning cause something to happen
+            relation: discusses
+      - id: arrangement
+        label: Arranging for a result
+        example: We got the door painted.
+        note: The door undergoes the painting. Compare “We got Jo to paint the door”, where Jo does the work.
+        links:
+          - construction: vp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-get
+            locator: Get with object and past participle
+            relation: discusses
+      - id: passive
+        label: Undergoing an event
+        example: Jo got delayed at the border.
+        note: Jo undergoes the delay. There is no intervening object as in “Jo got the car repaired”.
+        links:
+          - construction: get-event-passive-001
+            relationship: occurs-in
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 16 §10.1.3, verbal get-passive versus adjectival get
+            relation: cites
+      - id: state
+        label: Entering a state
+        example: The room got cold.
+        note: Cold describes the state the room entered. Compare “We made the room cold”, which identifies a cause.
+        links:
+          - construction: subject-resultative-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-get
+            locator: Get meaning become
+            relation: discusses
+      - id: recipient
+        label: Obtaining something for someone
+        example: Jo got us tickets.
+        note: Us names the beneficiaries and tickets names what Jo obtained.
+        links:
+          - construction: ditransitive-vp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-get
+            locator: Get with two objects
+            relation: discusses

@@ -1,0 +1,31 @@
+id: not-that-x-knows-of-001
+name: Qualified Negative <i>Not that X knows of</i>
+pattern: standalone not that + experiencer NP + inflected know + of
+type: pragmatic
+meanings:
+  "1":
+    definition: Gives a negative answer qualified by the limits of someone’s knowledge.
+    details: The speaker commonly uses first-person I or we. A later discovery can reverse the answer without contradicting what the speaker previously knew.
+    examples:
+      - form: "A: Has anyone complained? B: [Not that I know of.]"
+        note: Constructed illustration.
+      - form: "A: Are there any charges for changing it? B: [Not that we know of.]"
+        note: Constructed comparison.
+relatedConstructions:
+  - id: polarity-short-answer-001
+    relationship: related-to
+    notes: This response takes negative orientation while explicitly restricting its evidential basis.
+  - id: not-that-denial-001
+    relationship: related-to
+    notes: The denial frame qualifies an inference. This recurrent reply qualifies a negative answer by reference to an experiencer’s knowledge.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=82284222 (English entry)
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A subsequent correction such as Actually, one came in yesterday can coexist with the earlier limited answer.
+    evidence: The cited sources document the form or use. The constructed examples illustrate the proposed interpretation and its boundary.
+    confidence: medium

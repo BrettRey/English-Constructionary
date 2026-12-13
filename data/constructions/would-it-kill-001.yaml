@@ -1,0 +1,43 @@
+id: would-it-kill-001
+name: <i>Would it kill X to Y?</i> Reproach
+pattern: would + dummy it + kill + object NP + to-infinitival clause
+type: pragmatic
+meanings:
+  "1":
+    definition: Treats an action as something someone could reasonably do and reproaches or presses them for it.
+    details: The object can name the addressee or another prospective actor. When it names the addressee, the utterance can also press for the action. The same words allow a literal question about danger in a suitable context.
+    examples:
+      - form: "[Would it kill you to send me the revised schedule?] I’ve asked twice."
+        note: Constructed illustration of reproach and an indirect request.
+      - form: "[Would it kill someone to put in a escalator!]"
+        note: Published guestbook excerpt with a generic actor. The article and punctuation are as printed.
+        grounds:
+          - source: friends-mount-arab-2008
+            locator: P. 2, Charles Mitchell’s September 20 guestbook entry
+            relation: attests
+            bears-on: attestation
+      - form: "[Would it kill you to express concern for public health and safety], when you invite them to a public meeting to comment?"
+        note: Published public-comment statement. The speaker criticizes what the officials have omitted.
+        grounds:
+          - source: nevada-open-meeting-transcript-2018
+            locator: Angel DeFazio’s submitted statement, p. 5
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: modal-interrogative-request-001
+    relationship: related-to
+    notes: Both can prompt the addressee to act. The <i>kill</i> frame has dummy <i>it</i> as Subject and can reproach an absent person.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The infinitival follows a matrix clause with dummy <i>it</i>. The characteristic reproach is a use of the recurring <i>would it kill X to Y</i> frame.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=88123569 (English, sense 1)
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: In the reproach use, a defense of the omission or performance of the expected action can address the utterance. The expectation can target someone other than the addressee.
+    evidence: The Nevada statement and Mount Arab guestbook attest the use with <i>you</i> and <i>someone</i> respectively.
+    confidence: medium

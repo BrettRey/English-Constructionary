@@ -1,0 +1,36 @@
+id: intensifying-taboo-out-of-001
+name: Intensifying <i>V the hell out of X</i>
+pattern: V + the hell or another taboo expression + out of + NP denoting the affected target
+type: mixed
+meanings:
+  "1":
+    definition: Intensifies the effect or activity expressed by the verb.
+    details: Other taboo expressions can occupy the intensifier slot. The phrase after out of identifies the target of the action or effect.
+    examples:
+      - form: The sudden siren [scared the hell out of me].
+        note: Constructed illustration.
+      - form: We [scrubbed the hell out of the sink].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: intensifying-to-death-001
+    relationship: related-to
+    notes: Both can intensify without a literal result. In this frame the target follows out of.
+  - id: taboo-motion-intensifier-001
+    relationship: related-to
+    notes: The motion frame can retain out of and its source when the taboo expression is omitted.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=94574563 (English entry)
+    relation: discusses
+    bears-on: projection
+  - source: hoeksema-napoli-2008
+    locator: Comparison of the two constructions and their transitivity and omission diagnostics
+    relation: discusses
+    bears-on: projection
+    note: Separates intensity with an affected target from directed motion.
+kind:
+  provisional: true
+  projection:
+    target: A target can follow out of even when the event involves no movement from a place. Removing the taboo phrase removes the ordinary reading of this intensifying frame.
+    evidence: The cited sources document the form or use. The constructed examples illustrate the proposed interpretation and its boundary.
+    confidence: medium

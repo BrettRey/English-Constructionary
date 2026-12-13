@@ -9,6 +9,43 @@ keyed-to:
   url: "https://kaikki.org/dictionary/English/"
 
 records:
+  - lemma: what
+    source-pos: pron
+    cgel:
+      category: determinative
+      notes: "Brett’s 2026-12-13 ruling assigns what to determinative in all uses; this differs from CGEL and the source dictionary's pronoun label. Grammatical function and clause type remain distinct from lexical category."
+    provenance: adjudicated
+    tests:
+      - test: "function across constructions"
+        result: "The same category is assigned across independent interrogative, determiner, exclamative, and other uses; functions and distributions differ."
+        example: "What did you see? / what book / What a mess! / what with the rain"
+    confidence: high
+    references:
+      - "Brett’s category ruling, 2026-12-13; CGEL Ch. 6 §2.4.2, pp. 539–541 for the contrasting analysis"
+    grounds:
+      - source: brett-judgment
+        locator: "2026-12-13"
+        relation: adjudicates
+        bears-on: category-assignment
+        note: "What is always a determinative; this includes source uses tagged pronoun."
+  - lemma: which
+    source-pos: pron
+    cgel:
+      category: determinative
+      notes: "The Constructionary assigns which to D in interrogative and relative uses."
+    provenance: adjudicated
+    tests:
+      - test: "selection and relative use"
+        result: "Interrogative which can select a person. Relative which contrasts with personal who. The difference in gender interpretation does not establish a category change."
+        example: "Which candidate? / Which of them? / the book which fell"
+    confidence: high
+    references:
+      - "Brett’s consolidation of which, 2026-12-13"
+    grounds:
+      - source: brett-judgment
+        locator: "2026-12-13"
+        relation: adjudicates
+        bears-on: category-assignment
   - lemma: ago
     source-pos: adv
     cgel:

@@ -49,7 +49,7 @@ evidence:
   - source: cgel-2002
     locator: "pp. 918-20"                 # page, corpus query, tree id, section
     relation: cites                        # see relation inventory
-    note: "exclamative what is an adjective; interrogative what a determinative"
+    note: "CGEL treats exclamative what as an adjective; the Constructionary instead classifies what as a determinative in every use (Brett, 2026-12-13)"
   - source: coca
     locator: "query: * from under [nn*]; 312 hits, 2026-07-16"
     relation: attests

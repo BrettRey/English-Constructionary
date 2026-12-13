@@ -1,0 +1,34 @@
+id: not-that-denial-001
+name: <i>Not that P</i>
+pattern: Non-embedded not followed by a finite that-clause.
+type: mixed
+meanings:
+  "1":
+    definition: Denies a proposition that the preceding remark might lead the hearer to assume.
+    details: The denial can stand as a separate sentence or follow the remark as a supplement. The proposition it denies may be left unstated in the preceding discourse.
+    examples:
+      - form: We took a taxi. [Not that the bus had stopped running.] We had too much to carry.
+        note: Constructed illustration.
+      - form: It is [not clear] whether the bus was running.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: constituent-not-negation-001
+    relationship: related-to
+    notes: In the comparison, not modifies clear within a clause. In the inference-denying use, not that P qualifies the preceding remark.
+grounds:
+  - source: cgel-2002
+    locator: ch. 9 §3.1(k), p. 811, [15]
+    relation: discusses
+    bears-on: projection
+    note: Describes the inference-denying use and gives both separate-sentence and supplementary examples. The syntactic analysis is left open.
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=89691910
+    relation: discusses
+    bears-on: projection
+    note: Editor example illustrates the correction of a possible inference.
+kind:
+  provisional: true
+  projection:
+    target: The short form can follow an otherwise complete remark and deny a proposition that the remark might suggest. Its effect falls on the inference from the preceding turn.
+    evidence: The cited grammar describes or illustrates the construction. The constructed examples show the comparison.
+    confidence: medium

@@ -1,0 +1,53 @@
+id: whats-with-001
+name: <i>What’s with X?</i> and <i>What’s up with X?</i>
+pattern: what’s (up) with + NP
+type: pragmatic
+meanings:
+  "1":
+    definition: Asks what accounts for something salient about the person, thing, or situation named in the <i>with</i> phrase.
+    details: The speaker can express puzzlement, surprise, or criticism while asking for an explanation. The two forms share this use. Their relative distribution across greetings, status inquiries, and criticisms remains open.
+    examples:
+      - form: "[What’s with that new badge?] You said the old one was fine."
+        note: Constructed illustration. The surrounding context suggests what needs explaining.
+      - form: "[What’s up with the lights in the east wing?] They were off a minute ago."
+        note: Constructed illustration of an explanation request.
+      - form: "[what’s with Bonin?]"
+        note: Excerpt from transcribed speech. The surrounding discussion supplies the conduct at issue.
+        grounds:
+          - source: latimes-council-transcript-2022
+            locator: Crude attacks against Mike Bonin, Nury Martinez turn beginning <i>I go</i>
+            relation: attests
+            bears-on: attestation
+      - form: "[WHAT'S UP WITH ALL THE CONSTRUCTION?]"
+        note: Published heading. The article explains the roadwork it introduces.
+        grounds:
+          - source: penndot-dotcom-spring-2022
+            locator: Pennsylvania Work Zones article heading
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: incongruity-whats-doing-001
+    relationship: related-to
+    notes: Both can ask for explanations of anomalies. The <i>doing</i> construction can specify a location or activity. <i>What’s with that ladder?</i> leaves what calls for explanation to context.
+  - id: what-about-topic-001
+    relationship: related-to
+    notes: <i>What about the badge?</i> can put the badge forward for consideration. <i>What’s with the badge?</i> calls for an account of something about it.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=91829988 (English, senses 1–3)
+    relation: discusses
+    bears-on: projection
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=88123360 (English, senses 1–2)
+    relation: discusses
+    bears-on: projection
+  - source: cambridge-dictionary-whats-up-with
+    locator: Phrase headword and definition
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Either frame can invite an explanation of a contextually salient aspect of X, even when the words after <i>with</i> simply identify X.
+    evidence: The published examples show both contracted frames with nominal fillers. Cambridge lists the forms together. The distribution of fillers and uses remains open.
+    confidence: medium

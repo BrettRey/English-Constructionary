@@ -1,0 +1,37 @@
+id: if-it-isnt-recognition-001
+name: <i>If it isn’t X!</i>
+pattern: Standalone if + it or that + isn’t + predicative NP.
+type: mixed
+meanings:
+  "1":
+    definition: Announces recognition of X and conveys surprise, mock surprise, or ironic recognition.
+    details: The subject may be it or that. A proper name or a descriptive NP can identify the person or thing recognized.
+    examples:
+      - form: Well, [if it isn’t the missing suitcase!]
+        note: Constructed illustration.
+      - form: "[If it isn’t the missing suitcase], call the airline."
+        note: Constructed comparison.
+relatedConstructions:
+  - id: if-only-wish-001
+    relationship: related-to
+    notes: Both can stand alone. An if-only wish concerns a desirable possibility, while the recognition frame presents X as present.
+  - id: if-conditional-001
+    relationship: related-to
+    notes: An ordinary conditional leaves the proposition open and supplies a consequence.
+grounds:
+  - source: cgel-2002
+    locator: ch. 10 §10, p. 945, [3ii]
+    relation: discusses
+    bears-on: projection
+    note: Explicitly identifies the it/that frame and its surprise-at-seeing-X use.
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=84694145
+    relation: discusses
+    bears-on: projection
+    note: Editor examples give personal-name and descriptive NP fillers.
+kind:
+  provisional: true
+  projection:
+    target: In the standalone recognition use, the speaker presents X as identified. The matching conditional adjunct leaves its proposition open and introduces a consequence.
+    evidence: The cited grammar describes or illustrates the construction. The constructed examples show the comparison.
+    confidence: medium

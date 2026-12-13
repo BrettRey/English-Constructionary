@@ -1,0 +1,34 @@
+id: no-wonder-reaction-001
+name: <i>No wonder (that) P</i>
+pattern: No wonder with a contextually recoverable proposition or an overt content clause.
+type: pragmatic
+meanings:
+  "1":
+    definition: Marks a state of affairs as unsurprising in light of a reason supplied or implied by context.
+    details: A following clause can state the outcome, with or without that. In a reply, the context can supply the outcome.
+    examples:
+      - form: The freezer was unplugged all night. [No wonder the ice cream melted.]
+        note: Constructed illustration.
+      - form: "A: The freezer was unplugged. B: [No wonder.]"
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The full It is no wonder that P frame has an overt matrix clause. The shorter use makes the evaluation without it.
+grounds:
+  - source: cgel-2002
+    locator: ch. 15 §5.1 [13i]
+    relation: discusses
+    bears-on: projection
+    note: Contains a token of independent no wonder that P. The local discussion concerns a supplement inside P.
+  - source: cambridge-dictionary-no-wonder
+    locator: https://dictionary.cambridge.org/dictionary/english/no-wonder
+    relation: discusses
+    bears-on: projection
+    note: Directly describes the unsurprising interpretation and presents short and full uses.
+kind:
+  provisional: true
+  projection:
+    target: An explicit clause can state the outcome being explained, or context can supply it. The evaluation presents an outcome as expected given a reason.
+    evidence: The cited grammar describes or illustrates the construction. The constructed examples show the comparison.
+    confidence: medium

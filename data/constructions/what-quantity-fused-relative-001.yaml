@@ -1,0 +1,38 @@
+id: what-quantity-fused-relative-001
+name: Quantity Fused Relative with <i>what</i>
+pattern: NP[what + Nom + relative clause remainder] on a total-quantity reading
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the full amount or set that meets the description.
+    details: In <i>She spent what money she had</i>, she spent all the money available to her. A small amount may be suggested. Adding <i>little</i> makes that assessment explicit, as <i>few</i> does with a plural. Compare <i>She wondered what money she had</i>, where the question remains open.
+    examples:
+      - form: She spent [what money she had].
+        note: Constructed illustration.
+      - form: '[What little money she had] was soon gone.'
+        note: Constructed illustration.
+      - form: '[What few seats remained] were at the back.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: fused-relative-np-001
+    relationship: specialization-of
+  - id: open-interrogative-clause-001
+    relationship: related-to
+  - id: what-np-exclamative-001
+    relationship: see-also
+    notes: "The assessment of scarcity in what little money she had comes from little. Its presence alone gives weak evidence for a common evaluative construction."
+grounds:
+  - source: collins-what
+    locator: COBUILD sense 5, determiner use
+    relation: discusses
+    bears-on: projection
+  - source: cgel-2002
+    locator: Ch. 12 §6.1 [4b], plural agreement
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The quantity NP controls singular or plural agreement. The totality reading survives removal of <i>little</i> or <i>few</i>.
+    evidence: Collins illustrates the whole amount with bare <i>what money</i>. The modifier contrast is illustrated here with constructed examples.
+    confidence: medium

@@ -1,0 +1,43 @@
+id: whats-good-of-001
+name: <i>What’s the good of X?</i>
+pattern: interrogative[what + be + the good of + NP or gerund-participial clause]
+type: pragmatic
+meanings:
+  "1":
+    definition: Asks what benefit X has. The question can suggest that X serves little or no purpose.
+    details: A thing or an activity can be evaluated. The question can receive an informative answer about the benefit. A futility reading is especially accessible when the context supplies a goal that X cannot help achieve.
+    examples:
+      - form: The deadline has passed and the form can’t be changed. [What’s the good of appealing now?]
+        note: Constructed illustration with a futility inference.
+      - form: "[What's the good of crying?]"
+        note: Published literary dialogue with an activity filler.
+        grounds:
+          - source: hope-young-mans-year-1915
+            locator: Ch. XXIX
+            relation: attests
+            bears-on: attestation
+      - form: and [what was the good of new coats] unless you could give parties?
+        note: Excerpt of published narrative with a nominal filler and past-tense <i>was</i>.
+        grounds:
+          - source: hope-young-mans-year-1915
+            locator: Ch. VIII
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: Open-interrogative syntax supplies the question. The recurrent wording directs it to the benefit of X and supports a futility reading in context.
+  - id: what-about-topic-001
+    relationship: related-to
+    notes: <i>What about appealing?</i> can suggest appealing. <i>What’s the good of appealing?</i> asks what one can gain by it.
+grounds:
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=89170504 (English, sense 1)
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The answer variable concerns a benefit of X. A hearer can give a benefit or take the question as inviting the conclusion that there is little to gain.
+    evidence: Hope attests both filler types in contexts that support a futility reading. How much of that reading belongs to the frame is open.
+    confidence: low

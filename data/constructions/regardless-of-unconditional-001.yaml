@@ -1,0 +1,33 @@
+id: regardless-of-unconditional-001
+name: Outcome Independence with <i>regardless of</i>
+pattern: regardless of + NP or interrogative content clause
+type: mixed
+meanings:
+  "1":
+    definition: Presents the matrix outcome as independent of the factor or alternatives introduced by the complement.
+    details: A polar whether clause can introduce a pair of alternatives implicitly. An NP can name the factor directly.
+    examples:
+      - form: The price is fixed [regardless of how many people attend].
+        note: Constructed illustration.
+      - form: The match will go ahead [regardless of whether it rains].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: exhaustive-alternative-conditional-001
+    relationship: related-to
+    notes: Both make the matrix independent of alternatives. Regardless of permits an unexpanded polar whether clause in the checked comparison.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 8 §14.6, exhaustive conditionals, examples with regardless of whether
+    relation: discusses
+    bears-on: projection
+    note: Contrasts governed polar whether with ungoverned exhaustive conditional clauses.
+  - source: wiktionary-en-live
+    locator: https://en.wiktionary.org/w/index.php?oldid=95612212 (English entry)
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A closed interrogative may leave the negative alternative implicit. The assertion holds across both rain and no rain.
+    evidence: The cited grammar describes or illustrates the construction. The constructed examples show the comparison.
+    confidence: medium

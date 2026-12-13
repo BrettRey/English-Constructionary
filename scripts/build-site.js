@@ -518,12 +518,39 @@ function wordsPage() {
       return `<li><i>${esc(word)}</i>${g ? ` <span class="meta">${esc(g)}</span>` : ''}</li>`;
     }).join('')}</ul>`).join('');
   }).join('\n');
-  const prof = profiles.map((p) => `<h3><i>${esc(p.lemma)}</i> <span class="meta">${esc(p.category || p['source-pos'] || '')}</span></h3><ul class="plain">${(p.uses || []).map((u) => `<li>${esc(u.label)}${u.example ? `: <span class="ex">${esc(u.example)}</span>` : ''}${(u.links || []).filter((l) => entries.has(l.construction)).map((l) => ` · <a href="${entryUrl(l.construction, 'linguist')}">${esc(entries.get(l.construction).name)}</a>`).join('')}</li>`).join('')}</ul>`).join('\n');
+  const groups = new Map();
+  for (const profile of profiles) {
+    if (!groups.has(profile.lemma)) groups.set(profile.lemma, []);
+    groups.get(profile.lemma).push(profile);
+  }
+  const words = [...groups.keys()].sort();
+  const anchor = (word) => 'word-' + encodeURIComponent(word);
+  const wordLink = (word) => `<a href="#${anchor(word)}">${esc(word)}</a>`;
+  const comparisons = [
+    'if whether', 'much many little few', 'each every all both', 'some any no none',
+    'too enough so such', 'still yet already anymore', 'because since as for',
+    'can may could might', 'make let have get'
+  ].map((set) => set.split(' '));
+  const prof = words.map((word) => {
+    const others = [...new Set(comparisons.filter(set => set.includes(word)).flat())]
+      .filter(other => other !== word && groups.has(other));
+    const compare = others.length ? `<p>Compare ${others.map(wordLink).join(', ')}</p>` : '';
+    const cards = groups.get(word).map(p => {
+      const uses = p.uses.map(u => {
+        const links = u.links.filter(l => entries.has(l.construction)).map(l =>
+          `${esc(l.relationship.replaceAll('-', ' '))} <a href="${entryUrl(l.construction, 'linguist')}">${esc(entries.get(l.construction).name)}</a>`);
+        return `<li><strong>${esc(u.label)}</strong> <span class="ex">${esc(u.example)}</span>
+          ${u.note ? `<p>${esc(u.note)}</p>` : ''}<p class="meta">${links.join(' · ')}</p></li>`;
+      }).join('');
+      return `<h4>${esc(p.category)}</h4><ul class="plain">${uses}</ul>`;
+    }).join('');
+    return `<h3 id="${anchor(word)}"><i>${esc(word)}</i></h3>${compare}${cards}`;
+  }).join('\n');
   const body = `<p class="eyebrow">Linguist</p>
 <h1>Words</h1>
 <p class="deck">Closed-class word lists and words with several construction-specific uses.</p>
 <p>The lists assign CGEL categories to words that dictionaries often label differently (many traditional adverbs are prepositions here, for example). They began as a seed from Simple English Wiktionary, curated by Brett Reynolds; the lists and glosses keep that source's CC BY-SA 4.0 licence.</p>
-<section><h2>Words with several uses</h2>${prof}</section>
+<section><h2>Construction profiles</h2><nav aria-label="Word profiles">${words.map(wordLink).join(' · ')}</nav>${prof}</section>
 <section><h2>Closed-class lists</h2>${lists}</section>`;
   return page({ ed: 'linguist', kind: 'words', title: 'Words · Linguist edition · English Constructionary', description: 'Closed-class word lists with CGEL categories, and words with several construction-specific uses.', canonical: `${BASE}linguist/words/`, crumbs: [`<a href="${landingUrl('linguist')}">Linguist</a>`, 'Words'], body });
 }
