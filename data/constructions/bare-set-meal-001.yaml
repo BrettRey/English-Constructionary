@@ -1,0 +1,47 @@
+id: bare-set-meal-001
+name: Bare Set-Meal NP
+pattern: NP[Head:Nom[meal name]]
+type: mixed
+meanings:
+  "1":
+    definition: A familiar meal name can identify an occasion in a daily routine.
+    details: In <i>Lunch has been postponed</i>, the subject identifies a particular scheduled event. In <i>at lunch</i> the meal can locate another event in time. In <i>We saved some lunch</i> the food reading permits non-count syntax. Event reference alone does not diagnose count syntax. CGEL discusses set meals among restricted non-referential uses. A routine can still supply a particular occasion that speakers refer back to.
+    examples:
+      - form: "[Lunch] has been postponed until one."
+        note: The occasion can be rescheduled.
+      - form: "[Dinner] started late. It lasted three hours."
+        note: The pronoun picks up a particular event.
+      - form: I’ll ask her at [breakfast].
+        note: The meal anchors another event.
+relatedConstructions:
+  - id: np-bare-001
+    relationship: specialization-of
+    parthood: formal
+  - id: relational-calendar-001
+    relationship: related-to
+    notes: Yi compares meal names directly with <i>last month</i> and <i>next month</i>.
+  - id: bare-calendar-001
+    relationship: related-to
+    notes: Both depend on familiar routines. The meal name itself identifies a position in the day.
+  - id: bare-institutional-use-001
+    relationship: related-to
+    notes: Participation in a routine also figures in <i>at school</i>.
+  - id: temporal-np-adjunct-001
+    relationship: related-to
+    notes: Compare <i>at lunch</i> with <i>next week</i>.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 5 §8.5, p. 410, set meals
+    relation: discusses
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: yi-bare-nominals
+    locator: Example (8c–d) and following discussion of last month and next month
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: In ordinary conversation <i>Lunch is at one</i> is available where <i>Meal is at one</i> normally requires <i>the meal</i>. Familiarity alone cannot predict the licence.
+    evidence: The occasion can be rescheduled. The pronoun picks up a particular event. The meal anchors another event.
+    confidence: medium

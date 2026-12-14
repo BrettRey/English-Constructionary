@@ -3524,3 +3524,175 @@ records:
           - source: egt-get
             locator: Get with two objects
             relation: discusses
+  - lemma: next
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: period
+        label: Following period
+        example: Next week is full.
+        note: The adjective contributes ordering. The bare construction licenses the NP on the proposed account.
+        links:
+          - construction: next-period-001
+            relationship: occurs-in
+          - construction: relational-calendar-001
+            relationship: occurs-in
+          - construction: bare-calendar-001
+            relationship: occurs-in
+        grounds:
+          - source: yi-bare-nominals
+            locator: Example (8c–d) and following discussion of last month and next month
+            relation: discusses
+      - id: determined
+        label: Within a determined phrase
+        example: We spent the next week packing.
+        note: The article fills the determiner function. The following period can be measured from a point in the story.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+          - construction: nom-premod-000
+            relationship: occurs-in
+        grounds:
+          - source: egt-next
+            locator: Next or the next?
+            relation: discusses
+      - id: postposed
+        label: After a weekday
+        example: We meet on Friday next.
+        note: Friday can already occur on its own.
+        links:
+          - construction: weekday-postposed-next-001
+            relationship: occurs-in
+          - construction: named-calendar-position-001
+            relationship: occurs-in
+        grounds:
+          - source: oald-next
+            locator: Weekday order and independent predicative use
+            relation: discusses
+      - id: predicative
+        label: Next in a sequence
+        example: Who is next?
+        note: The relevant sequence might be people waiting to speak. Here next is a predicative complement.
+        links:
+          - construction: adjective-001
+            relationship: occurs-in
+        grounds:
+          - source: oald-next
+            locator: Weekday order and independent predicative use
+            relation: discusses
+  - lemma: next
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: beside
+        label: Spatial adjacency
+        example: The stool is next to the door.
+        note: The landmark follows to. The analysis of next as a preposition is provisional.
+        links:
+          - construction: next-to-adjacency-001
+            relationship: occurs-in
+          - construction: pp-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-beside
+            locator: Spatial equivalence with next to
+            relation: discusses
+  - lemma: next
+    source-pos: adv
+    category: adverb
+    uses:
+      - id: sequence
+        label: Following event
+        example: What happened next?
+        note: Next modifies the predicate in this open question. It is also available in a statement such as “Jo spoke next”.
+        links:
+          - construction: open-interrogative-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: egt-next
+            locator: Next or the next?
+            relation: discusses
+  - lemma: next
+    source-pos: phrase
+    category: Fixed expressions with next (internal category open)
+    uses:
+      - id: further
+        label: A further period
+        example: We leave the week after next.
+        note: Week supplies the unit for the second step.
+        links:
+          - construction: period-after-next-001
+            relationship: occurs-in
+        grounds:
+          - source: fillmore-calendar
+            locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+            relation: discusses
+      - id: premises
+        label: Adjoining premises
+        example: Jo lives next door.
+        note: The expression locates Jo relative to a salient home. Its internal structure remains open.
+        links:
+          - construction: next-door-001
+            relationship: occurs-in
+        grounds:
+          - source: cambridge-next-door
+            locator: Location, adjacency and informal UK noun
+            relation: discusses
+      - id: occupants
+        label: People living nearby
+        example: Next door has a new dog.
+        note: Informal British English. The whole expression identifies the neighbours.
+        links:
+          - construction: next-door-household-001
+            relationship: occurs-in
+        grounds:
+          - source: cambridge-next-door
+            locator: Location, adjacency and informal UK noun
+            relation: discusses
+  - lemma: last
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: earlier
+        label: Preceding period
+        example: Last week was quiet.
+        note: The bare calendar pattern selects a period relative to the reference point.
+        links:
+          - construction: last-period-001
+            relationship: occurs-in
+          - construction: relational-calendar-001
+            relationship: occurs-in
+          - construction: bare-calendar-001
+            relationship: occurs-in
+        grounds:
+          - source: yi-bare-nominals
+            locator: Example (8c–d) and following discussion of last month and next month
+            relation: discusses
+      - id: final
+        label: End of a sequence
+        example: The last week of term was busy.
+        note: The article is the determiner. Last can select the final member of a series.
+        links:
+          - construction: np-det-001
+            relationship: occurs-in
+          - construction: nom-premod-000
+            relationship: occurs-in
+        grounds:
+          - source: yoo-last-next
+            locator: Abstract, contrast with last/next time
+            relation: discusses
+  - lemma: last
+    source-pos: phrase
+    category: Fixed expression with last (internal category open)
+    uses:
+      - id: further
+        label: A further step back
+        example: We met the month before last.
+        note: The month precedes last month.
+        links:
+          - construction: period-after-next-001
+            relationship: occurs-in
+        grounds:
+          - source: fillmore-calendar
+            locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+            relation: discusses

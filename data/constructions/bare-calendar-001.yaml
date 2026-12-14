@@ -1,0 +1,48 @@
+id: bare-calendar-001
+name: Bare Calendar NP
+pattern: NP[Head:Nom[calendar expression]]
+type: mixed
+meanings:
+  "1":
+    definition: A calendar expression identifies a period or occasion without an overt determiner.
+    details: A weekday name supplies a position in a cycle. A relational expression such as <i>next week</i> supplies an ordering relative to a reference point. The calendar alone does not license every noun. Compare <i>Monday works</i> and <i>Next week works</i> with the need for more in <i>The week works</i>.
+    examples:
+      - form: "[Monday] works for me."
+        note: The name is sufficient.
+      - form: "[Next week] works for me."
+        note: The modifier contributes the ordering.
+relatedConstructions:
+  - id: np-bare-001
+    relationship: specialization-of
+    parthood: formal
+  - id: named-calendar-position-001
+    relationship: related-to
+    notes: Names of recurrent positions.
+  - id: relational-calendar-001
+    relationship: related-to
+    notes: Ordered periods.
+  - id: bare-set-meal-001
+    relationship: related-to
+    notes: A daily routine supplies comparable occasions.
+  - id: calendar-deictic-np-001
+    relationship: related-to
+    notes: The wider calendar family includes determined expressions such as <i>this week</i>.
+  - id: temporal-np-adjunct-001
+    relationship: related-to
+    notes: A time NP may also be an adjunct.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: fillmore-calendar
+    locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+    relation: discusses
+  - source: yi-bare-nominals
+    locator: Example (8c–d) and following discussion of last month and next month
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: Both subtypes can be subjects and complements of prepositions. Their lexical restrictions differ.
+    evidence: The name is sufficient. The modifier contributes the ordering.
+    confidence: medium

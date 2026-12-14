@@ -1,0 +1,31 @@
+id: weekday-postposed-next-001
+name: Weekday + Postposed Next
+pattern: weekday name + next
+type: mixed
+meanings:
+  "1":
+    definition: The adjective follows the name of the coming weekday.
+    details: In <i>on Friday next</i>, <i>Friday</i> already heads a bare NP. The post-head position supports an adjective analysis here. It cannot settle the function of prenominal <i>next</i> in <i>next week</i>.
+    examples:
+      - form: The hearing is on [Friday next].
+        note: The ordering expression follows the weekday.
+relatedConstructions:
+  - id: named-calendar-position-001
+    relationship: specialization-of
+    parthood: formal
+  - id: next-period-001
+    relationship: related-to
+    notes: Compare prenominal <i>next Friday</i>.
+  - id: calendar-deictic-np-001
+    relationship: related-to
+    notes: The reference day depends on the calendar context.
+grounds:
+  - source: oald-next
+    locator: Weekday order and independent predicative use
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: The order in <i>Friday next</i> does not extend freely to <i>week next</i>.
+    evidence: The ordering expression follows the weekday.
+    confidence: medium

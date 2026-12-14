@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:31.164Z",
+  "generatedAt": "2026-12-14T13:52:51.662Z",
   "sources": {
     "reynolds-proform-gender": {
       "type": "paper",
@@ -660,6 +660,39 @@
       "type": "reference-grammar",
       "citation": "Cambridge Dictionary, English Grammar Today, get",
       "url": "https://dictionary.cambridge.org/grammar/british-grammar/get"
+    },
+    "yi-bare-nominals": {
+      "type": "paper",
+      "citation": "Yi, Byeong-uk. Numeral classifiers and bare nominals."
+    },
+    "fillmore-calendar": {
+      "type": "paper",
+      "citation": "Fillmore, Charles J. 2008. Border Conflicts: FrameNet Meets Construction Grammar. Proceedings of the XIII EURALEX International Congress."
+    },
+    "egt-next": {
+      "type": "dictionary",
+      "citation": "Cambridge English Grammar Today. Next.",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/next"
+    },
+    "oald-next": {
+      "type": "dictionary",
+      "citation": "Oxford Advanced Learner’s Dictionary. Next, adjective.",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/next_1"
+    },
+    "cambridge-next-door": {
+      "type": "dictionary",
+      "citation": "Cambridge Dictionary. Next door.",
+      "url": "https://dictionary.cambridge.org/dictionary/english/next-door"
+    },
+    "yoo-last-next": {
+      "type": "paper",
+      "citation": "Yoo, Isaiah WonHo. 2007. Definite article usage before Last/Next Time in spoken and written American English. International Journal of Corpus Linguistics 12, 83–105.",
+      "url": "https://doi.org/10.1075/ijcl.12.1.06yoo"
+    },
+    "egt-beside": {
+      "type": "reference-grammar",
+      "citation": "Cambridge English Grammar Today. Beside or besides?",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/beside-or-besides"
     }
   },
   "sections": [
@@ -1039,6 +1072,15 @@
               "title": "the-adjective-np-001",
               "relationship": "related-to",
               "notes": "The overt constituent retains adjectival modification."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "Next in a sequence",
+              "relationship": "occurs-in"
             }
           ]
         },
@@ -1464,12 +1506,104 @@
           "incomingRelations": []
         },
         {
+          "id": "bare-calendar-001",
+          "title": "bare-calendar-001",
+          "subtitle": "Bare Calendar NP",
+          "path": "/data/constructions/bare-calendar-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "np-bare-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "Names of recurrent positions."
+            },
+            {
+              "id": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "Ordered periods."
+            },
+            {
+              "id": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "A daily routine supplies comparable occasions."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "The wider calendar family includes determined expressions such as <i>this week</i>."
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "A time NP may also be an adjunct."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "bare-set-meal-001",
+              "title": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Both depend on familiar routines. The meal name itself identifies a position in the day."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Bare calendar expressions."
+            },
+            {
+              "id": "named-calendar-position-001",
+              "title": "named-calendar-position-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "Named and ordered calendar periods."
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:last:adj",
+              "lemma": "last",
+              "category": "adjective",
+              "label": "Preceding period",
+              "relationship": "occurs-in"
+            },
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "Following period",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
           "id": "bare-institutional-use-001",
           "title": "bare-institutional-use-001",
           "subtitle": "Institutional Bare Singular",
           "path": "/data/constructions/bare-institutional-use-001.yaml",
           "kind": "yaml",
           "relations": [
+            {
+              "id": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>at school</i> and <i>at lunch</i>. A meal can also be postponed."
+            },
             {
               "id": "np-bare-001",
               "relationship": "specialization-of",
@@ -1488,6 +1622,18 @@
               "relationship": "overlaps-with",
               "overlap-dimension": "formal",
               "notes": "Both license bare singular count NPs. Compare <i>remained treasurer</i> with <i>went to school</i>. The licensed slots and interpretations differ."
+            },
+            {
+              "id": "bare-set-meal-001",
+              "title": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Participation in a routine also figures in <i>at school</i>."
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "Institutional activity."
             }
           ]
         },
@@ -1596,6 +1742,78 @@
               "title": "every-inch-predicative-001",
               "relationship": "related-to",
               "notes": "Both concern nominal predication. The <i>every inch</i> pattern shown here contains an article."
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "Role predication."
+            }
+          ]
+        },
+        {
+          "id": "bare-set-meal-001",
+          "title": "bare-set-meal-001",
+          "subtitle": "Bare Set-Meal NP",
+          "path": "/data/constructions/bare-set-meal-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "np-bare-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "Yi compares meal names directly with <i>last month</i> and <i>next month</i>."
+            },
+            {
+              "id": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "Both depend on familiar routines. The meal name itself identifies a position in the day."
+            },
+            {
+              "id": "bare-institutional-use-001",
+              "relationship": "related-to",
+              "notes": "Participation in a routine also figures in <i>at school</i>."
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>at lunch</i> with <i>next week</i>."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "bare-calendar-001",
+              "title": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "A daily routine supplies comparable occasions."
+            },
+            {
+              "id": "bare-institutional-use-001",
+              "title": "bare-institutional-use-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>at school</i> and <i>at lunch</i>. A meal can also be postponed."
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "Meal names can identify particular occasions."
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "A scheduled meal can also be identifiable without a determiner. This comparison leaves the function of the adjective open."
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "title": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>at lunch</i>."
             }
           ]
         },
@@ -1779,24 +1997,91 @@
         {
           "id": "calendar-deictic-np-001",
           "title": "calendar-deictic-np-001",
-          "subtitle": "Bare Deictic Calendar NP",
+          "subtitle": "Calendar NPs Anchored to the Present",
           "path": "/data/constructions/calendar-deictic-np-001.yaml",
           "kind": "yaml",
           "relations": [
             {
+              "id": "np-det-001",
+              "relationship": "related-to",
+              "notes": "<i>This week</i> has a determiner."
+            },
+            {
+              "id": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "Bare calendar expressions."
+            },
+            {
+              "id": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "Weekdays recur within weeks."
+            },
+            {
+              "id": "next-period-001",
+              "relationship": "related-to",
+              "notes": "A narrative can supply a different anchor."
+            },
+            {
+              "id": "last-period-001",
+              "relationship": "related-to",
+              "notes": "Preceding periods."
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "Adjunct use is independent of determination."
+            },
+            {
+              "id": "temporal-genitive-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>next Tuesday’s meeting</i>."
+            },
+            {
               "id": "month-day-date-001",
-              "relationship": "related-to"
+              "relationship": "related-to",
+              "notes": "An explicit date can resolve ambiguity."
             },
             {
               "id": "year-name-001",
-              "relationship": "related-to"
+              "relationship": "related-to",
+              "notes": "A year number fixes the year."
             }
           ],
           "incomingRelations": [
             {
+              "id": "bare-calendar-001",
+              "title": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "The wider calendar family includes determined expressions such as <i>this week</i>."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Speech-time anchoring is one possibility."
+            },
+            {
+              "id": "np-det-001",
+              "title": "np-det-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>this week</i> with bare <i>next week</i>."
+            },
+            {
               "id": "temporal-genitive-001",
               "title": "temporal-genitive-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "title": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "Calendar anchoring is possible outside adjuncts."
+            },
+            {
+              "id": "weekday-postposed-next-001",
+              "title": "weekday-postposed-next-001",
+              "relationship": "related-to",
+              "notes": "The reference day depends on the calendar context."
             }
           ]
         },
@@ -4474,6 +4759,12 @@
               "relationship": "related-to"
             },
             {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "An alternative assigns determiner function."
+            },
+            {
               "id": "subject-determiner-001",
               "title": "subject-determiner-001",
               "relationship": "specialization-of"
@@ -6211,6 +6502,12 @@
               "title": "extent-measure-np-001",
               "relationship": "related-to",
               "notes": "<i>Walked three kilometres</i> measures distance. <i>Walked for an hour</i> measures the duration and uses a <i>for</i>-PP."
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "title": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "Duration answers a different question."
             }
           ],
           "lexicalUses": [
@@ -6997,6 +7294,11 @@
           "kind": "yaml",
           "relations": [
             {
+              "id": "next-door-001",
+              "relationship": "related-to",
+              "notes": "In <i>the person next door’s ladder</i>, the location modifies <i>person</i>."
+            },
+            {
               "id": "genitive-s-001",
               "relationship": "specialization-of",
               "parthood": "formal"
@@ -7011,6 +7313,18 @@
               "id": "determination-001",
               "title": "determination-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "next-door-001",
+              "title": "next-door-001",
+              "relationship": "related-to",
+              "notes": "In <i>the person next door’s ladder</i> the entire phrase identifies the possessor."
+            },
+            {
+              "id": "next-door-household-001",
+              "title": "next-door-household-001",
+              "relationship": "related-to",
+              "notes": "In <i>the person next door</i>, <i>person</i> already supplies a human referent."
             },
             {
               "id": "temporal-genitive-001",
@@ -8912,6 +9226,70 @@
           "incomingRelations": []
         },
         {
+          "id": "last-period-001",
+          "title": "last-period-001",
+          "subtitle": "Last + Temporal Nominal",
+          "path": "/data/constructions/last-period-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "relational-calendar-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>last night</i> with <i>tonight</i> and narrative <i>the next night</i>."
+            },
+            {
+              "id": "period-after-next-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>the month before last</i>."
+            },
+            {
+              "id": "np-det-001",
+              "relationship": "related-to",
+              "notes": "Compare the final period in <i>the last week of term</i>."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Preceding periods."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "related-to",
+              "notes": "The preceding period."
+            },
+            {
+              "id": "period-after-next-001",
+              "title": "period-after-next-001",
+              "relationship": "related-to",
+              "notes": "The preceding period is the starting point."
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "Backward ordering."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:last:adj",
+              "lemma": "last",
+              "category": "adjective",
+              "label": "Preceding period",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
           "id": "left-dislocation-001",
           "title": "left-dislocation-001",
           "subtitle": "Left Dislocation with a Pronoun",
@@ -10046,7 +10424,14 @@
             {
               "id": "calendar-deictic-np-001",
               "title": "calendar-deictic-np-001",
-              "relationship": "related-to"
+              "relationship": "related-to",
+              "notes": "An explicit date can resolve ambiguity."
+            },
+            {
+              "id": "named-calendar-position-001",
+              "title": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "A date combines calendar positions."
             }
           ]
         },
@@ -10319,6 +10704,75 @@
           "incomingRelations": []
         },
         {
+          "id": "named-calendar-position-001",
+          "title": "named-calendar-position-001",
+          "subtitle": "Named Calendar Position",
+          "path": "/data/constructions/named-calendar-position-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "bare-calendar-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>Monday</i> with <i>next Monday</i>."
+            },
+            {
+              "id": "weekday-postposed-next-001",
+              "relationship": "related-to",
+              "notes": "The ordering adjective can follow a weekday."
+            },
+            {
+              "id": "year-name-001",
+              "relationship": "related-to",
+              "notes": "A year name identifies a year directly."
+            },
+            {
+              "id": "month-day-date-001",
+              "relationship": "related-to",
+              "notes": "A date combines calendar positions."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "bare-calendar-001",
+              "title": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "Names of recurrent positions."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Weekdays recur within weeks."
+            },
+            {
+              "id": "period-after-next-001",
+              "title": "period-after-next-001",
+              "relationship": "related-to",
+              "notes": "A named occasion can supply the unit."
+            },
+            {
+              "id": "weekday-postposed-next-001",
+              "title": "weekday-postposed-next-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "After a weekday",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
           "id": "necessity-have-to-001",
           "title": "necessity-have-to-001",
           "subtitle": "Necessity have to",
@@ -10506,6 +10960,271 @@
               "title": "negative-polarity-ever-001",
               "relationship": "related-to",
               "notes": "<i>Have you ever seen it?</i> licenses <i>ever</i> in a question and supplies no negative assertion. <i>Jo never saw it</i> has negation within the temporal adverb."
+            }
+          ]
+        },
+        {
+          "id": "next-door-001",
+          "title": "next-door-001",
+          "subtitle": "Locative Next Door",
+          "path": "/data/constructions/next-door-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "The adjacency comparison concerns interpretation. It leaves the category of the locative expression open."
+            },
+            {
+              "id": "next-door-household-001",
+              "relationship": "related-to",
+              "notes": "A related expression denotes the occupants."
+            },
+            {
+              "id": "next-to-adjacency-001",
+              "relationship": "related-to",
+              "notes": "<i>Next to</i> admits a wider range of neighbours."
+            },
+            {
+              "id": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Compare the contextually supplied starting point in <i>next week</i>."
+            },
+            {
+              "id": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "Possible spatial parallel. No bare NP analysis is assumed."
+            },
+            {
+              "id": "group-genitive-001",
+              "relationship": "related-to",
+              "notes": "In <i>the person next door’s ladder</i> the entire phrase identifies the possessor."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "group-genitive-001",
+              "title": "group-genitive-001",
+              "relationship": "related-to",
+              "notes": "In <i>the person next door’s ladder</i>, the location modifies <i>person</i>."
+            },
+            {
+              "id": "next-door-household-001",
+              "title": "next-door-household-001",
+              "relationship": "related-to",
+              "notes": "The location supplies a way of referring to its occupants."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Adjacent premises."
+            },
+            {
+              "id": "next-to-adjacency-001",
+              "title": "next-to-adjacency-001",
+              "relationship": "related-to",
+              "notes": "Compare premises in <i>next door to the bakery</i>."
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "Spatial comparison only. Internal structure remains open."
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "Spatial adjacency offers a comparison with different lexical restrictions."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:phrase",
+              "lemma": "next",
+              "category": "Fixed expressions with next (internal category open)",
+              "label": "Adjoining premises",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
+          "id": "next-door-household-001",
+          "title": "next-door-household-001",
+          "subtitle": "Next Door for the Neighbours",
+          "path": "/data/constructions/next-door-household-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "np-bare-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "next-door-001",
+              "relationship": "related-to",
+              "notes": "The location supplies a way of referring to its occupants."
+            },
+            {
+              "id": "group-genitive-001",
+              "relationship": "related-to",
+              "notes": "In <i>the person next door</i>, <i>person</i> already supplies a human referent."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "next-door-001",
+              "title": "next-door-001",
+              "relationship": "related-to",
+              "notes": "A related expression denotes the occupants."
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "A neighbouring household in informal British English."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:phrase",
+              "lemma": "next",
+              "category": "Fixed expressions with next (internal category open)",
+              "label": "People living nearby",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
+          "id": "next-period-001",
+          "title": "next-period-001",
+          "subtitle": "Next + Temporal Nominal",
+          "path": "/data/constructions/next-period-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "relational-calendar-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "weekday-postposed-next-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>next Friday</i> and <i>Friday next</i>."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Speech-time anchoring is one possibility."
+            },
+            {
+              "id": "last-period-001",
+              "relationship": "related-to",
+              "notes": "The preceding period."
+            },
+            {
+              "id": "period-after-next-001",
+              "relationship": "related-to",
+              "notes": "One further step."
+            },
+            {
+              "id": "np-det-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>this next week</i> and <i>the next week</i>."
+            },
+            {
+              "id": "next-door-001",
+              "relationship": "related-to",
+              "notes": "Adjacent premises."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "A narrative can supply a different anchor."
+            },
+            {
+              "id": "last-period-001",
+              "title": "last-period-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>last night</i> with <i>tonight</i> and narrative <i>the next night</i>."
+            },
+            {
+              "id": "next-door-001",
+              "title": "next-door-001",
+              "relationship": "related-to",
+              "notes": "Compare the contextually supplied starting point in <i>next week</i>."
+            },
+            {
+              "id": "period-after-next-001",
+              "title": "period-after-next-001",
+              "relationship": "related-to",
+              "notes": "The following period is the starting point."
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "Forward ordering."
+            },
+            {
+              "id": "weekday-postposed-next-001",
+              "title": "weekday-postposed-next-001",
+              "relationship": "related-to",
+              "notes": "Compare prenominal <i>next Friday</i>."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "Following period",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
+          "id": "next-to-adjacency-001",
+          "title": "next-to-adjacency-001",
+          "subtitle": "Spatial Next To",
+          "path": "/data/constructions/next-to-adjacency-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "pp-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "next-door-001",
+              "relationship": "related-to",
+              "notes": "Compare premises in <i>next door to the bakery</i>."
+            },
+            {
+              "id": "preposition-001",
+              "relationship": "related-to",
+              "notes": "The proposed head takes a PP complement."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "next-door-001",
+              "title": "next-door-001",
+              "relationship": "related-to",
+              "notes": "<i>Next to</i> admits a wider range of neighbours."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:prep",
+              "lemma": "next",
+              "category": "preposition",
+              "label": "Spatial adjacency",
+              "relationship": "occurs-in"
             }
           ]
         },
@@ -10759,6 +11478,28 @@
               "id": "nom-prehead-mod-001",
               "title": "nom-prehead-mod-001",
               "relationship": "see-also"
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "The adjective modifies the temporal head."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:last:adj",
+              "lemma": "last",
+              "category": "adjective",
+              "label": "End of a sequence",
+              "relationship": "occurs-in"
+            },
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "Within a determined phrase",
+              "relationship": "occurs-in"
             }
           ]
         },
@@ -11133,6 +11874,41 @@
           "kind": "yaml",
           "relations": [
             {
+              "id": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "A temporal adjunct may be determined or bare."
+            },
+            {
+              "id": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Meal names can identify particular occasions."
+            },
+            {
+              "id": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "Named and ordered calendar periods."
+            },
+            {
+              "id": "bare-institutional-use-001",
+              "relationship": "related-to",
+              "notes": "Institutional activity."
+            },
+            {
+              "id": "bare-role-001",
+              "relationship": "related-to",
+              "notes": "Role predication."
+            },
+            {
+              "id": "next-door-001",
+              "relationship": "related-to",
+              "notes": "Spatial comparison only. Internal structure remains open."
+            },
+            {
+              "id": "next-door-household-001",
+              "relationship": "related-to",
+              "notes": "A neighbouring household in informal British English."
+            },
+            {
               "id": "np-001",
               "relationship": "specialization-of",
               "parthood": "formal",
@@ -11146,6 +11922,12 @@
           ],
           "incomingRelations": [
             {
+              "id": "bare-calendar-001",
+              "title": "bare-calendar-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
               "id": "bare-institutional-use-001",
               "title": "bare-institutional-use-001",
               "relationship": "specialization-of",
@@ -11157,6 +11939,24 @@
               "relationship": "specialization-of",
               "parthood": "formal",
               "notes": "This is one use of a determinerless NP headed by a nominal."
+            },
+            {
+              "id": "bare-set-meal-001",
+              "title": "bare-set-meal-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "next-door-001",
+              "title": "next-door-001",
+              "relationship": "related-to",
+              "notes": "Possible spatial parallel. No bare NP analysis is assumed."
+            },
+            {
+              "id": "next-door-household-001",
+              "title": "next-door-household-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
             },
             {
               "id": "np-common-001",
@@ -11310,6 +12110,11 @@
           "kind": "yaml",
           "relations": [
             {
+              "id": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>this week</i> with bare <i>next week</i>."
+            },
+            {
               "id": "determination-001",
               "relationship": "implements",
               "notes": "The overt determiner in <i>the new car</i>, <i>a new car</i>, and <i>Jo’s new car</i> realizes the determiner function."
@@ -11339,6 +12144,12 @@
           ],
           "incomingRelations": [
             {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "<i>This week</i> has a determiner."
+            },
+            {
               "id": "demonstrative-distance-001",
               "title": "demonstrative-distance-001",
               "relationship": "specialization-of",
@@ -11362,11 +12173,23 @@
               "notes": "The overt article takes determiner function in an NP with an adjective and a personal name form."
             },
             {
+              "id": "last-period-001",
+              "title": "last-period-001",
+              "relationship": "related-to",
+              "notes": "Compare the final period in <i>the last week of term</i>."
+            },
+            {
               "id": "modified-personal-pronoun-001",
               "title": "modified-personal-pronoun-001",
               "relationship": "overlaps-with",
               "overlap-dimension": "formal",
               "notes": "<i>The younger me</i> has overt determination. Halm also reports bare age-modified forms, including <i>12 year old me</i> as the subject of a relative clause."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>this next week</i> and <i>the next week</i>."
             },
             {
               "id": "nom-001",
@@ -11392,6 +12215,12 @@
               "title": "np-property-value-001",
               "relationship": "interfaces-with",
               "notes": "The pre-head variant has determiner function in CGEL."
+            },
+            {
+              "id": "period-after-next-001",
+              "title": "period-after-next-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
             },
             {
               "id": "personal-determiner-001",
@@ -11498,6 +12327,13 @@
               "relationship": "occurs-in"
             },
             {
+              "id": "lex:last:adj",
+              "lemma": "last",
+              "category": "adjective",
+              "label": "End of a sequence",
+              "relationship": "occurs-in"
+            },
+            {
               "id": "lex:little:det",
               "lemma": "little",
               "category": "determinative",
@@ -11523,6 +12359,13 @@
               "lemma": "much",
               "category": "determinative",
               "label": "Asking about an amount",
+              "relationship": "occurs-in"
+            },
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "Within a determined phrase",
               "relationship": "occurs-in"
             },
             {
@@ -13089,6 +13932,13 @@
               "relationship": "occurs-in"
             },
             {
+              "id": "lex:next:adv",
+              "lemma": "next",
+              "category": "adverb",
+              "label": "Following event",
+              "relationship": "occurs-in"
+            },
+            {
               "id": "lex:who:pron",
               "lemma": "who",
               "category": "noun (subclass: pronoun)",
@@ -13482,6 +14332,71 @@
               "lemma": "have",
               "category": "verb",
               "label": "Perfect auxiliary",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
+          "id": "period-after-next-001",
+          "title": "period-after-next-001",
+          "subtitle": "The Week After Next and the Month Before Last",
+          "path": "/data/constructions/period-after-next-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "np-det-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "next-period-001",
+              "relationship": "related-to",
+              "notes": "The following period is the starting point."
+            },
+            {
+              "id": "last-period-001",
+              "relationship": "related-to",
+              "notes": "The preceding period is the starting point."
+            },
+            {
+              "id": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "A named occasion can supply the unit."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "last-period-001",
+              "title": "last-period-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>the month before last</i>."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "related-to",
+              "notes": "One further step."
+            },
+            {
+              "id": "relational-calendar-001",
+              "title": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "The unit can also precede the ordering expression."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:last:phrase",
+              "lemma": "last",
+              "category": "Fixed expression with last (internal category open)",
+              "label": "A further step back",
+              "relationship": "occurs-in"
+            },
+            {
+              "id": "lex:next:phrase",
+              "lemma": "next",
+              "category": "Fixed expressions with next (internal category open)",
+              "label": "A further period",
               "relationship": "occurs-in"
             }
           ]
@@ -13932,6 +14847,12 @@
               "parthood": "formal"
             },
             {
+              "id": "next-to-adjacency-001",
+              "title": "next-to-adjacency-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
               "id": "path-complement-001",
               "title": "path-complement-001",
               "relationship": "contains",
@@ -14078,6 +14999,13 @@
               "lemma": "for",
               "category": "preposition",
               "label": "Naming a price",
+              "relationship": "occurs-in"
+            },
+            {
+              "id": "lex:next:prep",
+              "lemma": "next",
+              "category": "preposition",
+              "label": "Spatial adjacency",
               "relationship": "occurs-in"
             },
             {
@@ -14231,6 +15159,12 @@
               "title": "intransitive-preposition-001",
               "relationship": "specialization-of",
               "parthood": "formal"
+            },
+            {
+              "id": "next-to-adjacency-001",
+              "title": "next-to-adjacency-001",
+              "relationship": "related-to",
+              "notes": "The proposed head takes a PP complement."
             },
             {
               "id": "pp-001",
@@ -15315,6 +16249,115 @@
             }
           ],
           "incomingRelations": []
+        },
+        {
+          "id": "relational-calendar-001",
+          "title": "relational-calendar-001",
+          "subtitle": "Relational Calendar NP",
+          "path": "/data/constructions/relational-calendar-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "bare-calendar-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "A scheduled meal can also be identifiable without a determiner. This comparison leaves the function of the adjective open."
+            },
+            {
+              "id": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Forward ordering."
+            },
+            {
+              "id": "last-period-001",
+              "relationship": "related-to",
+              "notes": "Backward ordering."
+            },
+            {
+              "id": "nom-premod-000",
+              "relationship": "related-to",
+              "notes": "The adjective modifies the temporal head."
+            },
+            {
+              "id": "determination-001",
+              "relationship": "related-to",
+              "notes": "An alternative assigns determiner function."
+            },
+            {
+              "id": "period-after-next-001",
+              "relationship": "related-to",
+              "notes": "The unit can also precede the ordering expression."
+            },
+            {
+              "id": "next-door-001",
+              "relationship": "related-to",
+              "notes": "Spatial adjacency offers a comparison with different lexical restrictions."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "bare-calendar-001",
+              "title": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "Ordered periods."
+            },
+            {
+              "id": "bare-set-meal-001",
+              "title": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Yi compares meal names directly with <i>last month</i> and <i>next month</i>."
+            },
+            {
+              "id": "last-period-001",
+              "title": "last-period-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "named-calendar-position-001",
+              "title": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>Monday</i> with <i>next Monday</i>."
+            },
+            {
+              "id": "next-door-001",
+              "title": "next-door-001",
+              "relationship": "related-to",
+              "notes": "The adjacency comparison concerns interpretation. It leaves the category of the locative expression open."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "temporal-np-adjunct-001",
+              "title": "temporal-np-adjunct-001",
+              "relationship": "related-to",
+              "notes": "A bare temporal NP can also be subject."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:last:adj",
+              "lemma": "last",
+              "category": "adjective",
+              "label": "Preceding period",
+              "relationship": "occurs-in"
+            },
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "Following period",
+              "relationship": "occurs-in"
+            }
+          ]
         },
         {
           "id": "relative-clausal-which-001",
@@ -17265,7 +18308,69 @@
               "notes": "In <i>[the day after the election]’s agenda</i>, the genitive gives a time and the marker attaches at the edge of the phrase, after <i>election</i> rather than <i>day</i>."
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>next Tuesday’s meeting</i>."
+            }
+          ]
+        },
+        {
+          "id": "temporal-np-adjunct-001",
+          "title": "temporal-np-adjunct-001",
+          "subtitle": "Temporal NP Adjunct",
+          "path": "/data/constructions/temporal-np-adjunct-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>at lunch</i>."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Calendar anchoring is possible outside adjuncts."
+            },
+            {
+              "id": "relational-calendar-001",
+              "relationship": "related-to",
+              "notes": "A bare temporal NP can also be subject."
+            },
+            {
+              "id": "for-duration-adjunct-001",
+              "relationship": "related-to",
+              "notes": "Duration answers a different question."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "bare-calendar-001",
+              "title": "bare-calendar-001",
+              "relationship": "related-to",
+              "notes": "A time NP may also be an adjunct."
+            },
+            {
+              "id": "bare-set-meal-001",
+              "title": "bare-set-meal-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>at lunch</i> with <i>next week</i>."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "title": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "Adjunct use is independent of determination."
+            },
+            {
+              "id": "np-bare-001",
+              "title": "np-bare-001",
+              "relationship": "related-to",
+              "notes": "A temporal adjunct may be determined or bare."
+            }
+          ]
         },
         {
           "id": "than-reduced-clause-001",
@@ -18472,6 +19577,53 @@
           "incomingRelations": []
         },
         {
+          "id": "weekday-postposed-next-001",
+          "title": "weekday-postposed-next-001",
+          "subtitle": "Weekday + Postposed Next",
+          "path": "/data/constructions/weekday-postposed-next-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "named-calendar-position-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Compare prenominal <i>next Friday</i>."
+            },
+            {
+              "id": "calendar-deictic-np-001",
+              "relationship": "related-to",
+              "notes": "The reference day depends on the calendar context."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "named-calendar-position-001",
+              "title": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "The ordering adjective can follow a weekday."
+            },
+            {
+              "id": "next-period-001",
+              "title": "next-period-001",
+              "relationship": "related-to",
+              "notes": "Compare <i>next Friday</i> and <i>Friday next</i>."
+            }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:next:adj",
+              "lemma": "next",
+              "category": "adjective",
+              "label": "After a weekday",
+              "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
           "id": "what-about-topic-001",
           "title": "what-about-topic-001",
           "subtitle": "What about X?",
@@ -19443,13 +20595,20 @@
             {
               "id": "calendar-deictic-np-001",
               "title": "calendar-deictic-np-001",
-              "relationship": "related-to"
+              "relationship": "related-to",
+              "notes": "A year number fixes the year."
             },
             {
               "id": "month-day-date-001",
               "title": "month-day-date-001",
               "relationship": "related-to",
               "notes": "The two patterns conventionally pick out different calendrical units by number."
+            },
+            {
+              "id": "named-calendar-position-001",
+              "title": "named-calendar-position-001",
+              "relationship": "related-to",
+              "notes": "A year name identifies a year directly."
             },
             {
               "id": "numerical-label-001",
@@ -30027,30 +31186,108 @@
           "incomingRelations": []
         },
         {
-          "id": null,
+          "id": "lex:last:adj",
           "title": "last",
-          "subtitle": "determinative",
-          "path": "/data/lexicon/gold/determinatives.yaml",
+          "subtitle": "adjective",
+          "path": "/data/lexicon/profiles.yaml",
           "kind": "lexeme",
           "lexeme": {
             "lemma": "last",
-            "category": "determinative",
-            "source": "gold/determinatives.yaml",
-            "status": "seed",
-            "constructions": [
-              "determination-001",
-              "cardinal-determinative-001",
-              "fused-determiner-head-001",
-              "absolute-negator-determinative-001",
-              "deitality-001"
-            ],
-            "senses": [
+            "category": "adjective",
+            "source": "profiles.yaml",
+            "deitality": "deital",
+            "uses": [
               {
-                "gloss": "Last week, month, year, etc. is the one that comes before this one.",
-                "example": "I didn't see you last week."
+                "id": "earlier",
+                "label": "Preceding period",
+                "example": "Last week was quiet.",
+                "note": "The bare calendar pattern selects a period relative to the reference point.",
+                "links": [
+                  {
+                    "construction": "last-period-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "relational-calendar-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "bare-calendar-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "yi-bare-nominals",
+                    "locator": "Example (8c–d) and following discussion of last month and next month",
+                    "relation": "discusses"
+                  }
+                ]
+              },
+              {
+                "id": "final",
+                "label": "End of a sequence",
+                "example": "The last week of term was busy.",
+                "note": "The article is the determiner. Last can select the final member of a series.",
+                "links": [
+                  {
+                    "construction": "np-det-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "nom-premod-000",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "yoo-last-next",
+                    "locator": "Abstract, contrast with last/next time",
+                    "relation": "discusses"
+                  }
+                ]
               }
             ],
-            "deitality": "deital"
+            "profileSource": "profiles.yaml",
+            "status": "profiled"
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": "lex:last:phrase",
+          "title": "last",
+          "subtitle": "Fixed expression with last (internal category open)",
+          "path": "/data/lexicon/profiles.yaml",
+          "kind": "lexeme",
+          "lexeme": {
+            "lemma": "last",
+            "category": "Fixed expression with last (internal category open)",
+            "source": "profiles.yaml",
+            "deitality": "deital",
+            "uses": [
+              {
+                "id": "further",
+                "label": "A further step back",
+                "example": "We met the month before last.",
+                "note": "The month precedes last month.",
+                "links": [
+                  {
+                    "construction": "period-after-next-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "fillmore-calendar",
+                    "locator": "Discussion of this, next and last with periods, recurrent subdivisions and after/before",
+                    "relation": "discusses"
+                  }
+                ]
+              }
+            ],
+            "profileSource": "profiles.yaml",
+            "status": "profiled"
           },
           "relations": [],
           "incomingRelations": []
@@ -31499,48 +32736,7 @@
           "incomingRelations": []
         },
         {
-          "id": null,
-          "title": "next",
-          "subtitle": "determinative",
-          "path": "/data/lexicon/gold/determinatives.yaml",
-          "kind": "lexeme",
-          "lexeme": {
-            "lemma": "next",
-            "category": "determinative",
-            "source": "gold/determinatives.yaml",
-            "status": "seed",
-            "constructions": [
-              "determination-001",
-              "cardinal-determinative-001",
-              "fused-determiner-head-001",
-              "absolute-negator-determinative-001",
-              "deitality-001"
-            ],
-            "senses": [
-              {
-                "gloss": "The next thing is the one after this one.",
-                "example": "I saw her again the next day."
-              },
-              {
-                "gloss": "The next place is the one beside, or on the other side of this one.",
-                "example": "No, this is number 12, number 14 is the next house."
-              },
-              {
-                "gloss": "Next week, month, year, etc. is the one that follows this one.",
-                "example": "I'll see you again next week."
-              },
-              {
-                "gloss": "Next is used with a superlative adjective to denote what follows in the specified order.",
-                "example": "The next best thing to flying is gliding."
-              }
-            ],
-            "deitality": "deital"
-          },
-          "relations": [],
-          "incomingRelations": []
-        },
-        {
-          "id": null,
+          "id": "lex:next:prep",
           "title": "next",
           "subtitle": "preposition",
           "path": "/data/lexicon/gold/prepositions.yaml",
@@ -31549,16 +32745,7 @@
             "lemma": "next",
             "category": "preposition",
             "source": "gold/prepositions.yaml",
-            "status": "seed",
-            "constructions": [
-              "preposition-001",
-              "intransitive-preposition-001",
-              "pp-001",
-              "goal-complement-001",
-              "source-complement-001",
-              "path-complement-001",
-              "verb-particle-object-001"
-            ],
+            "status": "profiled",
             "senses": [
               {
                 "gloss": "After something in order.",
@@ -31573,7 +32760,258 @@
                 "example": "She stood next to the window."
               }
             ],
-            "deitality": "deital"
+            "deitality": "deital",
+            "uses": [
+              {
+                "id": "beside",
+                "label": "Spatial adjacency",
+                "example": "The stool is next to the door.",
+                "note": "The landmark follows to. The analysis of next as a preposition is provisional.",
+                "links": [
+                  {
+                    "construction": "next-to-adjacency-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "pp-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "egt-beside",
+                    "locator": "Spatial equivalence with next to",
+                    "relation": "discusses"
+                  }
+                ]
+              }
+            ],
+            "profileSource": "profiles.yaml"
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": "lex:next:adj",
+          "title": "next",
+          "subtitle": "adjective",
+          "path": "/data/lexicon/profiles.yaml",
+          "kind": "lexeme",
+          "lexeme": {
+            "lemma": "next",
+            "category": "adjective",
+            "source": "profiles.yaml",
+            "deitality": "deital",
+            "uses": [
+              {
+                "id": "period",
+                "label": "Following period",
+                "example": "Next week is full.",
+                "note": "The adjective contributes ordering. The bare construction licenses the NP on the proposed account.",
+                "links": [
+                  {
+                    "construction": "next-period-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "relational-calendar-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "bare-calendar-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "yi-bare-nominals",
+                    "locator": "Example (8c–d) and following discussion of last month and next month",
+                    "relation": "discusses"
+                  }
+                ]
+              },
+              {
+                "id": "determined",
+                "label": "Within a determined phrase",
+                "example": "We spent the next week packing.",
+                "note": "The article fills the determiner function. The following period can be measured from a point in the story.",
+                "links": [
+                  {
+                    "construction": "np-det-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "nom-premod-000",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "egt-next",
+                    "locator": "Next or the next?",
+                    "relation": "discusses"
+                  }
+                ]
+              },
+              {
+                "id": "postposed",
+                "label": "After a weekday",
+                "example": "We meet on Friday next.",
+                "note": "Friday can already occur on its own.",
+                "links": [
+                  {
+                    "construction": "weekday-postposed-next-001",
+                    "relationship": "occurs-in"
+                  },
+                  {
+                    "construction": "named-calendar-position-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "oald-next",
+                    "locator": "Weekday order and independent predicative use",
+                    "relation": "discusses"
+                  }
+                ]
+              },
+              {
+                "id": "predicative",
+                "label": "Next in a sequence",
+                "example": "Who is next?",
+                "note": "The relevant sequence might be people waiting to speak. Here next is a predicative complement.",
+                "links": [
+                  {
+                    "construction": "adjective-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "oald-next",
+                    "locator": "Weekday order and independent predicative use",
+                    "relation": "discusses"
+                  }
+                ]
+              }
+            ],
+            "profileSource": "profiles.yaml",
+            "status": "profiled"
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": "lex:next:adv",
+          "title": "next",
+          "subtitle": "adverb",
+          "path": "/data/lexicon/profiles.yaml",
+          "kind": "lexeme",
+          "lexeme": {
+            "lemma": "next",
+            "category": "adverb",
+            "source": "profiles.yaml",
+            "deitality": "deital",
+            "uses": [
+              {
+                "id": "sequence",
+                "label": "Following event",
+                "example": "What happened next?",
+                "note": "Next modifies the predicate in this open question. It is also available in a statement such as “Jo spoke next”.",
+                "links": [
+                  {
+                    "construction": "open-interrogative-clause-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "egt-next",
+                    "locator": "Next or the next?",
+                    "relation": "discusses"
+                  }
+                ]
+              }
+            ],
+            "profileSource": "profiles.yaml",
+            "status": "profiled"
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": "lex:next:phrase",
+          "title": "next",
+          "subtitle": "Fixed expressions with next (internal category open)",
+          "path": "/data/lexicon/profiles.yaml",
+          "kind": "lexeme",
+          "lexeme": {
+            "lemma": "next",
+            "category": "Fixed expressions with next (internal category open)",
+            "source": "profiles.yaml",
+            "deitality": "deital",
+            "uses": [
+              {
+                "id": "further",
+                "label": "A further period",
+                "example": "We leave the week after next.",
+                "note": "Week supplies the unit for the second step.",
+                "links": [
+                  {
+                    "construction": "period-after-next-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "fillmore-calendar",
+                    "locator": "Discussion of this, next and last with periods, recurrent subdivisions and after/before",
+                    "relation": "discusses"
+                  }
+                ]
+              },
+              {
+                "id": "premises",
+                "label": "Adjoining premises",
+                "example": "Jo lives next door.",
+                "note": "The expression locates Jo relative to a salient home. Its internal structure remains open.",
+                "links": [
+                  {
+                    "construction": "next-door-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "cambridge-next-door",
+                    "locator": "Location, adjacency and informal UK noun",
+                    "relation": "discusses"
+                  }
+                ]
+              },
+              {
+                "id": "occupants",
+                "label": "People living nearby",
+                "example": "Next door has a new dog.",
+                "note": "Informal British English. The whole expression identifies the neighbours.",
+                "links": [
+                  {
+                    "construction": "next-door-household-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "cambridge-next-door",
+                    "locator": "Location, adjacency and informal UK noun",
+                    "relation": "discusses"
+                  }
+                ]
+              }
+            ],
+            "profileSource": "profiles.yaml",
+            "status": "profiled"
           },
           "relations": [],
           "incomingRelations": []
@@ -44241,6 +45679,10 @@
                 "name": "Past Perfect Anteriority"
               },
               {
+                "id": "bare-calendar-001",
+                "name": "Bare Calendar NP"
+              },
+              {
                 "id": "bare-institutional-use-001",
                 "name": "Institutional Bare Singular"
               },
@@ -44253,6 +45695,10 @@
                 "name": "Bare Role Construction"
               },
               {
+                "id": "bare-set-meal-001",
+                "name": "Bare Set-Meal NP"
+              },
+              {
                 "id": "be-passive-001",
                 "name": "Verbal be-Passive"
               },
@@ -44262,7 +45708,7 @@
               },
               {
                 "id": "calendar-deictic-np-001",
-                "name": "Bare Deictic Calendar NP"
+                "name": "Calendar NPs Anchored to the Present"
               },
               {
                 "id": "can-may-i-permission-001",
@@ -44869,6 +46315,10 @@
                 "name": "Kin Title with a Personal Name"
               },
               {
+                "id": "last-period-001",
+                "name": "Last + Temporal Nominal"
+              },
+              {
                 "id": "left-dislocation-001",
                 "name": "Left Dislocation with a Pronoun"
               },
@@ -44997,6 +46447,10 @@
                 "name": "Singular Noun"
               },
               {
+                "id": "named-calendar-position-001",
+                "name": "Named Calendar Position"
+              },
+              {
                 "id": "necessity-have-to-001",
                 "name": "Necessity have to"
               },
@@ -45023,6 +46477,10 @@
               {
                 "id": "never-adv-negation-001",
                 "name": "Adverbial Negation with never"
+              },
+              {
+                "id": "next-period-001",
+                "name": "Next + Temporal Nominal"
               },
               {
                 "id": "no-determiner-001",
@@ -45397,6 +46855,10 @@
                 "name": "Outcome Independence with regardless of"
               },
               {
+                "id": "relational-calendar-001",
+                "name": "Relational Calendar NP"
+              },
+              {
                 "id": "relative-clausal-which-001",
                 "name": "Supplementary which with a Clausal Anchor"
               },
@@ -45571,6 +47033,10 @@
               {
                 "id": "temporal-genitive-001",
                 "name": "Temporal Genitive Determiner"
+              },
+              {
+                "id": "temporal-np-adjunct-001",
+                "name": "Temporal NP Adjunct"
               },
               {
                 "id": "than-reduced-clause-001",
@@ -49394,6 +50860,247 @@
               {
                 "id": "lex:get:verb",
                 "name": "get (verb)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "yi-bare-nominals",
+          "subtitle": "paper",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "yi-bare-nominals",
+            "type": "paper",
+            "citation": "Yi, Byeong-uk. Numeral classifiers and bare nominals.",
+            "grounded": [
+              {
+                "id": "bare-calendar-001",
+                "name": "Bare Calendar NP"
+              },
+              {
+                "id": "bare-set-meal-001",
+                "name": "Bare Set-Meal NP"
+              },
+              {
+                "id": "last-period-001",
+                "name": "Last + Temporal Nominal"
+              },
+              {
+                "id": "next-period-001",
+                "name": "Next + Temporal Nominal"
+              },
+              {
+                "id": "relational-calendar-001",
+                "name": "Relational Calendar NP"
+              },
+              {
+                "id": "lex:next:adj",
+                "name": "next (adjective)"
+              },
+              {
+                "id": "lex:last:adj",
+                "name": "last (adjective)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "fillmore-calendar",
+          "subtitle": "paper",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "fillmore-calendar",
+            "type": "paper",
+            "citation": "Fillmore, Charles J. 2008. Border Conflicts: FrameNet Meets Construction Grammar. Proceedings of the XIII EURALEX International Congress.",
+            "grounded": [
+              {
+                "id": "bare-calendar-001",
+                "name": "Bare Calendar NP"
+              },
+              {
+                "id": "calendar-deictic-np-001",
+                "name": "Calendar NPs Anchored to the Present"
+              },
+              {
+                "id": "last-period-001",
+                "name": "Last + Temporal Nominal"
+              },
+              {
+                "id": "named-calendar-position-001",
+                "name": "Named Calendar Position"
+              },
+              {
+                "id": "period-after-next-001",
+                "name": "The Week After Next and the Month Before Last"
+              },
+              {
+                "id": "relational-calendar-001",
+                "name": "Relational Calendar NP"
+              },
+              {
+                "id": "lex:next:phrase",
+                "name": "next (Fixed expressions with next (internal category open))"
+              },
+              {
+                "id": "lex:last:phrase",
+                "name": "last (Fixed expression with last (internal category open))"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "egt-next",
+          "subtitle": "dictionary",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "egt-next",
+            "type": "dictionary",
+            "citation": "Cambridge English Grammar Today. Next.",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/next",
+            "grounded": [
+              {
+                "id": "calendar-deictic-np-001",
+                "name": "Calendar NPs Anchored to the Present"
+              },
+              {
+                "id": "next-period-001",
+                "name": "Next + Temporal Nominal"
+              },
+              {
+                "id": "temporal-np-adjunct-001",
+                "name": "Temporal NP Adjunct"
+              },
+              {
+                "id": "lex:next:adj",
+                "name": "next (adjective)"
+              },
+              {
+                "id": "lex:next:adv",
+                "name": "next (adverb)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "oald-next",
+          "subtitle": "dictionary",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "oald-next",
+            "type": "dictionary",
+            "citation": "Oxford Advanced Learner’s Dictionary. Next, adjective.",
+            "url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/next_1",
+            "grounded": [
+              {
+                "id": "weekday-postposed-next-001",
+                "name": "Weekday + Postposed Next"
+              },
+              {
+                "id": "lex:next:adj",
+                "name": "next (adjective)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "cambridge-next-door",
+          "subtitle": "dictionary",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "cambridge-next-door",
+            "type": "dictionary",
+            "citation": "Cambridge Dictionary. Next door.",
+            "url": "https://dictionary.cambridge.org/dictionary/english/next-door",
+            "grounded": [
+              {
+                "id": "next-door-001",
+                "name": "Locative Next Door"
+              },
+              {
+                "id": "next-door-household-001",
+                "name": "Next Door for the Neighbours"
+              },
+              {
+                "id": "next-to-adjacency-001",
+                "name": "Spatial Next To"
+              },
+              {
+                "id": "lex:next:phrase",
+                "name": "next (Fixed expressions with next (internal category open))"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "yoo-last-next",
+          "subtitle": "paper",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "yoo-last-next",
+            "type": "paper",
+            "citation": "Yoo, Isaiah WonHo. 2007. Definite article usage before Last/Next Time in spoken and written American English. International Journal of Corpus Linguistics 12, 83–105.",
+            "url": "https://doi.org/10.1075/ijcl.12.1.06yoo",
+            "grounded": [
+              {
+                "id": "last-period-001",
+                "name": "Last + Temporal Nominal"
+              },
+              {
+                "id": "relational-calendar-001",
+                "name": "Relational Calendar NP"
+              },
+              {
+                "id": "lex:last:adj",
+                "name": "last (adjective)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "egt-beside",
+          "subtitle": "reference-grammar",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "egt-beside",
+            "type": "reference-grammar",
+            "citation": "Cambridge English Grammar Today. Beside or besides?",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/beside-or-besides",
+            "grounded": [
+              {
+                "id": "next-to-adjacency-001",
+                "name": "Spatial Next To"
+              },
+              {
+                "id": "lex:next:prep",
+                "name": "next (preposition)"
               }
             ]
           },

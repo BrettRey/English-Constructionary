@@ -55,9 +55,11 @@ meanings:
     relations:
       - 2
   '6':
-    definition: Refers to/predicates time
-    details: Refers to or predicates temporal point/period
+    definition: Identifies a time or calendar period
+    details: A name such as <i>Monday</i> identifies a recurring position. In <i>next week</i> the ordering adjective modifies a temporal noun on the provisional analysis. Both can occur as subjects.
     examples:
+      - form: "[Next week] works"
+        note: Ordered period
       - form: Monday works
         note: Time reference
       - form: That is noon
@@ -80,6 +82,12 @@ meanings:
         note: Abstract identification
     relations:
       - 2
+  '9':
+    definition: Identifies a conventional meal occasion
+    details: A routine can supply a particular event that can be rescheduled and referred to again.
+    examples:
+      - form: "[Lunch] has been postponed."
+        note: A particular scheduled occasion
 relations:
   '1':
     construction: np-indef-001
@@ -106,10 +114,31 @@ grounds:
 kind:
   provisional: true
   projection:
-    target: "A bare NP can be singular count in a restricted role or naming use, while bare plurals and non-count nouns can normally be arguments. Compare <i>Lee became chair</i>, <i>Chair</i> called on the name reading, and <i>We bought chairs</i>."
+    target: "Restricted singular count cases include roles, names, institutional activities, set meals and relational calendar expressions, while bare plurals and non-count nouns can normally be arguments. Compare <i>Lee became chair</i>, <i>Chair</i> called on the name reading, and <i>We bought chairs</i>."
     evidence: "CGEL provides independent distributional grounds for these kinds of bare uses. Absence of a determiner alone does not fix their interpretation."
     confidence: medium
 relatedConstructions:
+  - id: temporal-np-adjunct-001
+    relationship: related-to
+    notes: A temporal adjunct may be determined or bare.
+  - id: bare-set-meal-001
+    relationship: related-to
+    notes: Meal names can identify particular occasions.
+  - id: bare-calendar-001
+    relationship: related-to
+    notes: Named and ordered calendar periods.
+  - id: bare-institutional-use-001
+    relationship: related-to
+    notes: Institutional activity.
+  - id: bare-role-001
+    relationship: related-to
+    notes: Role predication.
+  - id: next-door-001
+    relationship: related-to
+    notes: Spatial comparison only. Internal structure remains open.
+  - id: next-door-household-001
+    relationship: related-to
+    notes: A neighbouring household in informal British English.
   - id: np-001
     relationship: specialization-of
     parthood: formal

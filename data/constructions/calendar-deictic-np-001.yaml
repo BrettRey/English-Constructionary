@@ -1,26 +1,59 @@
 id: calendar-deictic-np-001
-name: Bare Deictic Calendar NP
-pattern: NP[this/last/next + calendar noun or weekday] in temporal adjunct use
+name: Calendar NPs Anchored to the Present
+pattern: this, next or last + calendar expression with a speech-time anchor
 type: mixed
 meanings:
-  '1':
-    definition: Uses the contextual present to select an adjacent or current calendar period.
+  "1":
+    definition: The time of speaking helps select a current, following or preceding calendar period.
+    details: In <i>this week</i> the demonstrative determinative functions as determiner. In <i>next week</i> and <i>last week</i> we provisionally analyse the adjectives as modifiers within bare NPs. The shared contrast in time does not require identical syntax. A speaker may count <i>next Tuesday</i> from today or from the start of next week.
     examples:
       - form: I’ll call [next Tuesday].
-        note: Constructed illustration.
+        note: Speakers may select different Tuesdays.
+      - form: "[This week] is full."
+        note: A determined NP as subject.
+      - form: We talked about [last Friday].
+        note: A bare NP after a preposition.
 relatedConstructions:
+  - id: np-det-001
+    relationship: related-to
+    notes: <i>This week</i> has a determiner.
+  - id: bare-calendar-001
+    relationship: related-to
+    notes: Bare calendar expressions.
+  - id: named-calendar-position-001
+    relationship: related-to
+    notes: Weekdays recur within weeks.
+  - id: next-period-001
+    relationship: related-to
+    notes: A narrative can supply a different anchor.
+  - id: last-period-001
+    relationship: related-to
+    notes: Preceding periods.
+  - id: temporal-np-adjunct-001
+    relationship: related-to
+    notes: Adjunct use is independent of determination.
+  - id: temporal-genitive-001
+    relationship: related-to
+    notes: Compare <i>next Tuesday’s meeting</i>.
   - id: month-day-date-001
     relationship: related-to
+    notes: An explicit date can resolve ambiguity.
   - id: year-name-001
     relationship: related-to
+    notes: A year number fixes the year.
 grounds:
   - source: cgel-2002
-    locator: Ch. 8 §6.3; Ch. 17, temporal deixis
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
     relation: discusses
-    bears-on: projection
+  - source: fillmore-calendar
+    locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+    relation: discusses
+  - source: egt-next
+    locator: Next or the next?
+    relation: discusses
 kind:
   provisional: true
   projection:
-    target: The NP can be a time adjunct without <i>on</i>. The relevant Tuesday is selected by the deictic expression, with some variation in how speakers resolve <i>next</i>.
-    evidence: See the cited discussion and the constructed illustration.
+    target: The contrast among <i>this</i>, <i>next</i> and <i>last</i> persists in subjects, complements and adjuncts.
+    evidence: Speakers may select different Tuesdays. A determined NP as subject. A bare NP after a preposition.
     confidence: medium

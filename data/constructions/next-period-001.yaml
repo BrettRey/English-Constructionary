@@ -1,0 +1,58 @@
+id: next-period-001
+name: Next + Temporal Nominal
+pattern: NP[Modifier:next + temporal nominal] without determiner
+type: mixed
+meanings:
+  "1":
+    definition: The period follows a reference point supplied by the conversation or a narrative.
+    details: In <i>next week</i> the default reference point is the current week. In a story, <i>next morning</i> or <i>next day</i> can follow an earlier event. <i>The next week</i> may continue a narrative or measure a span from now. Adding the article can change the interpretation. The emphatic <i>very</i> of <i>the very next week</i> is weak evidence for category given <i>this very week</i>.
+    examples:
+      - form: "[Next week] will be difficult."
+        note: Subject.
+      - form: I’m looking forward to [next week].
+        note: Complement of <i>to</i>.
+      - form: We’ll finish [next week].
+        note: Temporal adjunct.
+      - form: We docked at dusk. [Next morning] we sailed again.
+        note: The story supplies the anchor.
+relatedConstructions:
+  - id: relational-calendar-001
+    relationship: specialization-of
+    parthood: formal
+  - id: weekday-postposed-next-001
+    relationship: related-to
+    notes: Compare <i>next Friday</i> and <i>Friday next</i>.
+  - id: calendar-deictic-np-001
+    relationship: related-to
+    notes: Speech-time anchoring is one possibility.
+  - id: last-period-001
+    relationship: related-to
+    notes: The preceding period.
+  - id: period-after-next-001
+    relationship: related-to
+    notes: One further step.
+  - id: np-det-001
+    relationship: related-to
+    notes: Compare <i>this next week</i> and <i>the next week</i>.
+  - id: next-door-001
+    relationship: related-to
+    notes: Adjacent premises.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: cgel-2002
+    locator: Ch. 5, pp. 356–357, temporal expressions and determiner function
+    relation: discusses
+  - source: egt-next
+    locator: Next or the next?
+    relation: discusses
+  - source: yi-bare-nominals
+    locator: Example (8c–d) and following discussion of last month and next month
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: After <i>This week was difficult</i>, compare <i>Next week should be easier</i> with <i>The next one should be easier</i>. The ordinary need for an article with <i>one</i> suggests head sensitivity, though <i>this week and next</i> allows recovery in coordination.
+    evidence: Subject. Complement of <i>to</i>. Temporal adjunct. The story supplies the anchor.
+    confidence: medium

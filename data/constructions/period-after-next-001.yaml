@@ -1,0 +1,38 @@
+id: period-after-next-001
+name: The Week After Next and the Month Before Last
+pattern: the + period + after next / before last
+type: mixed
+meanings:
+  "1":
+    definition: The expression counts one step beyond the next or previous period of the same kind.
+    details: In <i>the week after next</i>, <i>week</i> supplies the unit understood after <i>after</i>. The whole NP has a determiner. <i>The Christmas before last</i> similarly counts occurrences of an annual festival. Recovery of the unit leaves the internal analysis of <i>next</i> and <i>last</i> open.
+    examples:
+      - form: We leave [the week after next].
+        note: One week beyond next week.
+      - form: It broke [the month before last].
+        note: One month earlier than last month.
+      - form: We met [the Christmas before last].
+        note: A repeated festival supplies the unit.
+relatedConstructions:
+  - id: np-det-001
+    relationship: specialization-of
+    parthood: formal
+  - id: next-period-001
+    relationship: related-to
+    notes: The following period is the starting point.
+  - id: last-period-001
+    relationship: related-to
+    notes: The preceding period is the starting point.
+  - id: named-calendar-position-001
+    relationship: related-to
+    notes: A named occasion can supply the unit.
+grounds:
+  - source: fillmore-calendar
+    locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: Changing the temporal head changes the size of the step. An arbitrary following object does not license the same interpretation.
+    evidence: One week beyond next week. One month earlier than last month. A repeated festival supplies the unit.
+    confidence: medium

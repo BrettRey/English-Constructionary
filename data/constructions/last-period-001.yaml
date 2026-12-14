@@ -1,0 +1,47 @@
+id: last-period-001
+name: Last + Temporal Nominal
+pattern: NP[Modifier:last + temporal nominal] without determiner
+type: mixed
+meanings:
+  "1":
+    definition: The adjective <i>last</i> identifies a preceding period or occasion.
+    details: In <i>last month</i> the calendar supplies the boundaries of the preceding month. On 15 June, <i>last month</i> picks out May. <i>For the last month</i> can measure a span ending now. <i>The last month of the course</i> selects the final member of a sequence. The bare pattern includes <i>last night</i> and <i>last summer</i>. Its inventory need not match that of <i>next</i>.
+    examples:
+      - form: "[Last month] was unusually wet."
+        note: A preceding calendar unit.
+      - form: I heard it [last night].
+        note: A conventional part of the day.
+      - form: We still talk about [last summer].
+        note: A season identified from context.
+relatedConstructions:
+  - id: relational-calendar-001
+    relationship: specialization-of
+    parthood: formal
+  - id: next-period-001
+    relationship: related-to
+    notes: Compare <i>last night</i> with <i>tonight</i> and narrative <i>the next night</i>.
+  - id: period-after-next-001
+    relationship: related-to
+    notes: Compare <i>the month before last</i>.
+  - id: np-det-001
+    relationship: related-to
+    notes: Compare the final period in <i>the last week of term</i>.
+grounds:
+  - source: yi-bare-nominals
+    locator: Example (8c–d) and following discussion of last month and next month
+    relation: discusses
+  - source: fillmore-calendar
+    locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+    relation: discusses
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: yoo-last-next
+    locator: Abstract, contrast with last/next time
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: The reading of <i>last summer</i> does not extend freely to <i>last chance</i>. A warning such as <i>Last chance!</i> does not establish ordinary bare argument use.
+    evidence: A preceding calendar unit. A conventional part of the day. A season identified from context.
+    confidence: medium

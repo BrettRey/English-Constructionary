@@ -1,0 +1,36 @@
+id: next-to-adjacency-001
+name: Spatial Next To
+pattern: next + to-PP specifying a landmark
+type: mixed
+meanings:
+  "1":
+    definition: The first entity is beside the one identified by the complement of <i>to</i>.
+    details: The Constructionary lists spatial <i>next</i> as a preposition. In <i>next to the lamp</i>, the <i>to</i>-PP supplies the landmark. This analysis is provisional. The relation can hold between objects without any doors or buildings.
+    examples:
+      - form: The keys are [next to the lamp].
+        note: The lamp supplies the landmark.
+      - form: We sat [next to Jo].
+        note: A person can supply the landmark.
+relatedConstructions:
+  - id: pp-001
+    relationship: specialization-of
+    parthood: formal
+  - id: next-door-001
+    relationship: related-to
+    notes: Compare premises in <i>next door to the bakery</i>.
+  - id: preposition-001
+    relationship: related-to
+    notes: The proposed head takes a PP complement.
+grounds:
+  - source: egt-beside
+    locator: Spatial equivalence with next to
+    relation: discusses
+  - source: cambridge-next-door
+    locator: Location, adjacency and informal UK noun
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: Substituting <i>next door to</i> for <i>next to</i> normally changes the interpretation or makes the spatial description unsuitable.
+    evidence: The lamp supplies the landmark. A person can supply the landmark.
+    confidence: medium

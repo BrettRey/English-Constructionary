@@ -1,0 +1,62 @@
+id: relational-calendar-001
+name: Relational Calendar NP
+pattern: NP[Head:Nom[Modifier:AdjP(next/last) + calendar nominal]]
+type: mixed
+meanings:
+  "1":
+    definition: An ordering adjective helps identify a definite interval in a bare NP.
+    details: The provisional analysis assigns <i>next</i> and <i>last</i> to adjective and their phrases to modifier. The whole pattern licenses the bare NP. Alternatives assign determiner function to an adjective or posit a determinative, as tentatively suggested in CGEL. Contrast with <i>this</i> and the lack of an article do not decide between them. CGEL also allows plain NPs as determiners in <i>Sunday morning</i>. That comparison bears on category and leaves function open.
+    examples:
+      - form: "[Next academic year] will be busy."
+        note: The ordering adjective can precede a further modifier.
+      - form: We talked about [last summer].
+        note: The phrase is a complement of a preposition.
+      - form: We will work all [next week].
+        note: Compare <i>all Monday</i>. Following <i>all</i> does not diagnose an overt determiner.
+relatedConstructions:
+  - id: bare-calendar-001
+    relationship: specialization-of
+    parthood: formal
+  - id: bare-set-meal-001
+    relationship: related-to
+    notes: A scheduled meal can also be identifiable without a determiner. This comparison leaves the function of the adjective open.
+  - id: next-period-001
+    relationship: related-to
+    notes: Forward ordering.
+  - id: last-period-001
+    relationship: related-to
+    notes: Backward ordering.
+  - id: nom-premod-000
+    relationship: related-to
+    notes: The adjective modifies the temporal head.
+  - id: determination-001
+    relationship: related-to
+    notes: An alternative assigns determiner function.
+  - id: period-after-next-001
+    relationship: related-to
+    notes: The unit can also precede the ordering expression.
+  - id: next-door-001
+    relationship: related-to
+    notes: Spatial adjacency offers a comparison with different lexical restrictions.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 5, pp. 356–357, temporal expressions and determiner function
+    relation: discusses
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: yi-bare-nominals
+    locator: Example (8c–d) and following discussion of last month and next month
+    relation: discusses
+  - source: fillmore-calendar
+    locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+    relation: discusses
+  - source: yoo-last-next
+    locator: Abstract, contrast with last/next time
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: The bare pattern is restricted. Compare <i>next week</i> with <i>the following week</i>. In <i>this and next week</i>, sharing final material leaves the size of the coordinated units open. <i>Next time</i> also occurs outside calendar cycles.
+    evidence: The ordering adjective can precede a further modifier. The phrase is a complement of a preposition. Compare <i>all Monday</i>. Following <i>all</i> does not diagnose an overt determiner.
+    confidence: medium

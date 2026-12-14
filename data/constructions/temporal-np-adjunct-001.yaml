@@ -1,0 +1,44 @@
+id: temporal-np-adjunct-001
+name: Temporal NP Adjunct
+pattern: Clause with an NP specifying when an event occurs
+type: mixed
+meanings:
+  "1":
+    definition: A noun phrase can locate an event in time without a preposition.
+    details: In <i>We met last week</i> and <i>We met this week</i>, both NPs function as adjuncts. Only the first is bare on the proposed analysis. In <i>We met at lunch</i>, the PP is the adjunct and the bare meal NP complements <i>at</i>. In <i>Lunch was late</i> the NP is subject.
+    examples:
+      - form: We met [last week].
+        note: Bare NP adjunct.
+      - form: We met [this week].
+        note: Determined NP adjunct.
+      - form: We met [Monday].
+        note: A weekday NP can also occur here, with regional variation.
+relatedConstructions:
+  - id: bare-set-meal-001
+    relationship: related-to
+    notes: Compare <i>at lunch</i>.
+  - id: calendar-deictic-np-001
+    relationship: related-to
+    notes: Calendar anchoring is possible outside adjuncts.
+  - id: relational-calendar-001
+    relationship: related-to
+    notes: A bare temporal NP can also be subject.
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: Duration answers a different question.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: egt-next
+    locator: Next or the next?
+    relation: discusses
+  - source: cgel-2002
+    locator: Ch. 5 §8.5, p. 410, set meals
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: Bare status alone does not predict adjunct distribution. Compare <i>I’ll call Monday</i> with <i>I’ll call at lunch</i>.
+    evidence: Bare NP adjunct. Determined NP adjunct. A weekday NP can also occur here, with regional variation.
+    confidence: medium

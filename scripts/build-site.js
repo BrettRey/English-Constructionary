@@ -529,7 +529,7 @@ function wordsPage() {
   const comparisons = [
     'if whether', 'much many little few', 'each every all both', 'some any no none',
     'too enough so such', 'still yet already anymore', 'because since as for',
-    'can may could might', 'make let have get'
+    'can may could might', 'make let have get', 'next last'
   ].map((set) => set.split(' '));
   const prof = words.map((word) => {
     const others = [...new Set(comparisons.filter(set => set.includes(word)).flat())]

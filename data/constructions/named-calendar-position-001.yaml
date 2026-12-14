@@ -1,0 +1,44 @@
+id: named-calendar-position-001
+name: Named Calendar Position
+pattern: NP[Head:Nom[weekday, month or festival name]]
+type: mixed
+meanings:
+  "1":
+    definition: A recurring name identifies a position in a cycle. Context selects an occurrence.
+    details: In <i>Monday is fine</i>, plans can fix the week. In <i>We met on Monday</i>, the past tense helps locate it. A weekday already forms a bare NP, so <i>next Tuesday</i> alone is a poor test of what licenses <i>next week</i>. A recurrent event can also have an article, as in <i>the Olympic Games</i>.
+    examples:
+      - form: "[Monday] is fine."
+        note: The week comes from context.
+      - form: We stayed until [Christmas].
+        note: A named holiday supplies the endpoint.
+      - form: We met in [August].
+        note: The year is recoverable.
+relatedConstructions:
+  - id: bare-calendar-001
+    relationship: specialization-of
+    parthood: formal
+  - id: relational-calendar-001
+    relationship: related-to
+    notes: Compare <i>Monday</i> with <i>next Monday</i>.
+  - id: weekday-postposed-next-001
+    relationship: related-to
+    notes: The ordering adjective can follow a weekday.
+  - id: year-name-001
+    relationship: related-to
+    notes: A year name identifies a year directly.
+  - id: month-day-date-001
+    relationship: related-to
+    notes: A date combines calendar positions.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 8, pp. 695–698, recurrent occasions and temporal anchoring
+    relation: discusses
+  - source: fillmore-calendar
+    locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: Names can recur across cycles without an overt determiner. Adding <i>next</i> can narrow the choice.
+    evidence: The week comes from context. A named holiday supplies the endpoint. The year is recoverable.
+    confidence: medium

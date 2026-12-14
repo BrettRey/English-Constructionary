@@ -1,0 +1,33 @@
+id: next-door-household-001
+name: Next Door for the Neighbours
+pattern: NP[next door] referring to occupants
+type: mixed
+meanings:
+  "1":
+    definition: In informal British English, <i>next door</i> can identify the neighbouring household.
+    details: In <i>Next door has bought a piano</i>, the subject denotes the people who bought it. Compare <i>They bought a piano next door</i>, where the phrase locates the purchase. The household reading supports NP status for this use only.
+    examples:
+      - form: "[Next door] has bought a piano."
+        note: The household is the buyer.
+      - form: We invited [next door] as well.
+        note: The neighbours are the guests.
+relatedConstructions:
+  - id: np-bare-001
+    relationship: specialization-of
+    parthood: formal
+  - id: next-door-001
+    relationship: related-to
+    notes: The location supplies a way of referring to its occupants.
+  - id: group-genitive-001
+    relationship: related-to
+    notes: In <i>the person next door</i>, <i>person</i> already supplies a human referent.
+grounds:
+  - source: cambridge-next-door
+    locator: Location, adjacency and informal UK noun
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: A predicate requiring a human participant helps distinguish the household reading from a location.
+    evidence: The household is the buyer. The neighbours are the guests.
+    confidence: medium

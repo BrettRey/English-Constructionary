@@ -1,0 +1,46 @@
+id: next-door-001
+name: Locative Next Door
+pattern: next door (to + landmark)
+type: mixed
+meanings:
+  "1":
+    definition: The expression locates someone or something in or at an adjoining home, room or building.
+    details: In <i>They live next door</i>, context supplies the landmark. <i>Next door to the bakery</i> makes it explicit. The expression can indicate a destination or modify a noun in <i>the people next door</i>. The adjacency reading and restricted vocabulary motivate a separate entry. Its internal structure, including possible bare NP status, remains open.
+    examples:
+      - form: They live [next door].
+        note: Location.
+      - form: I went [next door].
+        note: Destination.
+      - form: The people [next door] are moving.
+        note: Post-head modifier.
+      - form: We live [next door to the bakery].
+        note: Explicit landmark.
+relatedConstructions:
+  - id: relational-calendar-001
+    relationship: related-to
+    notes: The adjacency comparison concerns interpretation. It leaves the category of the locative expression open.
+  - id: next-door-household-001
+    relationship: related-to
+    notes: A related expression denotes the occupants.
+  - id: next-to-adjacency-001
+    relationship: related-to
+    notes: <i>Next to</i> admits a wider range of neighbours.
+  - id: next-period-001
+    relationship: related-to
+    notes: Compare the contextually supplied starting point in <i>next week</i>.
+  - id: np-bare-001
+    relationship: related-to
+    notes: Possible spatial parallel. No bare NP analysis is assumed.
+  - id: group-genitive-001
+    relationship: related-to
+    notes: In <i>the person next door’s ladder</i> the entire phrase identifies the possessor.
+grounds:
+  - source: cambridge-next-door
+    locator: Location, adjacency and informal UK noun
+    relation: discusses
+kind:
+  provisional: true
+  projection:
+    target: Compare <i>I went next door</i> with <i>I knocked on the next door</i>. The latter selects a physical door in a sequence. Substitution of <i>house</i> for <i>door</i> does not preserve the bare locative pattern.
+    evidence: Location. Destination. Post-head modifier. Explicit landmark.
+    confidence: medium

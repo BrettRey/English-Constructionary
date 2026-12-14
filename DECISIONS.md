@@ -134,3 +134,9 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
 
 - Brett approved a lexical network for <i>what</i> and a uniform D analysis of <i>which</i>. The profile and uses-of-what index group constructions by lexical participation. A shared evaluative family remains a hypothesis. The contrast with personal <i>who</i> helps explain independent interrogative <i>what</i>. Its extension to fused relatives remains unresolved.
 - Added provisional quantity, indifference, estimate and repair entries. The quantity construction separates totality from the scarcity expressed by <i>little</i> or <i>few</i>. Exclamative article distribution depends on countability and number.
+
+## 2026-12-14 — calendar expressions, meals and adjacency
+
+- In the bare temporal pattern, provisionally analyse <i>next</i> and <i>last</i> as adjectives in modifier function. The construction licenses the bare NP. Keep adjective in determiner function and the determinative proposal available as alternatives. The lexical inventory reflects the working analysis.
+- Conventional temporal schemes connect meals, named dates and ordered periods. Each construction has its own restrictions. Reference to a particular occasion, count syntax, speech-time anchoring and temporal adjunct function require separate evidence.
+- The existing calendar-deictic entry keeps its address and covers the shared speech-time contrast, including determined <i>this week</i>. The spatial comparison leaves locative <i>next door</i> internally open. The informal household use has its own NP entry.
