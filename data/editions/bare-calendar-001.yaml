@@ -1,24 +1,28 @@
 id: bare-calendar-001
 status: draft
 drafted:
-  date: "2026-12-14"
+  date: '2026-12-14'
   model: Codex
 curious:
   title: <i>Monday</i> and <i>next week</i>
   summary: We can agree on Monday or next week without saying <i>the</i>.
-  body: If you suggest Monday, I can answer <i>Monday works</i>. If I need more time, I might say <i>Next week works</i>. Just saying <i>Week works</i> would leave you wondering which week I meant.
+  body: If you suggest Monday, I can answer <i>Monday works</i>. If I need more time, I might say <i>Next week works</i>. Compare <i>Monday works</i> with <i>The week works</i>. The word <i>week</i> needs something more here.
   examples:
-    - text: "[Monday] works for me."
+    - text: '[Monday] works for me.'
       from: entry
-    - text: "[Next week] works for me."
+    - text: '[Next week] works for me.'
       from: entry
   try: Try each expression after <i>Can we wait until …?</i>
 teacher:
   summary: A calendar expression identifies a period or occasion without an overt determiner.
   explain: A weekday name supplies a position in a cycle. A relational expression such as <i>next week</i> supplies an ordering relative to a reference point. The calendar alone does not license every noun. Compare <i>Monday works</i> and <i>Next week works</i> with the need for more in <i>The week works</i>.
   examples:
-    - text: "[Monday] works for me."
+    - text: '[Monday] works for me.'
       from: entry
-    - text: "[Next week] works for me."
+    - text: '[Next week] works for me.'
       from: entry
   activity: Try each expression after <i>Can we wait until …?</i>
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra)
+  result: pass
