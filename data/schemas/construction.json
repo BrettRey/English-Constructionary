@@ -620,6 +620,32 @@
     },
     "grounds": {
       "$ref": "#/definitions/grounds"
+    },
+    "review": {
+      "type": "object",
+      "description": "Editorial review state. An entry drafted with AI assistance at the editor's request carries status unreviewed until the editor has reviewed it; the site marks such entries.",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "unreviewed",
+            "reviewed"
+          ]
+        },
+        "drafted": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "model": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     }
   },
   "definitions": {

@@ -174,6 +174,7 @@ Meanings can reference these relations via their `relations` array.
 - `semanticType`: `reference`, `predication`, `modification`, or `quantification`.
 - `relatedConstructions`: array of `{ id, relationship, notes? }` using the schema’s relationship enums.
 - `kind`: optional projectibility-first kind metadata block (see below).
+- `review`: editorial review state, `{ status, drafted?, model?, note? }` with `status` either `unreviewed` or `reviewed`. An entry drafted with AI assistance at the editor's request carries `status: unreviewed` until the editor has reviewed it; the site puts a notice on its linguist page and reader editions and tags it in the lists. Set `status: reviewed` (or remove the block) after review.
 - `semanticRefs`: list of IDs in `data/indices/semantic-features.yaml` relevant to the construction.
 - `formRefs`: list of IDs in `data/indices/form-features.yaml` relevant to the construction.
 - `syntacticRefs`: list of IDs in `data/indices/syntactic-diagnostics.yaml` relevant to the construction.

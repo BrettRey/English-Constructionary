@@ -212,6 +212,14 @@ const SKETCH_NOTE = {
   child: 'This page is an early sketch, so there’s more still to find out about this pattern.',
   linguist: 'Early sketch: one example so far, and the evidence for the analysis isn’t written up yet.',
 };
+// An entry drafted with AI assistance carries review.status: unreviewed until
+// Brett has reviewed it (2026-12-15); every edition and list says so.
+const isUnreviewed = (id) => { const r = entries.get(id).review; return !!(r && r.status === 'unreviewed'); };
+const reviewNote = (id) => {
+  if (!isUnreviewed(id)) return '';
+  const r = entries.get(id).review;
+  return `<p class="draft">Not yet reviewed. This entry was drafted with AI assistance${r.model ? ` (${esc(r.model)})` : ''}${r.drafted ? ` on ${esc(r.drafted)}` : ''} at the editor's request and hasn't been reviewed by the editor. Treat its analysis as a working proposal.</p>`;
+};
 const sketchNote = (id, ed) => (isSketch(id) ? `<p class="sketch">${SKETCH_NOTE[ed]}</p>` : '');
 const parentsOf = (id) => (relations.get(id) || []).filter((r) => r.label === 'A kind of').map((r) => r.id);
 
@@ -266,7 +274,7 @@ function write(rel, content) {
   written.push(rel);
 }
 
-const DRAFT_NOTE = (id) => `<p class="draft">Draft. This edition was written with AI assistance from the <a href="${entryUrl(id, 'linguist')}">linguist entry</a> and hasn't been reviewed yet. If something here disagrees with that entry, the entry is the reference.</p>`;
+const DRAFT_NOTE = (id) => `<p class="draft">Draft. This edition was written with AI assistance from the <a href="${entryUrl(id, 'linguist')}">linguist entry</a> and hasn't been reviewed yet. If something here disagrees with that entry, the entry is the reference.${isUnreviewed(id) ? ' The linguist entry was itself drafted with AI assistance and hasn’t been reviewed by the editor yet either.' : ''}</p>`;
 
 function relatedList(id, ed, { limit = Infinity, notes = false } = {}) {
   const rels = (relations.get(id) || []).filter((r) => ed === 'linguist' || has(r.id, ed));
@@ -424,8 +432,9 @@ function linguistPage(id) {
   const description = (meanings[0] && meanings[0][1].definition) || e.name;
   const body = `<p class="eyebrow">Linguist</p>
 <h1>${esc(e.name)}</h1>
-<p class="meta">${esc(id)}${e.type ? ` · ${esc(e.type)}` : ''}${e.semanticType ? ` · ${esc(e.semanticType)}` : ''}${e.kind && e.kind.provisional ? ' · provisional' : ''}</p>
+<p class="meta">${esc(id)}${e.type ? ` · ${esc(e.type)}` : ''}${e.semanticType ? ` · ${esc(e.semanticType)}` : ''}${e.kind && e.kind.provisional ? ' · provisional' : ''}${isUnreviewed(id) ? ' · not yet reviewed' : ''}</p>
 <p class="pattern">${esc(e.pattern)}</p>
+${reviewNote(id)}
 ${sketchNote(id, 'linguist')}
 <section><h2>Meaning</h2>${meaningHtml}</section>
 ${constraints}
@@ -489,7 +498,7 @@ function landingPage(ed) {
     letters.get(ch).push(id);
   }
   const az = [...letters.keys()].map((ch) => `<a href="#letter-${ch}">${ch}</a>`).join('');
-  const lists = [...letters.entries()].map(([ch, list]) => `<h3 class="letter" id="letter-${ch}">${ch}</h3><ul class="toc">${list.map((id) => `<li><a href="${entryUrl(id, ed)}">${esc(titleFor(id, ed))}</a>${isSketch(id) ? ' <span class="tag">sketch</span>' : ''}<span class="sum">${esc(plainText(summary(id)))}</span></li>`).join('')}</ul>`).join('\n');
+  const lists = [...letters.entries()].map(([ch, list]) => `<h3 class="letter" id="letter-${ch}">${ch}</h3><ul class="toc">${list.map((id) => `<li><a href="${entryUrl(id, ed)}">${esc(titleFor(id, ed))}</a>${isSketch(id) ? ' <span class="tag">sketch</span>' : ''}${isUnreviewed(id) ? ' <span class="tag">unreviewed</span>' : ''}<span class="sum">${esc(plainText(summary(id)))}</span></li>`).join('')}</ul>`).join('\n');
   const drafts = ed === 'linguist' ? '' : `<p class="draft">The ${ED[ed].label.toLowerCase()} edition is a draft, written with AI assistance from the linguist entries and not yet reviewed. Each page links to its linguist entry.</p>`;
   const body = `<p class="eyebrow">${ED[ed].label} edition</p>
 <h1>${L.h1}</h1>
@@ -569,6 +578,7 @@ function aboutPage(counts) {
 <dt>Child</dt><dd>Questions, examples and games for readers aged about 8 to 11, for the patterns children notice (${counts.child} entries).</dd>
 </dl>
 <p>The curious, teacher and child editions are drafts. They were drafted with Claude from the linguist entries, checked against those entries by a second model family (OpenAI's Codex), corrected where the check found problems, and haven't yet been reviewed by the editor. Examples the drafts add are ordinary sentences written for the page; examples presented as unacceptable come from the linguist entries. Where an edition and its linguist entry disagree, the linguist entry is the reference.</p>
+${counts.unreviewed ? `<p>${counts.unreviewed} linguist entries were themselves drafted with AI assistance at the editor's request and haven't yet been reviewed by the editor. Each says so at the top, its reader editions say so too, and the lists mark them.</p>` : ''}
 <p>${counts.sketch} entries are early sketches, with one example so far and their evidence not yet written up. Every edition of a sketch says so, and the lists mark them.</p></section>
 <section><h2>For AI systems and other software</h2>
 <p>Start with <a href="${BASE}llms.txt">llms.txt</a>. Every entry is available as <a href="${BASE}api/index.json">JSON and Markdown</a>, and the whole dataset as <a href="${BASE}api/constructions.jsonl">one JSONL file</a>, with the schemas and the relation graph. Entries keep their identifiers across snapshots.</p></section>
@@ -598,6 +608,7 @@ function entryRecord(id) {
       entry: e.kind && e.kind.provisional ? 'provisional analysis' : 'analysis',
       secured: (e.kind && e.kind.secured) || 'unassessed',
       depth: isSketch(id) ? 'sketch' : 'entry',
+      review: isUnreviewed(id) ? 'unreviewed' : ((e.review && e.review.status) || 'not recorded'),
       editions: ed ? { status: ed.status, drafted: ed.drafted, checked: ed.checked } : 'not written',
     },
     licence: 'CC-BY-4.0',
@@ -608,7 +619,7 @@ function entryRecord(id) {
 function entryMarkdown(id) {
   const r = entryRecord(id);
   const e = r.entry;
-  const lines = [`# ${e.name}`, '', `- id: \`${id}\``, `- pattern: ${e.pattern}`, `- status: ${r.status.entry}; evidence level: ${r.status.secured}${r.status.depth === 'sketch' ? '; early sketch (one example, evidence not yet written up)' : ''}`, `- linguist edition: ${r.urls.linguist}`, `- licence: CC BY 4.0; snapshot ${SNAPSHOT.date} (${commit})`, ''];
+  const lines = [`# ${e.name}`, '', `- id: \`${id}\``, `- pattern: ${e.pattern}`, `- status: ${r.status.entry}; evidence level: ${r.status.secured}${r.status.depth === 'sketch' ? '; early sketch (one example, evidence not yet written up)' : ''}${r.status.review === 'unreviewed' ? '; drafted with AI assistance, not yet reviewed by the editor' : ''}`, `- linguist edition: ${r.urls.linguist}`, `- licence: CC BY 4.0; snapshot ${SNAPSHOT.date} (${commit})`, ''];
   for (const [key, m] of Object.entries(e.meanings || {})) {
     lines.push(`## Meaning ${key}`, '');
     if (m.definition) lines.push(m.definition, '');
@@ -641,6 +652,7 @@ function llmsTxt(counts) {
 ## How to use this data
 
 - The linguist edition is the reference. The curious-reader, teacher and child editions are drafts derived from it (written with Claude, checked against the entry by Codex, corrected, not yet reviewed by the editor); prefer the linguist entry when they differ. Each record's \`status.editions\` gives the drafting and checking models.
+- \`status.review: "unreviewed"\` marks a linguist entry that was itself drafted with AI assistance and hasn't been reviewed by the editor. Treat it, and its reader editions, as a working proposal. \`"not recorded"\` means no review state was recorded for the entry.
 - \`kind.provisional: true\` means the analysis is a working proposal. Don't report it as settled grammar.
 - \`status.depth: "sketch"\` marks an early sketch: one example so far and no written-up evidence. Treat its analysis, and every reader edition built on it, as a starting point.
 - \`kind.secured\` is the highest evidence level reached: stable, networked, maintained or controlled. Absent means not yet assessed.
@@ -679,7 +691,7 @@ for (const f of ['cx.css', 'cx.js', 'content-license.txt', 'code-license.txt']) 
   fs.copyFileSync(path.join(ROOT, 'site', f), path.join(OUT, f));
 }
 
-const counts = { linguist: entries.size, curious: 0, teacher: 0, child: 0, sketch: [...entries.keys()].filter(isSketch).length };
+const counts = { linguist: entries.size, curious: 0, teacher: 0, child: 0, sketch: [...entries.keys()].filter(isSketch).length, unreviewed: [...entries.keys()].filter(isUnreviewed).length };
 for (const id of entries.keys()) {
   write(`linguist/${id}/index.html`, linguistPage(id));
   if (has(id, 'curious')) { write(`${id}/index.html`, curiousPage(id)); counts.curious += 1; }

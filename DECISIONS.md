@@ -160,3 +160,9 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
   - *thou* and *ye*;
   - the *consider* + AdjP⁺ example.
 - Corpus examples cite their original corpus locators. The English Web Treebank is added to `data/sources.yaml`. The OANC citation now covers the whole written component, not only Slate.
+
+## 2026-12-15: publishing the unreviewed entries
+- Brett approved committing, building and pushing the work of 14 December ("yes, commit, build and push"). It went out as commit c7d7dd6 and website commit d615b68bb. The note above that the entries are not yet built into the site no longer holds.
+- Before committing, the pointer in the *we* lexicon record to a DECISIONS.md in a private repository was removed; the dated ruling stays.
+- The site had no way to say that a linguist entry was itself drafted with AI assistance and not yet reviewed. With Brett's approval, entries now take an optional `review` block (`status: unreviewed` or `reviewed`, with `drafted` and `model`). The site shows a notice on the linguist page and the reader editions of an unreviewed entry, tags it in the lists, counts such entries on the about page, and gives `status.review` in the API. The 28 entries of 14 December carry `status: unreviewed`. Set `status: reviewed` (or remove the block) after review.
+- Earlier entries were not marked: no review state was recorded for them, and the API says "not recorded" rather than "reviewed".

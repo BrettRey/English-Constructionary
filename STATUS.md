@@ -1,5 +1,5 @@
 # English Constructionary
-<!-- SUMMARY: Projectibility-first English construction dictionary, 394 constructions in four reader editions at brettreynolds.ca/constructionary/, with a lexicon layer and linked evidence; 28 provisional entries of 2026-12-14 await Brett's review · status: active · updated: 2026-12-14 -->
+<!-- SUMMARY: Projectibility-first English construction dictionary, 394 constructions in four reader editions at brettreynolds.ca/constructionary/, with a lexicon layer and linked evidence; 28 provisional entries of 2026-12-14 are published, marked unreviewed, and await Brett's review · status: active · updated: 2026-12-15 -->
 
 **Status:** Active development
 **Last updated:** 2026-11-19
@@ -66,13 +66,14 @@ See [the roadmap](docs/ROADMAP.md) for the entry, adjudication, and infrastructu
 - [ ] Split `adjective-001` (failure-mode: fat)
 - [x] Add Clause/VP backbone and primary Clause-type entries
 - [ ] Expand the Clause network with relative and content Clauses
-- [ ] Brett to review the 27 provisional entries of 14 December, `plus-phrase-001` and the revised `clause-analogue-001`, then build the site (`DECISIONS.md`, 2026-12-14)
+- [ ] Brett to review the 27 provisional entries of 14 December, `plus-phrase-001` and the revised `clause-analogue-001`. All are published; the 28 new ones carry `review: {status: unreviewed}`, so set `status: reviewed` on each after review and rebuild the site (`DECISIONS.md`, 2026-12-14 and 2026-12-15)
 
 ---
 
 ## Session Log
 
-- **2026-12-14**: Drafted 27 provisional entries from the candidate triage, plus `plus-phrase-001`, with curious and teacher editions. Narrowed `clause-analogue-001`. Added examples to 22 existing entries and a lexicon profile for *more*. Applied the sweeps for *we/us/you*, *to* and ⁺ phrases. Not committed and not built: Brett's review comes first.
+- **2026-12-15**: At Brett's approval, committed and published the 14 December work (c7d7dd6; website d615b68bb). Added an optional `review` block to the schema; the site marks entries with `status: unreviewed` as AI-drafted and not yet reviewed. The 28 new entries carry it.
+- **2026-12-14**: Drafted 27 provisional entries from the candidate triage, plus `plus-phrase-001`, with curious and teacher editions. Narrowed `clause-analogue-001`. Added examples to 22 existing entries and a lexicon profile for *more*. Applied the sweeps for *we/us/you*, *to* and ⁺ phrases.
 
 - **2026-11-19** — Published the approved emphatic polarity response family and its three additional sources.
 
