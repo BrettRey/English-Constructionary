@@ -16,6 +16,13 @@ meanings:
         note: "Fused determiner-head subtype"
       - form: "The [rich] were taxed more heavily."
         note: "Fused modifier-head subtype"
+      - form: "Nope, none of [the above]."
+        note: "Discourse-deictic <i>the above</i>: the preposition <i>above</i> is in fused modifier-head function, referring to text earlier in the document. English Web Treebank, review text."
+        grounds:
+          - source: ewt
+            locator: "reviews-086839-0009"
+            relation: attests
+            bears-on: attestation
 constraints:
   - type: syntactic
     description: The construction lacks an overt nominal head and is realized by a non-nominal constituent whose head interpretation is recoverable.

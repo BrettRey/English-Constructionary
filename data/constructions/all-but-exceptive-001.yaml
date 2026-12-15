@@ -1,0 +1,46 @@
+id: all-but-exceptive-001
+name: "Exceptive <i>all but</i>: <i>all but one gene</i>"
+pattern: "DP[Head:D all + Mod:PP[Head:P but or except + Comp:DP (cardinal, a few)]], or with the PP delayed after the head noun"
+type: mixed
+meanings:
+  '1':
+    definition: Takes a whole set and subtracts a stated number of exceptions.
+    details: "The PP modifies <i>all</i> inside the DP. CGEL notes that this position is found only with <i>all</i>: with <i>every</i>, <i>no</i> and <i>any</i> the PP can only follow the head noun (<i>Every helicopter but one has crashed</i>). In the attested <i>all but one gene overlaps</i>, the noun and the verb are singular, matching <i>one</i> rather than <i>all</i>."
+    examples:
+      - form: "These genes, together with trpB, trpD, trpC, trpEb and trpEa, comprise a compact operon in which [all but one] gene overlaps its neighbor in the operon (translational coupling)."
+        note: "Singular noun and verb after <i>one</i>. Open American National Corpus, biomedical text."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/biomed/gb-2002-3-9-research0051.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "They remained in the area, conducting additional searches for civilians; [all but two of them] died."
+        note: "Partitive <i>of them</i> after the exception. Open American National Corpus, 9/11 Commission Report."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/911report/chapter-9.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "Inside the DP, only <i>all</i> takes the exceptive PP."
+relatedConstructions:
+  - id: if-any-hedge-001
+    relationship: related-to
+    notes: "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+  - id: proportional-quantity-001
+    relationship: related-to
+  - id: true-partitive-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 433 [8ii]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>All but/except a few helicopters have crashed</i>, a PP in post-head modifier function in the DP. The exception construction is found only with <i>all</i>; with <i>every</i>, <i>no</i>, <i>any</i> the PP can only follow the head noun."
+kind:
+  provisional: true
+  projection:
+    target: "<i>All but</i> + a small quantity predicts subtraction from a totality, possible singular agreement after <i>one</i>, and no counterpart with <i>every</i>, <i>no</i> or <i>any</i> inside the DP."
+    evidence: "CGEL's analysis (p. 433) and attested uses in OANC, including singular agreement after <i>one</i>."
+    confidence: medium

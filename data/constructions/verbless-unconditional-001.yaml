@@ -1,0 +1,56 @@
+id: verbless-unconditional-001
+name: "Verbless Unconditional: <i>whatever the reason</i>, <i>however difficult the struggle</i>"
+pattern: "NP⁺[Head:NP (fused whatever, whichever) + Comp_ext:NP] or AdjP⁺[Head:AdjP (however + adjective) + Comp_ext:NP], in adjunct or supplement function"
+type: mixed
+meanings:
+  '1':
+    definition: Says that the main clause holds whatever value the NP's referent has, with no verb.
+    details: "The wh-phrase is the head and the following NP is its predicand: <i>whatever the reason</i> corresponds to the finite <i>whatever the reason is</i>, but nothing stands for <i>is</i>. With <i>however</i> the head is an AdjP, as in <i>however difficult the struggle</i>. The analysis applies Brett's ruling that there are no verbless clauses but there are ⁺ categories (2026-12-13); treating the fused <i>whatever</i> NP as the head is an annotation choice that he hasn't ruled on separately."
+    examples:
+      - form: "Farmland begins at the very edge of the cities, and the fields are full of activity [whatever the season]."
+        note: "Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/Nepal-WhereToGo.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "But, [however difficult the struggle], we have a history of which we can be proud."
+        note: "AdjP⁺ with <i>however</i>. Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Fletcher/ch5.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "We understand that [however able the driver], the risk of this type of behavior is serious and intolerable."
+        note: "Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/50/ArticleIP_26992.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "No verb; the predicand is an NP with a determiner, following the wh-phrase."
+  - type: semantic
+    description: "Unconditional: the main clause holds for every value of the variable."
+relatedConstructions:
+  - id: plus-phrase-001
+    relationship: specialization-of
+    parthood: formal
+  - id: unconditional-wh-adjunct-001
+    relationship: related-to
+    notes: "The finite counterpart (<i>whatever the reason is</i>)."
+  - id: regardless-of-unconditional-001
+    relationship: related-to
+grounds:
+  - source: brett-judgment
+    locator: "2026-12-13"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "“My position is there are no verbless clauses, but there are + categories.”"
+kind:
+  provisional: true
+  projection:
+    target: "A wh-phrase in <i>-ever</i> followed by a determined NP, with no verb, predicts an unconditional reading over the NP's possible values and adjunct or supplement position."
+    evidence: "Attested uses in OANC and Brett's ruling on ⁺ categories. No CGEL discussion of the verbless form was found by searching for <i>whatever the</i> and <i>however</i> + adjective + <i>the</i>."
+    confidence: low

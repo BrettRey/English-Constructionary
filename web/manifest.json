@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:52:51.662Z",
+  "generatedAt": "2026-12-15T10:47:50.387Z",
   "sources": {
     "reynolds-proform-gender": {
       "type": "paper",
@@ -86,8 +86,13 @@
     },
     "oanc": {
       "type": "corpus",
-      "citation": "Open American National Corpus, travel guide collection",
+      "citation": "Open American National Corpus (OANC), written component; locators give the OANC file path",
       "url": "https://anc.org/data/oanc/"
+    },
+    "ewt": {
+      "type": "corpus",
+      "citation": "Universal Dependencies English Web Treebank (UD_English-EWT); locators give the sentence ID",
+      "url": "https://github.com/UniversalDependencies/UD_English-EWT"
     },
     "cgelbank": {
       "type": "treebank",
@@ -814,7 +819,12 @@
             {
               "id": "clause-001",
               "relationship": "related-to",
-              "notes": "The supplement has its own subject and predicate."
+              "notes": "The non-finite supplement is a Clause with its own Subject."
+            },
+            {
+              "id": "plus-phrase-001",
+              "relationship": "related-to",
+              "notes": "The verbless supplement is a ⁺ phrase, with an external complement rather than a Subject (Brett, 2026-12-13)."
             },
             {
               "id": "what-with-circumstantial-001",
@@ -860,6 +870,11 @@
             {
               "id": "what-with-circumstantial-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "plus-phrase-001",
+              "relationship": "related-to",
+              "notes": "The verbless complement of <i>with</i> is a ⁺ phrase (Brett, 2026-12-13); a participial complement is a Clause."
             }
           ],
           "incomingRelations": [
@@ -1159,6 +1174,42 @@
           ]
         },
         {
+          "id": "all-but-exceptive-001",
+          "title": "all-but-exceptive-001",
+          "subtitle": "Exceptive all but: all but one gene",
+          "path": "/data/constructions/all-but-exceptive-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "if-any-hedge-001",
+              "relationship": "related-to",
+              "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+            },
+            {
+              "id": "proportional-quantity-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "true-partitive-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "if-any-hedge-001",
+              "title": "if-any-hedge-001",
+              "relationship": "related-to",
+              "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+            },
+            {
+              "id": "proportional-quantity-001",
+              "title": "proportional-quantity-001",
+              "relationship": "related-to",
+              "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+            }
+          ]
+        },
+        {
           "id": "all-class-role-modifier-001",
           "title": "all-class-role-modifier-001",
           "subtitle": "all Modifier Restricting a Role",
@@ -1240,7 +1291,20 @@
               "relationship": "related-to"
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "concessive-as-preposing-001",
+              "title": "concessive-as-preposing-001",
+              "relationship": "related-to",
+              "notes": "Concession with a preposition and no preposing."
+            },
+            {
+              "id": "if-necessary-possible-001",
+              "title": "if-necessary-possible-001",
+              "relationship": "related-to",
+              "notes": "CGEL treats both under prepositions that license reduced complements."
+            }
+          ]
         },
         {
           "id": "amount-singular-agreement-001",
@@ -1324,7 +1388,20 @@
               "notes": "<i>I hope so</i> and <i>I hope not</i> share an attitude predicate. <i>So</i> picks up the proposition in play. <i>Not</i> picks up its negative counterpart."
             }
           ],
-          "incomingRelations": [],
+          "incomingRelations": [
+            {
+              "id": "naming-so-001",
+              "title": "naming-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a proposition."
+            },
+            {
+              "id": "pro-predicative-so-001",
+              "title": "pro-predicative-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a proposition (<i>I think so</i>)."
+            }
+          ],
           "lexicalUses": [
             {
               "id": "lex:so:adv",
@@ -1355,6 +1432,32 @@
           "incomingRelations": []
         },
         {
+          "id": "approximate-odd-001",
+          "title": "approximate-odd-001",
+          "subtitle": "Approximate -odd: thirty-odd",
+          "path": "/data/constructions/approximate-odd-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "or-so-approximative-001",
+              "relationship": "related-to",
+              "notes": "Approximation by coordination (<i>thirty or so</i>)."
+            },
+            {
+              "id": "cardinal-determinative-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "or-so-approximative-001",
+              "title": "or-so-approximative-001",
+              "relationship": "related-to",
+              "notes": "CGEL's third approximation strategy, by affixation (<i>thirty-odd</i>)."
+            }
+          ]
+        },
+        {
           "id": "as-adjective-as-it-gets-001",
           "title": "as-adjective-as-it-gets-001",
           "subtitle": "Scale Limit with as X as it gets",
@@ -1375,6 +1478,57 @@
               "category": "adverb",
               "label": "Presenting an extreme",
               "relationship": "occurs-in"
+            }
+          ]
+        },
+        {
+          "id": "as-for-topic-001",
+          "title": "as-for-topic-001",
+          "subtitle": "Topic as for",
+          "path": "/data/constructions/as-for-topic-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "speaking-of-topic-001",
+              "relationship": "related-to",
+              "notes": "Topic introduction by a gerund-participial clause."
+            },
+            {
+              "id": "what-about-topic-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "left-dislocation-001",
+              "relationship": "related-to",
+              "notes": "A front topic without a preposition, usually picked up by a pronoun."
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
+          "id": "aspectual-any-more-001",
+          "title": "aspectual-any-more-001",
+          "subtitle": "Aspectual any more / anymore",
+          "path": "/data/constructions/aspectual-any-more-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "still-yet-aspectual-001",
+              "relationship": "related-to",
+              "notes": "<i>Still</i> is the positive-polarity counterpart."
+            },
+            {
+              "id": "negative-polarity-ever-001",
+              "relationship": "related-to",
+              "notes": "Another negative-polarity item with a temporal meaning."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "negative-any-more-than-001",
+              "title": "negative-any-more-than-001",
+              "relationship": "related-to",
+              "notes": "Another use of <i>any more</i> without a quantity reading."
             }
           ]
         },
@@ -1441,7 +1595,7 @@
               "id": "infinitival-to-stranding-001",
               "relationship": "overlaps-with",
               "overlap-dimension": "formal",
-              "notes": "In <i>Jo has, too</i>, an auxiliary remains before an unexpressed VP. In <i>Jo tried to</i>, the infinitival marker remains before an unexpressed predicate."
+              "notes": "In <i>Jo has, too</i>, an auxiliary remains before an unexpressed VP. In <i>Jo tried to</i>, the auxiliary <i>to</i> remains without its plain-form complement."
             },
             {
               "id": "interrogative-sluicing-001",
@@ -1450,6 +1604,12 @@
             }
           ],
           "incomingRelations": [
+            {
+              "id": "infinitival-to-stranding-001",
+              "title": "infinitival-to-stranding-001",
+              "relationship": "specialization-of",
+              "notes": "With <i>to</i> as an auxiliary, stranding is post-auxiliary ellipsis. No gap is posited."
+            },
             {
               "id": "lexical-do-so-anaphor-001",
               "title": "lexical-do-so-anaphor-001",
@@ -1910,7 +2070,7 @@
               "id": "plain-make-causative-001",
               "title": "plain-make-causative-001",
               "relationship": "interfaces-with",
-              "notes": "Compare <i>They made Kai wait</i> and <i>Kai was made to wait</i>. The infinitival marker is required in the passive counterpart."
+              "notes": "Compare <i>They made Kai wait</i> and <i>Kai was made to wait</i>. Auxiliary <i>to</i> is required in the passive counterpart."
             },
             {
               "id": "prepositional-passive-001",
@@ -1941,6 +2101,31 @@
               "relationship": "occurs-in"
             }
           ]
+        },
+        {
+          "id": "better-to-evaluative-001",
+          "title": "better-to-evaluative-001",
+          "subtitle": "Independent Better to: Evaluative AdjP⁺ with an Infinitival Predicand",
+          "path": "/data/constructions/better-to-evaluative-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "plus-phrase-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "subject-extraposition-001",
+              "relationship": "related-to",
+              "notes": "The finite paraphrase <i>It is better to ...</i> has an extraposed subject."
+            },
+            {
+              "id": "no-wonder-reaction-001",
+              "relationship": "related-to",
+              "notes": "Another evaluative frame with no verb."
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "both-and-coordination-001",
@@ -2138,6 +2323,11 @@
           ],
           "incomingRelations": [
             {
+              "id": "approximate-odd-001",
+              "title": "approximate-odd-001",
+              "relationship": "related-to"
+            },
+            {
               "id": "cardinal-noun-001",
               "title": "cardinal-noun-001",
               "relationship": "related-to",
@@ -2163,6 +2353,16 @@
               "title": "numerative-complex-001",
               "relationship": "related-to",
               "notes": "Phrasal construction headed by cardinal determinatives; not a specialization of the lexical category (lexeme/phrase boundary at 99, Reynolds 2026 EL&L)"
+            },
+            {
+              "id": "numerical-pp-determiner-001",
+              "title": "numerical-pp-determiner-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "proportional-quantity-001",
+              "title": "proportional-quantity-001",
+              "relationship": "related-to"
             }
           ],
           "lexicalUses": [
@@ -2252,7 +2452,7 @@
         {
           "id": "causative-have-001",
           "title": "causative-have-001",
-          "subtitle": "Causative have with a Bare Infinitival",
+          "subtitle": "Causative have with a Plain-Form Complement",
           "path": "/data/constructions/causative-have-001.yaml",
           "kind": "yaml",
           "relations": [
@@ -2481,7 +2681,7 @@
               "id": "absolute-supplement-001",
               "title": "absolute-supplement-001",
               "relationship": "related-to",
-              "notes": "The supplement has its own subject and predicate."
+              "notes": "The non-finite supplement is a Clause with its own Subject."
             },
             {
               "id": "adjectival-raising-001",
@@ -2605,6 +2805,12 @@
               "parthood": "formal"
             },
             {
+              "id": "plus-phrase-001",
+              "title": "plus-phrase-001",
+              "relationship": "related-to",
+              "notes": "A Clause is headed by a VP. A ⁺ phrase has a predicative head of another category, so verbal absolutes remain Clauses."
+            },
+            {
               "id": "presentational-dependent-inversion-001",
               "title": "presentational-dependent-inversion-001",
               "relationship": "specialization-of",
@@ -2723,6 +2929,11 @@
               "notes": "Coordination is non-headed; a basic clause-analogue unit can also be non-headed, while an expanded analogue may have a Head. A coordination can function as its adjunct."
             },
             {
+              "id": "plus-phrase-001",
+              "relationship": "related-to",
+              "notes": "Predicand-plus-predicate structures formerly filed here are headed ⁺ phrases. Both lack a VP Head; only the clause analogue lacks a Head altogether."
+            },
+            {
               "id": "exclamation-001",
               "relationship": "interfaces-with",
               "notes": "Some non-headed exclamative realizations carry exclamation force, while many exclamations and many members of this construction fall outside that overlap"
@@ -2818,6 +3029,12 @@
               "title": "phrase-001",
               "relationship": "see-also",
               "notes": "A basic non-headed clause-analogue unit has clausal semantics and is not a Clause; an expanded analogue may have a clause-analogue Head."
+            },
+            {
+              "id": "plus-phrase-001",
+              "title": "plus-phrase-001",
+              "relationship": "related-to",
+              "notes": "Before the 2026-12-13 ruling, predicand-plus-predicate structures were filed under clause-analogue-001 as non-headed units. They are headed ⁺ phrases. Clause-analogue-001 keeps non-headed units such as comparative-correlative arms."
             },
             {
               "id": "question-001",
@@ -3220,7 +3437,14 @@
               "notes": "A goal expression can specify the destination of the movement."
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "go-activity-gerund-001",
+              "title": "go-activity-gerund-001",
+              "relationship": "related-to",
+              "notes": "<i>Came running</i>: a participle describing the manner of motion, not its purpose."
+            }
+          ]
         },
         {
           "id": "coming-from-perspective-001",
@@ -3320,6 +3544,12 @@
               "id": "coordinate-degree-reduplication-001",
               "title": "coordinate-degree-reduplication-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "negative-any-more-than-001",
+              "title": "negative-any-more-than-001",
+              "relationship": "related-to",
+              "notes": "The ordinary comparison of degree, from which this idiom differs."
             }
           ]
         },
@@ -3482,6 +3712,26 @@
           ]
         },
         {
+          "id": "concessive-as-preposing-001",
+          "title": "concessive-as-preposing-001",
+          "subtitle": "Concessive Preposing with as: Strange as it seems",
+          "path": "/data/constructions/concessive-as-preposing-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "preposed-predicate-001",
+              "relationship": "related-to",
+              "notes": "Preposing of a predicate without <i>as</i> and without concession (<i>run she did</i>)."
+            },
+            {
+              "id": "although-concessive-001",
+              "relationship": "related-to",
+              "notes": "Concession with a preposition and no preposing."
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
           "id": "constituent-not-negation-001",
           "title": "constituent-not-negation-001",
           "subtitle": "Constituent Negation with not",
@@ -3499,6 +3749,11 @@
             }
           ],
           "incomingRelations": [
+            {
+              "id": "if-not-escalation-001",
+              "title": "if-not-escalation-001",
+              "relationship": "related-to"
+            },
             {
               "id": "metalinguistic-negation-001",
               "title": "metalinguistic-negation-001",
@@ -3774,6 +4029,12 @@
               "parthood": "formal"
             },
             {
+              "id": "etc-list-extension-001",
+              "title": "etc-list-extension-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
               "id": "let-alone-001",
               "title": "let-alone-001",
               "relationship": "related-to",
@@ -3804,6 +4065,12 @@
               "parthood": "formal"
             },
             {
+              "id": "or-so-approximative-001",
+              "title": "or-so-approximative-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
               "id": "phrase-001",
               "title": "phrase-001",
               "relationship": "see-also",
@@ -3826,6 +4093,12 @@
               "title": "some-n-or-other-001",
               "relationship": "related-to",
               "notes": "Related <i>or another</i> forms make coordination a live analysis of the tail."
+            },
+            {
+              "id": "try-and-pseudocoordination-001",
+              "title": "try-and-pseudocoordination-001",
+              "relationship": "related-to",
+              "notes": "Shares the form of coordination with <i>and</i> but is subordinative."
             },
             {
               "id": "word-part-coordination-001",
@@ -4954,7 +5227,34 @@
               "title": "scalar-change-by-measure-001",
               "relationship": "related-to"
             }
+          ],
+          "lexicalUses": [
+            {
+              "id": "lex:more:det",
+              "lemma": "more",
+              "category": "determinative",
+              "label": "Repetition: once more",
+              "relationship": "occurs-in"
+            }
           ]
+        },
+        {
+          "id": "dimension-by-001",
+          "title": "dimension-by-001",
+          "subtitle": "Dimension by: six foot by four, a 15-by-30-foot pool",
+          "path": "/data/constructions/dimension-by-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "extent-measure-np-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "measure-adjective-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "direct-quotation-001",
@@ -5633,6 +5933,12 @@
               "relationship": "related-to"
             },
             {
+              "id": "limiting-as-far-as-001",
+              "title": "limiting-as-far-as-001",
+              "relationship": "related-to",
+              "notes": "The literal comparison of extent (<i>as far as the bridge</i>), from which the idiomatic preposition is distinct."
+            },
+            {
               "id": "same-as-comparison-001",
               "title": "same-as-comparison-001",
               "relationship": "related-to"
@@ -5654,6 +5960,21 @@
               "relationship": "occurs-in"
             }
           ]
+        },
+        {
+          "id": "etc-list-extension-001",
+          "title": "etc-list-extension-001",
+          "subtitle": "List Extension etc.",
+          "path": "/data/constructions/etc-list-extension-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "coordination-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "evaluation-of-person-001",
@@ -6276,6 +6597,11 @@
           ],
           "incomingRelations": [
             {
+              "id": "dimension-by-001",
+              "title": "dimension-by-001",
+              "relationship": "related-to"
+            },
+            {
               "id": "measure-genitive-001",
               "title": "measure-genitive-001",
               "relationship": "related-to"
@@ -6797,6 +7123,12 @@
               "id": "what-quantity-fused-relative-001",
               "title": "what-quantity-fused-relative-001",
               "relationship": "specialization-of"
+            },
+            {
+              "id": "whats-more-001",
+              "title": "whats-more-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
             }
           ],
           "lexicalUses": [
@@ -6956,6 +7288,25 @@
               "relationship": "occurs-in"
             }
           ]
+        },
+        {
+          "id": "go-activity-gerund-001",
+          "title": "go-activity-gerund-001",
+          "subtitle": "Go + Activity: go fishing, went hunting",
+          "path": "/data/constructions/go-activity-gerund-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "come-with-motion-participial-001",
+              "relationship": "related-to",
+              "notes": "<i>Came running</i>: a participle describing the manner of motion, not its purpose."
+            },
+            {
+              "id": "perception-gerund-participial-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "goal-complement-001",
@@ -7648,6 +7999,49 @@
           ]
         },
         {
+          "id": "if-any-hedge-001",
+          "title": "if-any-hedge-001",
+          "subtitle": "Hedged Limit few if any, little if any",
+          "path": "/data/constructions/if-any-hedge-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "if-not-escalation-001",
+              "relationship": "related-to",
+              "notes": "<i>If not</i> cancels an upper-bound implicature instead."
+            },
+            {
+              "id": "all-but-exceptive-001",
+              "relationship": "related-to",
+              "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+            },
+            {
+              "id": "proportional-quantity-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "all-but-exceptive-001",
+              "title": "all-but-exceptive-001",
+              "relationship": "related-to",
+              "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+            },
+            {
+              "id": "if-not-escalation-001",
+              "title": "if-not-escalation-001",
+              "relationship": "related-to",
+              "notes": "<i>If any</i> cancels the lower-bound implicature of <i>few</i>."
+            },
+            {
+              "id": "proportional-quantity-001",
+              "title": "proportional-quantity-001",
+              "relationship": "related-to",
+              "notes": "Same CGEL group."
+            }
+          ]
+        },
+        {
           "id": "if-conditional-001",
           "title": "if-conditional-001",
           "subtitle": "Open and Remote if-Conditionals",
@@ -7705,6 +8099,11 @@
               "title": "if-it-isnt-recognition-001",
               "relationship": "related-to",
               "notes": "An ordinary conditional leaves the proposition open and supplies a consequence."
+            },
+            {
+              "id": "if-necessary-possible-001",
+              "title": "if-necessary-possible-001",
+              "relationship": "related-to"
             },
             {
               "id": "if-only-wish-001",
@@ -7809,6 +8208,51 @@
           ]
         },
         {
+          "id": "if-necessary-possible-001",
+          "title": "if-necessary-possible-001",
+          "subtitle": "If necessary, Wherever Possible",
+          "path": "/data/constructions/if-necessary-possible-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "although-concessive-001",
+              "relationship": "related-to",
+              "notes": "CGEL treats both under prepositions that license reduced complements."
+            },
+            {
+              "id": "if-conditional-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
+          "id": "if-not-escalation-001",
+          "title": "if-not-escalation-001",
+          "subtitle": "Scalar if not: many, if not most",
+          "path": "/data/constructions/if-not-escalation-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "if-any-hedge-001",
+              "relationship": "related-to",
+              "notes": "<i>If any</i> cancels the lower-bound implicature of <i>few</i>."
+            },
+            {
+              "id": "constituent-not-negation-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "if-any-hedge-001",
+              "title": "if-any-hedge-001",
+              "relationship": "related-to",
+              "notes": "<i>If not</i> cancels an upper-bound implicature instead."
+            }
+          ]
+        },
+        {
           "id": "if-only-wish-001",
           "title": "if-only-wish-001",
           "subtitle": "Optative if only",
@@ -7831,6 +8275,12 @@
               "title": "if-it-isnt-recognition-001",
               "relationship": "related-to",
               "notes": "Both can stand alone. An if-only wish concerns a desirable possibility, while the recognition frame presents X as present."
+            },
+            {
+              "id": "optative-would-that-001",
+              "title": "optative-would-that-001",
+              "relationship": "related-to",
+              "notes": "Another frame for a counterfactual wish."
             }
           ],
           "lexicalUses": [
@@ -8469,7 +8919,7 @@
             {
               "id": "lex:to:particle",
               "lemma": "to",
-              "category": "infinitival marker",
+              "category": "verb (auxiliary; to-form only)",
               "label": "Giving a purpose",
               "relationship": "occurs-in"
             }
@@ -8516,6 +8966,11 @@
           "kind": "yaml",
           "relations": [
             {
+              "id": "auxiliary-vp-ellipsis-001",
+              "relationship": "specialization-of",
+              "notes": "With <i>to</i> as an auxiliary, stranding is post-auxiliary ellipsis. No gap is posited."
+            },
+            {
               "id": "lexical-do-so-anaphor-001",
               "relationship": "related-to"
             }
@@ -8526,7 +8981,7 @@
               "title": "auxiliary-vp-ellipsis-001",
               "relationship": "overlaps-with",
               "overlap-dimension": "formal",
-              "notes": "In <i>Jo has, too</i>, an auxiliary remains before an unexpressed VP. In <i>Jo tried to</i>, the infinitival marker remains before an unexpressed predicate."
+              "notes": "In <i>Jo has, too</i>, an auxiliary remains before an unexpressed VP. In <i>Jo tried to</i>, the auxiliary <i>to</i> remains without its plain-form complement."
             },
             {
               "id": "without-gerund-adjunct-001",
@@ -8539,7 +8994,7 @@
             {
               "id": "lex:to:particle",
               "lemma": "to",
-              "category": "infinitival marker",
+              "category": "verb (auxiliary; to-form only)",
               "label": "Leaving the predicate understood",
               "relationship": "occurs-in"
             }
@@ -9071,6 +9526,11 @@
           ],
           "incomingRelations": [
             {
+              "id": "optative-would-that-001",
+              "title": "optative-would-that-001",
+              "relationship": "related-to"
+            },
+            {
               "id": "preference-would-rather-001",
               "title": "preference-would-rather-001",
               "relationship": "related-to"
@@ -9314,6 +9774,12 @@
           ],
           "incomingRelations": [
             {
+              "id": "as-for-topic-001",
+              "title": "as-for-topic-001",
+              "relationship": "related-to",
+              "notes": "A front topic without a preposition, usually picked up by a pronoun."
+            },
+            {
               "id": "complement-preposing-001",
               "title": "complement-preposing-001",
               "relationship": "related-to",
@@ -9361,7 +9827,7 @@
         {
           "id": "let-permissive-001",
           "title": "let-permissive-001",
-          "subtitle": "let Permissive with a Bare Infinitival",
+          "subtitle": "let Permissive with a Plain-Form Complement",
           "path": "/data/constructions/let-permissive-001.yaml",
           "kind": "yaml",
           "relations": [
@@ -9387,7 +9853,7 @@
               "title": "plain-make-causative-001",
               "relationship": "overlaps-with",
               "overlap-dimension": "formal",
-              "notes": "<i>Made Kai wait</i> and <i>let Kai wait</i> share an NP followed by a bare infinitival. <i>Make</i> presents a cause and <i>let</i> presents permission or non-prevention."
+              "notes": "<i>Made Kai wait</i> and <i>let Kai wait</i> share an NP followed by a plain-form non-finite clause. <i>Make</i> presents a cause and <i>let</i> presents permission or non-prevention."
             }
           ],
           "lexicalUses": [
@@ -9594,6 +10060,26 @@
           ]
         },
         {
+          "id": "limiting-as-far-as-001",
+          "title": "limiting-as-far-as-001",
+          "subtitle": "Limiting as far as / so far as",
+          "path": "/data/constructions/limiting-as-far-as-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "equative-as-as-001",
+              "relationship": "related-to",
+              "notes": "The literal comparison of extent (<i>as far as the bridge</i>), from which the idiomatic preposition is distinct."
+            },
+            {
+              "id": "when-it-comes-to-domain-001",
+              "relationship": "related-to",
+              "notes": "Another domain-restricting frame."
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
           "id": "locative-location-variant-001",
           "title": "locative-location-variant-001",
           "subtitle": "Locative Location-Object Frame",
@@ -9788,6 +10274,12 @@
               "notes": "Role nouns can also occur bare as paired endpoints, as in <i>from teacher to pupil</i>. The pairing licenses a source–goal interpretation."
             },
             {
+              "id": "range-pp-determiner-001",
+              "title": "range-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Bare-NP endpoints (<i>from door to door</i>) are not quantities and form no determiner."
+            },
+            {
               "id": "repeated-noun-preposition-001",
               "title": "repeated-noun-preposition-001",
               "relationship": "related-to",
@@ -9857,6 +10349,11 @@
             {
               "id": "differential-measure-comparative-001",
               "title": "differential-measure-comparative-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "dimension-by-001",
+              "title": "dimension-by-001",
               "relationship": "related-to"
             },
             {
@@ -9975,6 +10472,11 @@
               "relationship": "related-to"
             },
             {
+              "id": "negative-any-more-than-001",
+              "title": "negative-any-more-than-001",
+              "relationship": "related-to"
+            },
+            {
               "id": "scalar-recalibration-declarative-001",
               "title": "scalar-recalibration-declarative-001",
               "relationship": "related-to"
@@ -10046,7 +10548,20 @@
               "relationship": "related-to"
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "numerical-pp-determiner-001",
+              "title": "numerical-pp-determiner-001",
+              "relationship": "specialization-of",
+              "parthood": "functional"
+            },
+            {
+              "id": "range-pp-determiner-001",
+              "title": "range-pp-determiner-001",
+              "relationship": "specialization-of",
+              "parthood": "functional"
+            }
+          ]
         },
         {
           "id": "modal-as-well-001",
@@ -10773,6 +11288,71 @@
           ]
         },
         {
+          "id": "naming-as-clause-001",
+          "title": "naming-as-clause-001",
+          "subtitle": "Naming as-Clause: as it is called, as they are known",
+          "path": "/data/constructions/naming-as-clause-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "naming-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So called</i> supplies the name anaphorically instead of by a gap."
+            },
+            {
+              "id": "supplementary-relative-001",
+              "relationship": "related-to",
+              "notes": "Also a supplement attached to a preceding expression, but with a relative word."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "naming-so-001",
+              "title": "naming-so-001",
+              "relationship": "related-to",
+              "notes": "Another way of supplying a name, with <i>as</i> and a gap."
+            }
+          ]
+        },
+        {
+          "id": "naming-so-001",
+          "title": "naming-so-001",
+          "subtitle": "Naming so: so called, so named",
+          "path": "/data/constructions/naming-so-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "naming-as-clause-001",
+              "relationship": "related-to",
+              "notes": "Another way of supplying a name, with <i>as</i> and a gap."
+            },
+            {
+              "id": "anaphoric-propositional-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a proposition."
+            },
+            {
+              "id": "pro-predicative-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a predicative."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "naming-as-clause-001",
+              "title": "naming-as-clause-001",
+              "relationship": "related-to",
+              "notes": "<i>So called</i> supplies the name anaphorically instead of by a gap."
+            },
+            {
+              "id": "pro-predicative-so-001",
+              "title": "pro-predicative-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a linguistic expression."
+            }
+          ]
+        },
+        {
           "id": "necessity-have-to-001",
           "title": "necessity-have-to-001",
           "subtitle": "Necessity have to",
@@ -10795,6 +11375,30 @@
               "relationship": "occurs-in"
             }
           ]
+        },
+        {
+          "id": "negative-any-more-than-001",
+          "title": "negative-any-more-than-001",
+          "subtitle": "Negative any more than: Kim wouldn't, any more than Pat would",
+          "path": "/data/constructions/negative-any-more-than-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "metalinguistic-more-than-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "comparative-er-001",
+              "relationship": "related-to",
+              "notes": "The ordinary comparison of degree, from which this idiom differs."
+            },
+            {
+              "id": "aspectual-any-more-001",
+              "relationship": "related-to",
+              "notes": "Another use of <i>any more</i> without a quantity reading."
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "negative-concord-001",
@@ -10881,6 +11485,12 @@
               "id": "absolute-negator-determinative-001",
               "title": "absolute-negator-determinative-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "aspectual-any-more-001",
+              "title": "aspectual-any-more-001",
+              "relationship": "related-to",
+              "notes": "Another negative-polarity item with a temporal meaning."
             },
             {
               "id": "minimizer-negative-polarity-001",
@@ -11296,7 +11906,14 @@
               "notes": "The full It is no wonder that P frame has an overt matrix clause. The shorter use makes the evaluation without it."
             }
           ],
-          "incomingRelations": [],
+          "incomingRelations": [
+            {
+              "id": "better-to-evaluative-001",
+              "title": "better-to-evaluative-001",
+              "relationship": "related-to",
+              "notes": "Another evaluative frame with no verb."
+            }
+          ],
           "lexicalUses": [
             {
               "id": "lex:no:det",
@@ -11602,6 +12219,30 @@
           ]
         },
         {
+          "id": "not-so-contrast-001",
+          "title": "not-so-contrast-001",
+          "subtitle": "Contrastive Not so: not so her brother",
+          "path": "/data/constructions/not-so-contrast-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "plus-phrase-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "so-neither-inversion-001",
+              "relationship": "related-to",
+              "notes": "<i>So/neither</i> + auxiliary + subject extends a predication to a new subject with a verb."
+            },
+            {
+              "id": "pro-predicative-so-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
           "id": "not-that-denial-001",
           "title": "not-that-denial-001",
           "subtitle": "Not that P",
@@ -11674,7 +12315,14 @@
               "notes": "The two expressions can add an argument on a scale. The documented not to mention pattern can introduce unlike categories and appear initially."
             }
           ],
-          "incomingRelations": [],
+          "incomingRelations": [
+            {
+              "id": "whats-more-001",
+              "title": "whats-more-001",
+              "relationship": "related-to",
+              "notes": "Another additive frame."
+            }
+          ],
           "lexicalUses": [
             {
               "id": "lex:not:adv",
@@ -13487,6 +14135,48 @@
           ]
         },
         {
+          "id": "numerical-pp-determiner-001",
+          "title": "numerical-pp-determiner-001",
+          "subtitle": "Numerical PP Determiner: Approximation and Bound",
+          "path": "/data/constructions/numerical-pp-determiner-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "minor-determiner-001",
+              "relationship": "specialization-of",
+              "parthood": "functional"
+            },
+            {
+              "id": "range-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Sibling PP determiner with two endpoints."
+            },
+            {
+              "id": "or-so-approximative-001",
+              "relationship": "related-to",
+              "notes": "Approximation by coordination rather than by a PP."
+            },
+            {
+              "id": "cardinal-determinative-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "or-so-approximative-001",
+              "title": "or-so-approximative-001",
+              "relationship": "related-to",
+              "notes": "Approximation by a PP determiner (<i>about thirty</i>)."
+            },
+            {
+              "id": "range-pp-determiner-001",
+              "title": "range-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Sibling PP determiner with a single cardinal."
+            }
+          ]
+        },
+        {
           "id": "object-ascriptive-001",
           "title": "object-ascriptive-001",
           "subtitle": "Object-Oriented Ascriptive Predicative",
@@ -13515,6 +14205,12 @@
               "title": "bare-role-001",
               "relationship": "interfaces-with",
               "notes": "In the appointment frame the predicand is realized as object."
+            },
+            {
+              "id": "predicative-for-001",
+              "title": "predicative-for-001",
+              "relationship": "related-to",
+              "notes": "Ascription to an object; <i>take X for Y</i> alternates with <i>take X as Y</i>."
             },
             {
               "id": "subject-ascriptive-001",
@@ -13994,6 +14690,63 @@
           ]
         },
         {
+          "id": "optative-would-that-001",
+          "title": "optative-would-that-001",
+          "subtitle": "Optative Would that",
+          "path": "/data/constructions/optative-would-that-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "if-only-wish-001",
+              "relationship": "related-to",
+              "notes": "Another frame for a counterfactual wish."
+            },
+            {
+              "id": "irrealis-were-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
+          "id": "or-so-approximative-001",
+          "title": "or-so-approximative-001",
+          "subtitle": "Approximative or so",
+          "path": "/data/constructions/or-so-approximative-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "coordination-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "numerical-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Approximation by a PP determiner (<i>about thirty</i>)."
+            },
+            {
+              "id": "approximate-odd-001",
+              "relationship": "related-to",
+              "notes": "CGEL's third approximation strategy, by affixation (<i>thirty-odd</i>)."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "approximate-odd-001",
+              "title": "approximate-odd-001",
+              "relationship": "related-to",
+              "notes": "Approximation by coordination (<i>thirty or so</i>)."
+            },
+            {
+              "id": "numerical-pp-determiner-001",
+              "title": "numerical-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Approximation by coordination rather than by a PP."
+            }
+          ]
+        },
+        {
           "id": "ostensive-np-001",
           "title": "ostensive-np-001",
           "subtitle": "Ostensive NP",
@@ -14200,7 +14953,7 @@
         {
           "id": "perception-bare-infinitival-001",
           "title": "perception-bare-infinitival-001",
-          "subtitle": "Perception with a Bare Infinitival",
+          "subtitle": "Perception with a Plain-Form Complement",
           "path": "/data/constructions/perception-bare-infinitival-001.yaml",
           "kind": "yaml",
           "relations": [
@@ -14231,6 +14984,11 @@
             }
           ],
           "incomingRelations": [
+            {
+              "id": "go-activity-gerund-001",
+              "title": "go-activity-gerund-001",
+              "relationship": "related-to"
+            },
             {
               "id": "perception-bare-infinitival-001",
               "title": "perception-bare-infinitival-001",
@@ -14478,6 +15236,12 @@
               "parthood": "formal"
             },
             {
+              "id": "plus-phrase-001",
+              "title": "plus-phrase-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
               "id": "pp-001",
               "title": "pp-001",
               "relationship": "specialization-of",
@@ -14495,7 +15259,7 @@
         {
           "id": "plain-make-causative-001",
           "title": "plain-make-causative-001",
-          "subtitle": "make Causative with a Bare Infinitival",
+          "subtitle": "make Causative with a Plain-Form Complement",
           "path": "/data/constructions/plain-make-causative-001.yaml",
           "kind": "yaml",
           "relations": [
@@ -14511,13 +15275,13 @@
             {
               "id": "be-passive-001",
               "relationship": "interfaces-with",
-              "notes": "Compare <i>They made Kai wait</i> and <i>Kai was made to wait</i>. The infinitival marker is required in the passive counterpart."
+              "notes": "Compare <i>They made Kai wait</i> and <i>Kai was made to wait</i>. Auxiliary <i>to</i> is required in the passive counterpart."
             },
             {
               "id": "let-permissive-001",
               "relationship": "overlaps-with",
               "overlap-dimension": "formal",
-              "notes": "<i>Made Kai wait</i> and <i>let Kai wait</i> share an NP followed by a bare infinitival. <i>Make</i> presents a cause and <i>let</i> presents permission or non-prevention."
+              "notes": "<i>Made Kai wait</i> and <i>let Kai wait</i> share an NP followed by a plain-form non-finite clause. <i>Make</i> presents a cause and <i>let</i> presents permission or non-prevention."
             }
           ],
           "incomingRelations": [],
@@ -14613,6 +15377,68 @@
               "id": "zero-plural-001",
               "title": "zero-plural-001",
               "relationship": "related-to"
+            }
+          ]
+        },
+        {
+          "id": "plus-phrase-001",
+          "title": "plus-phrase-001",
+          "subtitle": "⁺ Phrase: Predicative Head with an External Complement",
+          "path": "/data/constructions/plus-phrase-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "phrase-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "clause-analogue-001",
+              "relationship": "related-to",
+              "notes": "Before the 2026-12-13 ruling, predicand-plus-predicate structures were filed under clause-analogue-001 as non-headed units. They are headed ⁺ phrases. Clause-analogue-001 keeps non-headed units such as comparative-correlative arms."
+            },
+            {
+              "id": "clause-001",
+              "relationship": "related-to",
+              "notes": "A Clause is headed by a VP. A ⁺ phrase has a predicative head of another category, so verbal absolutes remain Clauses."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "absolute-supplement-001",
+              "title": "absolute-supplement-001",
+              "relationship": "related-to",
+              "notes": "The verbless supplement is a ⁺ phrase, with an external complement rather than a Subject (Brett, 2026-12-13)."
+            },
+            {
+              "id": "absolute-with-predication-001",
+              "title": "absolute-with-predication-001",
+              "relationship": "related-to",
+              "notes": "The verbless complement of <i>with</i> is a ⁺ phrase (Brett, 2026-12-13); a participial complement is a Clause."
+            },
+            {
+              "id": "better-to-evaluative-001",
+              "title": "better-to-evaluative-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "clause-analogue-001",
+              "title": "clause-analogue-001",
+              "relationship": "related-to",
+              "notes": "Predicand-plus-predicate structures formerly filed here are headed ⁺ phrases. Both lack a VP Head; only the clause analogue lacks a Head altogether."
+            },
+            {
+              "id": "not-so-contrast-001",
+              "title": "not-so-contrast-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "verbless-unconditional-001",
+              "title": "verbless-unconditional-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
             }
           ]
         },
@@ -15039,6 +15865,26 @@
           ]
         },
         {
+          "id": "predicative-for-001",
+          "title": "predicative-for-001",
+          "subtitle": "Predicative for: took him for dead, passes for a locker",
+          "path": "/data/constructions/predicative-for-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "object-ascriptive-001",
+              "relationship": "related-to",
+              "notes": "Ascription to an object; <i>take X for Y</i> alternates with <i>take X as Y</i>."
+            },
+            {
+              "id": "subject-ascriptive-001",
+              "relationship": "related-to",
+              "notes": "Ascription to a subject, as with <i>pass for</i>."
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
           "id": "preference-would-rather-001",
           "title": "preference-would-rather-001",
           "subtitle": "Preference would rather",
@@ -15144,7 +15990,14 @@
               "relationship": "related-to"
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "concessive-as-preposing-001",
+              "title": "concessive-as-preposing-001",
+              "relationship": "related-to",
+              "notes": "Preposing of a predicate without <i>as</i> and without concession (<i>run she did</i>)."
+            }
+          ]
         },
         {
           "id": "preposition-001",
@@ -15565,6 +16418,43 @@
           ]
         },
         {
+          "id": "pro-predicative-so-001",
+          "title": "pro-predicative-so-001",
+          "subtitle": "Pro-predicative so: remained so",
+          "path": "/data/constructions/pro-predicative-so-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "anaphoric-propositional-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a proposition (<i>I think so</i>)."
+            },
+            {
+              "id": "naming-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a linguistic expression."
+            },
+            {
+              "id": "subject-ascriptive-001",
+              "relationship": "related-to",
+              "notes": "The complex-intransitive frame in which <i>so</i> is the predicative complement."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "naming-so-001",
+              "title": "naming-so-001",
+              "relationship": "related-to",
+              "notes": "<i>So</i> standing for a predicative."
+            },
+            {
+              "id": "not-so-contrast-001",
+              "title": "not-so-contrast-001",
+              "relationship": "related-to"
+            }
+          ]
+        },
+        {
           "id": "progressive-futurate-001",
           "title": "progressive-futurate-001",
           "subtitle": "Progressive Futurate",
@@ -15786,6 +16676,41 @@
             {
               "id": "np-proper-001",
               "title": "np-proper-001",
+              "relationship": "related-to"
+            }
+          ]
+        },
+        {
+          "id": "proportional-quantity-001",
+          "title": "proportional-quantity-001",
+          "subtitle": "Proportional Quantity: one in ten, three out of five",
+          "path": "/data/constructions/proportional-quantity-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "cardinal-determinative-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "all-but-exceptive-001",
+              "relationship": "related-to",
+              "notes": "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+            },
+            {
+              "id": "if-any-hedge-001",
+              "relationship": "related-to",
+              "notes": "Same CGEL group."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "all-but-exceptive-001",
+              "title": "all-but-exceptive-001",
+              "relationship": "related-to"
+            },
+            {
+              "id": "if-any-hedge-001",
+              "title": "if-any-hedge-001",
               "relationship": "related-to"
             }
           ]
@@ -16054,6 +16979,38 @@
           "incomingRelations": []
         },
         {
+          "id": "range-pp-determiner-001",
+          "title": "range-pp-determiner-001",
+          "subtitle": "Range PP Determiner: between X and Y, from X to Y",
+          "path": "/data/constructions/range-pp-determiner-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "minor-determiner-001",
+              "relationship": "specialization-of",
+              "parthood": "functional"
+            },
+            {
+              "id": "numerical-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Sibling PP determiner with a single cardinal."
+            },
+            {
+              "id": "matched-bare-endpoints-001",
+              "relationship": "related-to",
+              "notes": "Bare-NP endpoints (<i>from door to door</i>) are not quantities and form no determiner."
+            }
+          ],
+          "incomingRelations": [
+            {
+              "id": "numerical-pp-determiner-001",
+              "title": "numerical-pp-determiner-001",
+              "relationship": "related-to",
+              "notes": "Sibling PP determiner with two endpoints."
+            }
+          ]
+        },
+        {
           "id": "re-iterative-prefix-001",
           "title": "re-iterative-prefix-001",
           "subtitle": "Iterative re- on a Verb",
@@ -16248,7 +17205,13 @@
               "notes": "Both make the matrix independent of alternatives. Regardless of permits an unexpanded polar whether clause in the checked comparison."
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "verbless-unconditional-001",
+              "title": "verbless-unconditional-001",
+              "relationship": "related-to"
+            }
+          ]
         },
         {
           "id": "relational-calendar-001",
@@ -17132,6 +18095,12 @@
               "relationship": "related-to"
             },
             {
+              "id": "not-so-contrast-001",
+              "title": "not-so-contrast-001",
+              "relationship": "related-to",
+              "notes": "<i>So/neither</i> + auxiliary + subject extends a predication to a new subject with a verb."
+            },
+            {
               "id": "proposition-affirmation-001",
               "title": "proposition-affirmation-001",
               "relationship": "related-to",
@@ -17339,7 +18308,14 @@
               "notes": "What about X? raises X for consideration. Speaking of X can introduce a separate question or statement about the topic."
             }
           ],
-          "incomingRelations": []
+          "incomingRelations": [
+            {
+              "id": "as-for-topic-001",
+              "title": "as-for-topic-001",
+              "relationship": "related-to",
+              "notes": "Topic introduction by a gerund-participial clause."
+            }
+          ]
         },
         {
           "id": "specificational-copular-001",
@@ -17411,7 +18387,14 @@
               "relationship": "related-to"
             }
           ],
-          "incomingRelations": [],
+          "incomingRelations": [
+            {
+              "id": "aspectual-any-more-001",
+              "title": "aspectual-any-more-001",
+              "relationship": "related-to",
+              "notes": "<i>Still</i> is the positive-polarity counterpart."
+            }
+          ],
           "lexicalUses": [
             {
               "id": "lex:still:adv",
@@ -17622,6 +18605,18 @@
               "relationship": "related-to"
             },
             {
+              "id": "predicative-for-001",
+              "title": "predicative-for-001",
+              "relationship": "related-to",
+              "notes": "Ascription to a subject, as with <i>pass for</i>."
+            },
+            {
+              "id": "pro-predicative-so-001",
+              "title": "pro-predicative-so-001",
+              "relationship": "related-to",
+              "notes": "The complex-intransitive frame in which <i>so</i> is the predicative complement."
+            },
+            {
               "id": "specificational-copular-001",
               "title": "specificational-copular-001",
               "relationship": "related-to"
@@ -17685,6 +18680,12 @@
           ],
           "incomingRelations": [
             {
+              "id": "try-and-pseudocoordination-001",
+              "title": "try-and-pseudocoordination-001",
+              "relationship": "alternates-with",
+              "notes": "<i>Try to</i> + plain form, the more formal alternant."
+            },
+            {
               "id": "without-gerund-adjunct-001",
               "title": "without-gerund-adjunct-001",
               "relationship": "related-to",
@@ -17695,7 +18696,7 @@
             {
               "id": "lex:to:particle",
               "lemma": "to",
-              "category": "infinitival marker",
+              "category": "verb (auxiliary; to-form only)",
               "label": "Introducing a plain verb",
               "relationship": "occurs-in"
             }
@@ -17759,6 +18760,12 @@
             }
           ],
           "incomingRelations": [
+            {
+              "id": "better-to-evaluative-001",
+              "title": "better-to-evaluative-001",
+              "relationship": "related-to",
+              "notes": "The finite paraphrase <i>It is better to ...</i> has an extraposed subject."
+            },
             {
               "id": "declarative-content-clause-001",
               "title": "declarative-content-clause-001",
@@ -18138,6 +19145,12 @@
               "title": "integrated-relative-modifier-001",
               "relationship": "related-to",
               "notes": "In <i>the books that arrived</i>, the integrated clause helps identify the books. In <i>The books, which arrived yesterday, are upstairs</i>, the supplementary clause adds a separate comment on a referent already supplied."
+            },
+            {
+              "id": "naming-as-clause-001",
+              "title": "naming-as-clause-001",
+              "relationship": "related-to",
+              "notes": "Also a supplement attached to a preceding expression, but with a relative word."
             },
             {
               "id": "relative-clausal-which-001",
@@ -18591,7 +19604,7 @@
             {
               "id": "lex:to:particle",
               "lemma": "to",
-              "category": "infinitival marker",
+              "category": "verb (auxiliary; to-form only)",
               "label": "Presenting a supreme example",
               "relationship": "occurs-in"
             }
@@ -18646,7 +19659,7 @@
             {
               "id": "lex:to:particle",
               "lemma": "to",
-              "category": "infinitival marker",
+              "category": "verb (auxiliary; to-form only)",
               "label": "Reacting to a thought",
               "relationship": "occurs-in"
             }
@@ -18777,6 +19790,11 @@
           ],
           "incomingRelations": [
             {
+              "id": "all-but-exceptive-001",
+              "title": "all-but-exceptive-001",
+              "relationship": "related-to"
+            },
+            {
               "id": "all-of-magnitude-001",
               "title": "all-of-magnitude-001",
               "relationship": "related-to",
@@ -18891,6 +19909,26 @@
           ]
         },
         {
+          "id": "try-and-pseudocoordination-001",
+          "title": "try-and-pseudocoordination-001",
+          "subtitle": "Try and + Plain Form",
+          "path": "/data/constructions/try-and-pseudocoordination-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "subject-control-infinitival-001",
+              "relationship": "alternates-with",
+              "notes": "<i>Try to</i> + plain form, the more formal alternant."
+            },
+            {
+              "id": "coordination-001",
+              "relationship": "related-to",
+              "notes": "Shares the form of coordination with <i>and</i> but is subordinative."
+            }
+          ],
+          "incomingRelations": []
+        },
+        {
           "id": "unconditional-wh-adjunct-001",
           "title": "unconditional-wh-adjunct-001",
           "subtitle": "Open Exhaustive Conditional",
@@ -18911,6 +19949,12 @@
               "id": "fused-relative-no-matter-001",
               "title": "fused-relative-no-matter-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "verbless-unconditional-001",
+              "title": "verbless-unconditional-001",
+              "relationship": "related-to",
+              "notes": "The finite counterpart (<i>whatever the reason is</i>)."
             }
           ]
         },
@@ -19126,6 +20170,30 @@
               "notes": "Time-<i>away</i> fixes <i>away</i> as the particle and restricts the direct object to a time-period NP"
             }
           ]
+        },
+        {
+          "id": "verbless-unconditional-001",
+          "title": "verbless-unconditional-001",
+          "subtitle": "Verbless Unconditional: whatever the reason, however difficult the struggle",
+          "path": "/data/constructions/verbless-unconditional-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "plus-phrase-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "unconditional-wh-adjunct-001",
+              "relationship": "related-to",
+              "notes": "The finite counterpart (<i>whatever the reason is</i>)."
+            },
+            {
+              "id": "regardless-of-unconditional-001",
+              "relationship": "related-to"
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "vocative-001",
@@ -19637,6 +20705,11 @@
           ],
           "incomingRelations": [
             {
+              "id": "as-for-topic-001",
+              "title": "as-for-topic-001",
+              "relationship": "related-to"
+            },
+            {
               "id": "how-about-proposal-001",
               "title": "how-about-proposal-001",
               "relationship": "related-to",
@@ -20049,6 +21122,12 @@
               "title": "indeterminate-word-001",
               "relationship": "see-also",
               "notes": "A reason adjunct provides no independent question for the listener to answer."
+            },
+            {
+              "id": "whats-more-001",
+              "title": "whats-more-001",
+              "relationship": "related-to",
+              "notes": "Another fixed use of <i>what</i>."
             }
           ],
           "lexicalUses": [
@@ -20127,6 +21206,31 @@
               "relationship": "occurs-in"
             }
           ]
+        },
+        {
+          "id": "whats-more-001",
+          "title": "whats-more-001",
+          "subtitle": "Additive What's more",
+          "path": "/data/constructions/whats-more-001.yaml",
+          "kind": "yaml",
+          "relations": [
+            {
+              "id": "fused-relative-np-001",
+              "relationship": "specialization-of",
+              "parthood": "formal"
+            },
+            {
+              "id": "what-with-circumstantial-001",
+              "relationship": "related-to",
+              "notes": "Another fixed use of <i>what</i>."
+            },
+            {
+              "id": "not-to-mention-addition-001",
+              "relationship": "related-to",
+              "notes": "Another additive frame."
+            }
+          ],
+          "incomingRelations": []
         },
         {
           "id": "whats-not-to-like-001",
@@ -20238,7 +21342,14 @@
               "notes": "Both can specify a domain. The when it comes to frame admits extended fillers such as an activity description."
             }
           ],
-          "incomingRelations": [],
+          "incomingRelations": [
+            {
+              "id": "limiting-as-far-as-001",
+              "title": "limiting-as-far-as-001",
+              "relationship": "related-to",
+              "notes": "Another domain-restricting frame."
+            }
+          ],
           "lexicalUses": [
             {
               "id": "lex:when:prep",
@@ -20252,7 +21363,7 @@
         {
           "id": "why-not-proposal-001",
           "title": "why-not-proposal-001",
-          "subtitle": "Deliberative why not with a Bare Infinitival",
+          "subtitle": "Deliberative why not with a Plain-Form Predicate",
           "path": "/data/constructions/why-not-proposal-001.yaml",
           "kind": "yaml",
           "relations": [
@@ -32257,7 +33368,7 @@
           "incomingRelations": []
         },
         {
-          "id": null,
+          "id": "lex:more:det",
           "title": "more",
           "subtitle": "determinative",
           "path": "/data/lexicon/gold/determinatives.yaml",
@@ -32266,21 +33377,44 @@
             "lemma": "more",
             "category": "determinative",
             "source": "gold/determinatives.yaml",
-            "status": "seed",
-            "constructions": [
-              "determination-001",
-              "cardinal-determinative-001",
-              "fused-determiner-head-001",
-              "absolute-negator-determinative-001",
-              "deitality-001"
-            ],
+            "status": "profiled",
             "senses": [
               {
                 "gloss": "A larger amount.",
                 "example": "He does more work than I do."
               }
             ],
-            "deitality": "non-deital"
+            "deitality": "non-deital",
+            "uses": [
+              {
+                "id": "once-more",
+                "label": "Repetition: once more",
+                "example": "It has now been beautifully restored, and is used for services once more.",
+                "note": "Once more means “again”. More is a determinative, as in all its uses. Provisional analysis: more is the head and once gives the size of the increment, like the measure in two centimetres wider. Open American National Corpus, travel guide (written_2/travel_guides/berlitz2/Berlin-WhereToGo.txt).",
+                "links": [
+                  {
+                    "construction": "differential-measure-comparative-001",
+                    "relationship": "occurs-in"
+                  }
+                ],
+                "grounds": [
+                  {
+                    "source": "oanc",
+                    "locator": "written_2/travel_guides/berlitz2/Berlin-WhereToGo.txt",
+                    "relation": "attests",
+                    "bears-on": "attestation"
+                  },
+                  {
+                    "source": "brett-judgment",
+                    "locator": "2026-12-12",
+                    "relation": "adjudicates",
+                    "bears-on": "category-assignment",
+                    "note": "More and less are always determinatives."
+                  }
+                ]
+              }
+            ],
+            "profileSource": "profiles.yaml"
           },
           "relations": [],
           "incomingRelations": []
@@ -32642,7 +33776,7 @@
                 "id": "modal",
                 "label": "Modal auxiliary",
                 "example": "Need we leave?",
-                "note": "Modal need takes a bare infinitival and can invert with the subject directly. It chiefly occurs in non-affirmative contexts and is uncommon in American English.",
+                "note": "Modal need takes a plain-form complement and can invert with the subject directly. It chiefly occurs in non-affirmative contexts and is uncommon in American English.",
                 "links": [
                   {
                     "construction": "modal-plain-complement-001",
@@ -40362,12 +41496,12 @@
         {
           "id": "lex:to:particle",
           "title": "to",
-          "subtitle": "infinitival marker",
+          "subtitle": "verb (auxiliary; to-form only)",
           "path": "/data/lexicon/profiles.yaml",
           "kind": "lexeme",
           "lexeme": {
             "lemma": "to",
-            "category": "infinitival marker",
+            "category": "verb (auxiliary; to-form only)",
             "source": "profiles.yaml",
             "uses": [
               {
@@ -41810,34 +42944,6 @@
         {
           "id": null,
           "title": "us",
-          "subtitle": "determinative",
-          "path": "/data/lexicon/gold/determinatives.yaml",
-          "kind": "lexeme",
-          "lexeme": {
-            "lemma": "us",
-            "category": "determinative",
-            "source": "gold/determinatives.yaml",
-            "status": "seed",
-            "constructions": [
-              "determination-001",
-              "cardinal-determinative-001",
-              "fused-determiner-head-001",
-              "absolute-negator-determinative-001",
-              "deitality-001"
-            ],
-            "senses": [
-              {
-                "gloss": "You use us to refer to yourself and other people together with you.",
-                "example": "It's OK for you guys, but it's different for us women."
-              }
-            ]
-          },
-          "relations": [],
-          "incomingRelations": []
-        },
-        {
-          "id": null,
-          "title": "us",
           "subtitle": "noun (subclass: pronoun)",
           "path": "/data/lexicon/gold/pronouns.yaml",
           "kind": "lexeme",
@@ -42184,34 +43290,6 @@
         {
           "id": null,
           "title": "we",
-          "subtitle": "determinative",
-          "path": "/data/lexicon/gold/determinatives.yaml",
-          "kind": "lexeme",
-          "lexeme": {
-            "lemma": "we",
-            "category": "determinative",
-            "source": "gold/determinatives.yaml",
-            "status": "seed",
-            "constructions": [
-              "determination-001",
-              "cardinal-determinative-001",
-              "fused-determiner-head-001",
-              "absolute-negator-determinative-001",
-              "deitality-001"
-            ],
-            "senses": [
-              {
-                "gloss": "The person speaking and other people with him or her.",
-                "example": "We Canadians don't act that way."
-              }
-            ]
-          },
-          "relations": [],
-          "incomingRelations": []
-        },
-        {
-          "id": null,
-          "title": "we",
           "subtitle": "noun (subclass: pronoun)",
           "path": "/data/lexicon/gold/pronouns.yaml",
           "kind": "lexeme",
@@ -42234,7 +43312,32 @@
                 "gloss": "People in general.",
                 "example": "We need to think about other people more."
               }
-            ]
+            ],
+            "override": {
+              "source-pos": "pron",
+              "provenance": "adjudicated",
+              "confidence": "high",
+              "tests": [
+                {
+                  "test": "function before a noun",
+                  "result": "Determiner function is filled by an NP headed by the pronoun; the lexical category does not change.",
+                  "example": "we linguists / us locals / you students"
+                }
+              ],
+              "references": [
+                "Brett's category ruling, 2026-12-13; applies equally to us and you"
+              ],
+              "notes": "Noun, subclass pronoun (CGEL's pronouns are nouns). Brett's 2026-12-13 ruling: we, us and you are pronouns in every use, including before a noun. In we linguists the pronoun heads a Nom inside an NP in determiner function. CGEL treats the prenominal forms as personal determinatives.",
+              "grounds": [
+                {
+                  "source": "brett-judgment",
+                  "locator": "2026-12-13",
+                  "relation": "adjudicates",
+                  "bears-on": "category-assignment",
+                  "note": "“we/you/us are only ever pronouns, never d, even before a noun.”"
+                }
+              ]
+            }
           },
           "relations": [],
           "incomingRelations": []
@@ -45151,34 +46254,6 @@
         {
           "id": null,
           "title": "you",
-          "subtitle": "determinative",
-          "path": "/data/lexicon/gold/determinatives.yaml",
-          "kind": "lexeme",
-          "lexeme": {
-            "lemma": "you",
-            "category": "determinative",
-            "source": "gold/determinatives.yaml",
-            "status": "seed",
-            "constructions": [
-              "determination-001",
-              "cardinal-determinative-001",
-              "fused-determiner-head-001",
-              "absolute-negator-determinative-001",
-              "deitality-001"
-            ],
-            "senses": [
-              {
-                "gloss": "Used before a word that means the person or people someone is talking to.",
-                "example": "You guys can leave now."
-              }
-            ]
-          },
-          "relations": [],
-          "incomingRelations": []
-        },
-        {
-          "id": null,
-          "title": "you",
           "subtitle": "noun (subclass: pronoun)",
           "path": "/data/lexicon/gold/pronouns.yaml",
           "kind": "lexeme",
@@ -45639,6 +46714,10 @@
                 "name": "have with a Past-Participial Predication"
               },
               {
+                "id": "all-but-exceptive-001",
+                "name": "Exceptive all but: all but one gene"
+              },
+              {
                 "id": "all-class-role-modifier-001",
                 "name": "all Modifier Restricting a Role"
               },
@@ -45665,6 +46744,18 @@
               {
                 "id": "another-additive-measure-001",
                 "name": "Additive another before a Measure or Cardinal"
+              },
+              {
+                "id": "approximate-odd-001",
+                "name": "Approximate -odd: thirty-odd"
+              },
+              {
+                "id": "as-for-topic-001",
+                "name": "Topic as for"
+              },
+              {
+                "id": "aspectual-any-more-001",
+                "name": "Aspectual any more / anymore"
               },
               {
                 "id": "auxiliary-chain-001",
@@ -45703,6 +46794,10 @@
                 "name": "Verbal be-Passive"
               },
               {
+                "id": "better-to-evaluative-001",
+                "name": "Independent Better to: Evaluative AdjP⁺ with an Infinitival Predicand"
+              },
+              {
                 "id": "both-and-coordination-001",
                 "name": "Correlative both … and"
               },
@@ -45716,7 +46811,7 @@
               },
               {
                 "id": "causative-have-001",
-                "name": "Causative have with a Bare Infinitival"
+                "name": "Causative have with a Plain-Form Complement"
               },
               {
                 "id": "causative-inchoative-001",
@@ -45793,6 +46888,10 @@
               {
                 "id": "concealed-passive-ing-001",
                 "name": "Concealed Passive in an -ing Complement"
+              },
+              {
+                "id": "concessive-as-preposing-001",
+                "name": "Concessive Preposing with as: Strange as it seems"
               },
               {
                 "id": "constituent-not-negation-001",
@@ -45921,6 +47020,10 @@
               {
                 "id": "differential-measure-comparative-001",
                 "name": "Measure Differential in a Comparative"
+              },
+              {
+                "id": "dimension-by-001",
+                "name": "Dimension by: six foot by four, a 15-by-30-foot pool"
               },
               {
                 "id": "direct-quotation-001",
@@ -46171,12 +47274,24 @@
                 "name": "Contingent Time with if and when"
               },
               {
+                "id": "if-any-hedge-001",
+                "name": "Hedged Limit few if any, little if any"
+              },
+              {
                 "id": "if-conditional-001",
                 "name": "Open and Remote if-Conditionals"
               },
               {
                 "id": "if-it-isnt-recognition-001",
                 "name": "If it isn’t X!"
+              },
+              {
+                "id": "if-necessary-possible-001",
+                "name": "If necessary, Wherever Possible"
+              },
+              {
+                "id": "if-not-escalation-001",
+                "name": "Scalar if not: many, if not most"
               },
               {
                 "id": "if-only-wish-001",
@@ -46328,7 +47443,7 @@
               },
               {
                 "id": "let-permissive-001",
-                "name": "let Permissive with a Bare Infinitival"
+                "name": "let Permissive with a Plain-Form Complement"
               },
               {
                 "id": "lets-inclusive-001",
@@ -46341,6 +47456,10 @@
               {
                 "id": "light-verb-event-001",
                 "name": "Light Verb with an Event Nominal"
+              },
+              {
+                "id": "limiting-as-far-as-001",
+                "name": "Limiting as far as / so far as"
               },
               {
                 "id": "locative-location-variant-001",
@@ -46451,8 +47570,16 @@
                 "name": "Named Calendar Position"
               },
               {
+                "id": "naming-so-001",
+                "name": "Naming so: so called, so named"
+              },
+              {
                 "id": "necessity-have-to-001",
                 "name": "Necessity have to"
+              },
+              {
+                "id": "negative-any-more-than-001",
+                "name": "Negative any more than: Kim wouldn't, any more than Pat would"
               },
               {
                 "id": "negative-concord-001",
@@ -46509,6 +47636,10 @@
               {
                 "id": "not-only-but-also-001",
                 "name": "Additive not only … but also"
+              },
+              {
+                "id": "not-so-contrast-001",
+                "name": "Contrastive Not so: not so her brother"
               },
               {
                 "id": "not-that-denial-001",
@@ -46619,6 +47750,10 @@
                 "name": "Numerical Label Construction"
               },
               {
+                "id": "numerical-pp-determiner-001",
+                "name": "Numerical PP Determiner: Approximation and Bound"
+              },
+              {
                 "id": "object-ascriptive-001",
                 "name": "Object-Oriented Ascriptive Predicative"
               },
@@ -46655,6 +47790,14 @@
                 "name": "Open let Imperative"
               },
               {
+                "id": "optative-would-that-001",
+                "name": "Optative Would that"
+              },
+              {
+                "id": "or-so-approximative-001",
+                "name": "Approximative or so"
+              },
+              {
                 "id": "ostensive-np-001",
                 "name": "Ostensive NP"
               },
@@ -46672,7 +47815,7 @@
               },
               {
                 "id": "perception-bare-infinitival-001",
-                "name": "Perception with a Bare Infinitival"
+                "name": "Perception with a Plain-Form Complement"
               },
               {
                 "id": "perception-gerund-participial-001",
@@ -46692,7 +47835,7 @@
               },
               {
                 "id": "plain-make-causative-001",
-                "name": "make Causative with a Bare Infinitival"
+                "name": "make Causative with a Plain-Form Complement"
               },
               {
                 "id": "plural-001",
@@ -46701,6 +47844,10 @@
               {
                 "id": "plural-s-001",
                 "name": "Plural -s"
+              },
+              {
+                "id": "plus-phrase-001",
+                "name": "⁺ Phrase: Predicative Head with an External Complement"
               },
               {
                 "id": "polarity-short-answer-001",
@@ -46721,6 +47868,10 @@
               {
                 "id": "pp-001",
                 "name": "Preposition Phrase"
+              },
+              {
+                "id": "predicative-for-001",
+                "name": "Predicative for: took him for dead, passes for a locker"
               },
               {
                 "id": "preference-would-rather-001",
@@ -46787,6 +47938,10 @@
                 "name": "Pro-Nominal one and ones"
               },
               {
+                "id": "pro-predicative-so-001",
+                "name": "Pro-predicative so: remained so"
+              },
+              {
                 "id": "progressive-futurate-001",
                 "name": "Progressive Futurate"
               },
@@ -46801,6 +47956,10 @@
               {
                 "id": "proper-name-secondary-use-001",
                 "name": "Proper Name in a Descriptive NP"
+              },
+              {
+                "id": "proportional-quantity-001",
+                "name": "Proportional Quantity: one in ten, three out of five"
               },
               {
                 "id": "proposition-affirmation-001",
@@ -46825,6 +47984,10 @@
               {
                 "id": "quotative-inversion-001",
                 "name": "Quotative Inversion"
+              },
+              {
+                "id": "range-pp-determiner-001",
+                "name": "Range PP Determiner: between X and Y, from X to Y"
               },
               {
                 "id": "re-iterative-prefix-001",
@@ -47079,6 +48242,10 @@
                 "name": "True Partitive with of"
               },
               {
+                "id": "try-and-pseudocoordination-001",
+                "name": "Try and + Plain Form"
+              },
+              {
                 "id": "unconditional-wh-adjunct-001",
                 "name": "Open Exhaustive Conditional"
               },
@@ -47140,7 +48307,7 @@
               },
               {
                 "id": "why-not-proposal-001",
-                "name": "Deliberative why not with a Bare Infinitival"
+                "name": "Deliberative why not with a Plain-Form Predicate"
               },
               {
                 "id": "without-gerund-adjunct-001",
@@ -47292,7 +48459,7 @@
               },
               {
                 "id": "lex:to:particle",
-                "name": "to (infinitival marker)"
+                "name": "to (verb (auxiliary; to-form only))"
               },
               {
                 "id": "lex:not:adv",
@@ -47759,9 +48926,33 @@
           "source": {
             "id": "oanc",
             "type": "corpus",
-            "citation": "Open American National Corpus, travel guide collection",
+            "citation": "Open American National Corpus (OANC), written component; locators give the OANC file path",
             "url": "https://anc.org/data/oanc/",
             "grounded": [
+              {
+                "id": "all-but-exceptive-001",
+                "name": "Exceptive all but: all but one gene"
+              },
+              {
+                "id": "although-concessive-001",
+                "name": "Concessive although Adjunct"
+              },
+              {
+                "id": "approximate-odd-001",
+                "name": "Approximate -odd: thirty-odd"
+              },
+              {
+                "id": "as-for-topic-001",
+                "name": "Topic as for"
+              },
+              {
+                "id": "aspectual-any-more-001",
+                "name": "Aspectual any more / anymore"
+              },
+              {
+                "id": "better-to-evaluative-001",
+                "name": "Independent Better to: Evaluative AdjP⁺ with an Infinitival Predicand"
+              },
               {
                 "id": "clause-analogue-001",
                 "name": "Clause-Analogue Construction"
@@ -47769,6 +48960,187 @@
               {
                 "id": "comparative-correlative-001",
                 "name": "Comparative Correlative"
+              },
+              {
+                "id": "concessive-as-preposing-001",
+                "name": "Concessive Preposing with as: Strange as it seems"
+              },
+              {
+                "id": "degree-adjective-indefinite-001",
+                "name": "Degree-Adjective-Indefinite (Big Mess Construction)"
+              },
+              {
+                "id": "delayed-right-constituent-001",
+                "name": "Delayed Right Constituent in Coordination"
+              },
+              {
+                "id": "descriptor-identifier-001",
+                "name": "Descriptor + Identifier Label"
+              },
+              {
+                "id": "dimension-by-001",
+                "name": "Dimension by: six foot by four, a 15-by-30-foot pool"
+              },
+              {
+                "id": "either-or-coordination-001",
+                "name": "Correlative either … or"
+              },
+              {
+                "id": "fused-relative-np-001",
+                "name": "Fused Relative NP"
+              },
+              {
+                "id": "go-activity-gerund-001",
+                "name": "Go + Activity: go fishing, went hunting"
+              },
+              {
+                "id": "if-any-hedge-001",
+                "name": "Hedged Limit few if any, little if any"
+              },
+              {
+                "id": "if-necessary-possible-001",
+                "name": "If necessary, Wherever Possible"
+              },
+              {
+                "id": "if-not-escalation-001",
+                "name": "Scalar if not: many, if not most"
+              },
+              {
+                "id": "limiting-as-far-as-001",
+                "name": "Limiting as far as / so far as"
+              },
+              {
+                "id": "measure-genitive-001",
+                "name": "Measure Genitive Premodifier"
+              },
+              {
+                "id": "naming-as-clause-001",
+                "name": "Naming as-Clause: as it is called, as they are known"
+              },
+              {
+                "id": "naming-so-001",
+                "name": "Naming so: so called, so named"
+              },
+              {
+                "id": "negative-any-more-than-001",
+                "name": "Negative any more than: Kim wouldn't, any more than Pat would"
+              },
+              {
+                "id": "next-door-001",
+                "name": "Locative Next Door"
+              },
+              {
+                "id": "nom-premod-000",
+                "name": "Pre-head Modifier in Nominal"
+              },
+              {
+                "id": "not-so-contrast-001",
+                "name": "Contrastive Not so: not so her brother"
+              },
+              {
+                "id": "optative-would-that-001",
+                "name": "Optative Would that"
+              },
+              {
+                "id": "or-so-approximative-001",
+                "name": "Approximative or so"
+              },
+              {
+                "id": "predicative-for-001",
+                "name": "Predicative for: took him for dead, passes for a locker"
+              },
+              {
+                "id": "pro-predicative-so-001",
+                "name": "Pro-predicative so: remained so"
+              },
+              {
+                "id": "proportional-quantity-001",
+                "name": "Proportional Quantity: one in ten, three out of five"
+              },
+              {
+                "id": "range-pp-determiner-001",
+                "name": "Range PP Determiner: between X and Y, from X to Y"
+              },
+              {
+                "id": "so-degree-result-001",
+                "name": "Degree so with a Result Content Clause"
+              },
+              {
+                "id": "true-partitive-001",
+                "name": "True Partitive with of"
+              },
+              {
+                "id": "try-and-pseudocoordination-001",
+                "name": "Try and + Plain Form"
+              },
+              {
+                "id": "verbless-unconditional-001",
+                "name": "Verbless Unconditional: whatever the reason, however difficult the struggle"
+              },
+              {
+                "id": "whats-more-001",
+                "name": "Additive What's more"
+              },
+              {
+                "id": "lex:more:det",
+                "name": "more (determinative)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "ewt",
+          "subtitle": "corpus",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "ewt",
+            "type": "corpus",
+            "citation": "Universal Dependencies English Web Treebank (UD_English-EWT); locators give the sentence ID",
+            "url": "https://github.com/UniversalDependencies/UD_English-EWT",
+            "grounded": [
+              {
+                "id": "anaphoric-propositional-so-001",
+                "name": "Anaphoric so with an Attitude Predicate"
+              },
+              {
+                "id": "as-for-topic-001",
+                "name": "Topic as for"
+              },
+              {
+                "id": "aspectual-any-more-001",
+                "name": "Aspectual any more / anymore"
+              },
+              {
+                "id": "etc-list-extension-001",
+                "name": "List Extension etc."
+              },
+              {
+                "id": "fused-head-001",
+                "name": "Fused-Head Construction"
+              },
+              {
+                "id": "if-necessary-possible-001",
+                "name": "If necessary, Wherever Possible"
+              },
+              {
+                "id": "limiting-as-far-as-001",
+                "name": "Limiting as far as / so far as"
+              },
+              {
+                "id": "numerical-pp-determiner-001",
+                "name": "Numerical PP Determiner: Approximation and Bound"
+              },
+              {
+                "id": "or-so-approximative-001",
+                "name": "Approximative or so"
+              },
+              {
+                "id": "try-and-pseudocoordination-001",
+                "name": "Try and + Plain Form"
               }
             ]
           },
@@ -47786,7 +49158,12 @@
             "type": "treebank",
             "citation": "Reynolds, Arora & Schneider (2023), CGELBank",
             "url": "https://github.com/nert-nlp/cgel",
-            "grounded": []
+            "grounded": [
+              {
+                "id": "etc-list-extension-001",
+                "name": "List Extension etc."
+              }
+            ]
           },
           "relations": [],
           "incomingRelations": []
@@ -47827,8 +49204,16 @@
             "citation": "Dated analytical rulings by Brett Reynolds, recorded in DECISIONS.md and override records",
             "grounded": [
               {
+                "id": "aspectual-any-more-001",
+                "name": "Aspectual any more / anymore"
+              },
+              {
                 "id": "bare-role-001",
                 "name": "Bare Role Construction"
+              },
+              {
+                "id": "better-to-evaluative-001",
+                "name": "Independent Better to: Evaluative AdjP⁺ with an Infinitival Predicand"
               },
               {
                 "id": "clause-001",
@@ -47843,12 +49228,36 @@
                 "name": "Exclamative Use of Indeterminates"
               },
               {
+                "id": "if-necessary-possible-001",
+                "name": "If necessary, Wherever Possible"
+              },
+              {
                 "id": "indeterminate-word-001",
                 "name": "Indeterminate Word"
               },
               {
+                "id": "negative-any-more-than-001",
+                "name": "Negative any more than: Kim wouldn't, any more than Pat would"
+              },
+              {
+                "id": "not-so-contrast-001",
+                "name": "Contrastive Not so: not so her brother"
+              },
+              {
+                "id": "numerical-pp-determiner-001",
+                "name": "Numerical PP Determiner: Approximation and Bound"
+              },
+              {
+                "id": "personal-determiner-001",
+                "name": "Personal Determination with we or you"
+              },
+              {
                 "id": "phrase-001",
                 "name": "Phrase"
+              },
+              {
+                "id": "plus-phrase-001",
+                "name": "⁺ Phrase: Predicative Head with an External Complement"
               },
               {
                 "id": "question-001",
@@ -47863,8 +49272,20 @@
                 "name": "Tag Question"
               },
               {
+                "id": "verbless-unconditional-001",
+                "name": "Verbless Unconditional: whatever the reason, however difficult the struggle"
+              },
+              {
+                "id": "whats-more-001",
+                "name": "Additive What's more"
+              },
+              {
                 "id": "what",
                 "name": "what"
+              },
+              {
+                "id": "we",
+                "name": "we"
               },
               {
                 "id": "which",
@@ -47873,6 +49294,10 @@
               {
                 "id": "ago",
                 "name": "ago"
+              },
+              {
+                "id": "lex:more:det",
+                "name": "more (determinative)"
               }
             ]
           },
@@ -49761,7 +51186,7 @@
               },
               {
                 "id": "lex:to:particle",
-                "name": "to (infinitival marker)"
+                "name": "to (verb (auxiliary; to-form only))"
               },
               {
                 "id": "lex:not:adv",

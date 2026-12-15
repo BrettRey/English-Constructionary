@@ -1,0 +1,61 @@
+id: proportional-quantity-001
+name: "Proportional Quantity: <i>one in ten</i>, <i>three out of five</i>"
+pattern: "NP[Det:DP[Head:D (cardinal) + Mod:PP[in or out of + Comp:DP (cardinal)]] + Head:Nom (plural)]"
+type: syntactic
+meanings:
+  '1':
+    definition: Gives a proportion of a population rather than a count, so that <i>one in ten students</i> means about 10% of students.
+    details: "The first cardinal heads a DP and the <i>in</i>- or <i>out of</i>-PP modifies it. The nominal is plural even after <i>one</i>, which otherwise selects a singular: CGEL contrasts <i>one in ten students</i> with <i>one student</i>. Verb agreement varies: CGEL's example has a plural verb, while an attested <i>one in 25 farmers leaves</i> has a singular one. The PP can also be delayed after the head noun, as in <i>One student in ten takes drugs</i>, where it is no longer part of the DP."
+    examples:
+      - form: "[One in five] slaves died en route, and many more died of disease once on the island."
+        note: "Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/HistoryJamaica.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "However, according to the IRS, only [one in 25] farmers leaves a taxable estate."
+        note: "Singular verb agreement with a plural nominal. Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/22/ArticleIP_1055.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "In 1930, [three out of five] workers were foreign born, and a large percentage of the native-born were of foreign parentage."
+        note: "Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Abernathy/ch2.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "The head nominal is plural, whatever the first cardinal."
+  - type: semantic
+    description: "The second cardinal names the size of a reference group, and the first names how many of each such group are meant."
+relatedConstructions:
+  - id: cardinal-determinative-001
+    relationship: related-to
+  - id: all-but-exceptive-001
+    relationship: related-to
+    notes: "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+  - id: if-any-hedge-001
+    relationship: related-to
+    notes: "Same CGEL group."
+grounds:
+  - source: cgel-2002
+    locator: "p. 353, note 13"
+    relation: discusses
+    bears-on: projection
+    note: "<i>One in ten</i> is a DP indicating proportion (“10% of”), and it selects a plural head: <i>one in ten students</i>."
+  - source: cgel-2002
+    locator: "p. 433 [8iii]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>One in ten students take drugs</i>, with the PP as post-head modifier in the DP, and the delayed alternant <i>One student in ten takes drugs</i>."
+kind:
+  provisional: true
+  projection:
+    target: "A cardinal with an <i>in</i>- or <i>out of</i>-PP in determiner function predicts a proportional reading and a plural nominal even after <i>one</i>; verb agreement is not predicted, since attested uses differ."
+    evidence: "CGEL's analysis (pp. 353, 433) and attested uses in OANC, including singular verb agreement."
+    confidence: medium

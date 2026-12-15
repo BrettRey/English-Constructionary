@@ -15,6 +15,13 @@ meanings:
         note: Post-head modifier.
       - form: We live [next door to the bakery].
         note: Explicit landmark.
+      - form: "The Old Manse is beautifully situated in a field [next door to North Bridge]."
+        note: "The <i>to</i>-PP names the landmark. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/Boston-WhereToGo.txt"
+            relation: attests
+            bears-on: attestation
 relatedConstructions:
   - id: relational-calendar-001
     relationship: related-to

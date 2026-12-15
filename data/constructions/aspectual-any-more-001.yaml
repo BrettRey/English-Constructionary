@@ -1,0 +1,61 @@
+id: aspectual-any-more-001
+name: "Aspectual <i>any more</i> / <i>anymore</i>"
+pattern: "Clause[non-affirmative ... + Adjunct:DP[Mod:DP any + Head:D more]], written <i>anymore</i> in American English"
+type: mixed
+meanings:
+  '1':
+    definition: Says that a situation that held earlier no longer holds.
+    details: "This is the non-affirmative counterpart of <i>still</i>: <i>Ed still lives with us</i> against <i>Ed doesn't live with us any more</i>. The meaning is aspectual, not a quantity: nothing is compared with an amount. <i>More</i> is a determinative here as in all its uses (Brett, 2026-12-12), with <i>any</i> as its modifier. American English usually writes one word, <i>anymore</i>, in this sense. CGEL also records a regional American use without negation, meaning roughly “nowadays”."
+    examples:
+      - form: "I don't live in Lake St. Louis [anymore], but deliveries were always correct and the service courteous."
+        note: "English Web Treebank, review text."
+        grounds:
+          - source: ewt
+            locator: "reviews-164580-0005"
+            relation: attests
+            bears-on: attestation
+      - form: "No one wants to play it [anymore]."
+        note: "Licensed by negative <i>no one</i>. Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/44/ArticleIP_3490.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Even after my fusions, my back continued to hurt, but now it doesn't hurt [any more]."
+        note: "Two-word spelling. English Web Treebank, review text."
+        grounds:
+          - source: ewt
+            locator: "reviews-229480-0005"
+            relation: attests
+            bears-on: attestation
+      - form: "You can't have [any more]."
+        note: "Contrast: quantity <i>any more</i>, a fused determiner-head meaning an additional amount. CGEL's example (p. 52)."
+constraints:
+  - type: syntactic
+    description: "Requires a non-affirmative context, such as negation, except in the regional American use."
+  - type: semantic
+    description: "Denies the continuation of an earlier situation; it doesn't quantify."
+relatedConstructions:
+  - id: still-yet-aspectual-001
+    relationship: related-to
+    notes: "<i>Still</i> is the positive-polarity counterpart."
+  - id: negative-polarity-ever-001
+    relationship: related-to
+    notes: "Another negative-polarity item with a temporal meaning."
+grounds:
+  - source: cgel-2002
+    locator: "p. 833 [26]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Ed still lives with us</i> against <i>Ed doesn't live with us any more/longer</i>. In the aspectual sense <i>any more</i> is generally written <i>anymore</i> in American English; regional American English has a non-NPI use meaning roughly “nowadays”."
+  - source: brett-judgment
+    locator: "2026-12-12"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "<i>More</i> and <i>less</i> are always determinatives."
+kind:
+  provisional: true
+  projection:
+    target: "Aspectual <i>any more</i> predicts a non-affirmative context, a reading on which an earlier situation has stopped, a contrast with <i>still</i>, and the one-word American spelling; it doesn't predict a compared quantity."
+    evidence: "CGEL's polarity pairing and spelling note (p. 833) and attested uses in OANC and the English Web Treebank."
+    confidence: medium

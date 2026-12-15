@@ -140,3 +140,23 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
 - In the bare temporal pattern, provisionally analyse <i>next</i> and <i>last</i> as adjectives in modifier function. The construction licenses the bare NP. Keep adjective in determiner function and the determinative proposal available as alternatives. The lexical inventory reflects the working analysis.
 - Conventional temporal schemes connect meals, named dates and ordered periods. Each construction has its own restrictions. Reference to a particular occasion, count syntax, speech-time anchoring and temporal adjunct function require separate evidence.
 - The existing calendar-deictic entry keeps its address and covers the shared speech-time contrast, including determined <i>this week</i>. The spatial comparison leaves locative <i>next door</i> internally open. The informal household use has its own NP entry.
+
+## 2026-12-14: candidate constructions, ⁺ phrases and category sweeps
+
+- Brett asked Claude (Opus 5.5) to "Fix clause-analogue-001 and do everthing in the md". The md is the untracked candidate triage of 14 December. All new entries are provisional and await Brett's review; they are not yet built into the site.
+- `clause-analogue-001` now covers only non-headed units. Units made up of a predicand and a predicate go to the new `plus-phrase-001` (NP⁺, AdjP⁺, PP⁺, AdvP⁺). This applies Brett's ruling of 13 December that there are no verbless clauses, only ⁺ categories.
+- 27 entries were added. Four of them, `better-to-evaluative-001`, `not-so-contrast-001`, `verbless-unconditional-001` and `if-necessary-possible-001`, apply the ⁺ ruling where CGEL posits a verbless or reduced clause. CGEL is recorded as contradicting in each.
+- Choices among the md's alternatives:
+  - The numerical PP determiners are one entry with two meanings, approximation and bound.
+  - *As for* is an entry, as a sibling of `speaking-of-topic-001`.
+  - *Worth*, *once more*, *the above* and the quoted *"sink or swim"* modifier became notes or examples, not entries: *worth* on `measure-genitive-001`, pending ROADMAP adjudication 2; *once more* in a new `more` lexicon profile, whose link to `differential-measure-comparative-001` is a provisional analysis; the others on `fused-head-001` and `nom-premod-000`.
+- Sweeps:
+  - *We*, *us* and *you* are pronouns. This changed the gold determinatives list, the lexicon override, `vocative-001` and `personal-determiner-001`.
+  - *To* is a defective auxiliary. Seven entries now say plain form instead of bare infinitival. In `auxiliary-vp-ellipsis-001` and `infinitival-to-stranding-001`, *to* is the auxiliary before the ellipsis site.
+  - ⁺ phrases are applied in `phrase-001`, `clause-001` and the two absolute entries.
+- *About* is treated as a preposition, following the correctives page. That page gives no positive argument, and CGEL p. 431 lists *about* as an adverb.
+- Left for Brett:
+  - prepositional *less* (`data/lexicon/gold/prepositions.yaml`);
+  - *thou* and *ye*;
+  - the *consider* + AdjP⁺ example.
+- Corpus examples cite their original corpus locators. The English Web Treebank is added to `data/sources.yaml`. The OANC citation now covers the whole written component, not only Slate.

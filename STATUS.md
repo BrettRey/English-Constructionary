@@ -1,5 +1,5 @@
 # English Constructionary
-<!-- SUMMARY: Projectibility-first English construction dictionary, 394 constructions in four reader editions at brettreynolds.ca/constructionary/, with a lexicon layer and linked evidence · status: active · updated: 2026-11-19 -->
+<!-- SUMMARY: Projectibility-first English construction dictionary, 394 constructions in four reader editions at brettreynolds.ca/constructionary/, with a lexicon layer and linked evidence; 28 provisional entries of 2026-12-14 await Brett's review · status: active · updated: 2026-12-14 -->
 
 **Status:** Active development
 **Last updated:** 2026-11-19
@@ -66,10 +66,13 @@ See [the roadmap](docs/ROADMAP.md) for the entry, adjudication, and infrastructu
 - [ ] Split `adjective-001` (failure-mode: fat)
 - [x] Add Clause/VP backbone and primary Clause-type entries
 - [ ] Expand the Clause network with relative and content Clauses
+- [ ] Brett to review the 27 provisional entries of 14 December, `plus-phrase-001` and the revised `clause-analogue-001`, then build the site (`DECISIONS.md`, 2026-12-14)
 
 ---
 
 ## Session Log
+
+- **2026-12-14**: Drafted 27 provisional entries from the candidate triage, plus `plus-phrase-001`, with curious and teacher editions. Narrowed `clause-analogue-001`. Added examples to 22 existing entries and a lexicon profile for *more*. Applied the sweeps for *we/us/you*, *to* and ⁺ phrases. Not committed and not built: Brett's review comes first.
 
 - **2026-11-19** — Published the approved emphatic polarity response family and its three additional sources.
 

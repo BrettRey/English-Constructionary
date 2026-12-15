@@ -1,45 +1,40 @@
 id: clause-analogue-001
 status: draft
 drafted:
-  date: '2026-11-19'
-  model: claude-sonnet-5-5
+  date: '2026-12-14'
+  model: claude-opus-5-5
 curious:
-  title: Sentence-like phrases with no verb
-  summary: Some short phrases carry the meaning of a whole statement even though they contain no verb.
+  title: Sentence-like units with no head
+  summary: A few verbless units carry the meaning of a whole statement even though no part of them is in charge.
   body: |-
-    A notice reading <i>No entry</i> means something like "you may not enter." <i>What a disaster!</i> means something like "that's a disaster." Neither has a verb, yet we understand a full message. <i>Dinner over, they resumed their game</i> works the same way: it tells us the dinner was over.
+    In <i>The finer the thread, the more expensive the piece</i>, each half pairs a degree phrase with a noun phrase, and neither part is the head of the half. Together the halves make a claim about how two things vary, with no verb.
 
-    This dictionary groups such phrases together. They get their clause-like meaning from the pattern they belong to and from the situation, not from a hidden verb. A clause here means a stretch of language built around a verb phrase, and these phrases aren't built that way. They also work only in particular frames, so an arbitrary scrap of words doesn't count.
+    This dictionary keeps such units apart from clauses, which are built around a verb phrase. It used to file phrases like <i>Dinner over</i> here too, but those now count as headed phrases of a separate kind. Short utterances such as <i>No entry</i> and <i>What a disaster!</i> are still listed here, and whether they belong is an open question.
   examples:
+    - text: '[The finer the thread, and the more complex the pattern, the more expensive the piece.]'
+      from: entry
     - text: '[No entry].'
       from: entry
     - text: '[What a disaster]!'
       from: entry
-    - text: '[Dinner over], they resumed their game.'
-      from: entry
-    - text: They stood with [their hands above their heads].
-      from: entry
-  try: Think of a sign or a short exclamation with no verb. What full sentence does it stand for?
+  try: Make your own pair like <i>the sooner, the better</i>. What does it claim about two things?
 teacher:
-  summary: For advanced classes, verbless but clause-like utterances such as <i>No entry</i> and <i>Dinner over</i>.
-  explain: 'This dictionary groups together constructions with a clause-like interpretation but no VP in head function. Basic units may be non-headed; an expanded clause analogue can have another clause analogue as its head. CGEL calls these verbless clauses; this dictionary rejects that label, reserving Clause for structures with a VP head. Some have a subject-like expression plus a predicative expression (<i>their hands above their heads</i>; <i>Dinner over</i>). Others are a single NP, AdjP or PP whose subject or copular relation is recovered from the frame or the discourse (<i>What a disaster!</i>; <i>No entry</i>). This dictionary doesn''t posit a silent verb: the implicit predication or speech act is recovered in interpretation, not supplied by an unpronounced VP. Membership is construction-specific, so an arbitrary non-verbal fragment isn''t automatically included.'
-  terms: 'CGEL: verbless clause. This dictionary: clause-analogue, kept separate from Clause because it has no VP head.'
+  summary: For advanced classes, verbless units in which no part is the head, such as each half of <i>the finer the thread, the more expensive the piece</i>.
+  explain: 'This dictionary reserves Clause for structures with a VP head. A basic clause analogue has clause-like content and no head: each arm of a verbless comparative correlative has two Members. An expanded clause analogue can have another analogue as head, with an adjunct. Predications with a predicand and a non-verbal predicate, such as <i>Dinner over</i>, used to be listed here and are now headed ⁺ phrases. Single-phrase utterances such as <i>No entry</i> are still listed, with their status open. No silent verb is posited.'
+  terms: 'CGEL: verbless clause. This dictionary: ⁺ phrase when there is a predicand and a predicative head; clause analogue for a non-headed unit with clause-like content, or a headed expansion of one.'
   examples:
-    - text: They stood with [their hands above their heads].
-      from: entry
-    - text: '[Dinner over], they resumed their game.'
+    - text: '[The finer the thread, and the more complex the pattern, the more expensive the piece.]'
       from: entry
     - text: '[What a disaster]!'
       from: entry
     - text: '[No entry].'
-      from: entry
-    - text: '[Ed quite competent]?'
       from: entry
   watch_for:
     - A learner might assume <i>No entry</i> has a hidden verb in the sentence's structure, when this dictionary says the meaning is recovered without positing one.
-    - A learner might think any short fragment, such as a bare noun phrase naming something, carries clause-like meaning.
-  activity: Collect short verbless signs and exclamations from around the school. Students write the full-sentence meaning of each and say whether it's a command, a statement, an exclamation or a question.
+    - A learner might treat <i>Dinner over</i> as the same kind of unit as the halves of a comparative correlative, but it has a head and they don't.
+  activity: Students write three pairs on the model <i>the more, the merrier</i> and say what each claims about how the two things change together.
 checked:
-  date: '2026-11-19'
-  model: codex (gpt-6.2-sol)
-  result: pass
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: teacher.explain (contradiction, high); teacher.terms (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

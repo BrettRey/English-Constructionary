@@ -1,0 +1,51 @@
+id: optative-would-that-001
+name: "Optative <i>Would that</i>"
+pattern: "Clause[Head:VP[Head:V_aux would (no subject) + Comp:Clause[Marker:that + Clause (irrealis were or modal preterite)]]], main clause"
+type: mixed
+meanings:
+  '1':
+    definition: Expresses a wish that things were otherwise.
+    details: "<i>Would</i> stands first with no subject, and its complement is a <i>that</i>-clause. The verb of that clause is in a remote form: irrealis <i>were</i>, or a preterite modal such as <i>could</i>. CGEL lists it with two other optative main-clause constructions, the subjunctive (<i>Long live the Emperor</i>) and <i>may</i> before the subject (<i>May all your troubles be quickly resolved!</i>)."
+    examples:
+      - form: "[Would that life were so simple]!"
+        note: "Irrealis <i>were</i>. Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL15_4.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[Would that we could do something to induce people to use it]!"
+        note: "Preterite modal <i>could</i>. Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL21_2.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[Would that scientific proof were so easily obtained]."
+        note: "Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Kauffman/ch1.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "<i>Would</i> has no subject; the complement clause is introduced by <i>that</i> and has a remote verb form."
+relatedConstructions:
+  - id: if-only-wish-001
+    relationship: related-to
+    notes: "Another frame for a counterfactual wish."
+  - id: irrealis-were-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 944 [1iii]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Would that he were still alive!</i>, one of three optative constructions expressing wishes."
+kind:
+  provisional: true
+  projection:
+    target: "Subjectless <i>would</i> + <i>that</i>-clause predicts a wish reading and a remote verb form in the complement."
+    evidence: "CGEL's example (p. 944) and attested uses in OANC."
+    confidence: medium

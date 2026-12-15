@@ -1,0 +1,60 @@
+id: plus-phrase-001
+name: "⁺ Phrase: Predicative Head with an External Complement"
+pattern: "XP⁺[Comp_ext:NP or Clause (predicand) + Head:XP (predicate: AdjP, PP, NP, or AdvP)]"
+type: syntactic
+dimensions:
+  form: "A headed phrase whose head is a predicative AdjP, PP, NP, or AdvP and whose external complement is the predicand; there is no verb at the phrase's own level"
+  meaning: "The head phrase is predicated of the external complement, as it would be of a Subject in a copular Clause"
+  function: "Complement of a licensing preposition such as <i>with</i>, supplement, echo, or an independent evaluation, depending on the use construction"
+  distribution: "Restricted to licensed positions; it is not interchangeable with a Clause"
+meanings:
+  '1':
+    definition: Predicates a phrase of an external complement without a verb, inside a phrase headed by the predicate.
+    details: "CGEL calls these structures verbless clauses. This Constructionary follows Brett's ruling that there are no verbless clauses but there are ⁺ categories. In <i>with his back to the wall</i>, the PP <i>to the wall</i> is Head of a PP⁺ and the NP <i>his back</i> is its external complement. The category of the ⁺ phrase follows the head: AdjP⁺, PP⁺, NP⁺, AdvP⁺. A verb changes the analysis: <i>with the door opening</i> contains a Clause with a Subject and a VP Head. The predicand can be a Clause, as in the independent evaluation <i>Better to ask first</i>, where the infinitival follows the head. The name of that function is not settled. A ⁺ phrase differs from a nonce combination such as a gapping remnant (<i>NP+PP</i>), whose parts share no head."
+    examples:
+      - form: "They stood with [their hands above their heads]."
+        note: "PP⁺: the PP <i>above their heads</i> is Head and <i>their hands</i> is the external complement. Constructed illustration, formerly in clause-analogue-001."
+      - form: "[Dinner over], they resumed their game."
+        note: "PP⁺ in supplement function, with intransitive <i>over</i> heading the PP. Constructed illustration, formerly in clause-analogue-001."
+      - form: "[Ed quite competent]?"
+        note: "AdjP⁺ as an echo host. Constructed illustration, formerly in clause-analogue-001."
+      - form: "Kim was pleased. [Not so her brother]."
+        note: "AdvP⁺ joining negative <i>not so</i> to its NP predicand. Constructed illustration."
+      - form: "[Better to ask first]."
+        note: "AdjP⁺ with an infinitival predicand after the head. Constructed illustration."
+      - form: "We sat with [the door opening and closing]."
+        note: "Contrast: with a verb the complement of <i>with</i> is a Clause, not a ⁺ phrase. Constructed illustration."
+constraints:
+  - type: head
+    description: "The head is a predicative AdjP, PP, NP, or AdvP. If the predicate is verbal, the constituent is a Clause."
+  - type: structural
+    description: "The predicand is an external complement of the head, not a Subject; no silent verb or copula is posited."
+  - type: syntactic
+    description: "Each ⁺ phrase is licensed by a use construction (a governing preposition, supplement function, an echo, an independent evaluative frame); an arbitrary NP followed by a predicative phrase is not thereby a ⁺ phrase."
+relatedConstructions:
+  - id: phrase-001
+    relationship: specialization-of
+    parthood: formal
+  - id: clause-analogue-001
+    relationship: related-to
+    notes: "Before the 2026-12-13 ruling, predicand-plus-predicate structures were filed under clause-analogue-001 as non-headed units. They are headed ⁺ phrases. Clause-analogue-001 keeps non-headed units such as comparative-correlative arms."
+  - id: clause-001
+    relationship: related-to
+    notes: "A Clause is headed by a VP. A ⁺ phrase has a predicative head of another category, so verbal absolutes remain Clauses."
+grounds:
+  - source: brett-judgment
+    locator: "2026-12-13, review of the CGEL commentary departures"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "“My position is there are no verbless clauses, but there are + categories”; “Kim fond of cats is AdjP+.” The commentary he reviewed analyses <i>his back to the wall</i> as a PP⁺ headed by <i>to the wall</i>, with <i>his back</i> as external complement."
+  - source: cgel-2002
+    locator: "Ch. 14 §10, pp. 1266-68"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "CGEL analyses these structures as verbless clauses."
+kind:
+  provisional: true
+  projection:
+    target: "Identifying a ⁺ phrase predicts a predication relation between the external complement and the head, the head's category for external distribution, and the absence of tense, auxiliaries, and VP complementation; adding a verb changes the category to Clause."
+    evidence: "Brett's 2026-12-13 ruling, applied in this Constructionary across <i>with</i>-complements, supplements, independent evaluations, and <i>Not so</i> predications. The constructed illustrations show each head category and the verbal contrast. The use constructions are separate entries."
+    confidence: medium

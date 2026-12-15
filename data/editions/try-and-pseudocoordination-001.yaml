@@ -1,0 +1,39 @@
+id: try-and-pseudocoordination-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: Try and do it
+  summary: <i>Try and</i> means the same as <i>try to</i>, even though it uses <i>and</i>.
+  body: |-
+    <i>I'll try and call you</i> sounds like two actions joined by <i>and</i>, but it isn't. It doesn't say that I will call: only that I will try. So it works like <i>try to</i>.
+
+    It only works with the bare form <i>try</i>. <i>She tries and calls</i> is two actions, and so is <i>We try hard and call</i>.
+  examples:
+    - text: I don't feel it's appropriate to [try and dictate] someone's behavior in their own apartment, but the smell drives me nuts.
+      from: entry
+    - text: In a highly significant move Afghan Pashtun tribes along the Pakistan border warned the Taliban in Quetta and Chaman that if they [try and disrupt] the elections, they would be resisted.
+      from: entry
+  try: Change <i>I try and help</i> to the third person. Does it still mean "try to help"?
+teacher:
+  summary: <i>Try and</i> + plain form, a subordinative construction that looks like coordination.
+  explain: In <i>try and dictate</i>, <i>and</i> introduces a non-finite complement of <i>try</i>, as <i>to</i> would. There is no entailment that the second action happens. <i>Try</i> must be the bare form (plain form or plain present) with nothing between it and <i>and</i>, and the following verb is a plain form. CGEL pairs it with <i>be sure and</i>.
+  terms: 'Pseudo-coordination: coordinator form, subordinative function.'
+  examples:
+    - text: I don't feel it's appropriate to [try and dictate] someone's behavior in their own apartment, but the smell drives me nuts.
+      from: entry
+    - text: In a highly significant move Afghan Pashtun tribes along the Pakistan border warned the Taliban in Quetta and Chaman that if they [try and disrupt] the elections, they would be resisted.
+      from: entry
+  contrasts:
+    - text: She always tries and does her best.
+      from: constructed
+  watch_for:
+    - A learner might inflect both verbs, as in <i>tried and called</i>, expecting the same meaning.
+    - A learner might not know that <i>try and</i> is slightly more informal than <i>try to</i>.
+  activity: Students test sentences with <i>try and</i> by changing the tense of <i>try</i>, then decide which still mean "try to".
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: teacher.watch_for (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none. A recheck by Codex (same model, no write) on the revised text raised further high-severity flags, also fixed: curious.body (contradiction): the attempt is now the speaker''s, matching the example.'

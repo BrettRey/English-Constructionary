@@ -1,0 +1,38 @@
+id: if-not-escalation-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: Many, if not most
+  summary: <i>Many, if not most</i> says "many" and hints it might be "most".
+  body: |-
+    <i>Many models, if not most, have had cosmetic surgery.</i> The writer commits to "many" and leaves "most" open.
+
+    The second expression has to be stronger than the first. It works beyond numbers too: <i>extremely difficult, if not impossible</i>.
+  examples:
+    - text: '[Many models, if not most,] have had cosmetic surgery.'
+      from: entry
+    - text: However, it is [extremely difficult, if not impossible,] to predict how proteins interact with each other.
+      from: entry
+  try: 'Finish: <i>Some, if not ...</i>. What can go in the gap, and what can''t?'
+teacher:
+  summary: <i>X, if not Y</i>, asserting X and leaving open a stronger Y on the same scale.
+  explain: <i>Some</i> implicates "not all"; <i>if not all</i> cancels that. Y must be stronger than X on the same scale, so CGEL stars <i>few if not many</i>. The scale can be quantity or another gradable property (<i>difficult, if not impossible</i>).
+  terms: Scale; implicature.
+  examples:
+    - text: For [many, if not most,] applications, each ply in a bundle is marked with a sticker to indicate the actual garment to which the piece belongs.
+      from: entry
+    - text: '[Many models, if not most,] have had cosmetic surgery.'
+      from: entry
+    - text: However, it is [extremely difficult, if not impossible,] to predict how proteins interact with each other.
+      from: entry
+  watch_for:
+    - A learner might put the weaker term second, as in <i>all, if not some</i>.
+    - A learner might read <i>if not</i> as "unless".
+  activity: Students build <i>X, if not Y</i> pairs from scales (warm, hot; some, all; hard, impossible) and test whether reversing them works.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

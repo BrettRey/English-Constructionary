@@ -7,7 +7,7 @@ curious:
   title: Letting someone do something
   summary: <i>Let</i> can be followed by a person and then a plain verb to say that an action is allowed to go ahead.
   body: |-
-    In <i>They let Jo use the key</i>, the speakers allow Jo to do something. The pattern is <i>let</i>, then the person, then the verb in its plain form, as in <i>use</i>.
+    In <i>They let Jo use the key</i>, the people called <i>they</i> allow Jo to do something. The pattern is <i>let</i>, then the person, then the verb in its plain form, as in <i>use</i>.
 
     The meaning is permission. The action is presented as allowed to proceed. Some other ways of giving permission work a little differently. For example, you can say <i>Jo was allowed to use the key</i>, but the ordinary passive with <i>let</i> and <i>to</i> isn't available in this use.
   examples:
@@ -18,8 +18,8 @@ curious:
   try: Say <i>They let Jo use the key</i>. Who is giving permission, and who gets to act?
 teacher:
   summary: Helps explain <i>let</i> plus a person plus a plain verb as permission, and why it lacks the passive that <i>allow</i> has.
-  explain: 'In this use, <i>let</i> takes an NP and a bare infinitival: <i>let Jo use the key</i>. The sentence presents an action as permitted or allowed to proceed. The verb after the NP is in the plain form, and <i>let</i> licenses it directly. The passive behaves differently from other permission verbs. An ordinary verbal passive with <i>let</i> and <i>to</i> is unavailable in this use, unlike <i>Jo was allowed to use the key</i>. Teaching <i>let</i> beside <i>allow</i> makes the difference easy to see.'
-  terms: The bare infinitival is sometimes called a bare infinitive. This dictionary also calls the form after <i>Jo</i> the plain form of the verb.
+  explain: 'In this use, <i>let</i> takes an NP and a plain-form non-finite clause: <i>let Jo use the key</i>. The sentence presents an action as permitted or allowed to proceed. The verb after the NP is in the plain form, and <i>let</i> licenses it directly. The passive behaves differently from other permission verbs. An ordinary verbal passive with <i>let</i> and <i>to</i> is unavailable in this use, unlike <i>Jo was allowed to use the key</i>. Teaching <i>let</i> beside <i>allow</i> makes the difference easy to see.'
+  terms: This dictionary calls the clause after <i>Jo</i> a plain-form non-finite clause. CGEL calls it a bare infinitival, and textbooks a bare infinitive.
   examples:
     - text: They [let Jo use the key].
       from: entry
@@ -44,6 +44,7 @@ child:
       from: entry
   play: Finish this sentence three ways, with a different person and a different action each time. <i>My teacher lets ...</i> Then read your three sentences aloud to a friend.
 checked:
-  date: '2026-11-19'
-  model: codex (gpt-6.2-sol)
-  result: pass
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (unsupported, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none. A recheck by Codex (same model, no write) on the revised text raised further high-severity flags, also fixed: teacher.terms (unsupported): the entry now grounds CGEL''s term bare infinitival (p. 65 [1ii]).'

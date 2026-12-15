@@ -6,7 +6,7 @@ records:
       - id: modal
         label: Modal auxiliary
         example: "Need we leave?"
-        note: "Modal need takes a bare infinitival and can invert with the subject directly. It chiefly occurs in non-affirmative contexts and is uncommon in American English."
+        note: "Modal need takes a plain-form complement and can invert with the subject directly. It chiefly occurs in non-affirmative contexts and is uncommon in American English."
         links:
           - construction: modal-plain-complement-001
             relationship: occurs-in
@@ -2374,7 +2374,7 @@ records:
             relation: cites
   - lemma: to
     source-pos: particle
-    category: infinitival marker
+    category: verb (auxiliary; to-form only)
     uses:
       - id: infinitive
         label: Introducing a plain verb
@@ -3696,3 +3696,24 @@ records:
           - source: fillmore-calendar
             locator: Discussion of this, next and last with periods, recurrent subdivisions and after/before
             relation: discusses
+  - lemma: more
+    source-pos: det
+    category: determinative
+    uses:
+      - id: once-more
+        label: "Repetition: once more"
+        example: "It has now been beautifully restored, and is used for services once more."
+        note: "Once more means “again”. More is a determinative, as in all its uses. Provisional analysis: more is the head and once gives the size of the increment, like the measure in two centimetres wider. Open American National Corpus, travel guide (written_2/travel_guides/berlitz2/Berlin-WhereToGo.txt)."
+        links:
+          - construction: differential-measure-comparative-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/Berlin-WhereToGo.txt"
+            relation: attests
+            bears-on: attestation
+          - source: brett-judgment
+            locator: "2026-12-12"
+            relation: adjudicates
+            bears-on: category-assignment
+            note: "More and less are always determinatives."

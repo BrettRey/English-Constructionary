@@ -1,0 +1,47 @@
+id: pro-predicative-so-001
+name: "Pro-predicative <i>so</i>: <i>remained so</i>"
+pattern: "VP[Head:V (seem, remain, become; marginally be) + PredComp:AdvP[Head:Adv so]], with <i>so</i> anaphoric to a predicative"
+type: mixed
+meanings:
+  '1':
+    definition: Repeats a property already ascribed, so that <i>remained so</i> means “remained that way”.
+    details: "<i>So</i> is the predicative complement of a complex-intransitive verb and stands for a predicative expression in the preceding discourse. The antecedent is usually an AdjP, but an NP is possible: <i>The bible was already a symbol of class struggle, and remained so</i>. With <i>be</i> the same reduction is usually made by ellipsis (<i>Kim was enthusiastic and Pat was too</i>), though <i>so</i> isn't excluded, as in the conditional <i>if this be so</i>. This use differs from <i>so</i> standing for a whole proposition after verbs like <i>think</i>."
+    examples:
+      - form: "They were very happy at that time, or at least they [seemed so]."
+        note: "AdjP antecedent. CGEL's example (p. 1537 [63i])."
+      - form: "The bible was already a symbol of class struggle, and [remained so] for a long time."
+        note: "NP antecedent. CGEL's example (p. 1537 [63ii])."
+      - form: "[If this be so], the exclamation Dear knows may have originated in a phrase which meant the devil knows."
+        note: "With subjunctive <i>be</i>. Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL23_2.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "<i>So</i> is a predicative complement, of a verb that takes one."
+  - type: semantic
+    description: "The antecedent is a predicative expression, not a proposition."
+relatedConstructions:
+  - id: anaphoric-propositional-so-001
+    relationship: related-to
+    notes: "<i>So</i> standing for a proposition (<i>I think so</i>)."
+  - id: naming-so-001
+    relationship: related-to
+    notes: "<i>So</i> standing for a linguistic expression."
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: "The complex-intransitive frame in which <i>so</i> is the predicative complement."
+grounds:
+  - source: cgel-2002
+    locator: "p. 1537 [63]"
+    relation: discusses
+    bears-on: projection
+    note: "Pro-predicative <i>so</i> functions as predicative complement; the antecedent is most often an AdjP, but an NP is possible. With <i>be</i>, comparable reduction usually takes the form of ellipsis, but <i>so</i> is not altogether excluded."
+kind:
+  provisional: true
+  projection:
+    target: "<i>So</i> as predicative complement predicts an antecedent predicative (AdjP or NP) in the preceding discourse and a property reading; it doesn't predict a propositional antecedent."
+    evidence: "CGEL's analysis (p. 1537) and an attested conditional use in OANC."
+    confidence: medium

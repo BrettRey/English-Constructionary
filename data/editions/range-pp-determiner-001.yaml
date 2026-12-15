@@ -1,0 +1,43 @@
+id: range-pp-determiner-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: Between two and five
+  summary: <i>Between two and five meetings</i> gives a range for the number of meetings, and <i>between two and five</i> does the work of a determiner.
+  body: |-
+    Sometimes a writer knows only that a number falls in a range. English lets a prepositional phrase stand before the noun to say so: <i>between two and five meetings</i>, <i>from ten to fifteen judges</i>.
+
+    Neither number is in charge here. <i>Between</i> takes both numbers joined by <i>and</i>, and <i>from</i> takes one number plus a <i>to</i>-phrase. The same words can mean something else: <i>between 1910 and 1935</i> names years, not a quantity, so it tells us when, not how many.
+  examples:
+    - text: Atta reportedly had [between two and five] meetings with Bin Ladin before leaving Kandahar and was the only 9/11 hijacker who knew the entire scope of the operation from the outset.
+      from: entry
+    - text: '[from ten to fifteen] judges'
+      from: entry
+    - text: The dominant figure [between 1910 and 1935] was Eleftherios Venizelos, a Cretan politician who was prime minister several times.
+      from: entry
+  try: Find a phrase with <i>between</i> in today's news. Does it count something, or does it say when or where?
+teacher:
+  summary: <i>Between</i> X <i>and</i> Y and <i>from</i> X <i>to</i> Y as determiners giving a numerical range.
+  explain: '<i>Between</i> takes an <i>and</i>-coordination of cardinals; <i>from</i> takes a cardinal and a <i>to</i>-PP. Because neither cardinal can head the determiner, the PP itself fills determiner function: <i>[between two and five] meetings</i>. With year names or after verbs of extent (<i>range</i>, <i>vary</i>, <i>last</i>), the same strings are adjuncts or complements of the verb, not determiners.'
+  terms: Range determiner; endpoint (each of the two cardinals).
+  examples:
+    - text: Atta reportedly had [between two and five] meetings with Bin Ladin before leaving Kandahar and was the only 9/11 hijacker who knew the entire scope of the operation from the outset.
+      from: entry
+    - text: Nancy Kelly of Greater Boston Legal Services estimates that Newhoff spent [between 500 and 750] hours on pro bono in 2001 on 40 cases she took through Kelly's office.
+      from: entry
+    - text: '[from ten to fifteen] judges'
+      from: entry
+  contrasts:
+    - text: The dominant figure [between 1910 and 1935] was Eleftherios Venizelos, a Cretan politician who was prime minister several times.
+      from: entry
+  watch_for:
+    - A learner might write <i>between two to five</i>, mixing the two patterns.
+    - A learner might read every <i>between</i> phrase as a count, including those with dates.
+  activity: Students sort phrases with <i>between</i> and <i>from ... to</i> into those that count the following noun and those that locate something in time or space.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.summary (contradiction, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

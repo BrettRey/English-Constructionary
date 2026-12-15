@@ -1,0 +1,41 @@
+id: numerical-pp-determiner-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: About forty, over a million
+  summary: Words like <i>about</i> and <i>over</i> can sit in front of a number and say roughly how many, or at least how many.
+  body: |-
+    In <i>about 850 wolves</i>, the words <i>about 850</i> fill the slot before the noun that <i>the</i> or <i>some</i> can fill, and here they tell us how many. This dictionary treats <i>about</i> as a preposition, with the number as its complement, although CGEL calls it an adverb.
+
+    The same goes for <i>over six years</i> or <i>in excess of ninety delegates</i>, which set a floor rather than an estimate. Only a few prepositions work like this, and they need a number after them. <i>Over a year</i> has no number, and it behaves like an ordinary phrase.
+  examples:
+    - text: There are only [about 850] wolves in the West, but there are an estimated 31,000 mountain lions.
+      from: entry
+    - text: I have been shopping there for [over six] years now.
+      from: entry
+  try: Say how long you have lived where you live now, first with <i>about</i>, then with <i>over</i>. Which one commits you to more?
+teacher:
+  summary: Prepositional phrases with a cardinal complement in determiner function, for approximation and bounds.
+  explain: 'A small set of prepositions (<i>about</i>, <i>around</i>, <i>over</i>, <i>under</i>, <i>up to</i>, <i>close to</i>, <i>in excess of</i>) takes a cardinal and the resulting PP functions as determiner: <i>[over six] years</i>. <i>About</i> and <i>around</i> approximate; <i>over</i> and <i>in excess of</i> give a lower bound; <i>under</i> and <i>up to</i> an upper one. With a noun phrase complement, as in <i>over a year</i>, the PP is not a determiner. CGEL lists <i>about</i> among adverbs; this dictionary treats it as a preposition.'
+  terms: 'Determiner is the function; the PP is its realisation. Cardinal: a number word or numeral.'
+  examples:
+    - text: There are only [about 850] wolves in the West, but there are an estimated 31,000 mountain lions.
+      from: entry
+    - text: My dog has been sick for [about 3] days now.
+      from: entry
+    - text: I have been shopping there for [over six] years now.
+      from: entry
+  contrasts:
+    - text: I spent [over a year] here.
+      from: entry
+  watch_for:
+    - A learner might expect <i>over a year</i> to work like <i>over six years</i>; without a number the PP is not a determiner.
+    - A learner might use <i>over</i> where an exact number is needed, as in a form asking for a precise count.
+  activity: Give students a set of statistics. They rewrite each one with an approximating preposition and with a bounding one, then explain the difference in what is claimed.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (overstated, high); teacher.watch_for (new_judgment, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none. A recheck by Codex (same model, no write) on the revised text raised further high-severity flags, also fixed: curious.body (unsupported) reworded.'

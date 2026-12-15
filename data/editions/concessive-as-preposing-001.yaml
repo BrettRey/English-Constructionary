@@ -1,0 +1,38 @@
+id: concessive-as-preposing-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: Strange as it seems
+  summary: <i>Strange as it seems</i> means "although it seems strange", with the describing word moved to the front.
+  body: |-
+    Some sentences concede a point by moving a describing word to the front and adding <i>as</i>: <i>Unlikely as it seems now, these islands were once at center stage.</i> The meaning is "although it seems unlikely".
+
+    A verb can come first too, when <i>may</i> follows the subject: <i>Try as they may to flirt</i> means "however hard they try". Part of the original phrase can stay behind, like <i>to flirt or show off</i>.
+  examples:
+    - text: '[Try as they may to flirt or show off], she easily slips away from their advances.'
+      from: entry
+    - text: '[Unlikely as it seems now], at one time these sugar islands were close to center stage as the great powers of Europe warred fiercely for world commercial domination.'
+      from: entry
+  try: Turn <i>Although it is important, it is not enough</i> into a sentence starting <i>Important as ...</i>.
+teacher:
+  summary: Concessive adjunct formed by preposing a predicate before <i>as</i>.
+  explain: 'The predicate (an AdjP after <i>be</i> or <i>seem</i>, or a plain-form VP after a modal) is preposed before <i>as</i>, leaving a gap after the verb. The unit functions as a concessive adjunct: <i>Important as it is</i> = "although it is important". <i>May</i> in <i>Strange as it may seem</i> repeats the concessive modality rather than adding possibility.'
+  terms: Preposing; concessive adjunct; gap.
+  examples:
+    - text: '[Try as they may to flirt or show off], she easily slips away from their advances.'
+      from: entry
+    - text: '[Unlikely as it seems now], at one time these sugar islands were close to center stage as the great powers of Europe warred fiercely for world commercial domination.'
+      from: entry
+    - text: '[Important as it is in this transition period], it is no substitute for a systemic change.'
+      from: entry
+  watch_for:
+    - A learner might expect the adjective in both places; once it moves to the front, a gap is left after the verb.
+    - A learner might read <i>as</i> as "because" here.
+  activity: Students rewrite <i>although</i>-clauses as preposed <i>as</i>-clauses and discuss which ones resist the change and why.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none. A recheck by Codex (same model, no write) on the revised text raised further high-severity flags, also fixed: teacher.watch_for (new_judgment) reworded.'

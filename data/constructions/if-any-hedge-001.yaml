@@ -1,0 +1,54 @@
+id: if-any-hedge-001
+name: "Hedged Limit <i>few if any</i>, <i>little if any</i>"
+pattern: "DP[Head:D (few or little) + Mod:PP[Head:P if + Comp:DP[Head:D any]]], or with the PP delayed after the head noun"
+type: mixed
+meanings:
+  '1':
+    definition: Says that there are few or none, or little or none, allowing that the amount may be zero.
+    details: "<i>Few</i> on its own implicates that there are some. <i>If any</i> cancels that implicature without asserting that there are none. The first term must be <i>few</i> or <i>little</i>, not <i>a few</i>: CGEL stars <i>A few if any of them did as well as Kim</i>. The PP can be set off by commas or delayed after the noun (<i>Few guests, if any, will arrive on time</i>)."
+    examples:
+      - form: "The Latin, Greek, or Old English roots are readily discernible (though I cannot explain the -etz in the last case), and generate [few if any] metaphorical overtones."
+        note: "Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL23_1.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Opponents of today's rulers have [few, if any,] ways to participate in the existing political system."
+        note: "Set off by commas. Open American National Corpus, 9/11 Commission Report."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/911report/chapter-2.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "The determinative modified is <i>few</i> or <i>little</i>; <i>a few</i> is excluded."
+  - type: semantic
+    description: "<i>If any</i> cancels the implicature that the amount is non-zero."
+relatedConstructions:
+  - id: if-not-escalation-001
+    relationship: related-to
+    notes: "<i>If not</i> cancels an upper-bound implicature instead."
+  - id: all-but-exceptive-001
+    relationship: related-to
+    notes: "CGEL groups both with other PPs modifying a determinative (p. 433 [8])."
+  - id: proportional-quantity-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 367 [32], [34ii]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Few if any / indeed none of them did as well as Kim</i>; the implicature of <i>few</i> can be cancelled. <i>A few if any ...</i> is starred."
+  - source: cgel-2002
+    locator: "p. 433 [8i]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>Few, if any, guests will arrive on time</i>, a PP in post-head modifier function in the DP, with the delayed alternant <i>Few guests, if any, ...</i>."
+kind:
+  provisional: true
+  projection:
+    target: "<i>If any</i> after <i>few</i> or <i>little</i> predicts a reading compatible with zero, exclusion after <i>a few</i>, and an alternant with the PP after the noun."
+    evidence: "CGEL's analysis and judgments (pp. 367, 433) and attested uses in OANC."
+    confidence: high

@@ -1,0 +1,49 @@
+id: negative-any-more-than-001
+name: "Negative <i>any more than</i>: <i>Kim wouldn't, any more than Pat would</i>"
+pattern: "Clause[negative ... + Adjunct:DP[Mod:DP any + Head:D more + Comp:PP[than + Clause (reduced comparative)]]]"
+type: mixed
+meanings:
+  '1':
+    definition: Says that the main clause is false, just as the clause after <i>than</i> is false, without comparing degrees.
+    details: "<i>The horses were no more on parade than was their driver</i> means that neither was on parade. CGEL notes that <i>more</i> is in modifier function here but the usual degree meaning has effectively been lost. With <i>any</i>, the main clause needs its own negation. When the <i>than</i>-clause states something obviously false, the effect is to emphasise the negative: <i>Social invention did not have to await social theory any more than the use of the warmth of a fire had to await Lavoisier</i>. <i>More</i> is a determinative in this use as in others (Brett, 2026-12-12)."
+    examples:
+      - form: "We all know that young parents can't resist these fashions [any more than they can resist the new clothing styles that come along], but where will it all end?"
+        note: "Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL22_1.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Kim wouldn't do anything prematurely or in bad taste [any more than Pat would]."
+        note: "CGEL's example (p. 1133 [33ii])."
+constraints:
+  - type: syntactic
+    description: "With <i>any</i>, the main clause is negative."
+  - type: semantic
+    description: "Both the main clause and the <i>than</i>-clause are understood as negated; no degree is compared."
+relatedConstructions:
+  - id: metalinguistic-more-than-001
+    relationship: related-to
+  - id: comparative-er-001
+    relationship: related-to
+    notes: "The ordinary comparison of degree, from which this idiom differs."
+  - id: aspectual-any-more-001
+    relationship: related-to
+    notes: "Another use of <i>any more</i> without a quantity reading."
+grounds:
+  - source: cgel-2002
+    locator: "p. 1133 [33]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>No/any more than</i> + comparative clause: <i>The horses were no more on parade than was their driver</i>; <i>Kim wouldn't do anything prematurely or in bad taste any more than Pat would</i>. The usual degree meaning has effectively been lost."
+  - source: brett-judgment
+    locator: "2026-12-12"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "<i>More</i> and <i>less</i> are always determinatives."
+kind:
+  provisional: true
+  projection:
+    target: "Negative + <i>any more than</i> predicts that both clauses are understood as false, no degree comparison, and an emphatic effect when the <i>than</i>-clause is obviously false."
+    evidence: "CGEL's analysis (p. 1133) and an attested use in OANC."
+    confidence: medium

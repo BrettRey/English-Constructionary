@@ -1,0 +1,69 @@
+id: range-pp-determiner-001
+name: "Range PP Determiner: <i>between</i> X <i>and</i> Y, <i>from</i> X <i>to</i> Y"
+pattern: "NP[Det:PP[Head:P between + Comp:Coordination (cardinal DP and cardinal DP)] + Head:Nom] or NP[Det:PP[Head:P from + Comp:DP (cardinal) + Comp:PP[to + DP (cardinal)]] + Head:Nom]"
+type: syntactic
+meanings:
+  '1':
+    definition: Gives a range within which the number of the head nominal's referents falls.
+    details: "<i>Between</i> takes a coordination of cardinals as its complement; <i>from</i> takes two complements, a cardinal and a <i>to</i>-PP. Neither cardinal can be the head of the determiner, so the PP is the determiner. The same strings have other uses: with year names (<i>between 1910 and 1935</i>) or after verbs of extent such as <i>range</i>, <i>vary</i> and <i>last</i>, the PP is an adjunct or a complement of the verb, not a determiner."
+    examples:
+      - form: "Atta reportedly had [between two and five] meetings with Bin Ladin before leaving Kandahar and was the only 9/11 hijacker who knew the entire scope of the operation from the outset."
+        note: "Open American National Corpus, 9/11 Commission Report."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/911report/chapter-13.4.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Nancy Kelly of Greater Boston Legal Services estimates that Newhoff spent [between 500 and 750] hours on pro bono in 2001 on 40 cases she took through Kelly's office."
+        note: "Open American National Corpus, government text."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/government/Media/The_State_of_Pro_Bono.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[from ten to fifteen] judges"
+        note: "CGEL's example of a PP determiner (p. 357 [6])."
+      - form: "The dominant figure [between 1910 and 1935] was Eleftherios Venizelos, a Cretan politician who was prime minister several times."
+        note: "Contrast: a temporal PP with year names, not a determiner. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/Athens-History.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: head
+    description: "The endpoints are cardinal DPs. With NP endpoints (<i>between ten months and a year</i>) the PP is not a determiner."
+  - type: structural
+    description: "<i>Between</i> requires an <i>and</i>-coordination; <i>from</i> requires the second endpoint in a <i>to</i>-PP."
+relatedConstructions:
+  - id: minor-determiner-001
+    relationship: specialization-of
+    parthood: functional
+  - id: numerical-pp-determiner-001
+    relationship: related-to
+    notes: "Sibling PP determiner with a single cardinal."
+  - id: matched-bare-endpoints-001
+    relationship: related-to
+    notes: "Bare-NP endpoints (<i>from door to door</i>) are not quantities and form no determiner."
+grounds:
+  - source: cgel-2002
+    locator: "p. 357 [6]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>between fifty and sixty tanks</i>, <i>from ten to fifteen judges</i> among the PP determiners."
+  - source: cgel-2002
+    locator: "p. 433, PPs in lieu of DPs"
+    relation: discusses
+    bears-on: category-assignment
+    note: "In these two there can be no question of treating the numerals as head: <i>between</i> takes a coordination, and <i>from</i> takes a numeral and a <i>to</i>-PP."
+  - source: cgel-2002
+    locator: "p. 646 [35]-[36]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>between forty and fifty novels</i> as determiner, against <i>I spent between ten months and a year here</i>, where the PP is object."
+kind:
+  provisional: true
+  projection:
+    target: "A range PP in determiner position predicts two quantity endpoints, the nominal's number as selected by the endpoints, and a reading on which the count falls inside the range; temporal or verb-complement uses of the same strings predict no determiner."
+    evidence: "CGEL's analysis (pp. 357, 433, 646) and attested determiner and non-determiner uses in OANC."
+    confidence: medium

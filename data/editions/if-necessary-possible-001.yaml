@@ -1,0 +1,38 @@
+id: if-necessary-possible-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: If necessary
+  summary: <i>If necessary</i> means "if it is necessary to do what the sentence says".
+  body: |-
+    <i>Lethal force might be used if necessary</i> means "if it is necessary to use lethal force". The words <i>if necessary</i> say nothing about what is necessary; the rest of the sentence supplies it.
+
+    Only two adjectives work this way, <i>necessary</i> and <i>possible</i>, and only after a few words such as <i>if</i>, <i>when</i>, <i>whenever</i> and <i>wherever</i>.
+  examples:
+    - text: The authority was to capture, not kill, though lethal force might be used [if necessary].
+      from: entry
+    - text: I will be in Houston on May 11th and would like to visit with you in early afternoon [if possible].
+      from: entry
+  try: Try <i>if useful</i> in place of <i>if necessary</i>. Does it sound as natural?
+teacher:
+  summary: <i>If</i>, <i>when(ever)</i>, <i>where(ver)</i> + <i>necessary</i> or <i>possible</i>, with the predicand recovered from the main clause.
+  explain: 'CGEL describes this as a restricted reduction: only <i>necessary</i> and <i>possible</i>, only after <i>if</i>, <i>when(ever)</i>, <i>where(ver)</i> and marginally <i>unless</i>. The missing predicand is a proposition from the main clause. CGEL calls the complement a verbless clause; this dictionary takes the AdjP as the direct complement of the preposition.'
+  terms: Predicand; reduced complement.
+  examples:
+    - text: The authority was to capture, not kill, though lethal force might be used [if necessary].
+      from: entry
+    - text: Fume and canopy hoods over the test areas must be used [whenever necessary].
+      from: entry
+    - text: I will be in Houston on May 11th and would like to visit with you in early afternoon [if possible].
+      from: entry
+  watch_for:
+    - A learner might extend the pattern to other adjectives; this dictionary restricts it to <i>necessary</i> and <i>possible</i>.
+    - A learner might look for what is necessary inside the phrase; it comes from the main clause.
+  activity: Students expand each <i>if necessary</i> and <i>wherever possible</i> in a text into a full clause and check that the expansion matches the main clause.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: teacher.watch_for (unsupported, high); teacher.watch_for (new_judgment, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

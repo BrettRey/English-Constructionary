@@ -1,0 +1,56 @@
+id: not-so-contrast-001
+name: "Contrastive <i>Not so</i>: <i>not so her brother</i>"
+pattern: "AdvP⁺[Head:AdvP[not + so] + Comp_ext:NP (predicand, after the head)], or <i>not so</i> + PP"
+type: mixed
+meanings:
+  '1':
+    definition: Denies of a new predicand what the preceding clause said of another, with the new predicand last.
+    details: "<i>So</i> stands for the predication of the previous clause, and <i>not</i> reverses it: <i>Jo was hard-working ...; not so her brother</i> means that her brother wasn't. The NP after <i>not so</i> is the predicand. This Constructionary analyses the unit as an AdvP⁺, following Brett's ruling that there are no verbless clauses (2026-12-13); CGEL calls it a reduced main clause headed by <i>so</i>. A PP can take the place of the NP, restricting the denial to a circumstance (<i>Not so in the original</i>)."
+    examples:
+      - form: "[Not so the cante chico (light song)], a more animated version performed in tablaos (floor shows) on the Costa Blanca."
+        note: "The predicand is an NP after <i>not so</i>. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/CostaBlanca-WhatToDo.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[Not so for the equality of all human beings]."
+        note: "PP variant. Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Fletcher/ch5.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Jo was hard-working and well regarded by her colleagues; [not so her brother]."
+        note: "CGEL's example (p. 1537 [64v])."
+constraints:
+  - type: position
+    description: "<i>Not so</i> comes first and the predicand or PP follows it."
+  - type: semantic
+    description: "<i>So</i> is anaphoric to a predication in the preceding discourse."
+relatedConstructions:
+  - id: plus-phrase-001
+    relationship: specialization-of
+    parthood: formal
+  - id: so-neither-inversion-001
+    relationship: related-to
+    notes: "<i>So/neither</i> + auxiliary + subject extends a predication to a new subject with a verb."
+  - id: pro-predicative-so-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 1537 [64v]"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "<i>Jo was hard-working and well regarded by her colleagues; not so her brother</i>: reduced main clauses with <i>so</i> as head."
+  - source: brett-judgment
+    locator: "2026-12-13"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "“My position is there are no verbless clauses, but there are + categories.”"
+kind:
+  provisional: true
+  projection:
+    target: "<i>Not so</i> + NP after a clause predicts that the preceding predication is denied of the NP's referent, with the predicand last and no verb; a PP in place of the NP restricts the denial."
+    evidence: "CGEL's example and description (p. 1537), Brett's ruling on ⁺ categories, and attested NP and PP uses in OANC."
+    confidence: medium

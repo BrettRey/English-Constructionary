@@ -1,0 +1,56 @@
+id: as-for-topic-001
+name: "Topic <i>as for</i>"
+pattern: "Clause[Adjunct:PP[Head:P as for + Comp:NP or gerund-participial Clause] + Clause]"
+type: mixed
+meanings:
+  '1':
+    definition: Introduces a new or contrasting topic at the front of a clause, which then says something about it.
+    details: "<i>As for</i> is a complex preposition. The PP comes first, before the subject, and the following clause need not contain any reference to the topic: <i>As for the heat</i> is followed by advice about using a thermometer. The PP can move on from a previous topic to a related one, which gives it a contrastive flavour. This entry may collapse into a card for the preposition if the front position and the topic reading turn out to follow from its lexical meaning."
+    examples:
+      - form: "[As for charter schools], I don't think we have enough information yet."
+        note: "Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/21/Article247_4474.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[As for firmness], I was reasonably sure that any of these experienced firms would build soundly."
+        note: "Moves through a list of criteria. Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Rybczynski/ch3.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[As for the heat], just be sure to use a thermometer."
+        note: "Before an imperative. English Web Treebank, answers text."
+        grounds:
+          - source: ewt
+            locator: "answers-20111108110012AAK8Azy_ans-0036"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: position
+    description: "The PP is clause-initial."
+  - type: pragmatic
+    description: "It shifts to, or contrasts, a topic; the following clause comments on it."
+relatedConstructions:
+  - id: speaking-of-topic-001
+    relationship: related-to
+    notes: "Topic introduction by a gerund-participial clause."
+  - id: what-about-topic-001
+    relationship: related-to
+  - id: left-dislocation-001
+    relationship: related-to
+    notes: "A front topic without a preposition, usually picked up by a pronoun."
+grounds:
+  - source: cgel-2002
+    locator: "p. 626 [22ii]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>As for your other objections, I'll return to them next week</i>, among PPs headed by <i>as</i>."
+kind:
+  provisional: true
+  projection:
+    target: "A clause-initial <i>as for</i> PP predicts a topic shift or contrast, a following clause that comments on the topic, and no requirement that the clause contain a pronoun for it."
+    evidence: "CGEL's example (p. 626) and attested uses in OANC and the English Web Treebank."
+    confidence: medium

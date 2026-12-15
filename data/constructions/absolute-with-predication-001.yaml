@@ -1,6 +1,6 @@
 id: absolute-with-predication-001
 name: "<i>with</i> Plus an Absolute Predication"
-pattern: PP[with + NP + participial or verbless predicate]
+pattern: "PP[with + Comp: ⁺ phrase (NP predicand + AdjP, PP, or NP predicate) or Clause with a participial VP]"
 type: mixed
 meanings:
   '1':
@@ -8,6 +8,10 @@ meanings:
     examples:
       - form: '[With the shutters closed], the room stayed cool.'
         note: Constructed illustration.
+      - form: We slept [with the door open].
+        note: "Constructed illustration. <i>With</i> takes a single AdjP⁺ complement: <i>open</i> heads it and <i>the door</i> is its external complement."
+      - form: We slept [with the door opening and closing all night].
+        note: "Constructed contrast. With a verb, the complement of <i>with</i> is a Clause with a Subject and a VP Head, not a ⁺ phrase."
 relatedConstructions:
   - id: pp-001
     relationship: specialization-of
@@ -16,6 +20,9 @@ relatedConstructions:
     relationship: related-to
   - id: what-with-circumstantial-001
     relationship: related-to
+  - id: plus-phrase-001
+    relationship: related-to
+    notes: "The verbless complement of <i>with</i> is a ⁺ phrase (Brett, 2026-12-13); a participial complement is a Clause."
 grounds:
   - source: cgel-2002
     locator: Ch. 14 §§8.3, 10(a)

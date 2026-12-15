@@ -11,6 +11,15 @@ meanings:
         note: Constructed after the CGEL model with a PP complement in one coordinate and a direct object in the other.
       - form: I am [interested in but worried about the new plan].
         note: Constructed example where different prepositions precede the delayed NP.
+      - form: "By 9:15, the number of FDNY personnel [en route to or present at] the scene was far greater than the commanding chiefs at the scene had requested."
+        note: "Two different predicative phrases share the delayed NP <i>the scene</i>. Open American National Corpus, 9/11 Commission Report."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/911report/chapter-9.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[A mother proud and a father equally proud] of the result."
+        note: "The <i>of</i>-PP completes both adjectives. Constructed illustration."
 relatedConstructions:
   - id: coordination-001
     relationship: specialization-of

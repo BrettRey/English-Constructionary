@@ -1,0 +1,55 @@
+id: better-to-evaluative-001
+name: "Independent <i>Better to</i>: Evaluative AdjP⁺ with an Infinitival Predicand"
+pattern: "AdjP⁺[Head:AdjP (better or worse) + Comp_ext:Clause (to-infinitival) (+ Comp_ind:PP[than + NP or infinitival])], independent"
+type: mixed
+meanings:
+  '1':
+    definition: Recommends a course of action, or ranks it above another, without a subject or a verb.
+    details: "The comparative adjective is the head, and the infinitival clause is the predicand it evaluates. This follows Brett's ruling that the unit is an AdjP⁺ with no silent subject or copula. He noted the parallel with the extraposed subject in <i>It is better to live one day as a lion</i> and left the function label of the infinitival open (2026-12-13). A <i>than</i>-standard can follow, as in the motto below. The ruling covers <i>better</i> and <i>worse</i> with an infinitival predicand. Other evaluative frames without a verb, such as <i>Too bad you won't make it</i> with a finite clause, are not yet ruled on; CGEL treats the comparable <i>Pity you can't stay</i> as ellipsis of <i>It's a</i>."
+    examples:
+      - form: "[Better to leave that to interior decorators and fashion designers], professions that architects regard with a mixture of disdain and envy."
+        note: "Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Rybczynski/ch3.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "The Duce’s motto of “[Better to live one day as a lion than 100 years as a sheep]” contrasted with the one he gave the country: “Believe, obey, fight. ”"
+        note: "With a <i>than</i>-standard. The spacing before the final quotation mark is the source's. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/HistoryItaly.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: head
+    description: "The head is <i>better</i> or <i>worse</i>; no copula or subject is present or posited."
+  - type: syntactic
+    description: "The predicand is a <i>to</i>-infinitival following the head."
+relatedConstructions:
+  - id: plus-phrase-001
+    relationship: specialization-of
+    parthood: formal
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: "The finite paraphrase <i>It is better to ...</i> has an extraposed subject."
+  - id: no-wonder-reaction-001
+    relationship: related-to
+    notes: "Another evaluative frame with no verb."
+grounds:
+  - source: brett-judgment
+    locator: "2026-12-13"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "The verbless motto <i>Better to live one day as a lion than 100 years as a sheep</i>: AdjP⁺ with the infinitival as post-head external complement, no silent subject or copula; Brett identified the parallel with an extraposed subject and left the function label open."
+  - source: cgel-2002
+    locator: "p. 1541 [76ii]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Pity you can't stay</i> analysed as ellipsis of <i>It's a</i>. It falls outside this entry's ruled scope."
+kind:
+  provisional: true
+  projection:
+    target: "Independent <i>better</i> or <i>worse</i> with a following infinitival predicts a recommendation or ranking of the infinitival's course of action, an optional <i>than</i>-standard, and no subject or tense."
+    evidence: "Brett's 2026-12-13 ruling and two attested OANC uses."
+    confidence: low

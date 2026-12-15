@@ -1,0 +1,64 @@
+id: naming-so-001
+name: "Naming <i>so</i>: <i>so called</i>, <i>so named</i>"
+pattern: "VP[Head:V (passive called, named, labelled) + PredComp:AdvP[Head:Adv so]], with <i>so</i> standing for a linguistic expression"
+type: mixed
+meanings:
+  '1':
+    definition: Says that something bears a name just mentioned, and may add why it bears it.
+    details: "<i>So</i> is the predicative complement of a naming verb such as <i>call</i> or <i>name</i>, and it stands for the expression itself rather than for what the expression denotes: <i>The ark module is so named</i> means “named <i>ark module</i>”. CGEL classes this as discourse deixis. The participial clause can follow the name directly as a supplement, with a <i>because</i>-clause giving the reason. Attributive <i>so-called</i> before a noun is a different pattern and isn't covered here."
+    examples:
+      - form: "Many family names are patronymics, [so called] because they are based on the first name of some long-ago father."
+        note: "Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL22_3.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "West Bow (said to be [so named] because it was within a bow’s length of the castle walls) and Candlemakers Row are streets leading away from Cowgate Head, at the end of Grassmarket."
+        note: "Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/WhereToEdinburgh.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Such front matter (as it is more commonly called in the U.S.), or prelims ([so called] in Britain), is usually written by the author (or one of them)."
+        note: "Beside the naming <i>as</i>-clause (naming-as-clause-001). Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL15_4.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "That is the main reason Beijing disbanded the 1995 council and formed the [so-called] provisional Legco, which is dominated by appointed pro-China politicians."
+        note: "Contrast: attributive <i>so-called</i>, outside this pattern. Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/28/ArticleIP_1648.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "The verb is a naming verb, usually a passive participle: <i>called</i>, <i>named</i>, <i>labelled</i>."
+  - type: semantic
+    description: "<i>So</i> refers to a word or phrase, not to a property of the referent."
+relatedConstructions:
+  - id: naming-as-clause-001
+    relationship: related-to
+    notes: "Another way of supplying a name, with <i>as</i> and a gap."
+  - id: anaphoric-propositional-so-001
+    relationship: related-to
+    notes: "<i>So</i> standing for a proposition."
+  - id: pro-predicative-so-001
+    relationship: related-to
+    notes: "<i>So</i> standing for a predicative."
+grounds:
+  - source: cgel-2002
+    locator: "p. 1535 [57]"
+    relation: discusses
+    bears-on: projection
+    note: "The use of <i>so</i> as predicative complement of verbs such as <i>name</i> and <i>call</i> is a case of discourse deixis: in <i>The ark module is so named ...</i>, <i>so</i> stands not for the denotation of <i>ark module</i> but for that linguistic expression."
+kind:
+  provisional: true
+  projection:
+    target: "<i>So</i> after a naming verb predicts reference to the expression just used, not to its denotation."
+    evidence: "CGEL's analysis (p. 1535) and attested uses in OANC."
+    confidence: medium

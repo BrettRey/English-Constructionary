@@ -1,0 +1,54 @@
+id: concessive-as-preposing-001
+name: "Concessive Preposing with <i>as</i>: <i>Strange as it seems</i>"
+pattern: "Clause[Prenucleus:AdjP or VP (predicate) + as + Subject:NP + verb (+ gap linked to the Prenucleus)] in concessive adjunct function"
+type: mixed
+meanings:
+  '1':
+    definition: Concedes that a predication holds while asserting the main clause anyway, so that <i>strange as it seems</i> means “although it seems strange”.
+    details: "The predicate is preposed before <i>as</i>, leaving a gap after the verb: an AdjP after <i>seem</i> or <i>be</i>, or a plain-form VP after a modal, as in <i>Try as they may</i>. A dependent of the preposed VP can stay behind, as <i>to flirt or show off</i> does after <i>may</i>. CGEL notes that <i>may</i> is used here harmonically, repeating the modality of the concessive frame, so <i>Strange as it seems</i> and <i>Strange as it may seem</i> mean much the same."
+    examples:
+      - form: "[Try as they may to flirt or show off], she easily slips away from their advances."
+        note: "Preposed plain-form VP. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/Bali-WhatToDo.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[Unlikely as it seems now], at one time these sugar islands were close to center stage as the great powers of Europe warred fiercely for world commercial domination."
+        note: "Preposed AdjP after <i>seem</i>. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/HistoryFWI.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[Important as it is in this transition period], it is no substitute for a systemic change."
+        note: "Preposed AdjP after <i>be</i>, with an adjunct left behind. Open American National Corpus, PLoS."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/plos/journal.pbio.0020214.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: position
+    description: "The predicate precedes <i>as</i>; its ordinary position after the verb is a gap."
+  - type: semantic
+    description: "The unit is concessive: the main clause holds despite the conceded predication."
+relatedConstructions:
+  - id: preposed-predicate-001
+    relationship: related-to
+    notes: "Preposing of a predicate without <i>as</i> and without concession (<i>run she did</i>)."
+  - id: although-concessive-001
+    relationship: related-to
+    notes: "Concession with a preposition and no preposing."
+grounds:
+  - source: cgel-2002
+    locator: "p. 179 [11] and p. 182"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Strange as it seems / may seem</i> functions as a concessive adjunct meaning “although it seems strange”; <i>may</i> is used harmonically in such adjuncts."
+kind:
+  provisional: true
+  projection:
+    target: "A predicate preposed before <i>as</i> with a gap after the verb predicts a concessive adjunct reading (“although ...”), harmonic optional <i>may</i>, and an adjunct position before or after the main clause."
+    evidence: "CGEL's analysis of the meaning (p. 179) and attested AdjP and VP preposings in OANC."
+    confidence: medium

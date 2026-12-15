@@ -1,0 +1,34 @@
+id: if-any-hedge-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: Few, if any
+  summary: <i>Few, if any</i> means there are very few, and perhaps none at all.
+  body: |-
+    <i>Few</i> on its own suggests there are some. Adding <i>if any</i> leaves room for zero: <i>Opponents have few, if any, ways to participate.</i>
+
+    It works with <i>few</i> and <i>little</i>, not with <i>a few</i>.
+  examples:
+    - text: Opponents of today's rulers have [few, if any,] ways to participate in the existing political system.
+      from: entry
+  try: Rewrite <i>There are few good options</i> with <i>if any</i>. What possibility have you added?
+teacher:
+  summary: <i>If any</i> modifying <i>few</i> or <i>little</i>, allowing the amount to be zero.
+  explain: <i>Few</i> implicates "some"; <i>if any</i> cancels that implicature without asserting "none". The first term must be <i>few</i> or <i>little</i>; CGEL stars <i>a few if any</i>. The PP can sit inside the DP or be delayed after the noun (<i>Few guests, if any, ...</i>).
+  terms: Implicature; cancellation.
+  examples:
+    - text: The Latin, Greek, or Old English roots are readily discernible (though I cannot explain the -etz in the last case), and generate [few if any] metaphorical overtones.
+      from: entry
+    - text: Opponents of today's rulers have [few, if any,] ways to participate in the existing political system.
+      from: entry
+  watch_for:
+    - A learner might write <i>a few, if any</i>.
+    - A learner might read <i>few if any</i> as a firm "none".
+  activity: Students compare <i>few</i>, <i>few if any</i> and <i>none</i> in the same sentence and rank how strong each claim is.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

@@ -1,0 +1,38 @@
+id: go-activity-gerund-001
+name: "<i>Go</i> + Activity: <i>go fishing</i>, <i>went hunting</i>"
+pattern: "VP[Head:V go + Comp:Clause[Head:VP (gerund-participle of an activity verb)]]"
+type: mixed
+meanings:
+  '1':
+    definition: Describes going somewhere to take part in an activity such as fishing or hunting.
+    details: "The gerund-participial clause is the complement of <i>go</i>. The verbs are activity verbs such as <i>fish</i>, <i>hunt</i>, <i>sail</i> and <i>ski</i>, and compound verbs occur as well (<i>deep-sea fishing</i>). Several activities can be coordinated after one <i>go</i>. A place can follow as an adjunct (<i>hunting near his château</i>)."
+    examples:
+      - form: "On that fateful day, 14 July 1789, the king [went hunting] near his château at Versailles."
+        note: "Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/HistoryFrance.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "At the other you can [go sailing, diving, or deep-sea fishing] or take a boat trip to Playa Sirena, an incomparable strip of sand a 10-minute boat ride away, where lobster lunches are available."
+        note: "Coordinated activities, including a compound verb. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz2/Cuba-WhereToGo.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: semantic
+    description: "The gerund-participle denotes an activity."
+relatedConstructions:
+  - id: come-with-motion-participial-001
+    relationship: related-to
+    notes: "<i>Came running</i>: a participle describing the manner of motion, not its purpose."
+  - id: perception-gerund-participial-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: "<i>Go</i> + gerund-participle predicts an activity reading with purposive motion, activity verbs including compounds, and coordination of several activities under one <i>go</i>."
+    evidence: "Attested uses in OANC. No CGEL discussion was found by searching for <i>go/went</i> + common activity verbs."
+    confidence: low

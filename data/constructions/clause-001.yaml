@@ -10,7 +10,7 @@ dimensions:
 meanings:
   '1':
     definition: A Phrase whose Head is a VP and whose Subject is optional
-    details: "Clause is defined here without exception as a headed Phrase. Its immediate Head is VP and its ultimate Head is V. An overt Subject, when present, is a Clause-level dependent rather than part of the VP. Subjectless imperative and non-finite Clauses therefore satisfy the same pattern as subject-bearing Clauses. Markers, prenuclear elements, and other Clause-level dependents do not alter the Head relation. A constituent without a VP in Head function is not a Clause in this Constructionary; non-headed structures with clause-like interpretations are assigned to clause-analogue-001."
+    details: "Clause is defined here without exception as a headed Phrase. Its immediate Head is VP and its ultimate Head is V. An overt Subject, when present, is a Clause-level dependent rather than part of the VP. Subjectless imperative and non-finite Clauses therefore satisfy the same pattern as subject-bearing Clauses. Markers, prenuclear elements, and other Clause-level dependents do not alter the Head relation. A constituent without a VP in Head function is not a Clause in this Constructionary; non-headed structures with clause-like interpretations are assigned to clause-analogue-001, and a predicand plus a non-verbal predicate is a headed ⁺ phrase (plus-phrase-001)."
     examples:
       - form: "[Kim left early]."
         note: "Subject <i>Kim</i> plus Head VP <i>left early</i>"
@@ -62,7 +62,7 @@ kind:
         weight: medium
   boundaries:
     known_boundary_items:
-      - "Constituents that CGEL calls verbless clauses have clause-like interpretations but no VP Head; they are excluded here"
+      - "Constituents that CGEL calls verbless clauses have clause-like interpretations but no VP Head; they are excluded here. Most are ⁺ phrases (plus-phrase-001); headless units are clause analogues"
       - "Attributive VPs are VPs but do not thereby instantiate a separate Clause node"
   grain:
     level: macro

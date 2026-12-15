@@ -1,6 +1,6 @@
 id: absolute-supplement-001
 name: Absolute Supplement
-pattern: supplement[Subject:NP + non-finite VP or verbless predicate]
+pattern: "supplement[Clause: Subject:NP + non-finite VP] or supplement[⁺ phrase: NP predicand + non-verbal predicate]"
 type: mixed
 meanings:
   '1':
@@ -10,11 +10,14 @@ meanings:
       - form: '[Her hands shaking], Mia set the glass down.'
         note: Constructed non-finite supplement with an overt subject.
       - form: '[Her keys in her coat pocket], Mia left the house.'
-        note: Constructed verbless supplement.
+        note: "Constructed verbless supplement: a PP⁺ whose head is the PP <i>in her coat pocket</i> and whose external complement is <i>her keys</i>."
 relatedConstructions:
   - id: clause-001
     relationship: related-to
-    notes: The supplement has its own subject and predicate.
+    notes: The non-finite supplement is a Clause with its own Subject.
+  - id: plus-phrase-001
+    relationship: related-to
+    notes: "The verbless supplement is a ⁺ phrase, with an external complement rather than a Subject (Brett, 2026-12-13)."
   - id: what-with-circumstantial-001
     relationship: related-to
     notes: The <i>what with</i> frame also licenses a separate subject and predicate.

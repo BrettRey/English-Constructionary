@@ -1,0 +1,52 @@
+id: try-and-pseudocoordination-001
+name: "<i>Try and</i> + Plain Form"
+pattern: "VP[Head:V try (plain form or plain present, no suffix) + Comp:[and + VP (plain form)]]"
+type: syntactic
+meanings:
+  '1':
+    definition: Expresses an attempt, like <i>try to</i>, with <i>and</i> introducing what is attempted.
+    details: "Although it contains <i>and</i>, the construction isn't a coordination: <i>We always try and do our best</i> doesn't entail that we do our best, as the coordination <i>We always try and we do our best</i> does. <i>And</i> must immediately follow the bare form <i>try</i>, so there is no suffix and no adjunct: <i>She always tries and does her best</i> and <i>We try hard and do our best</i> can only be ordinary coordinations. The verb after <i>and</i> is always a plain form, even when <i>try</i> is a plain present (<i>We always try and be helpful</i>). It is slightly more informal than <i>try to</i>."
+    examples:
+      - form: "I don't feel it's appropriate to [try and dictate] someone's behavior in their own apartment, but the smell drives me nuts."
+        note: "Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/52/ArticleIP_44138.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "In a highly significant move Afghan Pashtun tribes along the Pakistan border warned the Taliban in Quetta and Chaman that if they [try and disrupt] the elections, they would be resisted."
+        note: "Plain present <i>try</i>. English Web Treebank, weblog text."
+        grounds:
+          - source: ewt
+            locator: "weblog-blogspot.com_dakbangla_20041016151002_ENG_20041016_151002-0074"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: morphological
+    description: "<i>Try</i> has no inflectional suffix; the following verb is a plain form."
+  - type: position
+    description: "<i>And</i> immediately follows <i>try</i>, with no adjunct between them."
+relatedConstructions:
+  - id: subject-control-infinitival-001
+    relationship: alternates-with
+    notes: "<i>Try to</i> + plain form, the more formal alternant."
+  - id: coordination-001
+    relationship: related-to
+    notes: "Shares the form of coordination with <i>and</i> but is subordinative."
+grounds:
+  - source: cgel-2002
+    locator: "p. 1302 [32]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>Try and not be so touchy</i>; <i>We always try and do our best</i>. The construction is subordinative, not coordinative: <i>and</i> introduces a non-finite complement of <i>try</i>. CGEL pairs it with <i>be sure and</i> (<i>Be sure and lock up</i>)."
+  - source: cgel-2002
+    locator: "p. 1225 [50]"
+    relation: discusses
+    bears-on: projection
+    note: "The link between catenative complementation and coordination is seen with <i>try and</i>."
+kind:
+  provisional: true
+  projection:
+    target: "<i>Try and</i> predicts an attempt reading without entailment of success, a bare <i>try</i> with nothing between it and <i>and</i>, and a plain-form verb after <i>and</i>."
+    evidence: "CGEL's tests (p. 1302) and attested plain-form and plain-present uses in OANC and the English Web Treebank."
+    confidence: high

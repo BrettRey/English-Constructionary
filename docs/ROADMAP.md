@@ -25,7 +25,7 @@ Ordered by how much downstream work each unblocks:
   
 2. **worth / near / due / several** — the adjective–preposition/determinative boundary flagged in `pos-defaults.yaml`.
   
-3. **us / we / you as personal determinatives** — provisional in both the deitality inventory and the Simple det list.
+3. ~~**us / we / you as personal determinatives**~~ Settled 2026-12-13 (Brett): pronouns in every use, including before a noun. Gold determinative list, override record and vocative entry updated 2026-12-14. The deitality inventory lists them by deitality status, not category; *thou* and *ye* remain unruled.
   
 4. **Full-Wiktionary adverb sweep** — agents can extract the candidate list (traditional adverbs matching the intransitive-preposition profile) from the full dump for batch ruling.
   

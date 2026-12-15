@@ -1,0 +1,45 @@
+id: etc-list-extension-001
+name: "List Extension <i>etc.</i>"
+pattern: "Coordination[Coordinate:XP (+ Coordinate:XP ...) + final Coordinate[Marker-Head:Coordinator etc.]]"
+type: mixed
+meanings:
+  '1':
+    definition: Says that the list continues with further items of the same kind, left unnamed.
+    details: "<i>Etc.</i> closes a coordination. It is both the coordinator and the whole content of the last coordinate, which stands for the unlisted items. The listed items set the kind: <i>the weather, the sea, etc.</i> suggests other attractions of a seaside place. One overt item is enough (<i>charged to Jim Steffes' cost center, etc.</i>). In writing the full stop of the abbreviation also serves as a sentence's final stop."
+    examples:
+      - form: "It's more of a place to go to enjoy [the weather, the sea, etc.]"
+        note: "English Web Treebank, answers text."
+        grounds:
+          - source: ewt
+            locator: "answers-20111108101300AAIAKXN_ans-0023"
+            relation: attests
+            bears-on: attestation
+      - form: "Linda Robertson says they should be charged to [Jim Steffes' cost center, etc.]"
+        note: "A single overt item. CGELBank, English Web Treebank email."
+        grounds:
+          - source: cgelbank
+            locator: "datasets/ewt.cgel, email-enronsent39_01-0031"
+            relation: attests
+            bears-on: attestation
+      - form: "Sections 1, 3, and 4 of this Act related to [consolidation of claims permitted and the limit of acreage, prohibition against unlawful trusts, etc.], and contents of patents, respectively, and are not classified to the Code."
+        note: "Inside a larger list. CGELBank, United States Code note."
+        grounds:
+          - source: cgelbank
+            locator: "datasets/oneoff/usc-acreage.cgel, Title 34-2"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: position
+    description: "<i>Etc.</i> is the final coordinate."
+  - type: semantic
+    description: "The unnamed items are of the same kind as the listed ones."
+relatedConstructions:
+  - id: coordination-001
+    relationship: specialization-of
+    parthood: formal
+kind:
+  provisional: true
+  projection:
+    target: "<i>Etc.</i> after one or more coordinates predicts an open-ended reading (“and others of the same kind”), a final position, and items of the listed kind."
+    evidence: "Attested uses in CGELBank and the English Web Treebank."
+    confidence: low

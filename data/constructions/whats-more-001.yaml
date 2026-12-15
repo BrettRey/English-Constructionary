@@ -1,0 +1,43 @@
+id: whats-more-001
+name: "Additive <i>What's more</i>"
+pattern: "Supplement:NP[fused relative: Head-Prenucleus what + Clause[Subject:gap + be + PredComp:NP[Det-Head:DP[Head:D more]]]], clause-initial"
+type: mixed
+meanings:
+  '1':
+    definition: Adds a further point to what has already been said.
+    details: "Brett chose to analyse <i>what's more</i> and <i>what is more</i> as a supplementary fused relative: <i>what</i> is linked to a subject gap, and the predicative NP contains a fused determiner-head DP headed by <i>more</i> (2026-12-13). In the attested use the phrase stands at the front of its clause, set off by a comma. It adds a point rather than comparing amounts."
+    examples:
+      - form: "[What's more], there need to be smarter ways to spend the money that's available, he says."
+        note: "Open American National Corpus, PLoS."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/plos/journal.pbio.0020310.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: position
+    description: "Clause-initial supplement."
+  - type: pragmatic
+    description: "Introduces an additional point in an argument or list."
+relatedConstructions:
+  - id: fused-relative-np-001
+    relationship: specialization-of
+    parthood: formal
+  - id: what-with-circumstantial-001
+    relationship: related-to
+    notes: "Another fixed use of <i>what</i>."
+  - id: not-to-mention-addition-001
+    relationship: related-to
+    notes: "Another additive frame."
+grounds:
+  - source: brett-judgment
+    locator: "2026-12-13"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "Supplementary fused relative for <i>what's more</i> and <i>what is more</i>, with a subject gap linked to the Head-Prenucleus NP and a Det-Head DP headed by <i>more</i>."
+kind:
+  provisional: true
+  projection:
+    target: "<i>What's more</i> at the front of a clause predicts an additive reading rather than a comparison of amounts."
+    evidence: "Brett's 2026-12-13 analysis and an attested use in OANC. CGEL mentions <i>what is more important</i> as a boundary case between connective and evaluative adjuncts (p. 779) but doesn't discuss the short form."
+    confidence: low

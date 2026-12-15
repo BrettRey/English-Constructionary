@@ -1,0 +1,82 @@
+id: numerical-pp-determiner-001
+name: "Numerical PP Determiner: Approximation and Bound"
+pattern: "NP[Det:PP[Head:P (about, around, over, under, up to, close to, in excess of) + Comp:DP (cardinal)] + Head:Nom]"
+type: syntactic
+meanings:
+  '1':
+    definition: Gives an approximate number for the head nominal.
+    details: "The preposition takes a cardinal DP as complement, and the PP functions as determiner of the NP. <i>Around</i> is one of CGEL's PP determiners. This Constructionary treats approximative <i>about</i> as a preposition too, following the CGEL correctives page; CGEL lists <i>about</i> with adverbs such as <i>approximately</i> that modify a numeral inside the DP."
+    examples:
+      - form: "There are only [about 850] wolves in the West, but there are an estimated 31,000 mountain lions."
+        note: "English Web Treebank, newsgroup text."
+        grounds:
+          - source: ewt
+            locator: "newsgroup-groups.google.com_alt.animals_02c2d614bfbf6b20_ENG_20050223_232900-0054"
+            relation: attests
+            bears-on: attestation
+      - form: "My dog has been sick for [about 3] days now."
+        note: "English Web Treebank, answers text. The NP is the complement of <i>for</i>."
+        grounds:
+          - source: ewt
+            locator: "answers-20111108111312AAq4ETn_ans-0002"
+            relation: attests
+            bears-on: attestation
+  '2':
+    definition: Sets an upper or lower bound on the number of the head nominal's referents.
+    details: "<i>Over</i> and <i>in excess of</i> set a lower bound; <i>under</i> and <i>up to</i> set an upper bound; <i>close to</i> approaches the number from below. CGEL compares these PPs to DPs like <i>more than ten thousand</i>. With an NP complement instead of a cardinal, as in <i>over a year</i>, the PP is not a determiner: it can stand alone as object."
+    examples:
+      - form: "I have been shopping there for [over six] years now."
+        note: "English Web Treebank, review text."
+        grounds:
+          - source: ewt
+            locator: "reviews-081796-0003"
+            relation: attests
+            bears-on: attestation
+      - form: "[in excess of ninety] delegates"
+        note: "CGEL's example of a PP determiner (p. 357 [6])."
+      - form: "I spent [over a year] here."
+        note: "Contrast: the complement is an NP and the PP is object of <i>spend</i>, not a determiner. CGEL's example (p. 646 [35ii])."
+constraints:
+  - type: head
+    description: "The complement of the preposition is a cardinal DP. A noun phrase complement gives an ordinary PP."
+  - type: syntactic
+    description: "Only a small set of prepositions occurs: CGEL lists <i>around</i>, <i>over</i>, <i>under</i>, <i>close to</i>, <i>up to</i>, <i>in excess of</i>, and, for ranges, <i>between</i> and <i>from ... to</i> (range-pp-determiner-001)."
+relatedConstructions:
+  - id: minor-determiner-001
+    relationship: specialization-of
+    parthood: functional
+  - id: range-pp-determiner-001
+    relationship: related-to
+    notes: "Sibling PP determiner with two endpoints."
+  - id: or-so-approximative-001
+    relationship: related-to
+    notes: "Approximation by coordination rather than by a PP."
+  - id: cardinal-determinative-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 357 [6]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "PP determiners normally have a cardinal numeral as complement: <i>around ten thousand copies</i>, <i>close to a hundred tickets</i>, <i>in excess of ninety delegates</i>, <i>over a million people</i>, <i>under ten new drugs</i>, <i>up to twenty minutes</i>."
+  - source: cgel-2002
+    locator: "p. 646 [35]-[36]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "Lists <i>around</i>, <i>over</i>, <i>under</i>, <i>close to</i>, <i>up to</i>, <i>in excess of</i>; contrasts the determiner use with PPs as object."
+  - source: cgel-2002
+    locator: "p. 431 [2]"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "CGEL lists <i>about</i> among adverbs of approximation that modify numerals (<i>approximately twenty</i>)."
+  - source: brett-judgment
+    locator: "2026-12-13 and 2026-12-14, CGEL correctives page"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "Approximative <i>about</i> is a preposition, one of the page's departures from CGEL. <i>Over</i> and <i>under</i> stand beside <i>around</i>, citing CGEL's PP determiners (p. 357 [6])."
+kind:
+  provisional: true
+  projection:
+    target: "A PP determiner with a cardinal complement predicts an approximate (meaning 1) or bounded (meaning 2) number for the nominal, the nominal's number as selected by the cardinal, and a closed set of prepositions; a non-cardinal complement predicts an ordinary PP."
+    evidence: "CGEL's list and contrast (pp. 357, 646), attested English Web Treebank uses, and the correctives-page ruling for <i>about</i>. An audit of the page noted that it gives no positive argument for <i>about</i> as a preposition."
+    confidence: medium

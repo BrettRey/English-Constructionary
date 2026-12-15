@@ -1,0 +1,59 @@
+id: predicative-for-001
+name: "Predicative <i>for</i>: <i>took him for dead</i>, <i>passes for a locker</i>"
+pattern: "VP[Head:V take or pass + (Obj:NP) + Comp:PP[Head:P for + Comp:AdjP or NP (predicative)]]"
+type: syntactic
+meanings:
+  '1':
+    definition: Ascribes a property or identity to the object of <i>take</i>, or to the subject of <i>pass</i>.
+    details: "<i>For</i> here takes a predicative complement, an AdjP (<i>for dead</i>) or a predicative NP (<i>for a locker</i>). Prepositions rarely take a bare AdjP, and <i>for</i> does so only after two verbs: <i>take</i>, where it alternates with <i>as</i> (<i>took it as obvious</i>), and <i>pass</i>. The idiom <i>take X for granted</i> has the same shape; CGEL doesn't analyse it, and the category of <i>granted</i> there is not settled."
+    examples:
+      - form: "Reporters pressed him up against the little wire cage that passes [for a locker]."
+        note: "Predicative NP with <i>pass</i>. Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/44/ArticleIP_3486.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "They took me [for dead]."
+        note: "AdjP complement of <i>for</i> with <i>take</i>. CGEL's example (p. 599)."
+      - form: "Today, in disputes from Rwanda to Kosovo, we take it [for granted] that states have duties, under international law, toward their own citizens."
+        note: "The idiom <i>take X for granted</i>; <i>it</i> anticipates the content clause. Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Fletcher/ch6.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "Only after <i>take</i> and <i>pass</i>."
+  - type: head
+    description: "The complement of <i>for</i> is predicative: an AdjP or a non-referential NP."
+relatedConstructions:
+  - id: object-ascriptive-001
+    relationship: related-to
+    notes: "Ascription to an object; <i>take X for Y</i> alternates with <i>take X as Y</i>."
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: "Ascription to a subject, as with <i>pass for</i>."
+grounds:
+  - source: cgel-2002
+    locator: "p. 638"
+    relation: discusses
+    bears-on: projection
+    note: "<i>For</i> takes a predicative complement after two verbs, <i>take</i> and <i>pass</i> (<i>He passed for dead</i>)."
+  - source: cgel-2002
+    locator: "p. 280"
+    relation: discusses
+    bears-on: projection
+    note: "An exceptional case where <i>for</i> is allowed as well as <i>as</i>: <i>He took it as obvious</i>, <i>He took them for dead</i>."
+  - source: cgel-2002
+    locator: "p. 599"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>They took me for dead</i>, with an AdjP as complement of the preposition."
+kind:
+  provisional: true
+  projection:
+    target: "<i>For</i> after <i>take</i> or <i>pass</i> predicts a predicative complement (an AdjP is possible), an ascriptive reading, and an alternation with <i>as</i> after <i>take</i>; the frame doesn't extend to other verbs."
+    evidence: "CGEL's restriction (pp. 280, 599, 638) and attested uses in OANC."
+    confidence: medium

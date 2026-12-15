@@ -1,0 +1,40 @@
+id: limiting-as-far-as-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: As far as I know
+  summary: <i>As far as I know</i> limits a claim to what the speaker knows; <i>as far as diving is concerned</i> limits it to one topic.
+  body: |-
+    <i>As far as I can tell</i> doesn't measure distance. It hedges: the speaker is reporting what they know, not guaranteeing it. <i>So far as</i> works the same way as <i>as far as</i>.
+
+    With <i>is concerned</i> or <i>goes</i>, the phrase narrows a claim to a topic: <i>Mykonos has had a head start as far as diving is concerned.</i> The claim may not hold for other topics.
+  examples:
+    - text: 'Nobody, [as far as I can tell], begrudges his good fortune: Barro is, by anybody''s standards, a first-rate economist.'
+      from: entry
+    - text: Mykonos has had a head start [as far as diving is concerned] because it was never banned here (after all, there are no ancient sites to protect).
+      from: entry
+  try: Add <i>as far as I know</i> to a fact you are fairly sure of. How does the sentence change?
+teacher:
+  summary: The idiomatic preposition <i>as/so far as</i> as a knowledge hedge or a domain restriction.
+  explain: CGEL treats <i>as/so far as</i> as an idiomatic preposition. With a content clause like <i>I know</i> it hedges the speaker's claim; with <i>X is concerned</i> or <i>X goes</i> it restricts the claim to X. The clause is not comparative. Some speakers drop <i>is concerned</i> and use an NP directly.
+  terms: Content clause; domain restriction; hedge.
+  examples:
+    - text: 'Nobody, [as far as I can tell], begrudges his good fortune: Barro is, by anybody''s standards, a first-rate economist.'
+      from: entry
+    - text: No one in the Pentagon, [so far as we know], advised the CIA or the White House not to proceed.
+      from: entry
+    - text: Mykonos has had a head start [as far as diving is concerned] because it was never banned here (after all, there are no ancient sites to protect).
+      from: entry
+    - text: Autumn is from mid August onwards [as far as the weather goes] if not officially according to the calender.
+      from: entry
+  watch_for:
+    - A learner might write <i>as far as the weather</i> without <i>is concerned</i>, a form CGEL marks as acceptable only to some speakers.
+    - A learner might read the phrase as a statement about distance.
+  activity: Students add <i>as far as I know</i> or <i>as far as X is concerned</i> to claims in a short text and discuss what each addition protects the writer from.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (unsupported, low). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

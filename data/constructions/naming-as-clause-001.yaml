@@ -1,0 +1,48 @@
+id: naming-as-clause-001
+name: "Naming <i>as</i>-Clause: <i>as it is called</i>, <i>as they are known</i>"
+pattern: "PP[Head:P as + Comp:Clause[Subject:NP (pronoun) + passive called, known, or termed + gap (predicative, linked to the name)]] in supplement function after a name"
+type: mixed
+meanings:
+  '1':
+    definition: Glosses a name by saying that it is what the thing is called, often adding where or by whom.
+    details: "The clause has a gap where the name would follow <i>called</i> or <i>known</i>, and the gap is linked to the name it follows: <i>The Copts, as they are known</i> means that they are known as <i>the Copts</i>. The subject pronoun refers to the named thing. An adjunct often limits the naming to a place, a period or a community (<i>here</i>, <i>in those days</i>, <i>to Indians</i>)."
+    examples:
+      - form: "The Copts, [as they are known], have brought forth many influential individuals, including Boutros Boutros Ghali, former Secretary General of the United Nations."
+        note: "Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/IntroEgypt.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "These faux amis (false friends), [as they are called], are confused both by Anglophones speaking French and Francophones speaking English."
+        note: "Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL23_1.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Although the Romans stayed in Britain until a.d. 400, Hardknott, or Mediobogdum [as it was known in those days], had been abandoned as early as the end of the second century."
+        note: "The naming is limited to a period. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/HistoryLakeDistrict.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "The verb is a naming verb: <i>called</i>, <i>known</i>, <i>termed</i>."
+  - type: position
+    description: "The clause follows the name it glosses, usually set off as a supplement."
+relatedConstructions:
+  - id: naming-so-001
+    relationship: related-to
+    notes: "<i>So called</i> supplies the name anaphorically instead of by a gap."
+  - id: supplementary-relative-001
+    relationship: related-to
+    notes: "Also a supplement attached to a preceding expression, but with a relative word."
+kind:
+  provisional: true
+  projection:
+    target: "<i>As</i> + pronoun + passive naming verb after a name predicts that the name is what the thing is called, a gap after the verb linked to the name, and an optional limit to a place, time or community."
+    evidence: "Attested uses in OANC. No CGEL discussion of this frame was found by searching the text for <i>as it/they is/are/was/were called/known</i>."
+    confidence: low

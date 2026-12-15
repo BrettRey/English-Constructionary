@@ -1,10 +1,11 @@
 id: personal-determiner-001
 name: "Personal Determination with <i>we</i> or <i>you</i>"
-pattern: NP[we/us or you + plural nominal]
+pattern: "NP[Det:NP[Head:Nom[Head:N_pro we/us or you]] + Head:Nom[plural nominal]]"
 type: mixed
 meanings:
   '1':
     definition: Locates the named group in relation to the speaker or addressee.
+    details: "The pronoun keeps its category: <i>we</i>, <i>us</i> and <i>you</i> are pronouns in every use (Brett, 2026-12-13). In <i>we volunteers</i> the pronoun heads an NP that functions as determiner of the larger NP. CGEL instead treats the prenominal forms as personal determinatives. A comma-set form such as <i>we, the volunteers,</i> is a separate supplementary NP, not this construction."
     examples:
       - form: '[We volunteers] need a break.'
         note: Constructed illustration.
@@ -19,6 +20,16 @@ grounds:
     locator: Ch. 5 §7.2
     relation: discusses
     bears-on: projection
+  - source: cgel-2002
+    locator: Ch. 5 §7.2
+    relation: contradicts
+    bears-on: category-assignment
+    note: "CGEL's personal-determinative analysis of prenominal <i>we</i> and <i>you</i> is not adopted."
+  - source: brett-judgment
+    locator: "2026-12-13"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "“we/you/us are only ever pronouns, never d, even before a noun.”"
 kind:
   provisional: true
   projection:

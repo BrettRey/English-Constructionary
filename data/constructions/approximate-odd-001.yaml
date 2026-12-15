@@ -1,0 +1,46 @@
+id: approximate-odd-001
+name: "Approximate <i>-odd</i>: <i>thirty-odd</i>"
+pattern: "D[cardinal + -odd]"
+type: morphological
+meanings:
+  '1':
+    definition: Gives a number somewhat above the one named, so that <i>3000-odd languages</i> means somewhat more than 3000.
+    details: "CGEL classes this as approximation by affixation. The result is treated here as a single cardinal determinative, so it functions like the number it is built on, for example as modifier after a genitive. The attested <i>about 400-odd pages</i> combines it with approximative <i>about</i>."
+    examples:
+      - form: "These days the Roman alphabet is used for writing most of the world's [3000-odd] languages, and it is no longer really Roman any more."
+        note: "Modifier after a genitive determiner. Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL21_3.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "I derive enormous enjoyment from reading through back issues of such periodicals, a rather formidable prospect when you consider that each year makes up two volumes of about [400-odd] pages each."
+        note: "With approximative <i>about</i>. Open American National Corpus, Verbatim."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/verbatim/VOL17_4.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: morphological
+    description: "The base is a cardinal numeral."
+  - type: semantic
+    description: "The number denoted is somewhat higher than the base."
+relatedConstructions:
+  - id: or-so-approximative-001
+    relationship: related-to
+    notes: "Approximation by coordination (<i>thirty or so</i>)."
+  - id: cardinal-determinative-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 431, note 47"
+    relation: discusses
+    bears-on: category-assignment
+    note: "Approximation is also expressed by <i>thirty-odd students</i> (affixation)."
+kind:
+  provisional: true
+  projection:
+    target: "<i>-odd</i> on a cardinal predicts a number somewhat above the base and the base's distribution as a cardinal determinative."
+    evidence: "CGEL's classification (p. 431) and attested uses in OANC."
+    confidence: medium

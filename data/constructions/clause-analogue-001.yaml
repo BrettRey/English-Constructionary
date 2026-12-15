@@ -10,18 +10,12 @@ dimensions:
 meanings:
   '1':
     definition: Conveys clause-like semantic or discourse content without a VP Head and is not a Clause
-    details: "This node houses the constructions that CGEL calls verbless clauses while rejecting their assignment to the Clause category. Some have an overt subject-like expression plus a predicative expression (<i>their hands above their heads</i>; <i>Dinner over</i>); others consist overtly of a single NP, AdjP, PP, or predicative phrase whose subject or copular relation is recovered from the licensing construction or discourse (<i>What a disaster!</i>; <i>No entry</i>). In basic non-headed units the daughter phrases retain their own internal Heads, but neither is Head of the unit. An expanded clause analogue can have a clause-analogue Head and an adjunct, as in the comparative-correlative example below. Recovering an implicit predication or speech act in interpretation does not posit a silent VP in syntax."
+    details: "This node houses non-headed units with clause-like content that are not Clauses. It formerly housed all of what CGEL calls verbless clauses. Under Brett's 2026-12-13 ruling there are no verbless clauses, and a predicand plus a predicative phrase (<i>their hands above their heads</i>; <i>Dinner over</i>) is a headed ⁺ phrase (plus-phrase-001), not a clause analogue. What remains here are units in which no daughter is Head: each arm of a verbless comparative correlative has two Members. An expanded clause analogue can have a clause-analogue Head and an adjunct, as in the comparative-correlative example below. Single-phrase utterances with conventional clause-like force (<i>What a disaster!</i>; <i>No entry</i>) stay listed here for now; the ruling does not cover them, and whether they are clause analogues or ordinary phrases used as utterances is open. Recovering an implicit predication or speech act in interpretation does not posit a silent VP in syntax."
     examples:
-      - form: "They stood with [their hands above their heads]."
-        note: "Subject-like NP plus locative predicative, licensed as complement of with"
-      - form: "[Dinner over], they resumed their game."
-        note: "Supplement with subject-like NP and predicative expression"
       - form: "[What a disaster]!"
-        note: "Non-headed exclamative packaging with understood subject and copular relation"
+        note: "Single-phrase exclamation with an understood copular relation. Its status here is open: <i>what a disaster</i> is an NP in which the determinative <i>what</i> is a predeterminer modifier (what-np-exclamative-001)."
       - form: "[No entry]."
-        note: "Non-verbal directive whose prohibition is supplied constructionally"
-      - form: "[Ed quite competent]?"
-        note: "Bare-predication polar echo with subject-like NP and predicative AdjP"
+        note: "Non-verbal directive whose prohibition is supplied constructionally. Status here open, as for the exclamation above."
       - form: "[The finer the thread, and the more complex the pattern, the more expensive the piece.]"
         note: "The coordinated first two units form one adjunct to the third, which is Head of the expanded clause analogue. Each of the three individual comparative units is internally headless, with two Members. Open American National Corpus, travel guide; Q0905 treebank analysis adjudicated by Brett."
         grounds:
@@ -42,7 +36,7 @@ kind:
   provisional: true
   projection:
     target: "Recognizing the clause-analogue construction predicts recovery of an implicit predicational or speech-act relation and licensing in a delimited clause-like discourse or dependent function, while predicting the absence of verbal tense, auxiliary, and VP-complementation behavior"
-    evidence: "CGEL documents recurrent, construction-specific correspondences between these non-verbal forms and finite or non-finite Clause interpretations across complements, supplements, exclamatives, echoes, and directives, even though this Constructionary draws the category boundary differently"
+    evidence: "CGEL documents recurrent, construction-specific correspondences between non-verbal forms and Clause interpretations. Since 2026-12-13 the predicand-plus-predicate forms are ⁺ phrases; the evidence that remains specific to this node is the headless comparative-correlative arm (Q0905) and the open single-phrase utterances"
     confidence: medium
     grounds:
       - source: cgel-2002
@@ -68,8 +62,8 @@ kind:
         diagnostics: ["restricted governors", "recognized supplement, echo, exclamative, or directive frame"]
         weight: high
     peripheral:
-      - property: "Subject-like plus predicative realization"
-        diagnostics: ["NP + locative/predicative phrase", "recoverable subject in reduced frame"]
+      - property: "Two Members with no Head"
+        diagnostics: ["comparative-correlative arm: degree phrase + NP or other phrase", "neither daughter determines the unit's distribution"]
         weight: medium
       - property: "Single-phrase realization"
         diagnostics: ["NP/AdjP/PP utterance with conventional clause-like force"]
@@ -79,6 +73,7 @@ kind:
       - "A Clause has a VP Head and is therefore formally disjoint from this construction"
       - "A headed NP or AdjP used merely as a referential fragment need not have clausal semantics"
       - "Coordination is also non-headed, but coordinate structure alone does not supply clausal semantics"
+      - "A predicand plus a predicative AdjP, PP, NP, or AdvP is a headed ⁺ phrase (plus-phrase-001), not a clause analogue (Brett, 2026-12-13)"
   grain:
     level: macro
     parent_families:
@@ -94,6 +89,9 @@ relatedConstructions:
   - id: coordination-001
     relationship: see-also
     notes: "Coordination is non-headed; a basic clause-analogue unit can also be non-headed, while an expanded analogue may have a Head. A coordination can function as its adjunct."
+  - id: plus-phrase-001
+    relationship: related-to
+    notes: "Predicand-plus-predicate structures formerly filed here are headed ⁺ phrases. Both lack a VP Head; only the clause analogue lacks a Head altogether."
   - id: exclamation-001
     relationship: interfaces-with
     notes: "Some non-headed exclamative realizations carry exclamation force, while many exclamations and many members of this construction fall outside that overlap"
@@ -101,7 +99,7 @@ grounds:
   - source: cgel-2002
     locator: "Ch. 14 §10, pp. 1266-68"
     relation: discusses
-    note: "Detailed inventory and analysis of the structures CGEL calls verbless clauses"
+    note: "Detailed inventory and analysis of the structures CGEL calls verbless clauses; most are ⁺ phrases here (plus-phrase-001)"
   - source: cgel-2002
     locator: "Ch. 1 §4.2, pp. 22-25; Ch. 14 §10, pp. 1266-68"
     relation: contradicts
@@ -115,4 +113,9 @@ grounds:
     locator: "2026-07-16"
     relation: adjudicates
     bears-on: category-assignment
-    note: "Anything without a VP Head is not a Clause; CGEL's verbless-clause residue belongs in this separate clause-analogue construction"
+    note: "Anything without a VP Head is not a Clause; CGEL's verbless-clause residue belongs in this separate clause-analogue construction. Narrowed by the 2026-12-13 ruling below: predications with a predicand are ⁺ phrases."
+  - source: brett-judgment
+    locator: "2026-12-13, review of the CGEL commentary departures"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "“My position is there are no verbless clauses, but there are + categories.” Predicand-plus-predicate structures moved to plus-phrase-001."

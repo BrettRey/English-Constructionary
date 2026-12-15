@@ -28,6 +28,25 @@ records:
         relation: adjudicates
         bears-on: category-assignment
         note: "What is always a determinative; this includes source uses tagged pronoun."
+  - lemma: we
+    source-pos: pron
+    cgel:
+      category: noun
+      notes: "Noun, subclass pronoun (CGEL's pronouns are nouns). Brett's 2026-12-13 ruling: we, us and you are pronouns in every use, including before a noun. In we linguists the pronoun heads a Nom inside an NP in determiner function. CGEL treats the prenominal forms as personal determinatives."
+    provenance: adjudicated
+    tests:
+      - test: "function before a noun"
+        result: "Determiner function is filled by an NP headed by the pronoun; the lexical category does not change."
+        example: "we linguists / us locals / you students"
+    confidence: high
+    references:
+      - "Brett's category ruling, 2026-12-13; applies equally to us and you"
+    grounds:
+      - source: brett-judgment
+        locator: "2026-12-13"
+        relation: adjudicates
+        bears-on: category-assignment
+        note: "“we/you/us are only ever pronouns, never d, even before a noun.”"
   - lemma: which
     source-pos: pron
     cgel:

@@ -1,0 +1,38 @@
+id: or-so-approximative-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: Thirty or so
+  summary: Adding <i>or so</i> after a number says the figure is only approximate.
+  body: |-
+    <i>Thirty or so years</i> means about thirty years, give or take. The approximation comes after the number, not before it as with <i>about</i>.
+
+    Grammatically it looks like a list: the number and <i>so</i> are joined by <i>or</i>. A word like <i>the</i> stays outside, as in <i>the 20 or so Nicobar Islands</i>.
+  examples:
+    - text: The Ten Degree Channel divides the Andamans, which are the larger and more heavily populated northern islands, from the [20 or so] Nicobar Islands in the south.
+      from: entry
+    - text: In the last [thirty or so] years, the creation and construction of altars have become major art programs for museums, schools, and community centers in the United States.
+      from: entry
+  try: Rewrite <i>about thirty people</i> with <i>or so</i>. Where does <i>or so</i> go?
+teacher:
+  summary: Approximation by coordinating a quantity expression with <i>or so</i>.
+  explain: 'CGEL treats <i>thirty or so</i> as a coordination whose first coordinate is a quantity expression and whose second is <i>or so</i>, with <i>so</i> as head. The coordination stands where the number would: <i>[200 or so] titles</i>. A determiner such as <i>the</i> stays outside it. It contrasts with approximation by a preposition (<i>about thirty</i>) and by a suffix (<i>thirty-odd</i>).'
+  terms: Coordination; approximation.
+  examples:
+    - text: The Ten Degree Channel divides the Andamans, which are the larger and more heavily populated northern islands, from the [20 or so] Nicobar Islands in the south.
+      from: entry
+    - text: In fact, Amazon's "megawarehouse" in downtown Seattle contains just [200 or so] titles.
+      from: entry
+    - text: In the last [thirty or so] years, the creation and construction of altars have become major art programs for museums, schools, and community centers in the United States.
+      from: entry
+  watch_for:
+    - A learner might put <i>or so</i> before the number, as in <i>or so thirty people</i>.
+    - A learner might expect <i>the</i> to come after <i>or so</i>; it stays outside the coordination, before the number.
+  activity: Give students sentences with exact numbers. They make each approximate three ways (<i>about</i>, <i>or so</i>, <i>-odd</i>) and discuss which sounds right in which register.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: teacher.explain (contradiction, high); teacher.watch_for (new_judgment, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

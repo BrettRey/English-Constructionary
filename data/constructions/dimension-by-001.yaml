@@ -1,0 +1,52 @@
+id: dimension-by-001
+name: "Dimension <i>by</i>: <i>six foot by four</i>, <i>a 15-by-30-foot pool</i>"
+pattern: "DP[Head:D (cardinal) + Mod:PP[Head:P by or × + Comp:DP (cardinal)]] (+ unit noun), as predicative, measure phrase, or attributive modifier"
+type: syntactic
+meanings:
+  '1':
+    definition: Gives the dimensions of a rectangular or box-shaped object, one measurement per side.
+    details: "Each cardinal measures one side, and a single unit noun can cover all of them, as in <i>22 by 7 m</i>. The unit can also attach to the first number only (<i>six foot by four</i>). Technical writing can use <i>×</i> for <i>by</i>. Before a noun, the attested <i>a 15-by-30-foot pool</i> is hyphenated and has singular <i>foot</i>."
+    examples:
+      - form: "Said to be the world’s largest oil painting, [22 by 7 m] (72 by 23 ft), it was done, with the help of son Domenico, when the artist was 70."
+        note: "One unit for both numbers, in a supplement. Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/WhereToItaly.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Assume a [15-by-30-foot] pool, 6 feet deep."
+        note: "Attributive, with a singular unit noun. Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/10/Article247_3374.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Arrays were printed using a Flexys robot (Genomic Solutions) on a [9 × 9] double-spotted grid with 400 μm spacing between spots."
+        note: "The sign <i>×</i> for <i>by</i>, with no unit. Open American National Corpus, biomedical text."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/biomed/gb-2001-2-4-research0014.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "My other table is [six foot by four]."
+        note: "Predicative, with the unit on the first number only. CGEL's example (p. 693 [12iii])."
+constraints:
+  - type: semantic
+    description: "The numbers measure different dimensions of one object and are not added or multiplied into a total."
+relatedConstructions:
+  - id: extent-measure-np-001
+    relationship: related-to
+  - id: measure-adjective-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 693 [12iii]"
+    relation: discusses
+    bears-on: attestation
+    note: "<i>My other table is six foot by four</i> / <i>measures six foot by four</i>, a measure complement."
+kind:
+  provisional: true
+  projection:
+    target: "Cardinals joined by <i>by</i> or <i>×</i> predict a reading as the sides of one object, and a unit that can be shared across the numbers."
+    evidence: "CGEL's example (p. 693) and attested attributive and technical uses in OANC."
+    confidence: low

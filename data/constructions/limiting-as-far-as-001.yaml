@@ -1,0 +1,64 @@
+id: limiting-as-far-as-001
+name: "Limiting <i>as far as</i> / <i>so far as</i>"
+pattern: "PP[Head:P as far as or so far as + Comp:Clause (content clause: <i>I know</i>, <i>I can tell</i>, <i>X is concerned</i>, <i>X goes</i>) or NP]"
+type: mixed
+meanings:
+  '1':
+    definition: Limits a claim to the speaker's knowledge, as in <i>as far as I know</i> (“to the best of my knowledge”).
+    examples:
+      - form: "Nobody, [as far as I can tell], begrudges his good fortune: Barro is, by anybody's standards, a first-rate economist."
+        note: "Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/31/ArticleIP_1932.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "No one in the Pentagon, [so far as we know], advised the CIA or the White House not to proceed."
+        note: "The <i>so</i> variant. Open American National Corpus, 9/11 Commission Report."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/911report/chapter-3.txt"
+            relation: attests
+            bears-on: attestation
+  '2':
+    definition: Restricts a claim to a domain, as in <i>as far as X is concerned</i> (“regarding X”).
+    details: "Some speakers drop <i>is concerned</i>, so that the preposition takes an NP directly: CGEL marks <i>As far as the weather, we were very lucky</i> as acceptable only to some speakers."
+    examples:
+      - form: "Mykonos has had a head start [as far as diving is concerned] because it was never banned here (after all, there are no ancient sites to protect)."
+        note: "Open American National Corpus, travel guide."
+        grounds:
+          - source: oanc
+            locator: "written_2/travel_guides/berlitz1/WhatToGreek.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Autumn is from mid August onwards [as far as the weather goes] if not officially according to the calender."
+        note: "<i>Goes</i> in place of <i>is concerned</i>; the spelling <i>calender</i> is the source's. English Web Treebank, answers text."
+        grounds:
+          - source: ewt
+            locator: "answers-20111107175720AAlb2TB_ans-0041"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "The clause after <i>as far as</i> is a content clause, not a comparative clause: <i>I know</i> compares no extent."
+  - type: semantic
+    description: "The PP restricts the scope of the speaker's claim; it doesn't measure spatial extent."
+relatedConstructions:
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: "The literal comparison of extent (<i>as far as the bridge</i>), from which the idiomatic preposition is distinct."
+  - id: when-it-comes-to-domain-001
+    relationship: related-to
+    notes: "Another domain-restricting frame."
+grounds:
+  - source: cgel-2002
+    locator: "p. 1134"
+    relation: discusses
+    bears-on: category-assignment
+    note: "<i>As/so far as</i> is an idiomatic preposition. <i>As far as I know</i> means approximately “to the best of my knowledge”, with a content clause, not a comparative clause; <i>As far as X is concerned</i> means “regarding X”."
+kind:
+  provisional: true
+  projection:
+    target: "<i>As far as</i> or <i>so far as</i> with a content clause predicts a hedge on the speaker's knowledge or a domain restriction, not an extent comparison, and the free alternation of <i>as</i> and <i>so</i>."
+    evidence: "CGEL's analysis (p. 1134) and attested hedge and domain uses in OANC and the English Web Treebank."
+    confidence: medium

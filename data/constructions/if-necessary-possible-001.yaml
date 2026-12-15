@@ -1,0 +1,63 @@
+id: if-necessary-possible-001
+name: "<i>If necessary</i>, <i>Wherever Possible</i>"
+pattern: "PP[Head:P (if, when, whenever, where, wherever; marginally unless) + Comp:AdjP (necessary or possible)]"
+type: mixed
+meanings:
+  '1':
+    definition: Makes the main clause's situation conditional on its being necessary or possible.
+    details: "The adjective has no overt predicand. What is necessary or possible is the situation of the main clause: <i>call me at home if necessary</i> means “if it is necessary to call me at home”. Only <i>necessary</i> and <i>possible</i> occur, with a small set of prepositions. CGEL analyses the complement as a verbless clause; here, as with <i>although a novice</i>, the preposition takes the phrase directly. A participle such as <i>needed</i> in <i>when needed</i> is a verb, so its complement is a clause and falls outside this entry."
+    examples:
+      - form: "The authority was to capture, not kill, though lethal force might be used [if necessary]."
+        note: "Open American National Corpus, 9/11 Commission Report."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/911report/chapter-6.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "Fume and canopy hoods over the test areas must be used [whenever necessary]."
+        note: "Open American National Corpus, government text."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/government/Env_Prot_Agen/atx1-6.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "I will be in Houston on May 11th and would like to visit with you in early afternoon [if possible]."
+        note: "English Web Treebank, email."
+        grounds:
+          - source: ewt
+            locator: "email-enronsent14_01-0042"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "The adjective is <i>necessary</i> or <i>possible</i>; the preposition is <i>if</i>, <i>when(ever)</i>, <i>where(ver)</i>, or marginally <i>unless</i>."
+  - type: semantic
+    description: "The understood predicand is a proposition expressed by the main clause."
+relatedConstructions:
+  - id: although-concessive-001
+    relationship: related-to
+    notes: "CGEL treats both under prepositions that license reduced complements."
+  - id: if-conditional-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 1267 [4]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>If</i>, <i>when(ever)</i>, <i>where(ver)</i>, and marginally <i>unless</i> take <i>necessary</i> and <i>possible</i> as complements: <i>Don't hesitate to call me at home if necessary</i>; <i>He was anxious to learn and helped me wherever possible</i>. The missing subject is interpreted from a proposition in the matrix."
+  - source: cgel-2002
+    locator: "p. 1267 [2]-[4]"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "CGEL calls the complement a verbless clause."
+  - source: brett-judgment
+    locator: "2026-12-13"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "“Although takes NPs”; the departures from CGEL apply the same treatment to the complements of <i>if</i> and similar prepositions."
+kind:
+  provisional: true
+  projection:
+    target: "<i>If</i> and its neighbours with bare <i>necessary</i> or <i>possible</i> predict a predicand recovered from the main clause, a closed set of prepositions and adjectives, and no verb."
+    evidence: "CGEL's description of the restriction (p. 1267) and attested uses in OANC and the English Web Treebank."
+    confidence: medium

@@ -1,0 +1,41 @@
+id: naming-so-001
+status: draft
+drafted:
+  date: '2026-12-14'
+  model: claude-opus-5-5
+curious:
+  title: So called because
+  summary: In <i>so called because ...</i>, <i>so</i> stands for the name just mentioned.
+  body: |-
+    <i>Many family names are patronymics, so called because they are based on a father's first name.</i> Here <i>so called</i> means "called <i>patronymics</i>". The word <i>so</i> points back to the name itself, not to the people or things it names.
+
+    A reason can follow. Before a noun, <i>so-called</i> is a separate pattern.
+  examples:
+    - text: Many family names are patronymics, [so called] because they are based on the first name of some long-ago father.
+      from: entry
+    - text: West Bow (said to be [so named] because it was within a bow’s length of the castle walls) and Candlemakers Row are streets leading away from Cowgate Head, at the end of Grassmarket.
+      from: entry
+  try: Explain the name of your street or town in one sentence using <i>so named because</i>.
+teacher:
+  summary: <i>So</i> as predicative complement of naming verbs, standing for a linguistic expression.
+  explain: 'With <i>called</i>, <i>named</i> or <i>labelled</i>, <i>so</i> is the predicative complement and refers to the expression just used (CGEL: discourse deixis). A <i>because</i>-clause can give the reason for the name. Attributive <i>so-called</i> before a noun is a separate pattern.'
+  terms: Discourse deixis; predicative complement.
+  examples:
+    - text: Many family names are patronymics, [so called] because they are based on the first name of some long-ago father.
+      from: entry
+    - text: West Bow (said to be [so named] because it was within a bow’s length of the castle walls) and Candlemakers Row are streets leading away from Cowgate Head, at the end of Grassmarket.
+      from: entry
+    - text: Such front matter (as it is more commonly called in the U.S.), or prelims ([so called] in Britain), is usually written by the author (or one of them).
+      from: entry
+  contrasts:
+    - text: That is the main reason Beijing disbanded the 1995 council and formed the [so-called] provisional Legco, which is dominated by appointed pro-China politicians.
+      from: entry
+  watch_for:
+    - A learner might confuse <i>so called</i> after a name with <i>so-called</i> before a noun, which is a separate pattern.
+    - A learner might use <i>so called</i> with no name nearby for <i>so</i> to point to.
+  activity: Students find the name each <i>so called</i> or <i>so named</i> points back to, then write their own explanation of a place name.
+checked:
+  date: '2026-12-14'
+  model: codex (gpt-6.3-astra); flags resolved by claude-opus-5-5
+  result: fixed
+  note: 'Fixed every flag: curious.body (unsupported, high); teacher.watch_for (unsupported, high). Each flagged sentence was reworded to what the entry states or replaced. Dismissed: none.'

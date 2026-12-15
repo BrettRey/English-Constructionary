@@ -1,0 +1,62 @@
+id: or-so-approximative-001
+name: "Approximative <i>or so</i>"
+pattern: "Coordination[Coordinate:DP (cardinal) or NP (quantity) + Coordinate:AdvP[Marker:or + Head:so]] in determiner or modifier function"
+type: syntactic
+meanings:
+  '1':
+    definition: Marks a quantity as approximate, allowing the true figure to be somewhat higher or lower.
+    details: "CGEL treats <i>thirty or so</i> as a coordination. The first coordinate is a quantity expression: usually a cardinal, sometimes a measure such as <i>a dozen</i>. A determiner such as <i>the</i> stays outside the coordination, as in <i>the 20 or so Nicobar Islands</i>. Unlike <i>about</i>, which precedes the number, <i>or so</i> follows it."
+    examples:
+      - form: "The Ten Degree Channel divides the Andamans, which are the larger and more heavily populated northern islands, from the [20 or so] Nicobar Islands in the south."
+        note: "English Web Treebank, weblog text. The determiner <i>the</i> is outside the coordination."
+        grounds:
+          - source: ewt
+            locator: "weblog-blogspot.com_dakbangla_20050210141134_ENG_20050210_141134-0070"
+            relation: attests
+            bears-on: attestation
+      - form: "In fact, Amazon's \"megawarehouse\" in downtown Seattle contains just [200 or so] titles."
+        note: "Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/36/ArticleIP_2411.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "In the last [thirty or so] years, the creation and construction of altars have become major art programs for museums, schools, and community centers in the United States."
+        note: "Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Castro/chA.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: semantic
+    description: "The first coordinate denotes a quantity."
+  - type: position
+    description: "<i>Or so</i> follows the quantity expression."
+relatedConstructions:
+  - id: coordination-001
+    relationship: specialization-of
+    parthood: formal
+  - id: numerical-pp-determiner-001
+    relationship: related-to
+    notes: "Approximation by a PP determiner (<i>about thirty</i>)."
+  - id: approximate-odd-001
+    relationship: related-to
+    notes: "CGEL's third approximation strategy, by affixation (<i>thirty-odd</i>)."
+grounds:
+  - source: cgel-2002
+    locator: "p. 431, note 47"
+    relation: discusses
+    bears-on: category-assignment
+    note: "Approximation is also expressed by grammatically distinct constructions, as in <i>thirty or so students</i> (coordination) or <i>thirty-odd students</i> (affixation)."
+  - source: cgel-2002
+    locator: "p. 228"
+    relation: discusses
+    bears-on: attestation
+    note: "CGEL's own prose has <i>a dozen or so</i>, a measure in the first coordinate."
+kind:
+  provisional: true
+  projection:
+    target: "<i>Or so</i> after a quantity expression predicts an approximate reading, a position after the number, and a determiner such as <i>the</i> outside the coordination."
+    evidence: "CGEL's classification (p. 431 note 47) and attested uses in OANC and the English Web Treebank."
+    confidence: medium

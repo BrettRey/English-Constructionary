@@ -1,16 +1,20 @@
 id: infinitival-to-stranding-001
 name: "Infinitival <i>to</i> Stranding"
-pattern: to-infinitival[to + unexpressed VP]
+pattern: "VP[Head:V_aux to, with no complement and no gap]"
 type: syntactic
 meanings:
   '1':
     definition: Realizes an infinitival complement with overt <i>to</i> and a contextually recoverable predicate.
+    details: "This Constructionary analyses <i>to</i> as a defective auxiliary whose only form is the <i>to</i> form. Stranded <i>to</i> then heads its VP alone, like a modal before ellipsis, and the construction is a case of post-auxiliary ellipsis. CGEL analyses infinitival <i>to</i> as a subordinator. Whether stranded <i>to</i> has properties beyond those of auxiliary ellipsis in general is open."
     examples:
       - form: I didn’t go, but I [wanted to].
         note: Constructed illustration.
       - form: She hurt his feelings without [meaning to].
         note: Constructed illustration. The VP following <i>to</i> is recoverable from the surrounding clause.
 relatedConstructions:
+  - id: auxiliary-vp-ellipsis-001
+    relationship: specialization-of
+    notes: "With <i>to</i> as an auxiliary, stranding is post-auxiliary ellipsis. No gap is posited."
   - id: lexical-do-so-anaphor-001
     relationship: related-to
 grounds:

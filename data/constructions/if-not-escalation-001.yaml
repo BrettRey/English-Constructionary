@@ -1,0 +1,56 @@
+id: if-not-escalation-001
+name: "Scalar <i>if not</i>: <i>many, if not most</i>"
+pattern: "X + PP[Head:P if + Comp:[not + Y]], where Y is stronger than X on the same scale (DP, AdjP)"
+type: mixed
+meanings:
+  '1':
+    definition: Asserts X and leaves open the stronger Y, cancelling the implicature that Y doesn't hold.
+    details: "<i>Some if not all of the delegates</i> asserts <i>some</i> and allows <i>all</i>; without <i>if not all</i>, <i>some</i> would implicate “not all”. Y has to be stronger than X on the same scale, so CGEL stars <i>Few if not many of her friends voted for him</i>. The scale need not be one of quantity: attested <i>extremely difficult, if not impossible</i> escalates along a scale of difficulty. The PP can be set off by commas."
+    examples:
+      - form: "For [many, if not most,] applications, each ply in a bundle is marked with a sticker to indicate the actual garment to which the piece belongs."
+        note: "Open American National Corpus, non-fiction."
+        grounds:
+          - source: oanc
+            locator: "written_2/non-fiction/OUP/Abernathy/ch8.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "[Many models, if not most,] have had cosmetic surgery."
+        note: "The PP delayed after the noun. Open American National Corpus, Slate."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/51/ArticleIP_38823.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "However, it is [extremely difficult, if not impossible,] to predict how proteins interact with each other."
+        note: "An adjectival scale. Open American National Corpus, PLoS."
+        grounds:
+          - source: oanc
+            locator: "written_2/technical/plos/journal.pbio.0020431.txt"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: semantic
+    description: "Y is stronger than X on the same scale."
+relatedConstructions:
+  - id: if-any-hedge-001
+    relationship: related-to
+    notes: "<i>If any</i> cancels the lower-bound implicature of <i>few</i>."
+  - id: constituent-not-negation-001
+    relationship: related-to
+grounds:
+  - source: cgel-2002
+    locator: "p. 40 [10]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Some if not all of the delegates had been questioned by the police</i>: <i>if not all</i> cancels the implicature “not all”."
+  - source: cgel-2002
+    locator: "p. 366 [28]"
+    relation: discusses
+    bears-on: projection
+    note: "<i>Some if not all / indeed all of her friends voted for him</i>, against starred <i>Few if not many ...</i>."
+kind:
+  provisional: true
+  projection:
+    target: "<i>X, if not Y</i> predicts that X is asserted, that the stronger Y is left open, and that a Y weaker than X is unacceptable."
+    evidence: "CGEL's analysis and judgments (pp. 40, 366) and attested quantity and adjectival uses in OANC."
+    confidence: high
