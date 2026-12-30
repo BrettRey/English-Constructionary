@@ -1,0 +1,126 @@
+id: connective-which-001
+name: "Connective <i>which</i>"
+pattern: "Clause + Supplement:[Marker:D <i>which</i> + Clause], where no gap in the second clause is linked to <i>which</i>"
+type: mixed
+meanings:
+  '1':
+    definition: Adds a comment on what has just been said, or background to it.
+    details: "<i>Which</i> is a determinative here, as in its other uses, but its function is marker: it marks the clause that follows as a supplement. It has no function inside that clause, which would be complete without it. In the attested examples the clause often has a pronoun or a fuller NP that picks up something already mentioned (<i>which, that's …</i>), but it needn't. The clause can also be an open interrogative with subject–auxiliary inversion, which an ordinary supplementary relative doesn't allow."
+    examples:
+      - form: "Well, your father was a pastor, Keith, [which, that's kind of a special category]"
+        note: "<i>That</i> is the subject. Neal Conan, host of NPR's Talk of the Nation, 2010."
+        grounds:
+          - source: loss-wicklund-2022
+            locator: "appendix, token 5; §3, ex. (22)"
+            relation: attests
+            bears-on: attestation
+      - form: "You're feeding spiders, [which, you know, that's making them happy]."
+        note: "<i>You know</i> stands between <i>which</i> and the clause. David Sedaris on NPR, 2018."
+        grounds:
+          - source: loss-wicklund-2022
+            locator: "appendix, token 33"
+            relation: attests
+            bears-on: attestation
+      - form: "I went to my own local pizza parlor, [which it's a small place] and it was a lunch rush, so maybe not the best environment for a transcendental pizza experience."
+        note: "Transcribed with no comma after <i>which</i>. Dan Pashman, host of the podcast The Sporkful, on NPR's Weekend Edition Sunday, 10 February 2013."
+        grounds:
+          - source: mediasum
+            locator: "karukas/mediasum-summary-matching, train split, row 44311"
+            relation: attests
+            bears-on: attestation
+      - form: "His primary interest in Venezuela is winning 2020, [which he needs Florida in order to do that]."
+        note: "The anaphoric <i>do that</i> is inside an adjunct. Alejandro Velasco on NPR, 2019."
+        grounds:
+          - source: loss-wicklund-2022
+            locator: "appendix, token 29"
+            relation: attests
+            bears-on: attestation
+      - form: "That was later picked up by Fox Business, [which we know the president enjoys watching Fox hosts]."
+        note: "No pronoun refers back; <i>Fox hosts</i> is only related to <i>Fox Business</i>. A reporter on NPR, 2018."
+        grounds:
+          - source: loss-wicklund-2022
+            locator: "n. 1, ex. (i)"
+            relation: attests
+            bears-on: attestation
+      - form: "We even had to pay sales tax, [which it's like who's ever heard of having to pay sales tax on an investment]."
+        note: "<i>It's like</i> introduces a question. Jacob Goldstein of NPR's Planet Money, on Talk of the Nation, 9 August 2011."
+        grounds:
+          - source: mediasum
+            locator: "karukas/mediasum-summary-matching, train split, row 1480"
+            relation: attests
+            bears-on: attestation
+      - form: "I think what I said was that there's nothing so satisfying as erasing your parents, [which, how's that for an Oedipal moment?]"
+        note: "The second clause is an open interrogative. Teddy Thompson on NPR, 2014."
+        grounds:
+          - source: loss-wicklund-2022
+            locator: "§5.3, ex. (61e)"
+            relation: attests
+            bears-on: attestation
+constraints:
+  - type: syntactic
+    description: "No gap in the second clause is linked to <i>which</i>. Where a preposition could be supplied (<i>the bureau, for which …</i>), the example may instead be a relative with a missing preposition."
+  - type: position
+    description: "<i>Which</i> comes before the whole of the second clause."
+relatedConstructions:
+  - id: relative-clausal-which-001
+    relationship: related-to
+    notes: "There <i>which</i> has a function in its own clause: it is the subject in <i>which was unfortunate</i>."
+  - id: supplementary-relative-001
+    relationship: related-to
+    notes: "Loss and Wicklund argue that connective <i>which</i> is a reanalysis of the supplementary relative word."
+  - id: relative-word-001
+    relationship: related-to
+  - id: coordination-001
+    relationship: related-to
+    notes: "Loss and Wicklund conclude that connective <i>which</i> behaves like a coordinator. Here it is a determinative in marker function."
+grounds:
+  - source: brett-judgment
+    locator: "2026-12-29"
+    relation: adjudicates
+    bears-on: category-assignment
+    note: "<i>Which</i> is still a determinative in this construction, and its function is marker."
+  - source: cgel-2002
+    locator: "pp. 1354–55 [13]–[14]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "Supplements can contain “indicators” such as <i>namely</i> and <i>that is</i>, which link the supplement to its anchor somewhat as coordinators do. Some can be non-initial, unlike <i>which</i>. CGEL doesn't list <i>which</i> among them."
+  - source: collins-radford-2015
+    locator: "§2, exx. (5)–(8), (48a)"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "Argues that <i>which</i> in British gapless relatives is still a relative word, with an unpronounced preposition or predicate. Their recordings have <i>who</i> in the same frame with human antecedents, which a marker analysis of <i>which</i> alone doesn't explain."
+  - source: loss-wicklund-2022
+    locator: "§§2.2, 5.1–5.3, 6"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "Argues that connective <i>which</i> is neither a relative word nor a subordinator but behaves like a coordinator: the second clause doesn't license <i>at all</i> under a negative in the first, gives no bound reading of a pronoun, and can be an interrogative main clause. These tests rest on constructed examples. The authors note that its intonation doesn't fully match that of coordinators."
+  - source: cgel-2002
+    locator: "p. 1292 [10]"
+    relation: discusses
+    bears-on: category-assignment
+    note: "A coordinate contains at most one coordinator (<i>*and but</i>), while <i>and</i> combines with connective adverbs (<i>and yet</i>). Loss and Wicklund's appendix has <i>and which that explains why</i> (token 6, Javier Bardem on NPR, 2011), which counts against a coordinator analysis if it isn't a slip."
+  - source: cgel-2002
+    locator: "p. 1091, n. 25"
+    relation: contradicts
+    bears-on: category-assignment
+    note: "Treats pronouns in place of a gap in English relatives as ungrammatical. On the connective analysis the pronoun is an ordinary one, since there is no gap."
+  - source: cgel-2002
+    locator: "p. 1064 [15]"
+    relation: discusses
+    bears-on: projection
+    note: "The continuative use of supplementary relatives has an effect like <i>and</i> plus an anaphoric expression. Those relatives do have a gap."
+  - source: ewave
+    locator: "feature 197, “Linking relative clauses”"
+    relation: cites
+    bears-on: attestation
+    note: "Of 77 varieties, pidgins and creoles, 14 are rated as having it with middling frequency and 14 as having it extremely rarely; it is recorded as absent from 35."
+kind:
+  provisional: true
+  projection:
+    target: "Connective <i>which</i> predicts that what follows can stand as a main clause by itself, that it may contain an ordinary pronoun where a relative would have a gap, and that it needn't be declarative."
+    evidence: "Attested NPR examples and the tests in Loss and Wicklund (2022)."
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-29'
+  model: claude-opus-5-6

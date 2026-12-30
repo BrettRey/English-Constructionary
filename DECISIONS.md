@@ -166,3 +166,7 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
 - Before committing, the pointer in the *we* lexicon record to a DECISIONS.md in a private repository was removed; the dated ruling stays.
 - The site had no way to say that a linguist entry was itself drafted with AI assistance and not yet reviewed. With Brett's approval, entries now take an optional `review` block (`status: unreviewed` or `reviewed`, with `drafted` and `model`). The site shows a notice on the linguist page and the reader editions of an unreviewed entry, tags it in the lists, counts such entries on the about page, and gives `status.review` in the API. The 28 entries of 14 December carry `status: unreviewed`. Set `status: reviewed` (or remove the block) after review.
 - Earlier entries were not marked: no review state was recorded for them, and the API says "not recorded" rather than "reviewed".
+
+## 2026-12-29: connective *which*
+- Brett asked for an entry, with real examples from NPR. `connective-which-001` was drafted by Claude (Opus 5.6) and is marked unreviewed; it isn't built into the site.
+- Brett ruled that *which* is still a determinative here ("just a determinative recruited into a self-consiously hip construction"). This extends the ruling of 2026-12-13 on its interrogative and relative uses. Its function is marker; the clause it marks is a supplement. The newer *Which, fair* is left for a separate entry. Loss & Wicklund (2022), who treat it as coordinator-like, are recorded as contradicting. The entry makes no claim about style.
