@@ -11,31 +11,31 @@ dimensions:
 meanings:
   '1':
     definition: An agentively engaged subject uses up the time interval denoted by the direct object in carrying out the verbal activity
-    details: "The time NP is a genuine Od licensed by the construction, not a temporal adjunct: it passivizes, enters the tough construction, and cannot be stranded by VP ellipsis. <i>Away</i> is fixed and is syntactically a particle; in CGEL category terms it is an intransitive preposition heading a one-word PP complement, since particle is not a lexical category. The VP receives an activity construal: a lexical activity is normally atelic, while a repeatable bounded event such as <i>sneeze</i> is coerced to iteration. The heedless, pleasurable, or time-wasting implication is defeasible (Jackendoff 1997: 534–43; CGEL pp. 280–84)."
+    details: "The time NP behaves as a direct object. It can become the subject of a passive in a suitable context, enters the tough construction, and cannot be stranded by VP ellipsis. On the constructional analysis adopted here, the whole pattern licenses this object. Jackendoff also considers a lexical rule under which a complex verb such as <i>sleep away</i> licenses it. In CGEL terms, <i>away</i> is an intransitive preposition heading a PP complement with the distribution of a particle. A repeatable bounded event such as <i>sneeze</i> receives an iterative reading. The suggestion that the time was spent heedlessly or pleasurably can be cancelled."
     examples:
-      - form: "Bill slept [the afternoon] [away]."
-        note: Canonical time-<i>away</i> VP
+      - form: "We slept [the whole afternoon] [away]."
+        note: Jackendoff’s constructed illustration of the time object
         grounds:
           - source: jackendoff-1997
-            locator: "pp. 534-41"
-            relation: attests
-            bears-on: attestation
+            locator: "p. 534, abstract"
+            relation: cites
+            bears-on: projection
       - form: "Saul sneezed [the afternoon] [away]."
-        note: Repeatable bounded event coerced to repeated sneezing
+        note: One alternative from Jackendoff’s constructed contrast. Here the sneezing recurs over the afternoon.
         grounds:
           - source: jackendoff-1997
             locator: "pp. 537-39"
-            relation: attests
-            bears-on: attestation
+            relation: cites
+            bears-on: projection
       - form: "The evening had been nearly slept away."
-        note: Passive evidence that the time NP is Od rather than adjunct
+        note: Opening clause of Jackendoff’s constructed example. The narrator then wakes suddenly. This context helps the passive reading.
         grounds:
           - source: jackendoff-1997
             locator: "pp. 535-37"
-            relation: attests
-            bears-on: attestation
+            relation: cites
+            bears-on: projection
       - form: "Hermione programmed [three whole evenings] [away]."
-        note: Productive activity-verb slot
+        note: Constructed illustration of the activity-verb slot
 constraints:
   - type: syntactic
     description: "The time NP occupies Od position and excludes a lexical direct object: <i>Fred drank the night away</i>, not *<i>Fred drank scotch the night away</i>; obligatorily transitive verb uses are excluded."
@@ -99,7 +99,7 @@ relatedConstructions:
   - id: pp-001
     relationship: contains
     parthood: formal
-    notes: <i>Away</i> heads the one-word PP in particle function
+    notes: <i>Away</i> heads a PP functioning as complement in the VP. Its placement identifies it as a particle.
 grounds:
   - source: jackendoff-1997
     locator: "pp. 534-43"

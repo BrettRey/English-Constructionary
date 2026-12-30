@@ -1,10 +1,10 @@
 id: subject-determiner-001
-name: Subject-determiner (Genitive NP)
-pattern: "NP[genitive] + N"
+name: Subject-determiner of an event noun (subject reading)
+pattern: "NP[genitive] + nominal[event noun as head]"
 type: syntactic
 meanings:
   '1':
-    definition: Genitive NP realizes determiner function with a subject-like semantic relation to the head nominal
+    definition: The subject-determiner identifies the participant that would be subject of the corresponding verb.
     examples:
       - form: "Brett's use of the microphone"
         note: Genitive NP corresponds to the subject/agent of the nominalization
@@ -12,9 +12,9 @@ meanings:
         note: Genitive NP corresponds to the notional subject of the event noun
 constraints:
   - type: syntactic
-    description: Genitive NP occupies the determiner position in NP structure.
+    description: A genitive NP functions as subject-determiner of the larger NP. CGEL uses the same syntactic label for <i>my</i> in <i>my tie</i>.
   - type: semantic
-    description: Genitive NP stands in a subject-like relation to the head noun (e.g., agent/experiencer of a nominalized predicate), not mere possession.
+    description: In the reading illustrated here, the event noun and its verb assign the same role to the participant identified by the genitive.
 formRefs:
   - subject-determiner-genitive
 syntacticRefs:
@@ -28,7 +28,7 @@ relatedConstructions:
     relationship: related-to
 grounds:
   - source: cgel-2002
-    locator: "Ch. 5 §§16.5.1–16.5.3"
+    locator: "Ch. 5 §4 [3ii], §16.5.2 [54–55]"
     relation: discusses
     bears-on: projection
 kind:
