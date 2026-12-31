@@ -1,0 +1,57 @@
+id: because-answer-001
+name: Giving a reason as an answer with <i>because</i>
+pattern: An explicit question asking for a reason followed by a response consisting of <i>because</i> + finite
+  clause.
+type: pragmatic
+meanings:
+  '1':
+    definition: Supplies the reason requested by the question, leaving the situation to be explained recoverable
+      from that question.
+    details: One participant can answer another, or a writer can ask a question and supply the answer. In <i>Why
+      did Jo wait? Because the gate was locked</i>, the question supplies Jo’s waiting as the event to explain.
+      A shorter answer such as <i>The locked gate</i> may also work. This entry provisionally records a dialogue
+      use. It leaves open whether ordinary fragment licensing suffices. Bare <i>Because!</i> is outside its scope.
+    examples:
+      - form: 'I: And why do you have so much to say about this dangerous young man? HE: [Because he''s my young
+          bud], aren''t you Timmy?'
+        note: Fictional dialogue. The reply gives a reason and then turns to Timmy.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: 'Why should anyone buy an article when a copy can be had for nothing? Answer: [Because it can''t.]'
+        note: A writer answers the question by challenging its premise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2012.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Why did Jo wait?” “[Because the gate was locked.]”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: content-because-adjunct-001
+    relationship: related-to
+    notes: In a full report the same explanation can modify an overt predication.
+  - id: polarity-short-answer-001
+    relationship: related-to
+    notes: Both use material from a question. Here the reply supplies a reason instead of confirming or denying
+      the proposition.
+grounds:
+  - source: egt-because
+    locator: Because, discussion of a because-clause on its own
+    relation: discusses
+    bears-on: projection
+    note: Illustrates a response with a reason but no expressed main clause and contrasts integrated formal prose.
+kind:
+  provisional: true
+  projection:
+    target: The same response can explain different events when the preceding question changes. The listener can
+      reconstruct a full report without requiring the respondent to restate the event.
+    evidence: Cambridge recognizes a spoken or informal answer use. OANC supplies a fictional exchange and a writer’s
+      question and answer. These do not distinguish a special syntax from general fragment licensing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

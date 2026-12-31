@@ -1,0 +1,55 @@
+id: to-extent-degree-001
+name: Qualifying a claim with <i>to a great extent</i>
+pattern: PP[<i>to</i> + NP[<i>a</i> + degree adjective + <i>extent</i>]] in adjunct function.
+type: mixed
+meanings:
+  '1':
+    definition: Indicates how far a claim holds or a situation obtains, sometimes comparing its application across
+      cases.
+    details: <i>To a great extent</i> and <i>to a large extent</i> allow a claim to hold substantially while leaving
+      room for exceptions. <i>To a greater extent</i> and <i>to a lesser extent</i> invite comparison with another
+      case or an expectation. That comparison can be supplied by the preceding discourse.
+    examples:
+      - form: '[To a large extent], the Internet is like that.'
+        note: The qualification comes first.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2571.txt
+            relation: attests
+            bears-on: attestation
+      - form: The same is also true, albeit [to a lesser extent], of the consumer-electronics market.
+        note: A previous case supplies the comparison.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2652.txt
+            relation: attests
+            bears-on: attestation
+      - form: NATO actually succeeded [to a greater extent than might have been predicted].
+        note: The writer gives an explicit standard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31840.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To a large extent], rain explains the delay.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: degree-001
+    relationship: related-to
+    notes: The adjective can indicate a high degree or a difference between degrees.
+  - id: limiting-as-far-as-001
+    relationship: related-to
+    notes: <i>As far as I know</i> limits the knowledge available. <i>To a large extent</i> limits how far the claim
+      applies.
+kind:
+  provisional: true
+  projection:
+    target: The comparative adjective can invite a recoverable standard even when the adjunct interrupts a claim and
+      no <i>than</i> phrase follows.
+    evidence: The OANC attestations contrast an initial qualification, a parenthetical comparison and an overt standard.
+      Treating the whole set as one form and use pairing is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

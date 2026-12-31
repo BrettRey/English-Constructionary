@@ -1,0 +1,41 @@
+id: in-a-word-summary-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In a word, wonderful
+  summary: You can give the short version of a long story.
+  body: The trip took all day. A friend asks how it went. One word might say enough. You can also sum up with
+    a whole sentence and still use the same little opening.
+  examples:
+    - text: How was the trip? [In a word], wonderful.
+      from: constructed
+    - text: '[In a word], we had the time of our lives.'
+      from: constructed
+      note: A full clause can give the short version too.
+teacher:
+  summary: Ask whether the speaker is promising a literal word count.
+  explain: The expression announces a summary. It can come just before the adjective in a longer sentence,
+    as in <i>The trip was, in a word, wonderful</i>. Compare a literal question about the number of letters in
+    a word.
+  examples:
+    - text: How was the trip? [In a word], wonderful.
+      from: constructed
+  contrasts:
+    - text: '[In a word], we had the time of our lives.'
+      from: constructed
+      note: A full clause can give the short version too.
+  activity: Tell a short story. Invite one student to sum it up in a single adjective and another in a short clause,
+    both starting with the marker.
+child:
+  hook: How was the trip?
+  explain: You can tell the whole story later. For now you have one word that says how you felt.
+  examples:
+    - text: '[In a word], wonderful!'
+      from: constructed
+  play: Ask a friend about a game. Try a one-word answer and then a short sentence that sums it up.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

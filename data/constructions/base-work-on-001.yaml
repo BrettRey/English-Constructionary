@@ -1,0 +1,54 @@
+id: base-work-on-001
+name: Basis with <i>base</i> or <i>build X on Y</i>
+pattern: VP[base or build + Od:NP denoting work, judgment or undertaking + PP[on + NP denoting foundation]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents material, evidence or a principle as the foundation for a work, conclusion or undertaking.
+    details: The object identifies what draws on the foundation. In <i>base a story on a dream</i>, the dream
+      supplies material. In <i>base a decision on a report</i>, the report supplies grounds. A foundation may
+      be only one of several sources. Literal building sites are outside this reading.
+    examples:
+      - form: Cassidy [based his article on several interviews]
+        note: The interviews contribute material.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2485.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[built his business on the delicacy of his palate]'
+        note: A personal ability underpins an enterprise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3530.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [based the story on a dream].
+        note: Constructed illustration.
+      - form: The story was based on a dream.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: owe-attribution-to-001
+    relationship: related-to
+    notes: Compare <i>The article owes its success to the interviews</i>. The interviews can be a source for an
+      article regardless of its success.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The basis can also be introduced by <i>upon</i> in this sense of <i>base</i>.
+grounds:
+  - source: cobuild-v-base
+    locator: Verb list and discussion of the base group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: In a passive paraphrase the work can become subject, leaving the foundation after <i>on</i>. The source
+      need not be copied exactly.
+    evidence: The corpus illustrates material and a supporting ability. COBUILD also records passive uses. The
+      latitude to change details is a prediction for the creative use.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,47 @@
+id: matter-of-time-before-001
+name: Inevitability with <i>only a matter of time before</i>
+pattern: <i>It</i> + <i>be</i> + <i>only</i> or <i>just</i> + <i>a matter of time before</i> + finite clause,
+  also with the assessment embedded under a verb such as <i>appear</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an event as expected to happen eventually, with the wait still at issue.
+    details: The speaker can be confident about the outcome and unsure how far off it is. In a retrospective narrative
+      the speaker may already know the outcome. A surrounding qualification such as <i>appeared</i> can limit
+      the commitment.
+    examples:
+      - form: '[It was only a matter of time before family values entered art criticism].'
+        note: The writer looks back at a development.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3503.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it appeared to be just a matter of time before Canada also introduced a two-dollar coin]'
+        note: The expectation is attributed to an earlier viewpoint.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s only a matter of time before the tree reaches the roof].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: certainty-be-bound-to-001
+    relationship: related-to
+    notes: Both can convey strong confidence. <i>A matter of time</i> singles out the wait.
+  - id: imminent-be-about-to-001
+    relationship: related-to
+    notes: Imminence puts an event close at hand. A matter of time can allow a long wait.
+kind:
+  provisional: true
+  projection:
+    target: A confident prediction with <i>only a matter of time</i> can be followed by <i>though it could take
+      years</i>.
+    evidence: The examples show the judgment from retrospective viewpoints. Compatibility with a long delay is
+      an interpretation to test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

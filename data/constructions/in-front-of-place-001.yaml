@@ -1,0 +1,55 @@
+id: in-front-of-place-001
+name: Spatial <i>in front of</i>
+pattern: <i>In front of</i> + NP supplying a landmark, with bare <i>front</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Places someone or something ahead of a landmark in a relevant orientation.
+    details: A building can supply a front by its design. A person can supply one by the direction they face.
+      Compare <i>in the front of the bus</i>, where the article helps pick out the forward part of the bus itself.
+      The entry leaves the internal grouping of <i>in front of</i> open.
+    examples:
+      - form: the ice cream man stopped right [in front of the house].
+        note: The house is the landmark.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32553.txt
+            relation: attests
+            bears-on: attestation
+      - form: Clinton and From had a screen [in front of them].
+        note: The people supply the orientation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_52615.txt
+            relation: attests
+            bears-on: attestation
+      - form: The fire exits are located [in the front of the auditorium].
+        note: Comparison. The exits are located in a part of the auditorium.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4324.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo stood [in front of the parked bus].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: next-to-adjacency-001
+    relationship: related-to
+    notes: A location beside something can differ from one ahead of it. The direction in which a person faces
+      can matter here.
+  - id: on-top-of-place-001
+    relationship: related-to
+    notes: Both locate one thing relative to a landmark using a bare noun in a fixed sequence. No common internal
+      structure is assumed.
+kind:
+  provisional: true
+  projection:
+    target: Adding <i>the</i> before <i>front</i> can change a description of a place ahead of a vehicle into
+      one of a place inside it.
+    evidence: The written examples contrast a landmark with an auditorium’s forward part. The same-vehicle comparison
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

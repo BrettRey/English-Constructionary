@@ -1,0 +1,49 @@
+id: elapsed-time-since-001
+name: Elapsed time with <i>it’s been X since</i>
+pattern: Subject <i>it</i> + <i>be</i> (including perfect <i>have been</i>) + duration expression + <i>since</i>
+  with a finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Gives the interval between an earlier event and a reference point.
+    details: The duration is predicated with <i>it</i>. In <i>It’s been two years since we moved</i>, moving supplies
+      the starting point. In <i>It’s been two years since we saw Jo</i> a repeatable event can invite a last-occasion
+      reading. The same measurement can be made from a reference point in a past narrative.
+    examples:
+      - form: '[It has been 20 years since you left home]'
+        note: The departure supplies the earlier boundary.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4163.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It was 11 years since he had won a tournament].'
+        note: The count runs up to a point in the story.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3489.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s been a month since we met].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: since-time-anchor-001
+    relationship: related-to
+    notes: In <i>We’ve lived here since June</i> the main predication describes an activity or state. Here it
+      gives a measure.
+  - id: continuative-perfect-001
+    relationship: related-to
+    notes: Something may persist across the interval in a continuative perfect. The event in the <i>since</i>
+      clause here can be punctual.
+kind:
+  provisional: true
+  projection:
+    target: An answer to <i>How long has it been since you left?</i> gives the time elapsed, even if the departure
+      itself took only a moment.
+    evidence: The written examples pair an explicit measure with a finite clause under both perfect and simple
+      past forms of <i>be</i>. The last-occasion inference is proposed for comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

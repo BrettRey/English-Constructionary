@@ -1,0 +1,53 @@
+id: shared-role-compound-001
+name: Coordinative Compound Noun for Shared Roles
+pattern: N[role noun + role noun] with a single bearer
+type: morphological
+meanings:
+  '1':
+    definition: Describes the same person as filling each of the roles named by the bases.
+    details: The singer-songwriter sings and writes songs. A singer and a songwriter can be different people.
+      Here both descriptions apply separately to the same individual. A compound naming a union of places, such
+      as <i>Austria-Hungary</i>, works differently.
+    examples:
+      - form: '[singer-songwriter] Paul Simon'
+        note: Both roles apply to Simon.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1316.txt
+            relation: attests
+            bears-on: attestation
+      - form: the [writer-director], David O. Russell
+        note: A single name identifies the bearer of both roles.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4165.txt
+            relation: attests
+            bears-on: attestation
+      - form: We invited a [singer-songwriter].
+        note: Constructed illustration.
+      - form: We invited a singer and a songwriter.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: bare-noun-coordination-001
+    relationship: related-to
+    notes: In <i>mother and child</i> the nouns pick out separate participants.
+  - id: synthetic-noun-compound-001
+    relationship: related-to
+    notes: A window-cleaner cleans windows. A writer-director writes and directs.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §4.2.1 [7iii]
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With a fresh pairing of compatible human roles on this reading, a singular compound licenses both
+      descriptions of the person, even if the tasks are done at different times.
+    evidence: CGEL distinguishes coordinative compounds with shared reference. The names in the corpus examples
+      identify individual bearers. The timing inference remains a prediction.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

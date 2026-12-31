@@ -1,0 +1,45 @@
+id: be-sure-to-directive-001
+name: Reminder with <i>be sure to</i>
+pattern: Imperative <i>be sure</i> + to-infinitival naming the action to carry out.
+type: mixed
+meanings:
+  '1':
+    definition: Urges the listener to take care to do something.
+    details: The practical response is to remember and perform the action. In <i>You’re sure to see seals</i> the
+      speaker can instead make a confident prediction. In <i>Be sure the ice is thick enough</i>, a finite clause
+      identifies something to check. The directive use here focuses on carrying out the action.
+    examples:
+      - form: '[Be sure to look around and compare before buying].'
+        note: The guide recommends a precaution.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToHongKong.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Be sure to take a look at the painting above the mantle].'
+        note: The writer draws attention to a recommended stop.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToEdinburgh.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Be sure to look up] when you reach the dome.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: imperative-clause-001
+    relationship: related-to
+    notes: The imperative directs the addressee to act.
+  - id: certainty-be-bound-to-001
+    relationship: related-to
+    notes: Compare the prediction in <i>You’re bound to see seals</i>.
+kind:
+  provisional: true
+  projection:
+    target: With imperative <i>be</i>, the following action can be taken as an instruction. With a declarative subject
+      and finite <i>be</i>, the same sequence after <i>be</i> can carry a prediction.
+    evidence: OANC supplies two guidebook directives. The declarative comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

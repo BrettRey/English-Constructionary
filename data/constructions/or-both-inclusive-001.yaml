@@ -1,0 +1,49 @@
+id: or-both-inclusive-001
+name: Keeping the combination open with <i>X or Y or both</i>
+pattern: Two alternatives X and Y, followed by <i>or both</i> referring back to the pair.
+type: mixed
+meanings:
+  '1':
+    definition: Explicitly includes the combination of the two alternatives as a possibility.
+    details: The alternatives can be descriptions, things or people. In <i>angry or sad or both</i> the last option
+      combines the two feelings. It requires no third feeling. Some two-term uses of <i>or</i> already allow the
+      combination. An explicit final option can forestall a narrower interpretation.
+    examples:
+      - form: whether to be [angry, or sad, or both].
+        note: The two feelings can apply together.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_72.txt
+            relation: attests
+            bears-on: attestation
+      - form: Whether the reference was to [Clinton or Bush, or both], was unclear.
+        note: The same reference could concern two people.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3698.txt
+            relation: attests
+            bears-on: attestation
+      - form: Choose [soup or salad or both].
+        note: Constructed illustration.
+      - form: Choose just one, soup or salad.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: either-or-coordination-001
+    relationship: related-to
+    notes: Initial <i>either</i> marks the beginning of alternatives. Final <i>or both</i> explicitly licenses their
+      combination.
+  - id: and-or-inclusive-001
+    relationship: related-to
+    notes: The written slash form can also keep the combined option available.
+kind:
+  provisional: true
+  projection:
+    target: In an offer, a listener can accept both named options without asking for an exception to a choice of
+      one.
+    evidence: OANC attests a combination of feelings and joint reference to people. An offer supplies a constructed
+      test of how the combination affects uptake.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

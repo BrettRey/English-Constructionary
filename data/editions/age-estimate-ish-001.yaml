@@ -1,0 +1,40 @@
+id: age-estimate-ish-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Three 50ish writers
+  summary: A number beside a person’s description can give a rough age.
+  body: There are three writers at the table. Each is around fifty years old. In <i>fifty-odd writers</i> it’s the
+    number of people that goes a little over fifty.
+  examples:
+    - text: Three [50ish] writers shared a table.
+      from: entry
+    - text: '[Fifty-odd] writers filled the room.'
+      from: entry
+teacher:
+  summary: Gives an approximate age in years for the person or people described.
+  explain: Ask two questions about the first example. How many people were there? How old were they? The initial
+    numeral counts people, and <i>50ish</i> estimates their ages. The second example uses <i>odd</i> to qualify
+    the count. It gives no ages.
+  examples:
+    - text: Three [50ish] writers shared a table.
+      from: entry
+  contrasts:
+    - text: '[Fifty-odd] writers filled the room.'
+      from: entry
+  activity: Give students cards showing groups of different sizes and ages. Ask for two numbers in each description.
+    Have listeners identify the group from the description.
+child:
+  hook: How many chairs do these writers need?
+  explain: Three writers need three chairs. The other number tells you that each writer is about fifty years old.
+  examples:
+    - text: Three [50ish] writers shared a table.
+      from: entry
+  play: Draw two 40-ish people and three 50ish people. Ask a friend which number tells how many people are in each
+    group.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

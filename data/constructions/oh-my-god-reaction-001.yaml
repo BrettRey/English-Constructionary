@@ -1,0 +1,46 @@
+id: oh-my-god-reaction-001
+name: Reaction with <i>Oh my God!</i>
+pattern: Independent <i>oh my God</i> or the same sequence introducing a further reaction.
+type: pragmatic
+meanings:
+  '1':
+    definition: Expresses a strong reaction to something the speaker notices or learns.
+    details: The reaction can express astonishment, delight or alarm. The ensuing remark or surrounding event
+      helps identify which. The expression need not address anyone. In an appeal to God, by contrast, the following
+      words can be a request directed to the one named. Some listeners object to this wording on religious grounds.
+      This entry leaves the range of substitutions for <i>God</i> open.
+    examples:
+      - form: '[Oh my God.] What a great opportunity.'
+        note: The reported speaker names a welcome prospect.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2584.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Oh my God!]'
+        note: The writer reports hearing this in an undertone and describes the reaction as awe.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3095.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Oh my God!] We won the prize!'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: exclamation-001
+    relationship: related-to
+    notes: The short reaction illustrates exclamatory force without requiring an exclamative clause.
+  - id: vocative-001
+    relationship: related-to
+    notes: A direct appeal can identify the addressee. The reaction can stand alone without selecting one.
+kind:
+  provisional: true
+  projection:
+    target: An evaluation or an account of a discovery can follow in place of any request addressed to God.
+    evidence: One written report supplies an explicit evaluation. The other describes a listener’s impression
+      of the delivery. Neither establishes free substitution in the final slot.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

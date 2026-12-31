@@ -1,0 +1,49 @@
+id: would-you-mind-request-001
+name: Request with <i>Would you mind doing X?</i>
+pattern: Closed interrogative <i>would you mind</i> + gerund-participial clause naming an action for the addressee.
+type: pragmatic
+meanings:
+  '1':
+    definition: Asks the listener to do something by raising the possibility of an objection.
+    details: The addressee is understood as the subject of the action after <i>mind</i>. A response can address
+      the objection question or the request. <i>No, not at all</i> can deny an objection and <i>Sure</i> can accept
+      the request. A bare polarity word can leave room for doubt. A question about someone else’s proposed action
+      falls outside this use.
+    examples:
+      - form: '[Would you mind explaining how you did it?]'
+        note: The reply begins with <i>Sure</i> and proceeds to an explanation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Would you mind giving me the benefit of such a word of advice?]'
+        note: The listener is asked to give advice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: “[Would you mind holding the gate?]” “No, not at all. Go ahead.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: modal-interrogative-request-001
+    relationship: related-to
+    notes: The specific verb <i>mind</i> introduces an objection question. In <i>Would you hold the gate?</i>
+      the requested action follows the subject directly.
+  - id: closed-interrogative-clause-001
+    relationship: related-to
+    notes: The closed interrogative entry illustrates this use. Its clause type alone does not identify the requested
+      act.
+kind:
+  provisional: true
+  projection:
+    target: The listener can signal willingness by denying an objection or by accepting the proposed action. Both
+      replies can be followed by compliance.
+    evidence: The reported <i>Sure</i> plus an explanation supports the second route. The reply denying an objection
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

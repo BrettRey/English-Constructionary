@@ -1,0 +1,41 @@
+id: at-one-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: At one time
+  summary: The same words can mean <i>in the past</i> or <i>all together</i>.
+  body: The first speaker is looking back at a building’s earlier life. The second tells us how much room there is.
+    Four classes can all be in the hall together.
+  examples:
+    - text: '[At one time], this was a school.'
+      from: entry
+    - text: The hall can hold four classes [at one time].
+      from: entry
+teacher:
+  summary: The same words can mean <i>in the past</i> or <i>all together</i>.
+  explain: Ask whether the phrase answers <i>When was that?</i> or helps specify the number of groups that fit together.
+    The present tense of <i>can</i> supports the capacity reading, but past tense can also describe an earlier capacity.
+  examples:
+    - text: '[At one time], this was a school.'
+      from: entry
+  contrasts:
+    - text: The hall can hold four classes [at one time].
+      from: entry
+  activity: Show a picture of an old school. Give it a new use and a limit on visitors. Ask for a sentence about its
+    past and one about the number who can enter together.
+child:
+  hook: Does <i>at one time</i> tell us about the past?
+  explain: It might. The building used to be a school. But when we talk about the classes that can fit inside at one
+    time, we mean all together.
+  examples:
+    - text: '[At one time], this was a school.'
+      from: entry
+  play: Choose a building and invent an earlier job for it. Then say whether a whole team of toy visitors could fit
+    inside at one time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

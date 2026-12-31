@@ -1,0 +1,39 @@
+id: around-the-clock-continuity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Around the clock
+  summary: A service can run day and night even when the people running it take turns.
+  body: Someone could answer a call in the middle of the night. That doesn’t mean the same person had to stay awake
+    all week. An open helpline can even have quiet hours when nobody calls.
+  examples:
+    - text: For a week the team answered calls [around the clock].
+      from: entry
+    - text: The helpline was open [round the clock].
+      from: entry
+teacher:
+  summary: A service can run day and night even when the people running it take turns.
+  explain: Ask what must continue and what can change. The first example gives a total duration as well as coverage
+    within each day. In the second, being open need not mean a caller is speaking at every moment.
+  examples:
+    - text: For a week the team answered calls [around the clock].
+      from: entry
+  contrasts:
+    - text: The helpline was open [round the clock].
+      from: entry
+  activity: Draw a day and night shift for a helpline. Have groups arrange cover, then introduce a gap after midnight
+    and ask which description needs changing.
+child:
+  hook: Does anyone get to sleep?
+  explain: Someone is ready to answer the phone day and night. When one helper goes home to bed, another takes over.
+  examples:
+    - text: For a week the team answered calls [around the clock].
+      from: entry
+  play: Make a rota for toy guards at a castle. Give each a turn to sleep while the castle stays guarded round the
+    clock.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

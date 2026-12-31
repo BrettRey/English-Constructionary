@@ -1,0 +1,82 @@
+id: stand-tolerance-001
+name: Tolerating and refusing with <i>stand</i>
+pattern: Subject + modal auxiliary with negative marking or contrastive stress + plain <i>stand</i> + to-infinitival
+  or PP headed by <i>for</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an experience as unbearable to the subject.
+    details: In <i>I can’t stand to watch</i>, the person who cannot bear the experience is also the one who
+      would watch. The speaker can be perfectly capable of watching. Compare <i>I stood to watch</i>, where
+      standing is a physical action and watching can be its purpose.
+    examples:
+      - form: I just [cannot stand to see that picture].
+        note: The speaker has just expressed approval of the people concerned but objects to seeing the picture.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20511.txt
+            relation: attests
+            bears-on: attestation
+      - form: Marion Barry [cannot stand to be a nonentity].
+        note: The unwelcome prospect is a state.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1866.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [can’t stand to hear that squeak].
+        note: Constructed illustration.
+  '2':
+    definition: Presents behaviour or a situation as something the subject refuses to tolerate, or can be persuaded
+      to accept.
+    details: The preposition <i>for</i> can take an NP or a gerund-participial clause. The same writer first
+      refuses and then concedes tolerance with contrastive <i>will</i>. This rules out an absolute requirement
+      for an overt negative here. The contrast between the two meanings is a tendency to test, not a fixed mapping
+      from modal to sense. Representational <i>stand for</i>, as in <i>W stands for west</i>, is separate.
+    examples:
+      - form: We just [won't stand for doing anything the same old way].
+        note: The writer initially rejects doing things in familiar ways.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_38810.txt
+            relation: attests
+            bears-on: attestation
+      - form: we [WILL stand for doing some things the same old way].
+        note: The same passage revises the earlier claim, with capitals in the source.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_38810.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [won’t stand for teasing].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: modal-plain-complement-001
+    relationship: related-to
+    notes: Both uses have plain <i>stand</i> after the auxiliary. The complements after <i>stand</i> differ.
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: In <i>can’t stand to watch</i> the subject supplies the understood watcher.
+  - id: cannot-help-001
+    relationship: related-to
+    notes: Compare <i>I can’t help laughing</i>, which conveys an unavoidable reaction. Finding an experience
+      unbearable leaves open whether it occurred.
+grounds:
+  - source: fillmore-lee-goldman-rhomieux-2012
+    locator: §4.4, (35b–c) and immediately following discussion
+    relation: discusses
+    bears-on: projection
+    note: Discusses the joint relevance of complement choice and the surrounding modal and polarity environment
+      for these uses of <i>stand</i>.
+kind:
+  provisional: true
+  projection:
+    target: With a to-infinitival, physical ability to act can coexist with aversion. With <i>for</i>, an emphatic
+      affirmative reversal can mark a concession about acceptable conduct.
+    evidence: The FrameNet discussion motivates comparing the two settings. OANC supplies both and a local affirmative
+      reversal. The full range of modal and complement pairings remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

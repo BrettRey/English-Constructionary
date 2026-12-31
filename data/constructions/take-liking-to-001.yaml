@@ -1,0 +1,45 @@
+id: take-liking-to-001
+name: Developing a preference with <i>take a liking</i> or <i>a fancy to X</i>
+pattern: VP[take + NP[a liking or a fancy] + PP[to + NP denoting target]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a favourable feeling toward someone or something as developing.
+    details: The subject experiences the feeling. The expression after <i>to</i> identifies its target. Compare
+      <i>like</i>, which can simply describe an existing attitude. An attachment reading for the PP inside the NP
+      and one at VP level are left open. The expression need carry no suggestion of romantic interest.
+    examples:
+      - form: But he [took a liking to me].
+        note: The object of <i>to</i> is a person.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/man_on_national_team.txt
+            relation: attests
+            bears-on: attestation
+      - form: the staff [took a fancy to the expression Mr Rivers had used]
+        note: The staff adopted a phrase that appealed to them.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: On our first visit, Jo [took a liking to the little café].
+        note: Constructed illustration.
+      - form: Jo [likes the little café].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The noun identifies the attitude and <i>take</i> helps present it as developing.
+kind:
+  provisional: true
+  projection:
+    target: A description of an early encounter can identify when the feeling developed. The target can be a form
+      of words as well as a person.
+    evidence: OANC supplies two types of target with different nouns. The contrast with a continuing preference
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

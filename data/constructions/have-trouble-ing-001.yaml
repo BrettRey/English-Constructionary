@@ -1,0 +1,50 @@
+id: have-trouble-ing-001
+name: Difficulty with <i>have trouble doing X</i>
+pattern: VP[Head:have + NP headed by trouble or difficulty + gerund-participial clause]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an activity or achievement as difficult for the subject referent.
+    details: In <i>Kim had trouble opening the lid</i>, Kim is the one facing difficulty and the prospective opener.
+      Success and failure are both compatible with difficulty. Compare <i>Kim had trouble with the jar</i>, which
+      names an object of concern and leaves the troublesome activity to context. The attachment of the gerund-participial
+      remains open.
+    examples:
+      - form: Actually, last night I [had trouble getting at an open line].
+        note: The speaker identifies what proved difficult.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3722.txt
+            relation: attests
+            bears-on: attestation
+      - form: The Saudi government [has difficulty acknowledging this].
+        note: The noun <i>difficulty</i> occupies the corresponding position.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-12.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [had trouble opening the jar] but finally managed it.
+        note: Constructed illustration.
+      - form: Lee [had difficulty opening the jar] and finally gave up.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: monotransitive-vp-001
+    relationship: related-to
+    notes: The NP headed by <i>trouble</i> serves as object. The added clause specifies the activity.
+  - id: spend-time-ing-001
+    relationship: related-to
+    notes: Both connect the subject with an activity following a noun phrase. The noun here names an obstacle to
+      success rather than a stretch of time.
+kind:
+  provisional: true
+  projection:
+    target: Both <i>but managed it</i> and <i>and finally gave up</i> fit after an account of having trouble with
+      a task.
+    evidence: OANC attests the two noun choices. The continuation test is constructed and bears on the proposed
+      lack of a success entailment.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

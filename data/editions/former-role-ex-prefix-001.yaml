@@ -1,0 +1,40 @@
+id: former-role-ex-prefix-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Our ex-coach still coaches
+  summary: A role can end for one group and carry on for another.
+  body: The coach moved from the Reds to the Blues. Both teams can point to the same person. Listen for which team
+    is doing the talking when you hear <i>ex-coach</i>.
+  examples:
+    - text: Our [ex-coach] now coaches the Blues.
+      from: entry
+    - text: Our [coach] used to coach the Reds.
+      from: entry
+teacher:
+  summary: Identifies someone by a role or relationship they held earlier and no longer hold in the relevant setting.
+  explain: Anchor each role to the team speaking. The prefix <i>ex-</i> locates a relationship in the past and presents
+    it as over. The person can still work in the same profession. The two sentences can describe the same move from
+    opposite sides.
+  examples:
+    - text: Our [ex-coach] now coaches the Blues.
+      from: entry
+  contrasts:
+    - text: Our [coach] used to coach the Reds.
+      from: entry
+  activity: Ask one group to speak for the Reds and one for the Blues. Describe a second transfer and ask each group
+    to update its labels.
+child:
+  hook: Can an ex-coach still coach?
+  explain: The Reds have a new coach. Their old coach now works with the Blues. The Reds can call that person <i>our
+    ex-coach</i>.
+  examples:
+    - text: Our [ex-coach] now coaches the Blues.
+      from: entry
+  play: Move a toy coach from one team to another. Let each team introduce the coach.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

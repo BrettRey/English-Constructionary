@@ -1,0 +1,43 @@
+id: embedded-interrogative-inversion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: She asked could she go
+  summary: In some varieties of English, the word order of a direct question can turn up inside a report.
+  body: You can hear this in informal American English and in some Irish varieties. Listen for <i>could she</i>
+    inside the report. Another way to tell the same story is to say <i>She asked if she could go</i>.
+  examples:
+    - text: I don’t know [what color are we], but it doesn’t matter.
+      from: entry
+    - text: I don’t know [what color we are].
+      from: constructed
+teacher:
+  summary: In some varieties of English, the word order of a direct question can turn up inside a report.
+  explain: The first example comes from Chicano English. The speaker uses <i>are we</i> after <i>what color</i>
+    while making a statement about what they know. The second reports a yes-or-no question with <i>could she</i>.
+    The choice of embedding verb matters for some speakers.
+  examples:
+    - text: I don’t know [what color are we], but it doesn’t matter.
+      from: entry
+    - text: She asked [could she go to the movies]
+      from: entry
+  contrasts:
+    - text: I don’t know [what color we are].
+      from: constructed
+      note: Here the subject precedes the auxiliary in the embedded question.
+  activity: Have learners identify the larger statement in each example. Ask whether the listener is being asked
+    directly for an answer.
+child:
+  hook: Is someone asking you a question?
+  explain: In some kinds of English a person can say <i>what color are we</i> inside a bigger sentence. Here the
+    speaker is telling you what they don’t know.
+  examples:
+    - text: I don’t know [what color are we], but it doesn’t matter.
+      from: entry
+  play: Imagine you are waiting to learn your team colour. Tell someone what you still need to find out.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

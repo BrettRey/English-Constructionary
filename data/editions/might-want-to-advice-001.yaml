@@ -1,0 +1,39 @@
+id: might-want-to-advice-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You might want to check
+  summary: A speaker can make a suggestion and leave the choice with you.
+  body: Someone has spotted a possible mistake. You may be glad of the tip even if you hadn’t thought about checking.
+    After a long hike, the same opening could simply predict how you’ll feel.
+  examples:
+    - text: '[You might want to check] the address before you leave.'
+      from: entry
+    - text: After the hike [you might want to sleep].
+      from: constructed
+teacher:
+  summary: Listen for advice as well as predictions about a desire.
+  explain: In the address example <i>Good idea</i> takes up a proposal. In the hiking example a prediction is possible.
+    A speaker arranging a rest stop could also be suggesting a nap. The words alone leave room for both readings.
+  examples:
+    - text: '[You might want to check] the address before you leave.'
+      from: entry
+  contrasts:
+    - text: After the hike [you might want to sleep].
+      from: constructed
+  activity: Give a traveller a tip with <i>you might want to</i>. Then imagine what the traveller might feel like
+    doing after the journey.
+child:
+  hook: What could help before a trip?
+  explain: You might want to check the address. That’s a way of giving you an idea. You can decide whether to try
+    it.
+  examples:
+    - text: '[You might want to check] the address before you leave.'
+      from: entry
+  play: Help a friend pack for a rainy day. Offer a tip starting with <i>You might want to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

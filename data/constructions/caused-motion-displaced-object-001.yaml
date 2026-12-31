@@ -1,0 +1,72 @@
+id: caused-motion-displaced-object-001
+name: Moving one thing by handling another
+pattern: Transitive-capable V + direct object NP naming the moving theme + source or goal PP. The item worked
+  on can be implicit or named in the PP.
+type: mixed
+meanings:
+  '1':
+    definition: Describes what moves as a result of an action that can be performed on something else.
+    details: Compare <i>Jo shook the bag</i> and <i>Jo shook the crumbs onto a plate</i>. In the second, the
+      crumbs change location. The listener can infer a bag or some other thing Jo handled without knowing which
+      one. A source PP can identify it in <i>Jo shook the crumbs out of the bag</i>. The example with <i>stir</i>
+      admits more than one analysis, since a person can also stir the ingredient itself. A separate lexical
+      sense could account for some apparent changes of object.
+    examples:
+      - form: '[shake the TNT out of the bombs]'
+        note: The substance occupies object position. The containers are identified in the source PP.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36954.txt
+            relation: attests
+            bears-on: attestation
+      - form: you did chop my herring up and [stir it into onions and cream sauce].
+        note: The object identifies the ingredient added. The wording alone does not establish what the cook
+          stirred directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4371.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[wring money from contributors]'
+        note: Figurative extension. The object identifies what is obtained and the PP names its source.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28794.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [shook the crumbs onto a plate].
+        note: Constructed illustration.
+      - form: Jo [shook the crumbs out of the bag].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: caused-motion-001
+    relationship: specialization-of
+    notes: The direct object identifies the moving theme in both. This use allows a distinct participant that
+      would be the object in another use of the transitive verb.
+  - id: implicit-object-use-001
+    relationship: related-to
+    notes: A participant can be understood even though an overt direct object is already present here.
+  - id: unselected-object-resultative-001
+    relationship: related-to
+    notes: The new object can identify the participant affected by a change. Here the change specifically involves
+      a source or goal.
+grounds:
+  - source: fillmore-lee-goldman-rhomieux-2012
+    locator: §4.10, discussion before (63) and (63–66)
+    relation: discusses
+    bears-on: projection
+    note: Contrasts cases where the ordinary object moves with cases where another theme moves. Discusses the
+      possible non-expression of the manipulated participant.
+kind:
+  provisional: true
+  projection:
+    target: An answer to <i>What landed on the plate?</i> can be secure while an answer to <i>What container
+      did Jo shake?</i> remains open.
+    evidence: The FrameNet discussion motivates the distinction. The OANC shaking example identifies a source.
+      The goal-only case with an implicit container is a constructed test. The ingredient example by itself
+      is inconclusive.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

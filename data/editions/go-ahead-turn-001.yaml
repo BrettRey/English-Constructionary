@@ -1,0 +1,38 @@
+id: go-ahead-turn-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Go ahead
+  summary: Let the other person take a turn at speaking.
+  body: Who starts the story? The person who asked the question. The answer <i>Go ahead</i> passes the turn
+    back. In the box example, the same words give permission to open something.
+  examples:
+    - text: “Would you like to tell your story first?” “[Go ahead.]” “All right. It started on a rainy day.”
+      from: entry
+    - text: “Can I open the box?” “Go ahead.”
+      from: constructed
+teacher:
+  summary: Invites the other person to start speaking or continue a contribution.
+  explain: Label the speakers and track who tells the story. A reply of <i>Yes, please</i> would put the other
+    person in charge of telling it. In the box exchange, the next move can be silent.
+  examples:
+    - text: “Would you like to tell your story first?” “[Go ahead.]” “All right. It started on a rainy day.”
+      from: entry
+  contrasts:
+    - text: “Can I open the box?” “Go ahead.”
+      from: constructed
+  activity: Ask partners who wants to speak first. Try answering with <i>Go ahead</i> and then with <i>Yes,
+    please</i>. Have the right person begin each time.
+child:
+  hook: Whose turn is it to tell a story?
+  explain: When a friend asks if you want to start, say <i>Go ahead</i> to let your friend start instead.
+  examples:
+    - text: “Would you like to tell your story first?” “[Go ahead.]” “All right. It started on a rainy day.”
+      from: entry
+  play: Take turns telling a story. When you want your friend to start, try saying <i>Go ahead</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

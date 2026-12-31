@@ -1,0 +1,41 @@
+id: except-that-qualification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The same, except that…
+  summary: A speaker can say exactly where a description stops fitting.
+  body: Picture two coats that look almost alike. Once you know the first coat, you need only hear about the buttons
+    to picture the other one.
+  examples:
+    - text: The coats are alike, [except that mine has bigger buttons].
+      from: constructed
+    - text: I packed everything [except that coat].
+      from: constructed
+      note: A noun phrase identifies the item left behind.
+teacher:
+  summary: Ask what kind of exception is coming.
+  explain: In the comparison a whole clause supplies the difference. In the packing example <i>that</i> belongs
+    with <i>coat</i>. An exception can also follow a broad negative claim, as in <i>I know nothing except that
+    she left</i>.
+  examples:
+    - text: The coats are alike, [except that mine has bigger buttons].
+      from: constructed
+  contrasts:
+    - text: I packed everything [except that coat].
+      from: constructed
+      note: A noun phrase identifies the item left behind.
+  activity: Draw two nearly identical rooms. Have pairs describe one change with <i>except that</i> and list a
+    missing object with <i>except</i>.
+child:
+  hook: Can you spot the difference?
+  explain: Two coats look alike. Look closely at the buttons. That’s the one thing you need to mention.
+  examples:
+    - text: The coats are alike, [except that mine has bigger buttons].
+      from: constructed
+  play: Draw two faces with one difference. Tell a friend what changed using <i>except that</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

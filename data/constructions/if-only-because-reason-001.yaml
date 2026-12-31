@@ -1,0 +1,48 @@
+id: if-only-because-reason-001
+name: A reason sufficient on its own with <i>if only because</i>
+pattern: An assertion or assessment followed by <i>if only because</i> + finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Offers one reason as enough to justify a point even if other reasons are set aside.
+    details: The speaker can go on to give further grounds. Compare <i>only because</i>, which can restrict the
+      explanation to a single reason, and standalone <i>if only</i> expressing a wish. The scope of the reason
+      may concern the speaker’s assessment.
+    examples:
+      - form: the tale of Microsoft is certainly worth telling, [if only because we can all learn from the successes
+          of one of the world's greatest companies].
+        note: An opportunity to learn is offered as grounds for telling the story.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2936.txt
+            relation: attests
+            bears-on: attestation
+      - form: that twist will annoy more people than it will delight, [if only because it shifts the drama from
+          the realm of the sociological to that of the psychoanalytic].
+        note: A feature of the plot supports a prediction about the audience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36643.txt
+            relation: attests
+            bears-on: attestation
+      - form: We should visit, [if only because it’s free].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-only-wish-001
+    relationship: related-to
+    notes: The wording overlaps with a standalone wish. Here a reason supports a point already made.
+  - id: content-because-adjunct-001
+    relationship: related-to
+    notes: The added <i>if only</i> invites consideration of a reason on its own.
+kind:
+  provisional: true
+  projection:
+    target: A further reason can follow without retracting the first. Compare a claim with <i>only because</i>
+      that explicitly excludes further reasons.
+    evidence: The magazine examples attach reasons to an assessment and a prediction. Adding another reason is
+      a proposed test of the difference from <i>only because</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

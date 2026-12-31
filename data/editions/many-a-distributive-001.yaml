@@ -1,0 +1,42 @@
+id: many-a-distributive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Many a player has tried
+  summary: You can talk about a crowd of people one person at a time.
+  body: Imagine the players stepping up for a turn. One way to hear <i>many a player</i> is to think of the players
+    one by one. Watch what happens to <i>player</i> and <i>has</i> when you take out the article.
+  examples:
+    - text: '[Many a player] has tried that shot.'
+      from: entry
+    - text: '[Many players] have tried that shot.'
+      from: entry
+teacher:
+  summary: On the proposed reading, a description applies individually to a large number of instances.
+  explain: In the first version, <i>many</i> comes before the article and the noun is singular. The subject takes
+    <i>has</i>. In the second, <i>many</i> directly precedes a plural noun and the subject takes <i>have</i>. Both
+    describe numerous attempts by different players.
+  examples:
+    - text: '[Many a player] has tried that shot.'
+      from: entry
+  contrasts:
+    - text: '[Many players] have tried that shot.'
+      from: entry
+  activity: Switch between <i>many an actor</i> and <i>many actors</i> before a description beginning with a form
+    of <i>be</i>. Ask students to underline everything they change.
+child:
+  hook: How many players took a turn?
+  explain: Picture a line of players. Each one tries the shot. Even with just one <i>player</i> in the words <i>many
+    a player</i>, you’re talking about a whole line of them.
+  examples:
+    - text: '[Many a player] has tried that shot.'
+      from: entry
+  play: Start with <i>Many a player has tried</i>. Now begin again with <i>Many players</i> and listen for the next
+    word.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

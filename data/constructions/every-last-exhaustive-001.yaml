@@ -1,0 +1,46 @@
+id: every-last-exhaustive-001
+name: Exhaustive <i>every last</i>
+pattern: NP[<i>every last</i> + singular count nominal], including <i>every last one of</i> + domain
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes that even the smallest or easiest-to-overlook member is included.
+    details: The force of <i>last</i> extends to completeness. There need be no order among the members. In <i>the
+      last crumb</i>, by contrast, one crumb can be singled out as the only one left.
+    examples:
+      - form: scrutinize the text for [every last ambiguity]
+        note: The reader is to miss nothing in the text.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3655.txt
+            relation: attests
+            bears-on: attestation
+      - form: Bill Clinton used [every last one of 'em]!
+        note: The pronoun supplies the set.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/2/Article247_337.txt
+            relation: attests
+            bears-on: attestation
+      - form: The birds ate [every last crumb].
+        note: Constructed illustration.
+      - form: The birds ate [the last crumb].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: prenominal-all-the-001
+    relationship: related-to
+    notes: <i>All the crumbs</i> also covers the set. <i>Every last crumb</i> emphasizes the inclusion of each member.
+  - id: true-partitive-001
+    relationship: related-to
+    notes: The <i>one of them</i> variant names the domain explicitly.
+kind:
+  provisional: true
+  projection:
+    target: An unordered collection can take <i>every last</i> without a decision about which member comes last.
+    evidence: The ambiguity example allows the exhaustive reading with no explicit ordering. The crumb comparison
+      tests this account.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,55 @@
+id: have-good-wish-001
+name: Good wishes with <i>have a nice day</i> and similar leave-takings
+pattern: Imperative have + indefinite NP with a favourable modifier and a noun naming a time or experience.
+type: mixed
+meanings:
+  '1':
+    definition: Expresses a wish for the addressee to enjoy the period or experience named.
+    details: The period can be adapted to the occasion. <i>Have a good trip</i> addresses a traveller and <i>Have
+      a great winter</i> can close a letter. The addressee need take no action to comply. A direction such as <i>Have
+      a seat</i> can instead call for an immediate action.
+    examples:
+      - form: I say, "Thank you." She says, "[Have a nice day.]"
+        note: The formula replies to thanks.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2559.txt
+            relation: attests
+            bears-on: attestation
+      - form: Well, [have a great winter].
+        note: The writer closes a message with a longer time span.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2060.txt
+            relation: attests
+            bears-on: attestation
+      - form: And [have a nice millennium].
+        note: The unusually long interval plays on the formula.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_67797.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Have a great trip!]'
+        note: Constructed illustration.
+      - form: '[Have a seat] while you wait.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: imperative-clause-001
+    relationship: specialization-of
+    notes: An imperative clause can realize a wish. Here <i>have</i> introduces the hoped-for experience.
+  - id: heres-to-toast-001
+    relationship: related-to
+    notes: Both can express good wishes. The leave-taking addresses the person about to have the experience directly.
+kind:
+  provisional: true
+  projection:
+    target: Changing the noun can adapt the wish to the length or type of the coming experience. A reply of thanks
+      can complete the exchange without any further action.
+    evidence: OANC gives three time expressions. The extension to a journey and the comparison with an invitation
+      to sit are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

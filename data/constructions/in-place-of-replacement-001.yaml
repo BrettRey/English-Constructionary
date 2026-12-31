@@ -1,0 +1,54 @@
+id: in-place-of-replacement-001
+name: Replacement with <i>in place of</i> or <i>in lieu of</i>
+pattern: <i>In place of</i> or <i>in lieu of</i> followed by an NP identifying a displaced alternative.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone or something as filling a role that another could have filled.
+    details: In <i>Sam spoke in place of Jo</i>, Jo is the person whose role Sam filled. The claim concerns that
+      particular role and occasion. Jo could have spoken at a different point. The pattern includes proposed substitutions.
+      The two sequences are grouped by this reading without assuming interchangeability in all contexts.
+    examples:
+      - form: Career civil servants act [in place of unconfirmed presidential appointees].
+        note: People fill positions pending confirmation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22067.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In place of the income tax], a flat tax on net worth should be considered.'
+        note: The substitution is proposed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3863.txt
+            relation: attests
+            bears-on: attestation
+      - form: if indeed censure is chosen [in lieu of impeachment].
+        note: An alternative procedure is considered.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3827.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam gave the welcome [in place of Jo].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: instead-of-substitution-001
+    relationship: related-to
+    notes: <i>Instead of</i> also introduces a displaced option. The pairing here is limited to the noun phrases
+      examined.
+  - id: in-addition-to-inclusion-001
+    relationship: related-to
+    notes: Compare a second speaker who takes another’s slot with a further speaker added to the list.
+kind:
+  provisional: true
+  projection:
+    target: Changing <i>in place of</i> to <i>in addition to</i> can change whether both people are expected to
+      perform the relevant task.
+    evidence: The written examples involve people, policies and procedures. The same-task comparison isolates
+      the difference between substitution and addition.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,43 @@
+id: as-good-as-practical-001
+name: Practical equivalence with <i>as good as</i>
+pattern: Fixed <i>as good as</i> before a description of a state or situation.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a description as close enough to apply for practical purposes.
+    details: In <i>as good as lost</i>, a literal loss may still be avoidable. Even an unwelcome description can follow
+      <i>good</i>. Compare <i>as good as the original</i>, where the quality of one thing is measured against another.
+      Some examples permit both readings.
+    examples:
+      - form: which is [as good as owing it to nobody at all].
+        note: The writer compares owing money to oneself with having no debt.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2028.txt
+            relation: attests
+            bears-on: attestation
+      - form: He claims that he doesn't like Americans, which makes him [as good as French].
+        note: The writer offers a joking classification.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73452.txt
+            relation: attests
+            bears-on: attestation
+      - form: The game is [as good as lost].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: A comparison of quality also uses <i>as good as</i>. Its standard can be another item of the same kind.
+kind:
+  provisional: true
+  projection:
+    target: Where practical equivalence is intended, <i>effectively</i> can preserve the point even when the description
+      concerns an undesirable state.
+    evidence: The OANC tokens apply the phrase to a debt and to a nationality. The constructed loss example tests
+      the proposed independence from positive evaluation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

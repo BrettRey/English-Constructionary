@@ -1,0 +1,55 @@
+id: or-rather-self-correction-001
+name: Self-correction with <i>or rather</i>
+pattern: An initial formulation X followed by <i>or rather</i> and a revision Y.
+type: mixed
+meanings:
+  '1':
+    definition: Instructs the listener to give the revised wording priority over the first version.
+    details: The revision can be more precise or can reverse the earlier claim. The speaker may replace a word within
+      a sentence or reopen an apparently completed answer. This use differs from a question offering the listener
+      a choice between alternatives.
+    examples:
+      - form: Here I [learned (or rather, relearned)] a valuable travel lesson
+        note: The revision makes prior learning explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3557.txt
+            relation: attests
+            bears-on: attestation
+      - form: the way that it [covered (or rather didn't cover)] the Watergate saga.
+        note: The revision reverses polarity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3358.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Apparently nothing. Or rather, nothing that the electorate cares to be bothered with.]'
+        note: A second sentence narrows the answer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2503.txt
+            relation: attests
+            bears-on: attestation
+      - form: Meet me on [Tuesday, or rather, Wednesday].
+        note: Constructed illustration.
+      - form: Can you meet on Tuesday or Wednesday?
+        note: Constructed comparison.
+relatedConstructions:
+  - id: in-other-words-reformulation-001
+    relationship: related-to
+    notes: A restatement can offer another way of putting a claim. <i>Or rather</i> can withdraw a claim altogether.
+  - id: either-or-coordination-001
+    relationship: related-to
+    notes: A choice can leave the listener to select an option. The revising speaker has already indicated which
+      version to keep.
+kind:
+  provisional: true
+  projection:
+    target: The revision may contradict the first formulation without requiring the speaker to stand by both versions.
+    evidence: OANC includes a reversal, a more precise verb and a narrowed answer. The test of what to record is
+      a proposed way to distinguish correction from an open choice.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

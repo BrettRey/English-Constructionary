@@ -1,0 +1,37 @@
+id: necessity-have-got-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We’ve got to go
+  summary: These words can tell us what someone needs to do or what they’re convinced is true.
+  body: The last bus is coming. We need to hurry. When we say there’s got to be another way home, we’re expressing
+    confidence that a way exists.
+  examples:
+    - text: '[We’ve got to go] now.'
+      from: entry
+    - text: '[There’s got to be another way] home.'
+      from: constructed
+teacher:
+  summary: Ask whether anyone has a duty to act.
+  explain: The first sentence gives a practical requirement. In the second, <i>there’s</i> expands to <i>there has</i>.
+    The speaker is drawing a conclusion. Compare <i>We got to ride up front</i>, which can report an opportunity.
+  examples:
+    - text: '[We’ve got to go] now.'
+      from: entry
+  contrasts:
+    - text: '[There’s got to be another way] home.'
+      from: constructed
+  activity: Give a team a locked door. Ask for one action they must take and one conclusion about a possible exit.
+child:
+  hook: Can we still catch the bus?
+  explain: We’ve got to go now. Waiting any longer might mean we miss our ride.
+  examples:
+    - text: '[We’ve got to go] now.'
+      from: entry
+  play: Pick a reason to hurry and call out what you’ve got to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

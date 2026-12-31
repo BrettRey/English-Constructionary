@@ -1,0 +1,38 @@
+id: periods-to-come-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In the years to come
+  summary: A story can look ahead even when it’s about the past.
+  body: Picture a boat launch long ago. At that point in the story, all the voyages still lie ahead. The boat
+    might be in a museum today.
+  examples:
+    - text: The boat set sail. In [the years to come], it visited many ports.
+      from: constructed
+    - text: The boat carried mail for [years to come].
+      from: constructed
+teacher:
+  summary: A story can look ahead even when it’s about the past.
+  explain: Find the point from which the narrator looks ahead. The first example locates visits within a later
+    span. In the second, <i>for</i> helps measure how long the service continued.
+  examples:
+    - text: The boat set sail. In [the years to come], it visited many ports.
+      from: constructed
+  contrasts:
+    - text: The boat carried mail for [years to come].
+      from: constructed
+  activity: Put a launch and a retirement on a historical timeline. Write a caption looking forward from the launch
+    to voyages between those dates.
+child:
+  hook: Can an old story tell us what comes next?
+  explain: Imagine you’re watching the boat leave for the first time. All its trips are still ahead of it.
+  examples:
+    - text: The boat set sail. In [the years to come], it visited many ports.
+      from: constructed
+  play: Draw the boat’s first trip and then a picture of what it did in the years to come.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

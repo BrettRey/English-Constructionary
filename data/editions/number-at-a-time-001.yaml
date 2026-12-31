@@ -1,0 +1,38 @@
+id: number-at-a-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two at a time
+  summary: A number can tell you the size of each group going through a door.
+  body: When visitors go in two at a time, they enter in pairs. We still don’t know how long each pair has to wait.
+    The instruction with <i>every minute</i> gives us a clock to watch.
+  examples:
+    - text: Let the visitors in [two at a time].
+      from: entry
+    - text: Let two visitors in every minute.
+      from: entry
+teacher:
+  summary: A number can tell you the size of each group going through a door.
+  explain: Separate a count per group from a count per interval. Pairs can enter at uneven intervals. A requirement
+    for two admissions every minute could be met by individual admissions spaced apart.
+  examples:
+    - text: Let the visitors in [two at a time].
+      from: entry
+  contrasts:
+    - text: Let two visitors in every minute.
+      from: entry
+  activity: Give groups cards for visitors. Have them act out a rule about pairs and a rule about admissions each
+    minute. Ask when the rules allow different arrangements.
+child:
+  hook: How big is each group?
+  explain: When you go in two at a time, you go in pairs. The next pair might wait a little or a long time.
+  examples:
+    - text: Let the visitors in [two at a time].
+      from: entry
+  play: Line up some toys. Send them through an imaginary gate one at a time, then two at a time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

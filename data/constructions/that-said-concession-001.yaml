@@ -1,0 +1,46 @@
+id: that-said-concession-001
+name: Counterweight with <i>that said</i>
+pattern: Supplementary <i>that said</i> introducing a point after a previous assessment.
+type: pragmatic
+meanings:
+  '1':
+    definition: Keeps a preceding point on record while introducing a consideration that pulls in another direction.
+    details: <i>That</i> points back to something just said. The speaker can acknowledge a criticism and go on
+      to offer praise. A possible analysis as an absolute with a past-participial predicate is left provisional.
+      Compare <i>a sign that said Stop</i>, where the sign bears the message.
+    examples:
+      - form: To play the piece on a fortepiano seems almost perverse. [That said], it must also be said that
+          no other performance could have offered a better opportunity to decide whether Levin is right.
+        note: A favourable assessment follows a criticism.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3081.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[That said], the music bears the unmistakable imprint of the ''60s.'
+        note: The preceding passage describes ways the music resisted particular political associations.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3160.txt
+            relation: attests
+            bears-on: attestation
+      - form: Service was slow. [That said], I’d go again.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: absolute-supplement-001
+    relationship: related-to
+    notes: The surface sequence fits a subject followed by a past participle. A special discourse relation would
+      still need accounting for.
+  - id: to-be-fair-concession-001
+    relationship: related-to
+    notes: Both introduce a balancing point. Here the earlier statement is explicitly picked up by <i>that</i>.
+kind:
+  provisional: true
+  projection:
+    target: The second assessment can qualify what follows from the first while leaving the first assessment intact.
+    evidence: The reviews in Slate illustrate the shift between assessments. They do not decide the internal syntax.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

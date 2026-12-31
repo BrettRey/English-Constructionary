@@ -1,0 +1,46 @@
+id: schedule-be-due-to-001
+name: Scheduled occurrence with <i>be due to</i>
+pattern: <i>be due</i> + to-infinitival naming an expected event.
+type: mixed
+meanings:
+  '1':
+    definition: Places an event on a schedule or at an expected time.
+    details: The arrangement can stand even when the event is later delayed. A time expression can make the expected
+      point explicit. In <i>The delay was due to fog</i> the phrase after <i>due</i> instead supplies a cause. Compare
+      <i>due to be delayed</i>, which invites an event reading.
+    examples:
+      - form: An extensive program of refurbishment [is due to be finished] by late 2001.
+        note: An expected completion date is given.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Berlin-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: a two-dollar coin [is due to be introduced] soon in Canada
+        note: The time is indicated more loosely.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: The train [is due to leave] at noon.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: quasi-modal-be-to-001
+    relationship: related-to
+    notes: An official arrangement can also be reported as <i>The train is to leave at noon</i>.
+  - id: imminent-be-about-to-001
+    relationship: related-to
+    notes: An event can be due to take place next year without being imminent.
+kind:
+  provisional: true
+  projection:
+    target: An explicit time can specify the scheduled point, and a later report of delay need not contradict the
+      report of the schedule.
+    evidence: Both OANC cases have passive infinitivals. The active example and the comparison with a causal phrase
+      are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: stones-throw-from-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A stone’s throw from here
+  summary: You can say something is very close without measuring the distance.
+  body: There might be shops between the library and the park. Calling it a stone’s throw tells you the places seem
+    close to the speaker. You still need directions.
+  examples:
+    - text: The park is [a stone’s throw from the library].
+      from: constructed
+    - text: The park is [next door to the library].
+      from: constructed
+teacher:
+  summary: You can say something is very close without measuring the distance.
+  explain: Ask whether other buildings could stand between the two places. The rough distance leaves room for that
+    possibility. The second description suggests immediate neighbours. A stone’s throw gives no compass direction.
+  examples:
+    - text: The park is [a stone’s throw from the library].
+      from: constructed
+  contrasts:
+    - text: The park is [next door to the library].
+      from: constructed
+  activity: Give learners a local map. Ask them to choose a place a stone’s throw from school and explain what counts
+    as close.
+child:
+  hook: Do we need a stone to measure this?
+  explain: No. The speaker means the park is very close. The phrase leaves us to guess just how close.
+  examples:
+    - text: The park is [a stone’s throw from the library].
+      from: constructed
+  play: Draw a little town. Put two places a stone’s throw apart, then draw a path between them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

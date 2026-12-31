@@ -1,0 +1,45 @@
+id: noun-or-no-noun-001
+name: Setting aside a contingency with <i>N or no N</i>
+pattern: Supplement or adjunct with a bare nominal, <i>or no</i> and the same nominal repeated.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a conclusion or decision as holding both with and without a particular factor.
+    details: The first alternative introduces the factor and the second denies its presence. The pair can open the
+      sentence or interrupt it. The same sequence inside a question about a choice can leave the issue open. Compare
+      <i>Do you want music or no music?</i> No independent outcome is asserted there.
+    examples:
+      - form: '[WTO or no WTO], China will have to reform its economy.'
+        note: The conclusion is presented as independent of the factor named by the initials.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3994.txt
+            relation: attests
+            bears-on: attestation
+      - form: a motormouth cannot be "quiet and mysterious" forever, [timer or no timer]
+        note: The pair follows the prediction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2387.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Music or no music], we’re dancing.'
+        note: Constructed illustration.
+      - form: Do you want music or no music?
+        note: Constructed comparison.
+relatedConstructions:
+  - id: exhaustive-alternative-conditional-001
+    relationship: related-to
+    notes: Compare <i>whether we have a timer or not</i>. In the shorter pair the noun itself recurs after <i>no</i>.
+kind:
+  provisional: true
+  projection:
+    target: Where the pair frames a decision, changing the answer to the implied yes-or-no question leaves the decision
+      intact.
+    evidence: The two OANC placements support the independence reading. The choice question is a constructed control
+      on the role of the surrounding sentence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

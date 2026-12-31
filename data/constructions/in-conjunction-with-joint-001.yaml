@@ -1,0 +1,54 @@
+id: in-conjunction-with-joint-001
+name: Joint operation with <i>in conjunction with</i>
+pattern: <i>In conjunction with</i> + NP naming a partner, accompanying activity or further component in an arrangement.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the named element as operating or being used together with another.
+    details: The combination can involve services or parts of a process. In <i>Use the chart in conjunction with
+      the map</i>, the instruction calls for using the resources together. It leaves open whether either one is
+      useful alone. Merely owning both is compatible with never using them together.
+    examples:
+      - form: It can be used [in conjunction with regular board trainings] or as a stand-alone device.
+        note: The writer explicitly contrasts combined and independent use.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/About_LSC/Strategic_report.txt
+            relation: attests
+            bears-on: attestation
+      - form: mail service began [in conjunction with stagecoach runs].
+        note: Two services are linked.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: an optional user-defined energy threshold can operate [in conjunction with the default threshold].
+        note: Two settings can operate together.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/gb-2003-4-2-r9.txt
+            relation: attests
+            bears-on: attestation
+      - form: Use the compass [in conjunction with the map].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-addition-to-inclusion-001
+    relationship: related-to
+    notes: Adding a map to a list with a compass leaves open whether they will be used together.
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: In <i>cut the paper with scissors</i>, the scissors supply an instrument. Combined use can pair two
+      instruments in the same task.
+kind:
+  provisional: true
+  projection:
+    target: An instruction to use two resources <i>in conjunction</i> can be followed by combining them even if
+      either could be used independently.
+    evidence: The government example explicitly allows both combination and independent use. The constructed instructions
+      test the distinction between combining and merely including resources.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

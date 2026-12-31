@@ -1,0 +1,40 @@
+id: as-it-happens-aside-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: As it happens, I have a spare
+  summary: You can point out how neatly a fact fits the situation.
+  body: Your friend needs a pencil and there’s an extra one in your bag. You might have packed it yesterday. What
+    makes it worth mentioning now is your friend’s problem.
+  examples:
+    - text: You need a pencil? [As it happens], I have a spare.
+      from: constructed
+    - text: We’ll watch the race [as it happens].
+      from: constructed
+      note: The viewers will see the race live.
+teacher:
+  summary: Compare an apt coincidence with a time expression.
+  explain: In the first example the spare pencil fits an immediate need. In the second, the watching and the race
+    coincide in time. Ask what <i>it</i> refers to in the race example.
+  examples:
+    - text: You need a pencil? [As it happens], I have a spare.
+      from: constructed
+  contrasts:
+    - text: We’ll watch the race [as it happens].
+      from: constructed
+      note: The viewers will see the race live.
+  activity: Ask a partner to describe a small problem. Reply with a conveniently relevant fact. Then write a sentence
+    where <i>as it happens</i> answers a question about time.
+child:
+  hook: Who has a spare pencil?
+  explain: Your friend’s pencil just broke. You happen to have two. What a good time to mention that!
+  examples:
+    - text: '[As it happens], I have a spare pencil.'
+      from: constructed
+  play: Ask for something silly, like a tiny hat. Have a friend pretend to have just the thing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

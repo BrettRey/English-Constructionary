@@ -1,0 +1,39 @@
+id: on-the-basis-of-criterion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What sets the payment?
+  summary: The way you work out the price can be separate from the day you pay.
+  body: A long trip might cost more than a short one. You could still pay for both trips on Friday. The first example
+    tells us what affects the amount. The second tells us how regularly we pay.
+  examples:
+    - text: We pay [on the basis of distance travelled].
+      from: entry
+    - text: We pay [on a weekly basis].
+      from: entry
+  try: Replace <i>distance travelled</i> with <i>how far we travel</i>. Do we learn the length of any trip?
+teacher:
+  summary: Distinguish a criterion from a schedule.
+  explain: The phrase with <i>the basis of</i> can supply a variable that influences an amount. A frequency adjective
+    before <i>basis</i> can instead identify a recurring interval. The two pieces of information can coexist.
+  examples:
+    - text: We pay [on the basis of distance travelled].
+      from: entry
+  contrasts:
+    - text: We pay [on a weekly basis].
+      from: entry
+  activity: Design two travel-payment plans with the same payment day. Base one on distance and one on the time
+    a trip takes. Have partners say what differs.
+child:
+  hook: Does a long ride cost more?
+  explain: If we pay on the basis of distance, how far we go matters. Paying each week tells us when we pay.
+  examples:
+    - text: We pay [on the basis of distance travelled].
+      from: entry
+  play: Draw a short road and a long road. Invent a rule for paying on the basis of distance.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

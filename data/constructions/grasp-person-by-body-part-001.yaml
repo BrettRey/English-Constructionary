@@ -1,0 +1,53 @@
+id: grasp-person-by-body-part-001
+name: Grasping Someone <i>by the Hand</i>
+pattern: VP[grasp verb or <i>take</i> + Od:NP denoting person + PP[by + the + body part]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person held as the object and specifies where the hold is taken.
+    details: In <i>Jo took Lee by the arm</i>, the arm is understood as Lee’s even though the determiner is <i>the</i>.
+      With <i>Jo took Lee’s arm</i> the arm itself is the object. The grip need not move the person or take them
+      anywhere.
+    examples:
+      - form: Maryann [took her little brother by the hand]
+        note: The hand belongs to the brother.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/GubbinsPat.txt
+            relation: attests
+            bears-on: attestation
+      - form: one of them playfully [grabbed the other by the wrist]
+        note: The person gripped supplies the interpretation of the wrist.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_25246.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [took Lee by the hand].
+        note: Constructed illustration.
+      - form: Jo [took Sam by the hand].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: touch-person-on-body-part-001
+    relationship: related-to
+    notes: A tap on the arm can end without anyone holding the arm.
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: In <i>Jo held Lee by the arm with both hands</i>, the hands doing the holding are Jo’s.
+grounds:
+  - source: cobuild-v-grab
+    locator: Verb list and discussion of the grab group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Keeping the grasper constant while replacing the object shifts whose body part is understood, even
+      when the definite NP after <i>by</i> stays unchanged.
+    evidence: COBUILD groups the grasp verbs. The hand and wrist examples link body part to object. The change
+      of referent is a constructed test.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

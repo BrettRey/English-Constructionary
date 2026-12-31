@@ -1,0 +1,41 @@
+id: because-answer-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why did Jo wait? Because…
+  summary: A question can do some of the work of an answer.
+  body: You already know Jo waited. All you need from the other person is the reason. If you tell the whole story
+    yourself, you can say both parts together.
+  examples:
+    - text: “Why did Jo wait?” “[Because the gate was locked.]”
+      from: constructed
+    - text: Jo waited [because the gate was locked].
+      from: constructed
+      note: The event and its explanation occur in one sentence.
+teacher:
+  summary: Recover the event being explained from the preceding question.
+  explain: Let the same answer follow <i>Why did Jo wait?</i> and <i>Why did Kim turn back?</i> Ask who did what
+    in each case. This is a provisional account of a dialogue use. Other short answers might work by the same
+    means.
+  examples:
+    - text: “Why did Jo wait?” “[Because the gate was locked.]”
+      from: constructed
+  contrasts:
+    - text: Jo waited [because the gate was locked].
+      from: constructed
+      note: The event and its explanation occur in one sentence.
+  activity: Supply a reason on a card. Have groups invent two different questions that it answers. Then expand
+    each exchange into a full report.
+child:
+  hook: Why did Jo wait?
+  explain: You know Jo waited. The person answering you can go straight to the reason.
+  examples:
+    - text: “Why did Jo wait?” “[Because the gate was locked.]”
+      from: constructed
+  play: Take the answer <i>Because it was raining</i>. Invent two questions that could go with it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

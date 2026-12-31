@@ -1,0 +1,40 @@
+id: if-only-because-reason-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If only because it’s free
+  summary: One reason can be enough even when you have others.
+  body: You think a free ticket makes a visit worthwhile all by itself. You may also want to see the dinosaurs.
+    Leave out <i>if</i> and you can make the price sound like the sole reason for going.
+  examples:
+    - text: We should visit, [if only because it’s free].
+      from: constructed
+    - text: We’re going [only because it’s free].
+      from: constructed
+      note: The speaker can exclude other motives here.
+teacher:
+  summary: Compare a sufficient reason with an exclusive one.
+  explain: Follow each example with a second reason for the same decision. Ask where the speaker sounds as though
+    they have changed their mind. A standalone wish such as <i>If only we had tickets!</i> does a different job.
+  examples:
+    - text: We should visit, [if only because it’s free].
+      from: constructed
+  contrasts:
+    - text: We’re going [only because it’s free].
+      from: constructed
+      note: The speaker can exclude other motives here.
+  activity: Give learners two reasons for a visit. Ask them to single out one as enough and then add the other
+    as a bonus.
+child:
+  hook: Do we need another reason?
+  explain: Getting in for free is a good reason to go. You may have a second reason too. Maybe you love dinosaurs.
+  examples:
+    - text: Let’s visit, [if only because it’s free].
+      from: constructed
+  play: Name another good reason to go to the museum. Start with <i>Besides</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

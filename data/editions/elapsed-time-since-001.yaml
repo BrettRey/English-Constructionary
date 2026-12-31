@@ -1,0 +1,39 @@
+id: elapsed-time-since-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s been ages since we met
+  summary: An event can mark the point where a count starts.
+  body: Imagine marking the day we met on a calendar. We count from that day up to now. The meeting could have
+    lasted a minute, even if a long time has gone by.
+  examples:
+    - text: '[It’s been a month since we met].'
+      from: constructed
+    - text: Our meeting lasted a month.
+      from: constructed
+teacher:
+  summary: An event can mark the point where a count starts.
+  explain: Ask what lasted a month. In the first example <i>it</i> is the subject and the month measures elapsed
+    time. In the contrast the month measures the meeting. To count up to a past moment try <i>It was a month since
+    we had met</i>.
+  examples:
+    - text: '[It’s been a month since we met].'
+      from: constructed
+  contrasts:
+    - text: Our meeting lasted a month.
+      from: constructed
+  activity: Mark a brief meeting on a timeline. Move the point from which you look back and ask learners to update
+    the sentence.
+child:
+  hook: Did we talk for a whole month?
+  explain: We met a month ago. We could have said hello and gone straight home.
+  examples:
+    - text: '[It’s been a month since we met].'
+      from: constructed
+  play: Pick an event like the last day of school. Count the days from then to today and say how long it’s been.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

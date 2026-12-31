@@ -1,0 +1,38 @@
+id: or-both-inclusive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Soup or salad or both
+  summary: The final words make it clear that you can take the pair.
+  body: The lunch counter still has just two dishes. There’s an extra way to order because you can put them together.
+    The instruction with <i>just one</i> rules out that order.
+  examples:
+    - text: Choose [soup or salad or both].
+      from: entry
+    - text: Choose just one, soup or salad.
+      from: entry
+teacher:
+  summary: The final words make it clear that you can take the pair.
+  explain: List the possible orders. The last option refers back to the two dishes and combines them. Avoid treating
+    every plain <i>or</i> as exclusive. The issue is what the final words make explicit.
+  examples:
+    - text: Choose [soup or salad or both].
+      from: entry
+  contrasts:
+    - text: Choose just one, soup or salad.
+      from: entry
+  activity: Have a server take orders under each rule. Ask which person can take soup and salad together and which
+    words establish the difference.
+child:
+  hook: Can you have soup and salad?
+  explain: You can order soup, salad or the two together. The cook only needs two dishes to give you all those choices.
+  examples:
+    - text: Choose [soup or salad or both].
+      from: entry
+  play: Offer a friend stickers or stamps or both. Draw each order they could make.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

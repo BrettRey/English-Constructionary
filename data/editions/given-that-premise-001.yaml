@@ -1,0 +1,42 @@
+id: given-that-premise-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Given that we’ve packed already
+  summary: A speaker can start with something the group takes for granted and draw a conclusion.
+  body: The bags are ready. That helps explain why you think you can leave early. A friend could agree about the
+    bags and still ask who’s going to walk the dog.
+  examples:
+    - text: '[Given that we’ve packed already], we should be able to leave early.'
+      from: constructed
+    - text: We should be able to leave early, [given that we’ve packed already].
+      from: constructed
+      note: The speaker supplies the grounds after the judgment.
+teacher:
+  summary: Identify a starting point and the judgment based on it.
+  explain: Have listeners locate the claim each speaker takes as a starting point. Being treated as given during
+    the discussion is compatible with later scrutiny. Compare <i>She was given that book</i>, where <i>that</i>
+    belongs with <i>book</i>.
+  examples:
+    - text: '[Given that we’ve packed already], we should be able to leave early.'
+      from: constructed
+  contrasts:
+    - text: We should be able to leave early, [given that we’ve packed already].
+      from: constructed
+      note: The speaker supplies the grounds after the judgment.
+  activity: Keep the packing fact fixed. Supply two possible conclusions and ask students which further facts
+    could change each one.
+child:
+  hook: Are we ready to go?
+  explain: We’ve packed our bags. That’s a reason to think we can leave early. Is there anything else we have
+    to do?
+  examples:
+    - text: '[Given that we’ve packed], we can leave early.'
+      from: constructed
+  play: Start with something you know about the weather. Use it to suggest what to wear.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

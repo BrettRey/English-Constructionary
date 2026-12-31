@@ -1,0 +1,46 @@
+id: as-it-happens-aside-001
+name: An apt detail with <i>as it happens</i>
+pattern: Supplementary <i>as it happens</i> before a clause or within it.
+type: pragmatic
+meanings:
+  '1':
+    definition: Offers a fact as turning out to be particularly relevant, sometimes unexpectedly so.
+    details: The detail can supply a convenient coincidence or correct a possible impression. The speaker can
+      present it this way even if it has been known for some time. Compare <i>We’ll watch the race as it happens</i>,
+      where <i>it</i> picks up the race and the adjunct specifies when the watching takes place.
+    examples:
+      - form: and, [as it happens], her office is just down the hall
+        note: A writer considering how to get an answer points out how conveniently situated a colleague is.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2209.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[As it happens], this is not a thought experiment.'
+        note: An apparently hypothetical situation turns out to have actual instances.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3004.txt
+            relation: attests
+            bears-on: attestation
+      - form: You need a pencil? [As it happens], I have a spare.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: by-the-way-aside-001
+    relationship: related-to
+    notes: Both can mark an aside. <i>As it happens</i> draws attention to the fit between a fact and the situation.
+  - id: come-to-think-of-it-reflection-001
+    relationship: related-to
+    notes: An apt fact may be long familiar. <i>Come to think of it</i> presents a thought as newly arrived.
+kind:
+  provisional: true
+  projection:
+    target: An offer of a relevant fact can answer a current concern even where no event supplies a time for the
+      host clause.
+    evidence: The two Slate passages support relevance and a possible element of surprise. The race example illustrates
+      a distinct temporal reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

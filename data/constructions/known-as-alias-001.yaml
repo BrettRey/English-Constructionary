@@ -1,0 +1,55 @@
+id: known-as-alias-001
+name: Introducing a name with <i>also known as</i> and <i>better known as</i>
+pattern: Referent + <i>be</i> + modified <i>known as</i> + name, or a supplementary past-participial clause with the
+  same wording after a referring expression.
+type: mixed
+meanings:
+  '1':
+    definition: Supplies a name for the same referent and indicates how it relates to another naming practice.
+    details: <i>Also</i> adds a name, <i>better</i> singles out a more familiar one and <i>formerly</i> locates use
+      of the name in an earlier period. Compare <i>known as a gifted teacher</i>, where the description can concern
+      reputation. The case for treating the naming formula separately from an ordinary passive remains open.
+    examples:
+      - form: The room [is also known as the Hall of the Double Axes].
+        note: A finite passive gives an additional name.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Crete-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The main square is the Praça Dom Pedro IV, [better known as the Rossio].
+        note: The supplement supplies a more familiar name.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Algarve-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: ([formerly known as Waste Management Inc.])
+        note: A parenthesis supplies a former name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2188.txt
+            relation: attests
+            bears-on: attestation
+      - form: Pippa, [also known as Pip], scored the goal.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: naming-as-clause-001
+    relationship: related-to
+    notes: In <i>the Rossio, as it is known</i> the name precedes the supplement. In <i>better known as the Rossio</i>
+      the name follows <i>as</i>.
+  - id: participial-clause-supplement-001
+    relationship: related-to
+    notes: A name can be introduced in a supplement with the past participle <i>known</i>.
+kind:
+  provisional: true
+  projection:
+    target: A change from <i>also</i> to <i>formerly</i> can change the time attributed to a name while the referent
+      remains constant.
+    evidence: OANC illustrates the modifier contrast in finite and supplementary examples. It does not establish whether
+      the formula has an independent grammatical analysis.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

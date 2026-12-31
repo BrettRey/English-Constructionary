@@ -1,0 +1,49 @@
+id: much-as-concession-001
+name: Concessive <i>much as</i>
+pattern: Adjunct beginning with <i>much as</i> + subject + predicate, conceding a degree.
+type: mixed
+meanings:
+  '1':
+    definition: Allows for a considerable degree of feeling or commitment while maintaining a point that might
+      seem at odds with it.
+    details: In <i>Much as I like it, I won’t buy it</i>, the speaker concedes a high degree of liking. Compare
+      <i>She sings much as I do</i>, which compares ways of singing. The relation to more general concessive preposing
+      is left open.
+    examples:
+      - form: '[Much as I love my Hewlett-Packard Jornada handheld], I''d prefer a machine with a slightly better
+          word processor'
+        note: The writer combines affection with a preference for an improvement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33334.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Much as we Rat Pack nostalgists might mourn the loss of the Flamingo and the Sands], there''s
+          no quarreling with Las Vegas'' economic performance.'
+        note: A possible sense of loss is conceded before an assessment of the city’s economic performance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2629.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Much as I like the blue coat], I won’t buy it.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: concessive-as-preposing-001
+    relationship: related-to
+    notes: The concessive force invites comparison with <i>strange as it seems</i>. Whether the same preposing
+      analysis extends to <i>much</i> is unsettled.
+  - id: although-concessive-001
+    relationship: related-to
+    notes: <i>Although I like it very much</i> makes the conceded degree explicit.
+kind:
+  provisional: true
+  projection:
+    target: The listener can recover a degree reading with <i>very much</i> in a paraphrase with <i>although</i>.
+      A comparison of manners calls for a different paraphrase.
+    evidence: Both OANC examples concede an attitude. The manner comparison and paraphrase test are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

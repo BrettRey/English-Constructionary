@@ -1,0 +1,62 @@
+id: posthead-relevance-001
+name: Post-head relevance in <i>the person concerned</i>
+pattern: Noun followed by a short modifier such as <i>concerned</i>, <i>involved</i> or <i>available</i>, with the
+  relevant situation supplied by context.
+type: mixed
+meanings:
+  '1':
+    definition: Picks out people or things in relation to the matter under discussion.
+    details: In <i>the person concerned</i> the person has a connection to the matter and may feel no anxiety. In
+      <i>the time available</i> the occasion or task helps identify the time at someone’s disposal. The use of <i>the</i>
+      is central to the COBUILD description. The OANC example with <i>both</i> invites a wider analysis, though <i>involved</i>
+      may also admit a participial analysis. This entry leaves the category of individual ambiguous forms open.
+    examples:
+      - form: if the person [concerned] is still alive.
+        note: The passage concerns the use of a relative’s name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: Deciding where to go will depend on the time [available] and your physical condition.
+        note: The amount of time is understood relative to a proposed trip.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Nepal-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: All but seven states punish both people [involved].
+        note: A possible extension without overt <i>the</i>. A participial reading requires consideration.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1063.txt
+            relation: attests
+            bears-on: attestation
+      - form: The letter goes to the [person concerned].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: nom-adjp-mod-001
+    relationship: related-to
+    notes: Compare pre-head <i>a concerned parent</i> in the sense of a worried parent.
+  - id: posthead-adjp-dependent-001
+    relationship: related-to
+    notes: The relevance use can occur without an overt phrase after the modifier.
+kind:
+  provisional: true
+  projection:
+    target: The post-head modifier can identify who is at issue without attributing worry, whereas pre-head <i>concerned</i>
+      readily describes a feeling.
+    evidence: COBUILD identifies a group associated with relevance. OANC illustrates two examples with the definite
+      article and a possible boundary case. The position contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-adj-concerned
+    locator: n ADJ / The 'concerned' group
+    relation: discusses
+    note: Groups post-noun expressions of relevance under a definite article. The extension beyond that setting is
+      provisional.
+    bears-on: projection

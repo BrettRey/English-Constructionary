@@ -1,0 +1,50 @@
+id: suitability-friendly-adjective-001
+name: Suitability with <i>-friendly</i>
+pattern: Adj[noun base + <i>friendly</i>], as in <i>child-friendly</i>
+type: morphological
+meanings:
+  '1':
+    definition: Presents something as suited to the needs or use of what the first element names.
+    details: A child-friendly visit can be planned around children’s interests. A printer-friendly edition can be
+      laid out for easy printing. The first element may identify a beneficiary or a device used for the relevant
+      task. No friendly attitude on the part of a person is required.
+    examples:
+      - form: Here are some ideas for a [child-friendly] visit
+        note: The guide suggests activities for children.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Athens-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: our weekly [printer-friendly] text edition
+        note: The publication can be printed conveniently.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_29391.txt
+            relation: attests
+            bears-on: attestation
+      - form: They made a [reader-friendly] map.
+        note: Constructed illustration.
+      - form: A [friendly reader] helped us.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: absence-free-adjective-001
+    relationship: related-to
+    notes: Notice the reversal in expectations. A child-friendly setting caters for children. A child-free one is
+      presented as having none.
+  - id: nom-n-mod-001
+    relationship: related-to
+    notes: In <i>printer paper</i> the first noun helps classify the paper. In <i>printer-friendly</i> the whole
+      expression is adjectival.
+kind:
+  provisional: true
+  projection:
+    target: A description of a suitable design can apply to an inanimate object, with the relevant test supplied
+      by its intended user or task.
+    evidence: The visit and publication attest two kinds of suitability. The contrast with personal friendliness
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

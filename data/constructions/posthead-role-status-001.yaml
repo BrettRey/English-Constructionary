@@ -1,0 +1,61 @@
+id: posthead-role-status-001
+name: Status following a title in <i>president-elect</i> and <i>professor emeritus</i>
+pattern: An office or title followed by a status expression such as <i>elect</i>, <i>designate</i> or <i>emeritus</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Places the holder of a title in relation to a period of service.
+    details: An incoming <i>president-elect</i> has been chosen for the relevant term. A <i>secretary-designate</i>
+      has been named for a post. A <i>professor emeritus</i> retains a title after retirement. The available combinations
+      are conventional. COBUILD groups the later items as adjectives. The boundary between a compound title and syntactic
+      modification remains open, especially for the hyphenated forms.
+    examples:
+      - form: Adams is [president-elect] of the Utah State Bar.
+        note: A title in predicative function.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Supporting_Legal_Center.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Treasury Secretary-designate] Larry Summers'
+        note: The title precedes a personal name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28473.txt
+            relation: attests
+            bears-on: attestation
+      - form: George Modelski is [professor emeritus] of political science at the University of Washington.
+        note: The later expression concerns retirement status.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2356.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [president-elect] of our club.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: former-role-ex-prefix-001
+    relationship: related-to
+    notes: The prefix in <i>ex-president</i> marks a former role. It does not indicate an incoming term.
+  - id: bare-role-001
+    relationship: related-to
+    notes: Compare a role after <i>be</i> without an article. The status pattern can also appear in a title before
+      a name.
+kind:
+  provisional: true
+  projection:
+    target: The status expression helps determine whether the title points forward to a forthcoming term or back to
+      prior service. Hyphenation alone does not settle the internal analysis.
+    evidence: COBUILD groups these title expressions by meaning. OANC records the title combinations and spelling,
+      without testing whether the same grammatical analysis fits them all.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-adj-elect
+    locator: n ADJ / The 'elect' group
+    relation: discusses
+    note: Groups status expressions following roles. The internal analysis of the hyphenated titles remains open here.
+    bears-on: projection

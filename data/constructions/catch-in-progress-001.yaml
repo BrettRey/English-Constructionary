@@ -1,0 +1,45 @@
+id: catch-in-progress-001
+name: Discovery with <i>catch someone doing X</i>
+pattern: VP[Head:catch + NP + gerund-participial predicate describing the NP referent]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an act as discovered or captured in progress.
+    details: The person discovered need have done nothing wrong. A camera can catch a movement. The discovery may
+      come as a surprise, but physical restraint need play no part. Compare <i>caught the runner</i> in a chase,
+      where the runner can be overtaken. The exact status of the postverbal NP is left open.
+    examples:
+      - form: his secretary has [caught him daydreaming].
+        note: The secretary becomes aware of an activity already in progress.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3579.txt
+            relation: attests
+            bears-on: attestation
+      - form: his camera is somehow always in the right place to [catch them doing it].
+        note: In the preceding text the actors are overacting. The camera records that behaviour.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18127.txt
+            relation: attests
+            bears-on: attestation
+      - form: The camera [caught Jo yawning].
+        note: Constructed illustration.
+      - form: The guard [caught Jo] at the gate after a chase.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: perception-gerund-participial-001
+    relationship: related-to
+    notes: Compare <i>saw her practising</i>. The discovery or capture of a moment is more salient with <i>caught</i>.
+kind:
+  provisional: true
+  projection:
+    target: In the discovery reading, the person identified by the NP is engaged in the activity. A camera can supply
+      the subject even when the activity is quite innocent.
+    evidence: The two OANC contexts illustrate human discovery and recording. The contrast with physical capture
+      is an editorial diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

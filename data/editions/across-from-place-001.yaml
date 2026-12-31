@@ -1,0 +1,37 @@
+id: across-from-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Across from me
+  summary: Look on the other side to find the person or place.
+  body: At a square table, someone can sit beside you or opposite you. <i>Across from me</i> points to the opposite
+    seat. Nobody has to get up and cross the room.
+  examples:
+    - text: Mina sat [across from me].
+      from: constructed
+    - text: Mina sat [next to me].
+      from: constructed
+teacher:
+  summary: Look on the other side to find the person or place.
+  explain: The person after <i>from</i> serves as a landmark. In <i>walk across the room</i> the room gives the
+    path instead. Compare both with sitting beside someone.
+  examples:
+    - text: Mina sat [across from me].
+      from: constructed
+  contrasts:
+    - text: Mina sat [next to me].
+      from: constructed
+  activity: Draw a table with a seat on each side. Assign speakers to seats and ask who is opposite each of them.
+child:
+  hook: Which seat is Mina in?
+  explain: Look straight across the table. Mina sits on the other side from you.
+  examples:
+    - text: Mina sat [across from me].
+      from: constructed
+  play: Seat a toy on each side of a square table. Say which ones are across from each other.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

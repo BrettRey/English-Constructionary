@@ -1,0 +1,51 @@
+id: piece-of-item-001
+name: Counting items with <i>piece of</i>
+pattern: NP[count expression with <i>piece</i> or <i>pieces</i> + <i>of</i> + non-count expression]
+type: mixed
+meanings:
+  '1':
+    definition: Counts individual items that can each be complete examples of what the following noun denotes.
+    details: One piece of furniture can be a whole bed. A piece of information can be a single fact. What supplies
+      the unit depends on the following noun and context. With a named whole, as in <i>a piece of the bed</i>, a
+      fragment reading is available instead.
+    examples:
+      - form: there is [a piece of furniture] that could go a long way toward answering your question. It is called
+          a bed.
+        note: The second sentence explicitly identifies the item.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20511.txt
+            relation: attests
+            bears-on: attestation
+      - form: defining it as [a piece of information] that is either true or false
+        note: An abstract item is characterized by its truth value.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: We moved [two pieces of furniture] into the hall.
+        note: Constructed illustration.
+      - form: We moved [two pieces of the table] into the hall.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: n-non-count-001
+    relationship: related-to
+    notes: <i>Furniture</i> retains its non-count use when <i>piece</i> supplies the countable unit.
+  - id: measure-pseudopartitive-001
+    relationship: related-to
+    notes: A litre supplies a unit of volume. An item of furniture can count as one piece regardless of size.
+  - id: portion-variety-count-001
+    relationship: related-to
+    notes: Compare <i>two coffees</i>, where the substance noun itself bears plural marking.
+kind:
+  provisional: true
+  projection:
+    target: Changing the count can change the form of <i>piece</i> while the following non-count noun remains unchanged.
+      Each counted item may be intact.
+    evidence: The bed example explicitly identifies a complete item. The plural and fragment comparisons are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,42 @@
+id: after-all-discourse-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: After all, it’s free
+  summary: The same words can offer a reason or tell you that things turned out differently.
+  body: First imagine a friend trying to persuade you to see a play. A free ticket is a reason to say yes. Now imagine
+    you thought you’d miss the play. <i>We went after all</i> tells your friend how that changed.
+  examples:
+    - text: Let’s go. [After all], the tickets are free.
+      from: constructed
+    - text: We found a lift and went [after all].
+      from: constructed
+      note: An earlier expectation has been overturned.
+teacher:
+  summary: Distinguish an argument for a plan from a report of a changed outcome.
+  explain: The first speaker invites agreement with a reason. In the second example the hearer can reconstruct an
+    expectation that the trip would fall through. Test whether position helps you tell the readings apart. In <i>after
+    all the speeches</i>, <i>all</i> goes with <i>the speeches</i>.
+  examples:
+    - text: Let’s go. [After all], the tickets are free.
+      from: constructed
+  contrasts:
+    - text: We found a lift and went [after all].
+      from: constructed
+      note: An earlier expectation has been overturned.
+  activity: Supply an objection before the first example and a failed plan before the second. Ask which speaker is
+    giving a reason to go.
+child:
+  hook: Did we get to the play?
+  explain: Our bus broke down. A friend gave us a ride. We thought we’d miss the play, but we made it!
+  examples:
+    - text: We got there [after all].
+      from: constructed
+  play: Start with a plan that looks impossible. Surprise a friend with an ending that uses <i>after all</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

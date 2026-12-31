@@ -1,0 +1,45 @@
+id: need-past-participle-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The car needs repaired
+  summary: In parts of the US Midland, <i>needs repaired</i> means someone needs to repair it.
+  body: A car can need work without doing any of it. You might hear <i>needs repaired</i> in Ohio, Indiana or western
+    Pennsylvania. Compare <i>needs repairing</i> or <i>needs to be repaired</i>. The shorter pattern also occurs in
+    Scotland and Northern Ireland.
+  examples:
+    - text: The car [needs repaired].
+      from: entry
+    - text: The car [needs repairing].
+      from: constructed
+teacher:
+  summary: In parts of the US Midland, <i>needs repaired</i> means someone needs to repair it.
+  explain: The main verb <i>need</i> takes a past participle with passive interpretation. In the second example <i>does</i>
+    carries the tense and negation precedes <i>need</i>. Some speakers extend this pattern to other verbs. Start with
+    <i>need</i> and check each extension separately.
+  examples:
+    - text: The car [needs repaired].
+      from: entry
+    - text: The car [does not need washed].
+      from: entry
+  contrasts:
+    - text: The car [needs repairing].
+      from: constructed
+      note: The gerund-participial form gives a similar reading. The car receives the work in both versions.
+  activity: Ask who does the repair and what gets repaired. Compare the local wording with <i>needs to be repaired</i>
+    while keeping those roles fixed.
+child:
+  hook: Who will fix the car?
+  explain: In places like Ohio you might hear that a car <i>needs repaired</i>. That means someone needs to fix it.
+    Another way to say it is <i>needs fixing</i>.
+  examples:
+    - text: The car [needs repaired].
+      from: entry
+  play: Choose a toy with a broken part. Tell someone what job needs doing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

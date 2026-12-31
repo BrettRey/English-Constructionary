@@ -1,0 +1,55 @@
+id: take-stab-at-attempt-001
+name: Attempts with <i>take a stab at</i>, <i>take a crack at</i> or <i>have a go at</i>
+pattern: VP[take a stab or a crack, or have a go + at phrase naming a task] on an attempt reading.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an effort to do something without committing to success.
+    details: The target after <i>at</i> can be a task NP or a gerund-participial clause. With the latter the subject
+      of <i>take</i> or <i>have</i> is understood as the one making the attempt. The verb and noun choices are recorded
+      in combinations. The pattern makes no claim of free interchange. A reading of <i>have a go at someone</i>
+      as criticism falls outside it.
+    examples:
+      - form: I will [take a stab at a proof].
+        note: The NP names an intellectual task.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch6.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[take a crack at solving society''s problems].'
+        note: The complement of <i>at</i> describes the intended achievement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4304.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[have a go at pressing Hussein diplomatically to back down].'
+        note: Here the task involves diplomatic pressure.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_459.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [took a stab at the puzzle] but got stuck.
+        note: Constructed illustration.
+      - form: I [had a go at solving the puzzle] and finished it.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: conative-at-001
+    relationship: related-to
+    notes: Both allow an attempt directed at a target. Here a noun after a light verb names the attempt.
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The event noun forms a unit of effort and the <i>at</i> phrase specifies the task.
+kind:
+  provisional: true
+  projection:
+    target: An unsuccessful outcome can follow any of these attempt reports. A task NP can alternate with a description
+      of the activity after <i>at</i>.
+    evidence: OANC exemplifies all three combinations. Failure continuations and matched tasks are proposed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

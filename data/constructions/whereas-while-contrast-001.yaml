@@ -1,0 +1,67 @@
+id: whereas-while-contrast-001
+name: Contrasting facts with <i>whereas</i>, <i>while</i> or <i>whilst</i>
+pattern: Adjunct with <i>whereas</i>, <i>while</i> or <i>whilst</i> + finite clause, set against the main clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents two situations as differing in a respect the listener can identify.
+    details: The comparison may concern different people, places or periods. It need not involve any overlap in
+      time. With <i>while</i> and <i>whilst</i> a temporal reading may also be available. Replacing them with
+      <i>whereas</i> tests whether contrast makes sense, though the substitution can itself prompt a new comparison.
+    examples:
+      - form: Whitney was revered for her practicality, [whereas Fuller exudes buzz].
+        note: Two people are characterized in different terms.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1243.txt
+            relation: attests
+            bears-on: attestation
+      - form: two of the most popular girls' names in 1900 were Florence and Bertha, [while today, neither is
+          in the top 10,000].
+        note: The comparison spans different periods. <i>Today</i> refers to the time of the report.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4160.txt
+            relation: attests
+            bears-on: attestation
+      - form: we in Britain do not know what they mean, [whilst foreigners from Boulogne-sur-Mer to Beijing seem
+          to know exactly their meaning and history].
+        note: The writer contrasts groups in a discussion of names.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo cycles, [whereas Kim walks].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: although-concessive-001
+    relationship: related-to
+    notes: <i>Although</i> can acknowledge a circumstance that might count against a conclusion. Two contrasting
+      facts need have no such relation.
+  - id: corrective-but-coordination-001
+    relationship: related-to
+    notes: Correcting a claim replaces one description with another. In the comparison both descriptions may stand.
+grounds:
+  - source: egt-whereas
+    locator: Opening contrast and comparison with while
+    relation: discusses
+    bears-on: projection
+    note: Illustrates contrast in either order and distinguishes the temporal use of <i>while</i>.
+  - source: egt-while-and-whilst
+    locator: While or whilst?
+    relation: discusses
+    bears-on: projection
+    note: Documents contrast and temporal overlap with both forms.
+kind:
+  provisional: true
+  projection:
+    target: Two situations known to belong to different periods can still be linked by contrastive <i>while</i>.
+      A reading that requires simultaneous events cannot account for that pairing.
+    evidence: The OANC comparison of names supplies a test with distinct periods. Cambridge discusses the contrast
+      with temporal <i>while</i>. The distribution of <i>whilst</i> across varieties remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

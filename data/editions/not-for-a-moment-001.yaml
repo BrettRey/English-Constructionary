@@ -1,0 +1,41 @@
+id: not-for-a-moment-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not for a moment
+  summary: A tiny stretch of time can make a denial stronger.
+  body: One reading is that the speaker trusted her all along. Would even a passing doubt change the story? Compare
+    the example about waiting. Does the speaker deny waiting or just correct the length of the wait?
+  examples:
+    - text: I did [not for a moment] doubt her.
+      from: constructed
+    - text: I waited [not for a moment but for an hour].
+      from: constructed
+teacher:
+  summary: A tiny stretch of time can make a denial stronger.
+  explain: On the proposed reading the short interval helps deny any episode of doubt. Test that interpretation against
+    the second example, where a longer duration seems to replace the shorter one. Compare the fronted order <i>Not
+    for a moment did I doubt her</i>.
+  examples:
+    - text: I did [not for a moment] doubt her.
+      from: constructed
+  contrasts:
+    - text: I waited [not for a moment but for an hour].
+      from: constructed
+  activity: Have a listener ask <i>Even for a second?</i> after the first line. Then ask how long the wait in the
+    second line lasted.
+child:
+  hook: Did you doubt her even for a second?
+  explain: It sounds as if I trusted her the whole time. Would it change things if I doubted her for just a second?
+  examples:
+    - text: I did [not for a moment] doubt her.
+      from: constructed
+  play: Imagine a friend trying to win a race. Start with <i>I did not for a moment doubt</i> and say what you were
+    sure your friend could do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

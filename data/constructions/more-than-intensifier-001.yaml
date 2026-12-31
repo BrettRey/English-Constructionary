@@ -1,0 +1,52 @@
+id: more-than-intensifier-001
+name: Intensifying <i>more than</i> before an adjective
+pattern: <i>more than</i> + adjective, with any complement of the adjective following it.
+type: mixed
+meanings:
+  '1':
+    definition: Treats the ordinary description as an understatement.
+    details: In <i>more than willing to help</i>, the speaker conveys strong willingness. In <i>more willing than
+      Kim</i>, Kim provides a comparison standard. The order of the adjective and <i>than</i> helps distinguish the
+      readings. The construction also occurs before a noun in <i>a more than capable executive</i>.
+    examples:
+      - form: The extremely helpful and knowledgeable staff is [more than happy to answer any questions that you have].
+        note: The infinitival names the service offered.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToEdinburgh.txt
+            relation: attests
+            bears-on: attestation
+      - form: He is [more than willing to embarrass party leaders over matters of principle].
+        note: The evaluation concerns willingness.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1853.txt
+            relation: attests
+            bears-on: attestation
+      - form: he's a [more than capable] executive.
+        note: The description modifies a noun.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2647.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m [more than happy to help].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: metalinguistic-more-than-001
+    relationship: related-to
+    notes: In <i>more tired than angry</i> the speaker weighs two descriptions. Here one is strengthened.
+  - id: only-too-happy-001
+    relationship: related-to
+    notes: Both expressions can signal readiness to act.
+kind:
+  provisional: true
+  projection:
+    target: The description can convey a high degree without identifying another bearer of the property as the standard.
+    evidence: OANC illustrates three adjectives, with and without a following infinitival. The contrast in word order
+      is an editorial diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

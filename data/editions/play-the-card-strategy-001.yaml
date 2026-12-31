@@ -1,0 +1,42 @@
+id: play-the-card-strategy-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Playing the friendship card
+  summary: A speaker can describe a move in an argument as if it were a move in a card game.
+  body: Jo reminded the captain that they were friends. Calling that <i>playing the friendship card</i> suggests
+    Jo hoped it would help in the team selection. Jo might object to that suggestion. The red card in the other
+    example can be a real card.
+  examples:
+    - text: When we chose teams, Jo [played the friendship card].
+      from: entry
+    - text: In the game, Jo [played the red card].
+      from: entry
+  try: Try <i>the experience card</i> during a job interview. What advantage might someone be seeking?
+teacher:
+  summary: Separate raising a consideration from attributing a tactic.
+  explain: The modifier before <i>card</i> identifies a possible source of advantage. The speaker can imply that
+    someone introduced the topic deliberately to get a result. A participant may dispute that interpretation of
+    their motives.
+  examples:
+    - text: When we chose teams, Jo [played the friendship card].
+      from: entry
+  contrasts:
+    - text: In the game, Jo [played the red card].
+      from: entry
+  activity: Have one student mention a friendship and another describe the remark as a tactic. Ask the first speaker
+    for an alternative account of the remark.
+child:
+  hook: Did Jo bring a pack of cards?
+  explain: Jo might just have said, “Remember, we’re friends!” Someone who thinks Jo said it to get picked might
+    call that playing the friendship card.
+  examples:
+    - text: When we chose teams, Jo [played the friendship card].
+      from: entry
+  play: Pretend a friend wants a place on a team. Say what they might mention if they played the experience card.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

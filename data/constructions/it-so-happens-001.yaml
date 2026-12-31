@@ -1,0 +1,50 @@
+id: it-so-happens-001
+name: Apt circumstances with <i>it (just) so happens that …</i>
+pattern: Clause[Subject:dummy it + (just) so + happen + declarative content clause with that]
+type: mixed
+meanings:
+  '1':
+    definition: Introduces a fact as a particularly apt coincidence or a pointed correction in the current discussion.
+    details: In <i>It just so happens that I have a spare</i>, the speaker may already know about the spare. What
+      makes its availability worth mentioning is the present need. The same wording can counter someone’s assumption.
+      Compare <i>The accident happened just so</i>, where <i>so</i> can specify a manner.
+    examples:
+      - form: However, [it so happens that this name is actually (though coincidentally) both meaningful and appropriate],
+          since it translates as sea land.
+        note: The surrounding discussion calls the coincidence serendipitous.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It just so happens that support for free trade is not one of those views].'
+        note: The writer singles out an exception to a set of views just mentioned.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1924.txt
+            relation: attests
+            bears-on: attestation
+      - form: You need a pencil? [It just so happens that I have a spare].
+        note: Constructed illustration.
+      - form: '[As it happens], I have a spare.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: as-it-happens-aside-001
+    relationship: related-to
+    notes: The aside can interrupt a host clause. The current frame supplies the main predicate and takes a content
+      clause.
+  - id: it-turns-out-discovery-001
+    relationship: related-to
+    notes: The speaker can present information as relevant by coincidence without reporting a recent discovery.
+kind:
+  provisional: true
+  projection:
+    target: A speaker who knew the fact all along can present it with this frame when a new circumstance makes it
+      relevant.
+    evidence: OANC illustrates an explicit coincidence and a pointed exception. The known-in-advance scenario is
+      a constructed diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,38 @@
+id: in-light-of-assessment-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In light of the forecast
+  summary: A speaker can tell us what went into a decision.
+  body: The forecast says rain. That matters when we decide where to play. We could also say <i>in the light of
+    the forecast</i>. Sometimes light really does help us see, as when we read by a candle.
+  examples:
+    - text: '[In light of the forecast], we’ll play indoors.'
+      from: constructed
+    - text: We read the note [in the light of a candle].
+      from: constructed
+teacher:
+  summary: A speaker can tell us what went into a decision.
+  explain: Restore <i>the</i> in the first example and ask whether the reason changes. The contrast can describe
+    actual illumination. A consideration can support keeping a plan as well as changing it.
+  examples:
+    - text: '[In light of the forecast], we’ll play indoors.'
+      from: constructed
+  contrasts:
+    - text: We read the note [in the light of a candle].
+      from: constructed
+  activity: Give two groups the same forecast and different starting plans. Ask one group to change its plan and
+    the other to keep it. Let both introduce the reason with the same words.
+child:
+  hook: Why play indoors?
+  explain: We looked at the forecast and saw that rain was coming. That helped us decide where to play.
+  examples:
+    - text: '[In light of the forecast], we’ll play indoors.'
+      from: constructed
+  play: Make a plan for a sunny day. Announce it with <i>In light of the forecast</i>. Then change the weather.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

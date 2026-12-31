@@ -1,0 +1,38 @@
+id: on-top-of-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On top of the box
+  summary: The word <i>top</i> can tell you which surface to check.
+  body: A sticker on the box could be on one of its sides. When someone says <i>on top of the box</i>, look at
+    the lid first.
+  examples:
+    - text: There’s a sticker [on top of the box].
+      from: constructed
+    - text: There’s a sticker [on the box].
+      from: constructed
+teacher:
+  summary: The word <i>top</i> can tell you which surface to check.
+  explain: Choose a box with a flat lid. The first description selects the upper surface. The second also allows
+    a side. Try <i>on top of the hill</i> to show that a flat surface is unnecessary.
+  examples:
+    - text: There’s a sticker [on top of the box].
+      from: constructed
+  contrasts:
+    - text: There’s a sticker [on the box].
+      from: constructed
+  activity: Give each pair a box and two labels. Ask for a placement that fits the shorter description alone,
+    then one that fits both.
+child:
+  hook: Which face of the box has the sticker?
+  explain: Look at the top first. If someone only says <i>on the box</i>, you might need to check the sides too.
+  examples:
+    - text: There’s a sticker [on top of the box].
+      from: constructed
+  play: Put a paper star on top of a box. Move it to a side. Is it still on the box?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

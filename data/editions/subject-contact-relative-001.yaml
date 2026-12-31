@@ -1,0 +1,44 @@
+id: subject-contact-relative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s a girl wants to see you
+  summary: In some varieties of English, the words that tell us what the girl wants can follow <i>girl</i> directly.
+  body: The girl is the person who wants to see you. You can hear this pattern in parts of Appalachia and Newfoundland,
+    among other places. Speakers differ over where else it works.
+  examples:
+    - text: There’s [a girl wants to see you].
+      from: entry
+    - text: There’s [a girl who wants to see you].
+      from: constructed
+teacher:
+  summary: In some varieties of English, the words that tell us what the girl wants can follow <i>girl</i> directly.
+  explain: The first example introduces a person with <i>there’s</i>. We understand that person as the subject of
+    <i>wants</i>. In the second example the intended meaning is that the speaker knows the man. Analyses differ on
+    whether all these cases involve integrated relative clauses.
+  examples:
+    - text: There’s [a girl wants to see you].
+      from: entry
+    - text: I know [a man lives in Reno].
+      from: entry
+  contrasts:
+    - text: There’s [a girl who wants to see you].
+      from: constructed
+      note: The word <i>who</i> makes the link to the subject of <i>wants</i> explicit.
+  activity: Compare <i>a girl wants to see you</i> after <i>there’s</i> with <i>a girl Jo wants to see</i>. Ask who
+    wants the meeting in each case.
+child:
+  hook: Who wants to see you?
+  explain: Some English speakers might say this when a visitor arrives. The girl is the person who wants to see you.
+    You might also hear <i>There’s a girl who wants to see you</i>.
+  examples:
+    - text: There’s [a girl wants to see you].
+      from: entry
+  play: Draw the visitor at the door. Show where the word <i>who</i> goes in the longer version.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

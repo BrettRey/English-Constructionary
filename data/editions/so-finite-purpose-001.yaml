@@ -1,0 +1,42 @@
+id: so-finite-purpose-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We moved so the children could see
+  summary: You can explain what you hoped an action would achieve.
+  body: We moved out of the way to help the children. Did they see the stage? Maybe a tall person was still in
+    front of them. We know what we wanted to happen.
+  examples:
+    - text: We moved [so the children could see the stage].
+      from: constructed
+    - text: We moved [so that the children could see the stage].
+      from: constructed
+      note: Adding <i>that</i> keeps the intended outcome.
+teacher:
+  summary: Find the action, its purpose and the person meant to benefit.
+  explain: The two finite clauses have different subjects. The first group moves and the children are supposed
+    to gain a view. Ask whether a second obstruction would make the speaker’s account false. A goal can survive
+    a failed attempt.
+  examples:
+    - text: We moved [so the children could see the stage].
+      from: constructed
+  contrasts:
+    - text: We moved [so that the children could see the stage].
+      from: constructed
+      note: Adding <i>that</i> keeps the intended outcome.
+  activity: Give pairs an action and a goal. Have them write two endings, one where the plan succeeds and one
+    where it fails.
+child:
+  hook: Could the children see the stage?
+  explain: We moved because we wanted the children to see the stage. Someone else might still be in their way.
+  examples:
+    - text: We moved [so the children could see].
+      from: constructed
+  play: Think of something kind you could do. Start with <i>I’ll</i> and add <i>so you can</i> to say how it will
+    help.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

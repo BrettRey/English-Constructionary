@@ -3,6 +3,58 @@
 // 1. Remembers the reader's edition and offers it back on the landing page.
 // 2. Runs search over search.json on the edition landing pages.
 (function () {
+  // Match complete words. Keep examples separate so an apparent phrase cannot
+  // be assembled from the tail of one example and the start of another.
+  function norm(s) {
+    return String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[’‘ʼ]/g, "'").replace(/\b(can)'t\b/g, 'cannot').replace(/\bwon't\b/g, 'will not')
+      .replace(/n't\b/g, ' not').replace(/'/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  function prepare(index, edition) {
+    const child = edition === 'child';
+    const fields = (values) => [...new Set(values.filter(Boolean))].map(text => ({ text, value: norm(text) }));
+    return index.filter(r => !child || r.u.child).map(r => {
+      const uses = child ? [] : r.uses || [];
+      const titles = fields([r.t?.[edition], r.t?.curious, child ? '' : r.name]);
+      const examples = fields(child ? r.childExamples || [] : r.x.split(' | '));
+      const labels = fields(uses.map(u => u[1]));
+      const words = fields(uses.map(u => u[0]));
+      const patterns = fields(child ? [] : (r.cobuild || []).map(p => 'COBUILD ' + p));
+      const context = fields(child ? [] : [r.s, r.p, r.id, r.f, r.definitions, ...uses.map(u => u[2])]);
+      const tokens = new Set([...titles, ...examples, ...labels, ...words, ...context].flatMap(f => f.value.split(' ')));
+      return { r, titles, examples, labels, words, context, patterns, tokens };
+    });
+  }
+  function find(rows, q) {
+    const phrase = norm(q);
+    if (!phrase) return [];
+    const terms = [...new Set(phrase.split(' '))];
+    const contains = f => (' ' + f.value + ' ').includes(' ' + phrase + ' ');
+    const matches = [];
+    const sourceQuery = terms[0] === 'cobuild';
+    const patternQuery = sourceQuery ? phrase.slice('cobuild'.length).trim() : phrase;
+    const searchPatterns = sourceQuery || phrase.includes(' ');
+    for (const row of rows) {
+      const pattern = searchPatterns && row.patterns.find(f =>
+        !patternQuery || (' ' + f.value + ' ').includes(' ' + patternQuery + ' '));
+      if (!pattern && (sourceQuery || !terms.every(t => row.tokens.has(t)))) continue;
+      const { r, titles, examples, labels, words, context } = row;
+      const example = examples.find(contains);
+      const profile = words.find(f => f.value === phrase);
+      const score = (pattern ? 65 : 0) + (titles.some(f => f.value === phrase) ? 150 : 0)
+        + (titles.some(contains) ? 80 : 0) + (example ? 45 : 0)
+        + (profile ? 55 : 0) + (labels.some(contains) ? 30 : 0)
+        + (context.some(contains) ? 12 : 0)
+        + terms.filter(t => titles.some(f => f.value.split(' ').includes(t))).length * 3;
+      matches.push({ r, score, pattern: pattern?.text, example: example?.text, profile: profile?.text });
+    }
+    return matches.sort((a, b) => b.score - a.score || a.r.name.localeCompare(b.r.name));
+  }
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { prepare, find };
+    return;
+  }
+
   const body = document.body;
   const base = body.dataset.base || '/constructionary/';
   const edition = body.dataset.edition || 'curious';
@@ -38,69 +90,71 @@
   const input = form.querySelector('input[type=search]');
   const status = document.getElementById('search-status');
   const results = document.getElementById('search-results');
-  let index = null;
-
-  const norm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9' ]+/g, ' ');
-  async function load() {
-    if (index) return index;
-    const res = await fetch(base + 'search.json');
-    index = await res.json();
-    index.forEach((r) => {
-      r._title = norm([r.name, r.t && r.t[edition], r.t && r.t.curious].join(' '));
-      r._text = norm([r.s, r.p, r.x, r.f, r.id].join(' '));
-    });
-    return index;
+  const more = document.getElementById('search-more');
+  const word = document.getElementById('search-word');
+  let loading;
+  let revision = 0;
+  function load() {
+    if (!loading) loading = fetch(base + 'search.json')
+      .then(res => {
+        if (!res.ok) throw new Error('Search index unavailable');
+        return res.json();
+      })
+      .then(data => prepare(data, edition))
+      .catch(error => { loading = null; throw error; });
+    return loading;
   }
-  function score(r, terms) {
-    let total = 0;
-    for (const t of terms) {
-      const inTitle = r._title.includes(t);
-      const inText = r._text.includes(t);
-      if (!inTitle && !inText) return 0;
-      total += inTitle ? 3 : 1;
-      if (new RegExp(`\\b${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(r._title)) total += 2;
-    }
-    return total;
+  function append(parent, tag, text, cls) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    if (cls) el.className = cls;
+    parent.appendChild(el);
+    return el;
   }
   function render(list, q) {
-    results.innerHTML = '';
-    status.textContent = list.length
-      ? `${list.length} construction${list.length === 1 ? '' : 's'} match “${q}”.`
-      : `Nothing matches “${q}”. Try a single word from an example, such as “enough” or “room”.`;
-    for (const r of list.slice(0, 40)) {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      const here = r.u[edition];
-      a.href = here || r.u.linguist;
-      a.textContent = (edition === 'curious' || edition === 'child') && r.t && r.t[edition] ? r.t[edition] : r.name;
-      li.appendChild(a);
-      if (!here) {
-        const m = document.createElement('span');
-        m.className = 'sum';
-        m.textContent = 'Linguist edition only, so far.';
-        li.appendChild(m);
-      } else if (r.s && edition !== 'linguist') {
-        const m = document.createElement('span');
-        m.className = 'sum';
-        m.textContent = r.s;
-        li.appendChild(m);
-      } else if (r.p) {
-        const m = document.createElement('span');
-        m.className = 'sum';
-        m.textContent = r.p;
-        li.appendChild(m);
-      }
-      results.appendChild(li);
+    const lemma = list.find(m => m.profile)?.profile;
+    if (lemma) {
+      word.hidden = false;
+      append(word, 'a', 'Compare uses of “' + lemma + '” in the word list').href =
+        base + 'linguist/words/#word-' + encodeURIComponent(lemma);
     }
+    let shown = 0;
+    function next() {
+      const batch = list.slice(shown, shown + 20);
+      for (const { r, example, pattern } of batch) {
+        const li = append(results, 'li', '');
+        const a = append(li, 'a', r.t?.[edition] || r.name);
+        a.href = r.u[edition] || r.u.linguist;
+        if (r.unreviewed) append(li, 'span', ' unreviewed', 'tag');
+        if (!r.u[edition]) append(li, 'span', 'Available in the linguist edition.', 'sum');
+        if (pattern) append(li, 'span', pattern, 'sum');
+        if (example) append(li, 'span', example, 'sum');
+        else if (edition !== 'child') append(li, 'span', edition === 'linguist' ? r.p : r.s || r.p, 'sum');
+      }
+      shown += batch.length;
+      more.hidden = shown >= list.length;
+      status.textContent = list.length
+        ? 'Showing ' + shown + ' of ' + list.length + ' for “' + q + '”.'
+        : 'Nothing matches “' + q + '”. Try a shorter phrase or a single word.';
+      if (shown > batch.length) results.children[shown - batch.length].querySelector('a').focus();
+    }
+    more.onclick = next;
+    next();
   }
   async function run(q) {
-    const terms = norm(q).split(/\s+/).filter((t) => t.length > 1);
-    if (!terms.length) { results.innerHTML = ''; status.textContent = ''; return; }
+    const current = ++revision;
+    results.replaceChildren();
+    word.replaceChildren();
+    more.hidden = word.hidden = true;
+    status.textContent = '';
+    if (!q) return;
     status.textContent = 'Searching…';
-    const idx = await load();
-    // In the child edition, show only patterns that have a child page.
-    const list = idx.filter((r) => edition !== 'child' || r.u.child).map((r) => [score(r, terms), r]).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name)).map(([, r]) => r);
-    render(list, q);
+    try {
+      const rows = await load();
+      if (current === revision) render(find(rows, q), q);
+    } catch {
+      if (current === revision) status.textContent = 'Search is unavailable. Try again or browse the lists below.';
+    }
   }
   form.addEventListener('submit', (e) => {
     e.preventDefault();

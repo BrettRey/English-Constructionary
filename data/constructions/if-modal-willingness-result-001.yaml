@@ -1,0 +1,69 @@
+id: if-modal-willingness-result-001
+name: Willingness and predicted effects with <i>will</i> or <i>would</i> after <i>if</i>
+pattern: Conditional adjunct with <i>if</i> + subject + <i>will</i> or <i>would</i> + plain-form VP, alongside
+  an overt main clause.
+type: mixed
+meanings:
+  '1':
+    definition: Tests someone’s willingness to act or makes a choice depend on the expected effect of that choice.
+    details: In <i>If Jo will drive, we can take the big tent</i>, Jo’s agreement matters. In <i>If it will save
+      time, I’ll pay the fee</i>, the saving would follow payment. The prediction about that saving enters the
+      decision now. These are two uses grouped for lookup. Whether either needs a special rule beyond ordinary
+      modality and conditional syntax is open. Other uses of <i>will</i> after <i>if</i> fall outside this entry.
+    examples:
+      - form: '[If you will agree], I will stop running all television and radio commercials until this nomination
+          is decided.'
+        note: A proposal calls for the other party’s agreement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4231.txt
+            relation: attests
+            bears-on: attestation
+      - form: our fate could be different [if we would take a lesson from the Chinese]
+        note: The choice to learn from others is presented as available to the speaker’s group. A willingness
+          reading is possible.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32621.txt
+            relation: attests
+            bears-on: attestation
+      - form: the Madison Martian will gladly play the butt of a joke [if it'll help him figure out the locals].
+        note: The anticipated benefit depends on playing along.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3273.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[If it will save time], I’ll pay the fee.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: In an ordinary open condition about a future event a present form can suffice. Here the modal can explicitly
+      raise willingness or the prospect of an effect.
+  - id: if-modal-request-001
+    relationship: related-to
+    notes: A request may stop after the action named in the conditional wording. Here a main clause states what
+      depends on the condition.
+  - id: closed-interrogative-if-001
+    relationship: related-to
+    notes: In <i>I wonder if it will save time</i> the saving is the subject of an embedded question.
+grounds:
+  - source: egt-conditionals-if
+    locator: Conditional clauses with will or would
+    relation: discusses
+    bears-on: projection
+    note: Discusses willingness and a possible later outcome as interpretations of these modals within the condition.
+kind:
+  provisional: true
+  projection:
+    target: A paraphrase with <i>be willing to</i> can fit the agentive case. A paraphrase with <i>if that will
+      be the effect</i> fits an inanimate action or choice whose consequences motivate the decision.
+    evidence: Cambridge identifies both readings. The OANC examples support the contrast, with the <i>would</i>
+      interpretation less clear. The grouping serves lookup while the need for a separate grammatical pattern
+      remains unresolved.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

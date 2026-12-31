@@ -1,0 +1,39 @@
+id: subject-auxiliary-inversion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Has Jo left? Putting the auxiliary first
+  summary: The auxiliary verb comes before the subject in many questions and in some statements too.
+  body: Start with Jo has been waiting. To ask about it, put has in front of Jo. The other verb forms stay where they
+    are. Listen for the same order in Never have I seen such a mess!
+  examples:
+    - text: Has Jo been waiting?
+      from: constructed
+    - text: Jo has been waiting.
+      from: constructed
+teacher:
+  summary: The auxiliary verb comes before the subject in many questions and in some statements too.
+  explain: Mark Jo as subject in both versions. Compare Did Jo wait? Here do-support provides an auxiliary for inversion.
+    Separate this from the question of what the speaker is trying to find out.
+  examples:
+    - text: Has Jo been waiting?
+      from: constructed
+  contrasts:
+    - text: Jo has been waiting.
+      from: constructed
+  activity: Ask learners to turn Jo will have finished into a question. Which word crosses the subject? Then find
+    the same order in So will I.
+child:
+  hook: Can you ask a question by moving just one word?
+  explain: Start with Jo has been waiting. To ask about it, put has in front of Jo. The other verb forms stay where
+    they are. Listen for the same order in Never have I seen such a mess!
+  examples:
+    - text: Has Jo been waiting?
+      from: constructed
+  play: Start with Max is sleeping. Ask whether it’s true. Now try Max has been sleeping. Which word moved?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,54 @@
+id: necessity-have-got-to-001
+name: Necessity with <i>have got to</i>
+pattern: <i>have</i> or <i>has</i>, optionally contracted, + <i>got</i> + to-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an action as required or a conclusion as compelling.
+    details: The reading depends on whether circumstances call for action or the speaker is drawing a conclusion.
+      In <i>There’s got to be a way</i>, dummy <i>there</i> rules out a person under an obligation. Compare <i>We
+      got to meet the author</i>, which can report a welcome opportunity. This entry concerns present forms with <i>have</i>.
+    examples:
+      - form: '[We''ve got to think].'
+        note: The speaker urges action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2496.txt
+            relation: attests
+            bears-on: attestation
+      - form: For your sake and his, he [has got to go].
+        note: The necessity concerns departure.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35258.txt
+            relation: attests
+            bears-on: attestation
+      - form: But she also thinks [there's got to be a way to squeeze in just one more].
+        note: The speaker reports confidence in the existence of a solution.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28867.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[We’ve got to go] now.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: necessity-have-to-001
+    relationship: related-to
+    notes: Both expressions can convey a requirement or an inference. Compare future <i>will have to</i> in the wider
+      paradigm of <i>have to</i>.
+  - id: existential-there-001
+    relationship: related-to
+    notes: An existential subject helps isolate the inference reading.
+kind:
+  provisional: true
+  projection:
+    target: An obligation reading can give way to inference with dummy <i>there</i>, while the visible <i>got to</i>
+      sequence remains.
+    evidence: OANC attests contracted and uncontracted forms and an existential example. The opportunity contrast
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

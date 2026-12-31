@@ -1,0 +1,37 @@
+id: the-noun-be-to-action-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The trick is to turn the key slowly
+  summary: An action can be the secret of success.
+  body: Someone has to turn the key. The first speaker shares a technique. The second can give the guard an order.
+  examples:
+    - text: '[The trick is to turn the key slowly.]'
+      from: entry
+    - text: The guard is to turn the key slowly.
+      from: constructed
+teacher:
+  summary: Introduces an action by giving it a role, such as an aim or an effective method.
+  explain: Ask who turns the key. The first subject names a technique and leaves the actor to context. The second
+    identifies the actor. Compare <i>The goal is to keep the door quiet</i> for an intended result.
+  examples:
+    - text: '[The trick is to turn the key slowly.]'
+      from: entry
+  contrasts:
+    - text: The guard is to turn the key slowly.
+      from: constructed
+  activity: Teach a small skill. Introduce the result with <i>the goal is to</i> and the method with <i>the trick
+    is to</i>.
+child:
+  hook: What’s the trick?
+  explain: The key can stick. Someone who knows how to open the lock shares a tip.
+  examples:
+    - text: '[The trick is to turn the key slowly.]'
+      from: entry
+  play: Show a friend a game. Say what you want to do and then explain the trick to doing it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

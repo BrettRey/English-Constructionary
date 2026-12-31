@@ -1,0 +1,38 @@
+id: time-measure-from-now-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A year from now
+  summary: Count forward from today by the amount named.
+  body: Imagine it’s the last day of December. Next year starts tomorrow. A year from now takes you all the way
+    to next December.
+  examples:
+    - text: We’ll meet [a year from now].
+      from: constructed
+    - text: We’ll meet [next year].
+      from: constructed
+teacher:
+  summary: Count forward from today by the amount named.
+  explain: The measure gives a distance from the current viewpoint. The bare calendar expression can pick out
+    a whole period. The two promises can fit the same meeting, but only one specifies a year’s wait.
+  examples:
+    - text: We’ll meet [a year from now].
+      from: constructed
+  contrasts:
+    - text: We’ll meet [next year].
+      from: constructed
+  activity: Choose a date near the end of a month. Mark a meeting next month that would fall well before a month
+    from now.
+child:
+  hook: Is next year a whole year away?
+  explain: On the last day of December, next year starts tomorrow. A year from now is much farther away.
+  examples:
+    - text: We’ll meet [a year from now].
+      from: constructed
+  play: Point to today. Count ahead to a week from now and then back to a week ago.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

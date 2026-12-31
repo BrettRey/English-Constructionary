@@ -1,0 +1,48 @@
+id: how-so-elaboration-001
+name: Follow-up <i>How so?</i>
+pattern: Standalone <i>how so?</i> picking up a preceding claim.
+type: pragmatic
+meanings:
+  '1':
+    definition: Invites someone to show in what respect a claim holds or what supports it.
+    details: The topic need not be repeated. A detail, an example or a reason can supply the requested link. A
+      writer can stage the exchange and go on to provide the explanation. The analysis leaves open how much additional
+      structure, if any, to posit.
+    examples:
+      - form: According to the Journal , the real motivation for these stories is partisan. [How so?]
+        note: The account continues by tracing links between an investor and political fundraising.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2320.txt
+            relation: attests
+            bears-on: attestation
+      - form: 'R: Lived as a devil . L: [How so?] R: Evil did I dwell, lewd I did live .'
+        note: A literary dialogue built around palindromes. The reply expands the prior characterization.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-repair-001
+    relationship: related-to
+    notes: A request for repair can lead to repetition of a missed word. <i>How so?</i> invites development of
+      the claim.
+  - id: interrogative-sluicing-001
+    relationship: related-to
+    notes: Both can leave the earlier topic unexpressed. The presence of <i>so</i> and the request for elaboration
+      motivate recording this wording separately.
+kind:
+  provisional: true
+  projection:
+    target: A concrete example can satisfy the follow-up. A verbatim repeat of the original claim can leave the
+      request outstanding.
+    evidence: The OANC passages show a writer and a character supplying further material. The proposed contrast
+      with repetition is a diagnostic to test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

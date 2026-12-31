@@ -1,0 +1,44 @@
+id: personal-dative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I got me some candy
+  summary: In parts of the southern US, <i>I</i> and <i>me</i> can point to the same person in this sentence.
+  body: The extra <i>me</i> draws attention to the speaker’s part in getting the candy. It can make the treat
+    sound especially satisfying. In a sentence about baking, the person doing the baking and the person getting
+    the cake can still be different.
+  examples:
+    - text: '[I got me some candy].'
+      from: entry
+    - text: I [got myself some candy].
+      from: constructed
+teacher:
+  summary: In parts of the southern US, <i>I</i> and <i>me</i> can point to the same person in this sentence.
+  explain: Read <i>her</i> in the second example as referring to Kim. On one analysis the wording highlights Kim’s
+    involvement in baking. It leaves open who the cake is for. The contribution of personal satisfaction is debated,
+    and the Southern pattern may differ from uses elsewhere.
+  examples:
+    - text: '[I got me some candy].'
+      from: entry
+    - text: '[Kim already baked her a cake] this morning.'
+      from: entry
+  contrasts:
+    - text: I [got myself some candy].
+      from: constructed
+      note: The reflexive <i>myself</i> can highlight who the candy is for.
+  activity: Give Kim a friend with a birthday. Ask whether Kim could have baked the cake for that friend. Compare
+    <i>Kim baked herself a cake</i>.
+child:
+  hook: Who got the candy?
+  explain: In parts of the southern US, a friend might tell you <i>I got me some candy</i>. Both <i>I</i> and
+    <i>me</i> mean your friend. You might hear how pleased they are.
+  examples:
+    - text: '[I got me some candy].'
+      from: entry
+  play: Point to the person meant by each pronoun as you tell the story back.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

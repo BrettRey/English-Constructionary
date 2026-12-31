@@ -1,0 +1,49 @@
+id: as-well-as-addition-001
+name: Addition with <i>X as well as Y</i>
+pattern: An expression X with <i>as well as</i> introducing an additional expression Y.
+type: mixed
+meanings:
+  '1':
+    definition: Includes Y alongside X in what is said about them.
+    details: In <i>We packed fruit as well as bread</i> both foods went into the bag. A second expression can repeat
+      a preposition, as in <i>for Jo as well as for Kim</i>. In <i>Jo skates as well as Kim</i>, a different reading
+      compares skill. The additive reading alone does not decide the category of <i>as well as</i> or establish coordination.
+    examples:
+      - form: books are the creation of [the reader as well as the writer].
+        note: The writer and the reader both contribute.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3857.txt
+            relation: attests
+            bears-on: attestation
+      - form: calls [for hate-crime bills as well as for the death penalty]
+        note: Both terms begin with <i>for</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3793.txt
+            relation: attests
+            bears-on: attestation
+      - form: We packed [fruit as well as bread].
+        note: Constructed illustration.
+      - form: Jo skates [as well as Kim].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: The degree comparison treats <i>well</i> as a measure of performance. The additive reading requires no
+      degree scale.
+  - id: not-only-but-also-001
+    relationship: related-to
+    notes: Both expressions can include two contributions. The additional one follows <i>as well as</i> here.
+kind:
+  provisional: true
+  projection:
+    target: Where an inventory is being given, the speaker can be committed to including both items without assessing
+      how well anyone does anything.
+    evidence: OANC gives examples with nominal and prepositional terms. The contrast in readings is constructed.
+      The internal structure of the additive pattern remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

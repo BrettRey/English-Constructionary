@@ -1,0 +1,47 @@
+id: on-verge-of-001
+name: Impending change with <i>on the verge of</i>
+pattern: Predicative PP <i>on the verge of</i> followed by a gerund-participial clause or an NP naming a possible
+  development.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a change as close at hand without asserting that it takes place.
+    details: A proposed development can be named with an NP such as <i>a crash</i> or described with a clause
+      such as <i>losing her job</i>. The wording allows a last-minute reprieve. The spatial sense in a description
+      of a roadside verge is separate.
+    examples:
+      - form: is [on the verge of losing her job].
+        note: A gerund-participial clause gives the threatened change.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1186.txt
+            relation: attests
+            bears-on: attestation
+      - form: the stock market was [on the verge of a crash], but despite the fact that the crash never came
+        note: The reported warning is followed by an explicit denial that the predicted event occurred.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4435.txt
+            relation: attests
+            bears-on: attestation
+      - form: The vase was [on the verge of falling] when I caught it.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: imminent-be-about-to-001
+    relationship: related-to
+    notes: <i>About to</i> takes a to-infinitival in the imminent use. Compare <i>about to fall</i> with <i>on
+      the verge of falling</i>.
+  - id: matter-of-time-before-001
+    relationship: related-to
+    notes: Proximity to a change and confidence that it will eventually occur are different judgments.
+kind:
+  provisional: true
+  projection:
+    target: A description of being on the verge of a change can be followed by an account of what averted it.
+    evidence: The stock market report directly contrasts a warning with the outcome. Generalizing beyond reported
+      judgments is a proposal.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

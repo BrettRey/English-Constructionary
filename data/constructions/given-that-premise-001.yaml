@@ -1,0 +1,47 @@
+id: given-that-premise-001
+name: Reasoning from <i>given that</i>
+pattern: <i>Given that</i> followed by a finite declarative clause in an adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a proposition as an available starting point for an assessment or inference.
+    details: The speaker can treat the premise as settled for present purposes without vouching for it outside
+      the argument. The premise can help explain a judgment of likelihood. Compare <i>She was given that book</i>,
+      where <i>that</i> helps identify what changed hands.
+    examples:
+      - form: '[Given that Starr and his professionals were right], anyone who saw things differently was wrong.'
+        note: The writer develops a line of reasoning from its starting proposition.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_9144.txt
+            relation: attests
+            bears-on: attestation
+      - form: Not likely, [given that they're made there now].
+        note: The location of manufacture is offered as grounds for the assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1613.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Given that we’ve packed already], we should be able to leave early.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: assuming-premise-001
+    relationship: related-to
+    notes: The two frames can introduce the same premise. <i>Assuming</i> makes the act of taking it on board
+      explicit.
+  - id: evidential-because-001
+    relationship: related-to
+    notes: Both can introduce information that justifies an assessment.
+kind:
+  provisional: true
+  projection:
+    target: The hearer can question the step from the stated premise to the assessment while accepting the premise
+      for the discussion.
+    evidence: OANC attests the phrase before a conclusion and after an assessment. The precise degree of speaker
+      commitment is a question for further comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

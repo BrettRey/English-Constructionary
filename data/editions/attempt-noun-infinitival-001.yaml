@@ -1,0 +1,40 @@
+id: attempt-noun-infinitival-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An effort to open the lock
+  summary: Trying to do something leaves success up in the air.
+  body: Her goal was to open the lock. She tried and failed. In <i>a lock to open</i> the lock itself is the thing
+    she would open.
+  examples:
+    - text: Her [effort to open the lock] failed.
+      from: entry
+    - text: She found a lock to open.
+      from: constructed
+teacher:
+  summary: Names an effort and specifies the result someone tries to bring about.
+  explain: Compare the complete sequence <i>open the lock</i> following <i>effort</i> with <i>a lock to open</i>,
+    where the lock supplies the understood object. The distinction helps separate a goal complement from a relative
+    modifier.
+  examples:
+    - text: Her [effort to open the lock] failed.
+      from: entry
+  contrasts:
+    - text: She found a lock to open.
+      from: constructed
+  activity: Complete <i>Her attempt to finish the race</i> in two ways, one with success and one with failure.
+    Compare <i>a race to finish</i>.
+child:
+  hook: Did the lock open?
+  explain: She made an effort. That tells you she tried. You need the end of the story to know whether she got
+    the lock open.
+  examples:
+    - text: Her [effort to open the lock] failed.
+      from: entry
+  play: Describe an attempt to build a tower. Give the story a happy ending and then a wobbly one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

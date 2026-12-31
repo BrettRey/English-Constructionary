@@ -1,0 +1,46 @@
+id: periods-to-come-001
+name: Later periods with <i>years to come</i>
+pattern: Plural time noun with following <i>to come</i>, including <i>in the days to come</i> and <i>for years
+  to come</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Picks out periods lying ahead of the time from which the situation is viewed.
+    details: The reference point can be a past event. The surrounding phrase does separate work. <i>In the years
+      to come</i> can locate an event somewhere in the ensuing period, while <i>for years to come</i> can measure
+      how long an effect lasts.
+    examples:
+      - form: its fund-raising capacity was debilitated for [years to come]
+        note: The relevant years follow a development already described in the past.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2376.txt
+            relation: attests
+            bears-on: attestation
+      - form: look for more intense coverage in [the days to come]
+        note: The writer looks ahead from a current situation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3693.txt
+            relation: attests
+            bears-on: attestation
+      - form: The boat set sail. In [the years to come], it visited many ports.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: <i>For</i> can measure persistence across the ensuing period.
+  - id: time-measure-from-now-001
+    relationship: related-to
+    notes: <i>Years from now</i> can locate a distant point. <i>Years to come</i> identifies an ensuing span.
+kind:
+  provisional: true
+  projection:
+    target: A story about the distant past can refer to <i>the years to come</i> even if those years are now over.
+    evidence: The past-tense fundraising example motivates the possibility of a narrative anchor. The prediction
+      that the entire period can precede speech time is an inference.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

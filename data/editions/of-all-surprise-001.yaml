@@ -1,0 +1,38 @@
+id: of-all-surprise-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Jo, of all people!
+  summary: You can signal that one choice stands out from the rest.
+  body: Jo has spent the whole week saying she hates singing. Then she volunteers for a solo. The words <i>of
+    all people</i> tell you why the speaker might be raising an eyebrow.
+  examples:
+    - text: Jo, [of all people], volunteered to sing.
+      from: constructed
+    - text: Jo volunteered to sing.
+      from: constructed
+teacher:
+  summary: You can signal that one choice stands out from the rest.
+  explain: The same person volunteers in both reports. The supplement invites a search for what makes Jo stand
+    out. In <i>Jo, of all people, should know the rules</i>, she might be the person who wrote them.
+  examples:
+    - text: Jo, [of all people], volunteered to sing.
+      from: constructed
+  contrasts:
+    - text: Jo volunteered to sing.
+      from: constructed
+  activity: Give pairs the plain report. Ask them to invent a reason to add the supplement and another reason
+    to use <i>of all places</i> with a venue.
+child:
+  hook: Who would you least expect to sing?
+  explain: Jo said she hated singing. Now she’s the first to put up her hand. What a surprise!
+  examples:
+    - text: Jo, [of all people], volunteered to sing.
+      from: constructed
+  play: Invent an unexpected winner for a race. Try adding <i>of all people</i> after the name.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

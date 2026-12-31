@@ -1,0 +1,53 @@
+id: you-mean-repair-001
+name: Checking an interpretation with <i>You mean X?</i>
+pattern: prior turn + <i>you mean</i> + proposed wording or interpretation
+type: pragmatic
+meanings:
+  '1':
+    definition: Offers a possible reading of what someone has just said for them to confirm or correct.
+    details: The listener can supply a replacement expression or draw out an implication. Even when the listener
+      suspects a slip, the original speaker gets to settle what they intended. A report such as <i>I know what
+      you mean</i> makes no comparable offer.
+    examples:
+      - form: anniversary lamps where the little balls go around [you mean the clocks] yeah clocks is what
+          i meant
+        note: Switchboard t101 (A). B mentions lamps in t100. A supplies a different noun. B adopts it in t102.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2386-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[you mean that you put on a truck or what] uh no it''s a little trailer you pull behind your
+          car'
+        note: Switchboard t97 (B). A mentions a pop-up tent in t96. B suggests a way of carrying it and leaves
+          alternatives open. A rejects the suggestion in t98.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2339-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Bring the thing we use to flip pancakes.” “[You mean the spatula?]” “Yes, that’s it.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-do-you-mean-clarification-001
+    relationship: related-to
+    notes: A bare <i>What do you mean?</i> leaves the explanation to the previous speaker.
+  - id: declarative-question-001
+    relationship: related-to
+    notes: An interpretation check can have declarative word order. The transcript gives no independent evidence
+      of the intonation.
+  - id: echo-question-001
+    relationship: related-to
+    notes: An echo can repeat the original words. The proposed repair may introduce new ones.
+kind:
+  provisional: true
+  projection:
+    target: The previous speaker can ratify the proposed expression or provide a substitute. A different expression
+      from the one originally used can still receive an affirmative response.
+    evidence: The clocks exchange supplies an acceptance, the tent exchange a rejection. The latter also contains
+      <i>or what</i>, which could affect the response.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

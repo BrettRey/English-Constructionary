@@ -1,0 +1,39 @@
+id: give-try-attempt-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Give it a try
+  summary: You can give something a try even when there’s nobody to receive a gift.
+  body: Jo tried the recipe. Who gets to try cooking in the second example? This time it could be Kim.
+  examples:
+    - text: Jo [gave the recipe a try].
+      from: entry
+    - text: Jo [gave Kim a chance] to cook.
+      from: entry
+teacher:
+  summary: Presents an attempt at an activity or a trial of something as a bounded event.
+  explain: Ask who tries the recipe and who is given a chance to cook. Both sentences have two objects. In the attempt
+    reading the first identifies what the subject tries. Try replacing <i>a try</i> with <i>a whirl</i> in the first
+    sentence.
+  examples:
+    - text: Jo [gave the recipe a try].
+      from: entry
+  contrasts:
+    - text: Jo [gave Kim a chance] to cook.
+      from: entry
+  activity: Put a new game and two players on the board. Ask who plays when Jo gives the game a try and when Jo gives
+    Kim a chance to play.
+child:
+  hook: Who gets to try the recipe?
+  explain: Jo does the cooking. Giving the recipe a try means trying it out to see how it goes.
+  examples:
+    - text: Jo [gave the recipe a try].
+      from: entry
+  play: Choose a game you haven’t played. Ask a friend if they’d like to give it a try.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,53 @@
+id: why-bother-challenge-001
+name: Questioning the point with <i>Why bother?</i>
+pattern: <i>Why bother</i> alone, with a gerund-participial clause, or with <i>with</i> + NP.
+type: pragmatic
+meanings:
+  '1':
+    definition: Questions whether an action is worth the effort.
+    details: The speaker may invite a justification or imply that there is little point in proceeding. The action
+      can be recovered from the discussion. In <i>Why bother Jo?</i> with <i>Jo</i> as the person disturbed, <i>bother</i>
+      has a different use.
+    examples:
+      - form: '[Why bother?] One form can do the job.'
+        note: A single form is offered as sufficient.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Otherwise, [why bother reading a review?]
+        note: The action follows <i>bother</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Why bother with the art on its terms when you can have it on your own?]'
+        note: The <i>with</i> phrase identifies what engaging with the art would involve.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3503.txt
+            relation: attests
+            bears-on: attestation
+      - form: “I’ll wrap the box.” “[Why bother?] She can already see the present.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: whats-good-of-001
+    relationship: related-to
+    notes: Both can cast doubt on a benefit. <i>Why bother?</i> brings the effort of acting into the assessment.
+  - id: why-not-proposal-001
+    relationship: related-to
+    notes: Compare <i>Why not wrap it?</i>, which can put wrapping forward for consideration.
+kind:
+  provisional: true
+  projection:
+    target: A reason to save the effort fits as the speaker’s own continuation. A listener defending the action
+      can name a benefit.
+    evidence: The attested claim that one form suffices supports a reading on which additional effort is dispensable.
+      Other tokens identify the action overtly.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

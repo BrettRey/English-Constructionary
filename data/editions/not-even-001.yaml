@@ -1,0 +1,39 @@
+id: not-even-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not even Jo found it
+  summary: A likely exception can make a failure sound especially striking.
+  body: Jo might be the person who can find anything. If Jo failed too, perhaps the key was very well hidden. A simple
+    report about Jo can leave out that hint about Jo’s special skill.
+  examples:
+    - text: '[Not even Jo] found the key.'
+      from: constructed
+    - text: Jo didn’t find the key.
+      from: constructed
+teacher:
+  summary: A likely exception can make a failure sound especially striking.
+  explain: Supply a context that makes Jo a likely finder. Compare the negative outcome with and without the suggestion
+    of an expected exception. In the first example the whole subject still comes before <i>found</i>.
+  examples:
+    - text: '[Not even Jo] found the key.'
+      from: constructed
+  contrasts:
+    - text: Jo didn’t find the key.
+      from: constructed
+  activity: Ask the class to invent two reasons Jo might succeed, such as knowing the hiding place or carrying a torch.
+    Then change the highlighted person.
+child:
+  hook: Who is best at finding things?
+  explain: Jo finds lost things for everyone. This time the key was so hard to find that Jo failed too.
+  examples:
+    - text: '[Not even Jo] found the key.'
+      from: constructed
+  play: Give a detective a tricky puzzle. Tell a friend what happened using <i>Not even</i> and the detective’s name.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

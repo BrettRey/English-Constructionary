@@ -1,0 +1,53 @@
+id: accuracy-on-off-the-mark-001
+name: Accuracy with <i>on the mark</i> and <i>off the mark</i>
+pattern: Predicative PP with <i>on</i> or <i>off</i> before <i>the mark</i>, optionally modified for closeness or
+  distance.
+type: mixed
+meanings:
+  '1':
+    definition: Assesses how well a description, guess or judgment fits its target.
+    details: <i>Right on the mark</i> emphasizes accuracy. <i>Far off the mark</i> presents a substantial error but
+      need not say which way the error goes. In <i>quick off the mark</i> the issue can instead be speed in getting
+      started.
+    examples:
+      - form: you are [right on the mark] regarding the role that ideology has played in this debate.
+        note: The assessment concerns an opinion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3707.txt
+            relation: attests
+            bears-on: attestation
+      - form: the stereotype is [not too far off the mark].
+        note: Negation limits the claimed error.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2313.txt
+            relation: attests
+            bears-on: attestation
+      - form: I thought you folks would be quicker off the mark.
+        note: Comparison with the distinct starting-speed use.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3909.txt
+            relation: attests
+            bears-on: attestation
+      - form: Your guess was [right on the mark].
+        note: Constructed illustration.
+      - form: My guess was [far off the mark].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: standard-the-bar-001
+    relationship: related-to
+    notes: Exceeding a required standard may count as success. Exceeding the correct estimate can count as being
+      off the mark.
+kind:
+  provisional: true
+  projection:
+    target: Two estimates on opposite sides of the correct value can both be equally far off the mark.
+    evidence: OANC supports an assessment of fit and distinguishes the reading about starting speed. Symmetry of
+      overestimates and underestimates is a proposed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

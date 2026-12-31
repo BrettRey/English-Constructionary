@@ -1,0 +1,38 @@
+id: doors-down-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two doors down
+  summary: You can count places along a row to show someone where to go.
+  body: Start at the office and follow the corridor. Pass the first door and look for the second. The rooms can
+    be different sizes and you can stay on the same floor.
+  examples:
+    - text: The art room is [two doors down from the office].
+      from: constructed
+    - text: The art room is [next door to the office].
+      from: constructed
+teacher:
+  summary: You can count places along a row to show someone where to go.
+  explain: In a simple row with one door per room, compare a count of two with immediate adjacency. <i>Down</i>
+    can guide the listener along a level hall. Ask what extra clue the listener may need to choose a direction.
+  examples:
+    - text: The art room is [two doors down from the office].
+      from: constructed
+  contrasts:
+    - text: The art room is [next door to the office].
+      from: constructed
+  activity: Draw rooms of different widths on one side of a hall. Mark a starting point and an arrow, then have
+    learners give directions by counting doors.
+child:
+  hook: Do we have to go downstairs?
+  explain: Stay on the same floor. Starting at the office, count two doors along the hall.
+  examples:
+    - text: The art room is [two doors down from the office].
+      from: constructed
+  play: Draw a row of rooms and choose a direction. Colour the door two places down from yours.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

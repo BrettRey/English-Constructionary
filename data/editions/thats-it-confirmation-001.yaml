@@ -1,0 +1,39 @@
+id: thats-it-confirmation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: That’s it!
+  summary: Tell someone they’ve got the right idea.
+  body: After you check what your job is, <i>That’s it</i> tells you that you’ve understood. You can get on
+    with finding labels. After a shopping list, the same words can mean you’ve reached the end.
+  examples:
+    - text: “So our job is to label the jars?” “[That’s it.]” “Where are the labels?”
+      from: entry
+    - text: “Flour, sugar, butter. That’s it. We’ve got everything.”
+      from: constructed
+teacher:
+  summary: Signals that the previous speaker has identified the relevant point or put it into words successfully.
+  explain: Ask who supplied the point that <i>that</i> picks up. Compare confirming another person’s understanding
+    with bringing your own list to a close. The words alone leave both readings possible.
+  examples:
+    - text: “So our job is to label the jars?” “[That’s it.]” “Where are the labels?”
+      from: entry
+  contrasts:
+    - text: “Flour, sugar, butter. That’s it. We’ve got everything.”
+      from: constructed
+  activity: Give a partner a task to explain back to you. Confirm it with <i>That’s it</i>. Then use the same
+    words to finish a list of supplies.
+child:
+  hook: Have I got it right?
+  explain: You check what job you’ve been given. When your friend says <i>That’s it</i>, you know you’ve got
+    the right idea.
+  examples:
+    - text: “So our job is to label the jars?” “[That’s it.]” “Where are the labels?”
+      from: entry
+  play: Describe a mystery animal. When your friend guesses correctly, say <i>That’s it!</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: as-best-one-can-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: As best I could
+  summary: The speaker tells us about the limits of an effort.
+  body: Perhaps you had only a few minutes and a roll of tape. You did what you could, even if the repair looked clumsy.
+    When you add <i>tell</i>, you can mark the limits of what you know.
+  examples:
+    - text: I mended the kite [as best I could].
+      from: entry
+    - text: '[As best I can tell], the kite is ready.'
+      from: constructed
+teacher:
+  summary: Compare doing a job with assessing a result.
+  explain: After <i>could</i> the listener can recover the activity of mending. In the second sentence <i>tell</i>
+    spells out the judgement. It leaves open the possibility that a closer look will reveal a problem.
+  examples:
+    - text: I mended the kite [as best I could].
+      from: entry
+  contrasts:
+    - text: '[As best I can tell], the kite is ready.'
+      from: constructed
+  activity: Give pairs a repair problem and limited tools. Ask for a report on their effort followed by a cautious
+    assessment.
+child:
+  hook: Will the kite fly?
+  explain: You tried to mend it with the tools you had. Saying you fixed it as best you could leaves us wondering
+    how well it will fly.
+  examples:
+    - text: I mended the kite [as best I could].
+      from: entry
+  play: Imagine you have paper and tape. Describe a repair and then say how well it turned out.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

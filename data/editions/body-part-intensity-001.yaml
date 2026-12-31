@@ -1,0 +1,40 @@
+id: body-part-intensity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We laughed our heads off
+  summary: A body part can help you say just how hard you laughed.
+  body: The joke was so funny that everyone kept laughing. Nobody lost a head. Compare the second example, where something
+    really does come off.
+  examples:
+    - text: We [laughed our heads off] at the joke.
+      from: entry
+    - text: We [took our hats off] at the door.
+      from: entry
+teacher:
+  summary: Presents an activity as carried out to an extreme degree, with the precise dimension supplied by the activity.
+  explain: In the laughter example the final words intensify the activity. In the second example the hats actually
+    come off. Ask how the body expression changes with <i>I</i> as subject. Try another verb and ask whether the same
+    pairing works.
+  examples:
+    - text: We [laughed our heads off] at the joke.
+      from: entry
+  contrasts:
+    - text: We [took our hats off] at the door.
+      from: entry
+  activity: Ask learners to change <i>I laughed my head off</i> to a report about a group. Then compare each with
+    a plain statement about laughing.
+child:
+  hook: How funny was the joke?
+  explain: We laughed so hard we could hardly stop. All our heads are still in the right places.
+  examples:
+    - text: We [laughed our heads off] at the joke.
+      from: entry
+  play: Let one puppet say <i>I laughed my head off</i>. Have a whole group of puppets tell the story together.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

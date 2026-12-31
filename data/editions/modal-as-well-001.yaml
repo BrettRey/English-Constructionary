@@ -1,0 +1,37 @@
+id: modal-as-well-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We might as well walk
+  summary: One choice looks at least as good as the alternative.
+  body: Waiting won’t save us any time. Walking looks like a reasonable choice, even if we don’t much feel like walking.
+  examples:
+    - text: The bus is late. We [might as well walk].
+      from: constructed
+    - text: We [would rather walk].
+      from: constructed
+teacher:
+  summary: One choice looks at least as good as the alternative.
+  explain: In <i>may as well</i> and <i>might as well</i> the following verb has plain form. The alternative can remain
+    implicit. <i>Would rather</i> expresses a preference that the first speaker need not feel.
+  examples:
+    - text: The bus is late. We [might as well walk].
+      from: constructed
+  contrasts:
+    - text: We [would rather walk].
+      from: constructed
+  activity: Give pairs two equally slow routes. Ask them to settle on one and then add a reason to prefer it.
+child:
+  hook: Walk or wait?
+  explain: Waiting won’t save us any time. Walking looks like a reasonable choice, even if we don’t much feel like
+    walking.
+  examples:
+    - text: The bus is late. We [might as well walk].
+      from: constructed
+  play: Choose between two games you like equally. Start your choice with <i>We might as well</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

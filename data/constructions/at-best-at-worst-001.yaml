@@ -1,0 +1,52 @@
+id: at-best-at-worst-001
+name: Limits on an assessment with <i>at best</i> and <i>at worst</i>
+pattern: <i>at best</i> or <i>at worst</i> qualifying a description, assessment or predicted outcome.
+type: mixed
+meanings:
+  '1':
+    definition: Offers the most favourable or least favourable possibility the speaker is considering.
+    details: The most favourable assessment can be faint praise or outright criticism, as in <i>spotty at best</i>.
+      A mild worst case can reassure. The phrase can precede a clause or follow the description it qualifies. Compare
+      <i>at her best</i>, which picks out a peak in someone’s own performance.
+    examples:
+      - form: Military resistance was spotty [at best].
+        note: Even the favourable description is limited.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/PuertoRico-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At worst] we will be wrong.'
+        note: A consequence marks the unfavourable limit.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch8.txt
+            relation: attests
+            bears-on: attestation
+      - form: His actions have earned him [at best] ridicule and [at worst] ignominy.
+        note: Both alternatives are unwelcome.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1779.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At best], we’ll draw.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: The range here consists of assessments or possible outcomes.
+  - id: at-genitive-best-001
+    relationship: related-to
+    notes: A genitive can shift the comparison to states of a particular person or thing.
+kind:
+  provisional: true
+  projection:
+    target: The upper end of a speaker’s assessment can itself be negative, and the lower end can be mild.
+    evidence: The OANC examples include a paired unfavourable assessment and a separate prediction. The reassuring
+      effect depends on context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

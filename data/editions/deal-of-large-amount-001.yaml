@@ -1,0 +1,40 @@
+id: deal-of-large-amount-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A good deal of trouble
+  summary: Even bad news can come in large amounts.
+  body: We may wish we had less trouble. Calling it <i>a good deal of trouble</i> tells you there was plenty of it.
+    A good deal on a bike is a bargain.
+  examples:
+    - text: We had [a good deal of trouble] fixing the bike.
+      from: entry
+    - text: We got [a good deal] on the bike.
+      from: entry
+teacher:
+  summary: Presents an amount as substantial in context.
+  explain: Try <i>a great deal of</i> and <i>a good deal of</i> before <i>trouble</i>. Each can express a substantial
+    amount. In the second example <i>good</i> evaluates a bargain. Ask learners where the phrase expressing quantity
+    ends.
+  examples:
+    - text: We had [a good deal of trouble] fixing the bike.
+      from: entry
+  contrasts:
+    - text: We got [a good deal] on the bike.
+      from: entry
+  activity: Have students report a bargain that led to a problem. Use <i>a good deal</i> twice and explain the two
+    readings.
+child:
+  hook: Was the trouble good?
+  explain: A good deal of trouble means lots of trouble. You can wish it would all go away.
+  examples:
+    - text: We had [a good deal of trouble] fixing the bike.
+      from: entry
+  play: Describe a difficult job. Was there a good deal of work, a good deal of mess, or both?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

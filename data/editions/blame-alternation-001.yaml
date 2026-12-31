@@ -1,0 +1,41 @@
+id: blame-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Blame the delay on the fog
+  summary: The problem and its possible cause can trade places.
+  body: The delay is what went wrong. We think the fog caused it. You can hear either one first. Listen for <i>on</i>
+    before the cause or <i>for</i> before the problem. We could still be mistaken about the fog.
+  examples:
+    - text: We [blamed the delay on the fog].
+      from: entry
+    - text: We [blamed the fog for the delay].
+      from: entry
+  try: Keep the two versions side by side and replace the fog with a broken signal. Which other words need to move?
+teacher:
+  summary: Change the object while keeping the same accusation.
+  explain: In the <i>on</i> pattern the outcome is object. In the <i>for</i> pattern the attributed cause is object.
+    A clause after <i>for</i> can also identify conduct, as in <i>blamed Pat for leaving early</i>. Avoid assuming
+    that every clause has a direct counterpart with <i>on</i>.
+  examples:
+    - text: We [blamed the delay on the fog].
+      from: entry
+  contrasts:
+    - text: We [blamed the fog for the delay].
+      from: entry
+  activity: Give students an outcome and two possible causes. Have each defend one account, then restate the other
+    student’s account using the opposite frame.
+child:
+  hook: Was the fog to blame?
+  explain: We were late. We think the fog slowed us down. Both ways of saying it point to the fog.
+  examples:
+    - text: We [blamed the delay on the fog].
+      from: entry
+  play: Think of a muddy floor and a pair of wet boots. Blame the mess on the boots. Now start with <i>I blame the
+    boots</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

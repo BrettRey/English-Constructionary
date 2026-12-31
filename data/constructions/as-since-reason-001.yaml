@@ -1,0 +1,65 @@
+id: as-since-reason-001
+name: A background reason with <i>as</i> or <i>since</i>
+pattern: Adjunct with <i>as</i> or <i>since</i> + finite clause giving a reason for a situation or judgment.
+type: mixed
+meanings:
+  '1':
+    definition: Offers a reason as background to the point the speaker wants to make.
+    details: A reason can be introduced as a starting point even when it supplies new information. In <i>Since
+      the road was closed, did you walk?</i> the question can concern walking. To ask whether the closure itself
+      explains a known decision, compare <i>Did you walk because the road was closed?</i> The proposed difference
+      in focus is a tendency. Both <i>as</i> and <i>since</i> also have temporal uses.
+    examples:
+      - form: '[As there was no accompanying article], Messrs. Mitchell and Field were not further identified'
+        note: The absence of an article explains the lack of identification.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: But one expects a lot of him, [since he was once (and may again be) the best in the business].
+        note: A prior assessment supports a present expectation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3902.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Since there is marriage], do I think it should be available to all?'
+        note: The existence of marriage is taken as a premise for a question about access.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_967.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Since the road was closed], did you walk?'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: content-because-adjunct-001
+    relationship: related-to
+    notes: <i>Because</i> can put the proposed explanation itself in question.
+  - id: evidential-because-001
+    relationship: related-to
+    notes: A background consideration can also justify an assessment.
+  - id: since-time-anchor-001
+    relationship: related-to
+    notes: In <i>We’ve walked to work since the road closed</i> the closure can locate a starting point in time.
+grounds:
+  - source: egt-because
+    locator: As and since, including the contrast in questions
+    relation: discusses
+    bears-on: projection
+    note: Contrasts the prominence of a reason with attention to the result. The restriction concerns questions
+      proposing an explanation.
+kind:
+  provisional: true
+  projection:
+    target: In a question that takes a reason as background the respondent can deny the main event while leaving
+      the reason in place. When the proposed explanation is questioned, the respondent can grant the event and
+      supply a different reason.
+    evidence: Cambridge describes a focus contrast. OANC includes a question with <i>since</i> as background.
+      The alternative response patterns are constructed tests of the distinction.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

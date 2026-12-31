@@ -1,0 +1,39 @@
+id: fair-enough-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Fair enough, but…
+  summary: You can accept a point and still have a reason to disagree.
+  body: Both campers know the big tent costs more. They can still argue about which tent to buy. When sharing
+    snacks, <i>fair enough</i> can be about how evenly you divide them.
+  examples:
+    - text: “The big tent costs more.” “[Fair enough], but it fits the whole team.”
+      from: entry
+    - text: Is this way of sharing the snacks fair enough?
+      from: constructed
+teacher:
+  summary: Acknowledges a point as reasonable while leaving room for disagreement elsewhere.
+  explain: Distinguish the point granted from the decision still open. The response can stand alone. A <i>but</i>
+    continuation helps identify how far the speaker’s agreement goes.
+  examples:
+    - text: “The big tent costs more.” “[Fair enough], but it fits the whole team.”
+      from: entry
+  contrasts:
+    - text: Is this way of sharing the snacks fair enough?
+      from: constructed
+  activity: Offer two reasons for a school trip. Have a partner acknowledge one with <i>Fair enough</i> and then
+    raise a concern.
+child:
+  hook: Which tent should we take?
+  explain: You agree the big tent costs more. You still like it because everyone fits inside.
+  examples:
+    - text: “The big tent costs more.” “[Fair enough], but it fits the whole team.”
+      from: entry
+  play: Choose a game with a friend. Accept one thing your friend says and add another idea after <i>Fair enough,
+    but</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

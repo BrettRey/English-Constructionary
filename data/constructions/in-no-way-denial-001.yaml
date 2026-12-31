@@ -1,0 +1,57 @@
+id: in-no-way-denial-001
+name: Emphatic denial with <i>in no way</i>
+pattern: Negative PP <i>in no way</i> within a clause, including before a predicative expression or between auxiliaries.
+type: mixed
+meanings:
+  '1':
+    definition: Rejects a description or connection as holding in any relevant respect.
+    details: In <i>The change is in no way helpful</i>, the phrase supplies the negative force. A speaker can
+      reject an overall description this way even where there is no question of a method of acting. Compare <i>There’s
+      no way to change it</i>, which can deny that an available method exists. The clause-initial variant with
+      inversion is proposed by analogy with other fronted negative expressions.
+    examples:
+      - form: My name will [in no way] be attached to it.
+        note: The denial falls between <i>will</i> and <i>be</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23263.txt
+            relation: attests
+            bears-on: attestation
+      - form: the book is [in no way] a conventional romance
+        note: The writer rejects a description supplied by an NP.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73737.txt
+            relation: attests
+            bears-on: attestation
+      - form: The archive of MAPPs provided by GenMAPP is [in no way] comprehensive.
+        note: The writer denies completeness.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/gb-2003-4-1-r7.txt
+            relation: attests
+            bears-on: attestation
+      - form: The change is [in no way] helpful.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: no-way-clause-001
+    relationship: related-to
+    notes: <i>There’s no way we can change it</i> rejects a possibility. The PP can instead negate a description.
+  - id: negative-initial-inversion-001
+    relationship: related-to
+    notes: Compare the constructed alternation <i>This in no way helps</i> and <i>In no way does this help</i>.
+  - id: in-a-way-qualification-001
+    relationship: related-to
+    notes: Replacing <i>no</i> with <i>a</i> can allow a limited endorsement.
+kind:
+  provisional: true
+  projection:
+    target: An affirmative description can become an emphatic denial on insertion of the PP without adding <i>not</i>.
+      When the PP is fronted, subject–auxiliary inversion is predicted for the clause-level reading.
+    evidence: OANC shows medial positions with different kinds of predicate. The fronting prediction is illustrated
+      with a constructed pair and remains to be checked independently.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

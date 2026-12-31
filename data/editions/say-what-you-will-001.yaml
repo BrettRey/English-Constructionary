@@ -1,0 +1,37 @@
+id: say-what-you-will-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Say what you will about the hotel
+  summary: You leave room for criticism while standing by one point.
+  body: The speaker might agree with a long list of complaints. One point still stands. The beds were comfortable.
+  examples:
+    - text: Say what you will about the hotel, but the beds were comfortable.
+      from: constructed
+    - text: Say what you want about the hotel and I’ll write it down.
+      from: constructed
+teacher:
+  summary: You leave room for criticism while standing by one point.
+  explain: The first speaker goes right on to the verdict. The second offers to write down an answer and may wait
+    for it.
+  examples:
+    - text: Say what you will about the hotel, but the beds were comfortable.
+      from: constructed
+  contrasts:
+    - text: Say what you want about the hotel and I’ll write it down.
+      from: constructed
+  activity: Give a mixed review of a film. Ask a partner to rescue one good feature with Say what you will about…
+child:
+  hook: Can you praise one thing about a rainy holiday?
+  explain: The speaker might agree with a long list of complaints. One point still stands. The beds were comfortable.
+  examples:
+    - text: Say what you will about the hotel, but the beds were comfortable.
+      from: constructed
+  play: Start with Say what you will about the rain, but… and tell a friend one good thing it did.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

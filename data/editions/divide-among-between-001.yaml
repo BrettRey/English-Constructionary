@@ -1,0 +1,38 @@
+id: divide-among-between-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Divide something among friends
+  summary: Look before <i>among</i> for the whole supply and after it for the people who share it.
+  body: Will six apples be enough? In the first case six apples will do for the whole group. In the second
+    each friend gets six apples.
+  examples:
+    - text: Jo [divided six apples among three friends].
+      from: constructed
+    - text: Jo gave three friends six apples apiece.
+      from: constructed
+teacher:
+  summary: Look before <i>among</i> for the whole supply and after it for the people who share it.
+  explain: Ask which number states the total. Try <i>Jo divided six apples between three friends</i>, then ask
+    whether the sentence specifies equal shares.
+  examples:
+    - text: Jo [divided six apples among three friends].
+      from: constructed
+  contrasts:
+    - text: Jo gave three friends six apples apiece.
+      from: constructed
+  activity: Draw three baskets and six apples. Ask for different allocations that all fit the first example. Then
+    draw the baskets for the second example.
+child:
+  hook: Do we have enough apples?
+  explain: Jo has six apples in all. Each friend gets a share. They might get different amounts.
+  examples:
+    - text: Jo [divided six apples among three friends].
+      from: constructed
+  play: Draw three plates. Put six apples on them so each plate has some. Can you find a different way?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

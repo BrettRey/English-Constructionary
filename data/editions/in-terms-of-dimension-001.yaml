@@ -1,0 +1,38 @@
+id: in-terms-of-dimension-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Better in terms of cost
+  summary: A choice can win on one point and lose on another.
+  body: The train is cheaper. The plane is faster. Saying which one is better gets easier when you say what counts
+    for the comparison.
+  examples:
+    - text: The train is better [in terms of cost].
+      from: constructed
+    - text: '[In terms of speed], the plane is better.'
+      from: constructed
+teacher:
+  summary: A choice can win on one point and lose on another.
+  explain: Ask which question each judgment answers. One concerns price and the other speed. The dimension can
+    come first or last. Try <i>in terms of being easy to book</i> for a criterion expressed by a clause.
+  examples:
+    - text: The train is better [in terms of cost].
+      from: constructed
+  contrasts:
+    - text: '[In terms of speed], the plane is better.'
+      from: constructed
+  activity: List the price and journey time for two routes. Ask students to recommend each route in turn by changing
+    the criterion.
+child:
+  hook: Which trip is better?
+  explain: The train costs less. The plane goes faster. Your answer depends on what matters to you.
+  examples:
+    - text: The train is better [in terms of cost].
+      from: constructed
+  play: Think of two bikes. Pick a winner for speed and a winner for comfort. Can both riders be right?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

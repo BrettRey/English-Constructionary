@@ -1,0 +1,59 @@
+id: noun-as-to-question-001
+name: Identifying an issue with <i>N as to whether</i> or <i>N as to how</i>
+pattern: Noun of inquiry, evidence or uncertainty + <i>as to</i> + subordinate interrogative clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the question that a doubt, clue or inquiry concerns.
+    details: With <i>whether</i> the issue can be a choice between alternatives. With <i>why</i> or <i>how</i>
+      it can concern a reason or a manner. A clue can help answer the question without settling it. An interrogative
+      infinitival is possible in <i>a hint as to how to begin</i>. The entry leaves the internal analysis of <i>as
+      to</i> open.
+    examples:
+      - form: And nobody has a [clue as to why they wax and wane].
+        note: The question asks for a reason.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1092.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[uncertainty as to whether the 26 studies on the value of a statistical life provide adequate estimates
+          of the value of a statistical life]'
+        note: The issue concerns the adequacy of the estimates.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Env_Prot_Agen/tech_adden.txt
+            relation: attests
+            bears-on: attestation
+      - form: We found a [clue as to where the boat went].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: content-clause-in-np-001
+    relationship: related-to
+    notes: Compare a declarative clause that gives a possible answer with an interrogative clause identifying
+      the issue.
+  - id: closed-interrogative-whether-001
+    relationship: related-to
+    notes: The <i>whether</i> variant can raise a polar question.
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: A question about how to proceed can have an infinitival form.
+kind:
+  provisional: true
+  projection:
+    target: The clause after <i>as to</i> can be recast as a direct question. Naming the issue need not supply
+      an answer.
+    evidence: The pattern inventory and the finite OANC examples support the frame. The contrast between an issue
+      and evidence for an answer is a proposed diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-nouns-n-as-to-wh
+    locator: N as to wh
+    relation: discusses
+    bears-on: projection
+    note: The pattern page identifies finite and infinitival variants and separately notes noun phrases after
+      <i>as to</i>. The interrogative analysis here is provisional.

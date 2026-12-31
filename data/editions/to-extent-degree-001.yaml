@@ -1,0 +1,38 @@
+id: to-extent-degree-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: To a large extent
+  summary: You can say an explanation covers much of the story and leave room for other causes.
+  body: Rain explains a lot of the delay. If another road was affected to a lesser extent, the rain mattered there
+    too, but less. We can get the comparison from the previous sentence.
+  examples:
+    - text: '[To a large extent], rain explains the delay.'
+      from: entry
+    - text: Rain delayed traffic here and, [to a lesser extent], on the coast.
+      from: constructed
+teacher:
+  summary: Distinguish a substantial degree from a comparison.
+  explain: A large extent can leave part of the delay unexplained. A lesser extent invites a question about the standard.
+    In the traffic example the first location supplies that standard. Compare <i>to a greater extent than expected</i>.
+  examples:
+    - text: '[To a large extent], rain explains the delay.'
+      from: entry
+  contrasts:
+    - text: Rain delayed traffic here and, [to a lesser extent], on the coast.
+      from: constructed
+  activity: Describe two sports days affected by rain. Have students explain which was affected to a greater extent
+    and how they know.
+child:
+  hook: Was it all because of the rain?
+  explain: The rain caused a big part of the delay. Other things might have slowed us down too.
+  examples:
+    - text: '[To a large extent], rain explains the delay.'
+      from: entry
+  play: Invent a second reason the bus was late. Tell a friend which reason mattered more.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

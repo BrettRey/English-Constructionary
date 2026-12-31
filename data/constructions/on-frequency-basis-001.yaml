@@ -1,0 +1,55 @@
+id: on-frequency-basis-001
+name: Recurrence with <i>on a daily basis</i> and similar expressions
+pattern: <i>On</i> + indefinite article + adjective of frequency or regularity + <i>basis</i>, functioning as
+  a temporal adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Characterizes a pattern of recurrence by naming an interval or describing its regularity.
+    details: A calendar adjective can supply a unit, as in <i>on a weekly basis</i>. <i>On a regular basis</i>
+      leaves the unit unspecified. Neither wording alone supplies a precise count of events per unit. Compare
+      <i>on a voluntary basis</i>, where the adjective describes the terms of participation.
+    examples:
+      - form: A yardstick I watch [on a daily basis] is the stock price.
+        note: A daily pattern.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2474.txt
+            relation: attests
+            bears-on: attestation
+      - form: Four to five questions were assigned [on a weekly basis].
+        note: The count of questions is given separately.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2407-3-18.txt
+            relation: attests
+            bears-on: attestation
+      - form: This type of sharing occurred [on a regular basis] in the field.
+        note: No calendar interval is named.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.5.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our club meets [on a regular basis].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: frequency-every-interval-001
+    relationship: related-to
+    notes: <i>Twice every week</i> gives a count per unit. A weekly basis alone can leave the count open.
+  - id: by-the-unit-charge-001
+    relationship: related-to
+    notes: A weekly practice and charging by the week are independent. The first specifies recurrence and the
+      second a billing unit.
+kind:
+  provisional: true
+  projection:
+    target: Something done <i>on a regular basis</i> may happen monthly. The phrase alone gives no reason to choose
+      monthly over weekly.
+    evidence: The sample contrasts named periods with regularity alone. The absence of a fixed count is a proposed
+      reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

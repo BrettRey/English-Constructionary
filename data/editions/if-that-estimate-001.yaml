@@ -1,0 +1,37 @@
+id: if-that-estimate-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Ten minutes, if that
+  summary: A speaker can suggest that even a rough estimate may be too high.
+  body: Ten minutes might be too much. The speaker thinks the wait could easily have been shorter. Compare <i>maybe
+    longer</i>, which points in the opposite direction.
+  examples:
+    - text: We waited ten minutes, [if that].
+      from: constructed
+    - text: We waited ten minutes, maybe longer.
+      from: constructed
+teacher:
+  summary: An estimate can sound like a ceiling.
+  explain: The supplementary phrase casts doubt on reaching the stated value. With a loose quantity such as <i>a handful</i>
+    the direction of the doubt stays the same.
+  examples:
+    - text: We waited ten minutes, [if that].
+      from: constructed
+  contrasts:
+    - text: We waited ten minutes, maybe longer.
+      from: constructed
+  activity: Draw a timeline. Ask students to mark plausible waits for each speaker and explain where the marks differ.
+child:
+  hook: How long did we wait?
+  explain: Ten minutes might be too much. The speaker thinks the wait could easily have been shorter.
+  examples:
+    - text: We waited ten minutes, [if that].
+      from: constructed
+  play: Guess how long a race took. Add <i>if that</i> and let a friend make a second guess that fits.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

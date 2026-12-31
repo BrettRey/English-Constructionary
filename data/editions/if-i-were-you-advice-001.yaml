@@ -1,0 +1,40 @@
+id: if-i-were-you-advice-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If I were you
+  summary: You can offer advice by imagining a choice as your own.
+  body: The boots are for you. I’m saying what I would do in your place, so you can decide whether to follow my advice.
+    The speaker imagining a taller body has no advice to offer.
+  examples:
+    - text: '[If I were you], I’d wear boots.'
+      from: constructed
+    - text: If I were taller, I’d reach the shelf.
+      from: constructed
+teacher:
+  summary: You can offer advice by imagining a choice as your own.
+  explain: A remote condition with <i>were</i> and a first-person <i>would</i> clause can recommend an action to the
+    listener. The contrast imagines a different situation without advising anyone. Whether the advice warrants a separate
+    entry remains open.
+  examples:
+    - text: '[If I were you], I’d wear boots.'
+      from: constructed
+  contrasts:
+    - text: If I were taller, I’d reach the shelf.
+      from: constructed
+  activity: Have one learner describe a problem and another offer advice. Ask the first to answer with <i>I’ll</i>
+    and identify who acts.
+child:
+  hook: Who is going to wear the boots?
+  explain: The boots are for you. I’m saying what I would do in your place, so you can decide whether to follow my
+    advice.
+  examples:
+    - text: '[If I were you], I’d wear boots.'
+      from: constructed
+  play: Pretend a friend has lost a key. Start a helpful suggestion with <i>If I were you</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

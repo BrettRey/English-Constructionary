@@ -1,0 +1,41 @@
+id: before-event-adjunct-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Before the timer reached zero
+  summary: Sometimes the event after <i>before</i> never happens.
+  body: Imagine a timer counting down. A hand stops it with a second left. Now picture someone waving as a train
+    prepares to leave. The wave can come first and the train can still depart.
+  examples:
+    - text: She stopped the timer [before it reached zero].
+      from: constructed
+    - text: She waved [before the train left].
+      from: constructed
+      note: A wave can come earlier without preventing the departure.
+teacher:
+  summary: Ask whether each event took place.
+  explain: With the timer, stopping the countdown can keep it from reaching zero. With the train, departure can
+    be part of the story. The word <i>before</i> alone cannot tell us whether the second event happened.
+  examples:
+    - text: She stopped the timer [before it reached zero].
+      from: constructed
+  contrasts:
+    - text: She waved [before the train left].
+      from: constructed
+      note: A wave can come earlier without preventing the departure.
+  activity: Replace <i>stopped the timer</i> with <i>looked at the timer</i>. Ask whether you would still expect
+    the countdown to stop.
+child:
+  hook: Did the timer get to zero?
+  explain: The timer is counting down. You press stop with a second left. You can say when you stopped it even
+    though it never got to zero.
+  examples:
+    - text: I stopped the timer [before it reached zero].
+      from: constructed
+  play: Count backwards. Ask a friend to stop you before you say zero.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

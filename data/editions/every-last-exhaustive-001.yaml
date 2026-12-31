@@ -1,0 +1,38 @@
+id: every-last-exhaustive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Every last crumb
+  summary: One little word can stress that nothing got left out.
+  body: Maybe a few crumbs were hiding under the plate. The speaker wants you to know that the birds got those too.
+    Change <i>every</i> to <i>the</i> and you can pick out just the one that remained at the end.
+  examples:
+    - text: The birds ate [every last crumb].
+      from: entry
+    - text: The birds ate [the last crumb].
+      from: entry
+teacher:
+  summary: Emphasizes that even the smallest or easiest-to-overlook member is included.
+  explain: <i>Every</i> already covers the set. The contribution of <i>last</i> here is emphasis on completeness.
+    In the second example the birds could have arrived after the ants ate the rest.
+  examples:
+    - text: The birds ate [every last crumb].
+      from: entry
+  contrasts:
+    - text: The birds ate [the last crumb].
+      from: entry
+  activity: Invent a story in which the birds arrived late. Ask which sentence would still fit if the ants took
+    half the crumbs first.
+child:
+  hook: Did the birds miss a crumb?
+  explain: Even the tiny crumbs under the plate are gone. The birds got them all.
+  examples:
+    - text: The birds ate [every last crumb].
+      from: entry
+  play: Hide counters around a table. Send a friend to find every last one, then look under the table together.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

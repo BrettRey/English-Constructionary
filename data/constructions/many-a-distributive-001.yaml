@@ -1,0 +1,49 @@
+id: many-a-distributive-001
+name: Singular <i>many a</i>
+pattern: NP[<i>many</i> + <i>a</i> or <i>an</i> + singular count nominal]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a large number of instances by applying a description to them individually.
+    details: The noun and agreement can be singular even though the speaker is talking about numerous cases. Provisionally,
+      the determinative <i>many</i> functions as a predeterminer modifier, preceding the article in determiner function.
+      The singular syntax is visible independently of that analysis.
+    examples:
+      - form: '[many a skeptic] has emerged an addict.'
+        note: Singular <i>has</i> with a noun denoting an individual.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToJapan.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Many an issue] frets its hour on the inaugural stage'
+        note: The article is <i>an</i> before <i>issue</i>. The verb is singular.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2556.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Many a player] has tried that shot.'
+        note: Constructed illustration.
+      - form: '[Many players] have tried that shot.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: what-np-exclamative-001
+    relationship: related-to
+    notes: The exclamative <i>what a surprise</i> also puts a determinative before the article. Here the contribution
+      is quantificational.
+  - id: verb-number-agreement-001
+    relationship: related-to
+    notes: Compare the plural agreement of <i>many players have</i>.
+kind:
+  provisional: true
+  projection:
+    target: With a new count noun, expect a singular verb in the <i>many a</i> frame alongside plural agreement
+      after simple <i>many</i>.
+    evidence: Both attestations show singular agreement. The contrast with plural determination is constructed.
+      The distributive interpretation is a working analysis.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,60 @@
+id: divide-among-between-001
+name: Allocation with <i>divide X among</i> or <i>between Y</i>
+pattern: VP[divide or distribute + Od:NP denoting total + PP[among or between + NP identifying recipients]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a whole or collection as allocated in shares to a set of recipients.
+    details: The object identifies what is allocated. The prepositional phrase identifies who gets a share. With
+      a pair, <i>between</i> is the usual choice. Larger sets can also occur with <i>between</i>. Equal shares
+      are possible but need not be inferred. Individual verbs differ in which prepositions they favour.
+    examples:
+      - form: the pair will [divide the money between themselves]
+        note: The pair shares a total.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_8700.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[distribute the reduction proportionally among operations, procurement, and research programs]'
+        note: Allocation concerns budget cuts. A modifier specifies the basis for dividing them.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4038.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[divide resources between all present and future offspring]'
+        note: The recipients form an open set.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3860.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [divided six apples among three friends].
+        note: Constructed illustration.
+      - form: Jo gave three friends six apples apiece.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: distributive-rate-apiece-001
+    relationship: related-to
+    notes: A total to be divided differs from a rate specified per recipient.
+  - id: either-side-distribution-001
+    relationship: related-to
+    notes: The allocation pattern can accommodate a set of recipients larger than a pair.
+grounds:
+  - source: cobuild-v-divide
+    locator: Verb list and discussion of the divide group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The amount before the recipient phrase can remain constant as recipients are added. Recasting it with
+      <i>apiece</i> would generally change the total.
+    evidence: COBUILD allows larger groups with either preposition. The corpus shows several recipient sets. The
+      apiece contrast is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

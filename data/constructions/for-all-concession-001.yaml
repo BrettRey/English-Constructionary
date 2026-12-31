@@ -1,0 +1,47 @@
+id: for-all-concession-001
+name: Concession with <i>for all her skill</i> and similar phrases
+pattern: Adjunct with <i>for</i> and an NP beginning with <i>all</i>, as in <i>for all her skill</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Acknowledges a property or circumstance while presenting a main point that runs against an expectation
+      associated with it.
+    details: The property can count in someone’s favour or against them. The concession can be understood as granting
+      the full extent of the property. Compare <i>We brought lunch for all her friends</i>, where the phrase identifies
+      beneficiaries.
+    examples:
+      - form: '[For all his power and brilliance], he has a few overwhelming character flaws.'
+        note: A favourable assessment precedes an unfavourable one.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2518.txt
+            relation: attests
+            bears-on: attestation
+      - form: The AFI's list, [for all its peculiarities], appears to reflect that.
+        note: The writer grants that the list has peculiarities while using it as evidence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3145.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[For all her skill], Jo lost the match.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: although-concessive-001
+    relationship: related-to
+    notes: An <i>although</i> paraphrase can spell out a conceded property as a clause.
+  - id: notwithstanding-concession-001
+    relationship: related-to
+    notes: Both present a nominal counterconsideration. The <i>for</i> pattern here includes <i>all</i>.
+kind:
+  provisional: true
+  projection:
+    target: A paraphrase with <i>despite</i> should preserve the counterexpectation. A beneficiary reading instead
+      answers who stands to benefit.
+    evidence: The OANC examples illustrate initial and medial placement. The comparison with a beneficiary phrase
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

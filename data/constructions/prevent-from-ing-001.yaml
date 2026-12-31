@@ -1,0 +1,57 @@
+id: prevent-from-ing-001
+name: Prevention with <i>keep</i> or <i>prevent X from doing Y</i>
+pattern: VP[Head:keep or prevent + Od:NPᵢ + PP[from + gerund-participial clause with understood subjectᵢ]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an obstacle or intervention as blocking a possible event involving the object referent.
+    details: The object can identify a person who would act or a thing that would undergo a change. A completed
+      prevention claim rules out the event in the relevant circumstances. <i>Trying to prevent</i> leaves the outcome
+      open. Compare <i>keep the engine running</i>, where the running continues. With <i>from</i> the polarity of
+      that outcome reverses.
+    examples:
+      - form: At that temperature, the oil will [keep the caviar from freezing].
+        note: The caviar is what might otherwise freeze.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3530.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sometimes things come up that [prevent us from using our tickets].
+        note: The people would use the tickets.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31638.txt
+            relation: attests
+            bears-on: attestation
+      - form: Now the party is trying to [prevent him from jumping ship].
+        note: Trying leaves room for failure.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34924.txt
+            relation: attests
+            bears-on: attestation
+      - form: The fault [kept the engine from running].
+        note: Constructed illustration.
+      - form: The battery [kept the engine running].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: out-of-ing-causative-001
+    relationship: related-to
+    notes: Compare <i>talked us out of leaving</i>. Prevention here can involve an inanimate obstacle and a spontaneous
+      change.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The PP begins with <i>from</i> in the targeted pattern.
+kind:
+  provisional: true
+  projection:
+    target: With <i>keep</i>, adding <i>from</i> can reverse the expected outcome while preserving the participant
+      associated with the following verb.
+    evidence: OANC shows both animate and inanimate objects in the prevention pattern. The paired contrast with
+      bare <i>running</i> is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

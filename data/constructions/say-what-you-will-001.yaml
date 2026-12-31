@@ -1,0 +1,39 @@
+id: say-what-you-will-001
+name: Concessive <i>say what you will about X</i>
+pattern: <i>Say what you will</i> or <i>want</i> + <i>about</i> + topic, followed by an assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Allows room for other opinions while insisting on a point about the topic.
+    details: A speaker can anticipate criticism without endorsing it. The assessment can follow <i>but</i> or begin a
+      new sentence. An open invitation to speak need have no such follow-up.
+    examples:
+    - form: '[Say what you will about this market.] There are no byes'
+      grounds:
+      - source: oanc
+        locator: written_1/journal/slate/21/Article247_4467.txt
+        relation: attests
+        bears-on: attestation
+    - form: '[Say what you want about an impeachment zealot such as Rep. Bob Barr, R-Ga.], but at least he'
+      grounds:
+      - source: oanc
+        locator: written_1/journal/slate/30/ArticleIP_1806.txt
+        relation: attests
+        bears-on: attestation
+    - form: '[Say what you will about the hotel], but the beds were comfortable.'
+      note: Constructed illustration.
+relatedConstructions:
+- id: for-all-concession-001
+  relationship: related-to
+  notes: Compare <i>For all its faults, the hotel had comfortable beds</i>, which concedes faults more directly.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can continue without pausing for an answer, including when no one has expressed a contrary opinion.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,53 @@
+id: by-the-unit-charge-001
+name: Unit of charge with <i>by the hour</i> or <i>by the pound</i>
+pattern: Pricing, hire or payment expression + <i>by the</i> + singular unit noun.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the unit used to calculate a price or payment.
+    details: The listener can know how the charge is calculated without knowing the amount per unit. <i>Rent by
+      the day</i> identifies a unit of billing. <i>Rent for a day</i> gives the rental duration. The unit can
+      also measure weight or another billable quantity.
+    examples:
+      - form: Courts can be hired [by the hour]
+        note: The rate is based on time.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToIbiza.txt
+            relation: attests
+            bears-on: attestation
+      - form: pay for it [by the pound] at the checkout.
+        note: The rate is based on weight.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56449.txt
+            relation: attests
+            bears-on: attestation
+      - form: Guides and porters can be hired [by the day]
+        note: The unit changes with the service.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bali-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: We rented the boat [by the hour].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: indefinite-rate-001
+    relationship: related-to
+    notes: <i>Ten dollars an hour</i> gives the amount as well as the unit. <i>By the hour</i> leaves the amount
+      open.
+  - id: by-the-unit-change-001
+    relationship: related-to
+    notes: With ongoing change, the time unit can mark a succession of stages without pricing anything.
+kind:
+  provisional: true
+  projection:
+    target: The same hire can be described as <i>by the hour</i> and <i>for three hours</i> without conflict.
+    evidence: The prices themselves are absent from the cited extracts. Combining unit and duration is a constructed
+      test of the distinction.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,49 @@
+id: you-name-it-list-001
+name: Extending a list with <i>you name it</i>
+pattern: List of examples followed by <i>you name it</i>, optionally with a further claim about the range.
+type: pragmatic
+meanings:
+  '1':
+    definition: Invites the listener to imagine further examples as covered by the same claim.
+    details: The preceding items establish a field of alternatives. The wording suggests wide coverage without
+      requiring the speaker to enumerate the whole field. It can interrupt a sentence or close a list. Compare
+      assigning someone the task of choosing a name for a pet.
+    examples:
+      - form: They can be circular, oval, stick-shaped, [you name it], and range from several micrometres large
+          to about a millimetre
+        note: The description moves from the range of shapes to size.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020306.txt
+            relation: attests
+            bears-on: attestation
+      - form: waterslides, go-karts — [you name it], Magalluf has it.
+        note: The final clause explicitly extends the claim about local attractions.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: The shop sells pens, pencils, rulers, [you name it].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: not-to-mention-addition-001
+    relationship: related-to
+    notes: With <i>not to mention</i> the speaker supplies another item. Here additional items can be left to
+      the listener.
+  - id: imperative-clause-001
+    relationship: related-to
+    notes: A literal direction to choose a name invites someone to act. The list extension can complete the speaker’s
+      point by itself.
+kind:
+  provisional: true
+  projection:
+    target: Further examples inferred from the phrase should fit the category suggested by the list. The addressee
+      need not actually name one.
+    evidence: Shapes and attractions supply distinct comparison sets in the written examples. The suggested boundary
+      on additions is a working inference.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

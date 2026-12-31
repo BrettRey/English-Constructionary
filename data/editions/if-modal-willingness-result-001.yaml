@@ -1,0 +1,43 @@
+id: if-modal-willingness-result-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If it will save time, I’ll pay
+  summary: A prediction about what happens next can help you decide what to do now.
+  body: You’d pay the fee first and save time afterwards. What matters when you choose is whether you think paying
+    will help. A different question arises when Jo is the driver. Is Jo willing to drive?
+  examples:
+    - text: '[If it will save time], I’ll pay the fee.'
+      from: constructed
+    - text: '[If Jo will drive], we can take the big tent.'
+      from: constructed
+      note: Taking the big tent depends on Jo’s willingness to drive.
+teacher:
+  summary: Ask what the modal inside the condition contributes.
+  explain: For the fee, identify what happens first and what benefit is expected later. For the camping trip, try
+    <i>is willing to drive</i>. The two uses are grouped provisionally. A separate grammatical rule for them remains
+    an open question.
+  examples:
+    - text: '[If it will save time], I’ll pay the fee.'
+      from: constructed
+  contrasts:
+    - text: '[If Jo will drive], we can take the big tent.'
+      from: constructed
+      note: Taking the big tent depends on Jo’s willingness to drive.
+  activity: Give pairs a choice and a possible benefit. Ask them to express the decision with <i>if it will</i>. Then
+    introduce a helper whose agreement matters.
+child:
+  hook: Would a shortcut help?
+  explain: We can choose the shortcut now. Later we’ll see how long the trip took. Our guess about the trip helps
+    us choose.
+  examples:
+    - text: '[If it will save time], we’ll take the shortcut.'
+      from: constructed
+  play: Name a choice you could make today. Say what you hope it will help you do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

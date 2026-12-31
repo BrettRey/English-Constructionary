@@ -1,0 +1,38 @@
+id: not-that-denial-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not that I mind
+  summary: You can head off a conclusion someone might draw.
+  body: You might think I want my chair back. The extra words tell you I’m fine with lending it.
+  examples:
+    - text: You’ve borrowed my chair. [Not that I mind.]
+      from: constructed
+    - text: I mind [that you borrowed my chair].
+      from: constructed
+teacher:
+  summary: You can head off a conclusion someone might draw.
+  explain: The added words deny an inference while leaving the earlier observation intact. In the contrast the speaker
+    expresses the very objection previously denied.
+  examples:
+    - text: You’ve borrowed my chair. [Not that I mind.]
+      from: constructed
+  contrasts:
+    - text: I mind [that you borrowed my chair].
+      from: constructed
+  activity: Give students an observation that could sound critical. Ask them to add a denial and name the assumption
+    it blocks.
+child:
+  hook: Is it okay to borrow the chair?
+  explain: You might think I want my chair back. The extra words tell you I’m fine with lending it.
+  examples:
+    - text: You’ve borrowed my chair. [Not that I mind.]
+      from: constructed
+  play: Say something a friend might take as a complaint. Add <i>Not that I mind</i> to reassure them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,57 @@
+id: option-on-off-the-table-001
+name: Availability with <i>on the table</i> and <i>off the table</i>
+pattern: PP headed by <i>on</i> or <i>off</i> with fixed <i>the table</i>, describing the status of an issue, proposal
+  or option.
+type: mixed
+meanings:
+  '1':
+    definition: Marks a proposal as available for consideration or excluded from current consideration.
+    details: Something can be on the table even though nobody has agreed to it. A speaker can also say that an option
+      is off the table for now without ruling it out forever. <i>Take</i> can introduce the act of removing an issue
+      from discussion. Compare a book placed on a piece of furniture.
+    examples:
+      - form: what should be [on the table] for the next round of trade liberalization talks.
+        note: The question concerns possible subjects of discussion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4098.txt
+            relation: attests
+            bears-on: attestation
+      - form: no option for dealing with him is [off the table].
+        note: Negation leaves the options available.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_480.txt
+            relation: attests
+            bears-on: attestation
+      - form: took the issue [off the table].
+        note: The issue loses its place in the discussion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2661.txt
+            relation: attests
+            bears-on: attestation
+      - form: A picnic is still [on the table].
+        note: Constructed illustration.
+      - form: A boat trip is [off the table] for now.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: on-off-the-record-001
+    relationship: related-to
+    notes: With <i>the record</i> these prepositions can concern how public a remark is. Here they describe what
+      can be considered.
+  - id: pp-001
+    relationship: related-to
+    notes: The same PP form can locate an object physically, as in <i>The folder is on the table</i>.
+kind:
+  provisional: true
+  projection:
+    target: An option can be on the table while every participant is still undecided. Taking it off the table need
+      not remove a physical object.
+    evidence: OANC shows agenda setting, a denial of exclusion and explicit removal. The difference between consideration
+      and endorsement is an interpretive proposal.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

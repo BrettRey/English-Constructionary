@@ -1,0 +1,43 @@
+id: believe-it-or-not-surprise-001
+name: Anticipated surprise with <i>believe it or not</i>
+pattern: Parenthetical <i>believe it or not</i> associated with a claim or a particular detail in it.
+type: pragmatic
+meanings:
+  '1':
+    definition: Presents something as true while anticipating that the listener may find it hard to believe.
+    details: The speaker can single out a phrase within a list or put a whole assertion forward as surprising.
+      The listener’s actual beliefs remain open. Compare <i>You can believe it or not</i>, where the option of
+      accepting an earlier statement can itself be the point.
+    examples:
+      - form: Skidelsky's book, [believe it or not], is actually quite absorbing
+        note: The writer anticipates surprise at an assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13630.txt
+            relation: attests
+            bears-on: attestation
+      - form: the score to Annie and, [believe it or not], "Happy Birthday to You."
+        note: One title in a list of assets is singled out.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/39/ArticleIP_2894.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Believe it or not], our cat swims.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: have-you-know-emphasis-001
+    relationship: related-to
+    notes: Both foreground an assertion. <i>Believe it or not</i> anticipates incredulity without necessarily
+      correcting the listener.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can reaffirm the claim after a sceptical response without having to withdraw the parenthetical.
+    evidence: The OANC examples place the phrase inside an assessment and a list. Speaker commitment and the expected
+      response are proposed readings.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,38 @@
+id: all-the-comparative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: All the better for the wait
+  summary: Something can add to a pleasure or a difficulty.
+  body: The soup tasted good. Being hungry after the long wait made it taste even better. The second example asks
+    you to think of every bowl in a group.
+  examples:
+    - text: The soup tasted [all the better] for the long wait.
+      from: entry
+    - text: We used [all the better bowls].
+      from: constructed
+teacher:
+  summary: Look for a reason that strengthens the comparison.
+  explain: Ask what made the soup taste better. Try <i>all the more welcome</i> in the same position. In the example
+    with bowls, <i>all</i> can tell us how much of the better set we used.
+  examples:
+    - text: The soup tasted [all the better] for the long wait.
+      from: entry
+  contrasts:
+    - text: We used [all the better bowls].
+      from: constructed
+  activity: Give a reason why a victory was all the sweeter or a decision all the harder. Let a partner identify the
+    degree that changed.
+child:
+  hook: Why did the soup taste so good?
+  explain: Waiting made us hungry. That made the soup taste even better when we finally got a bowl.
+  examples:
+    - text: The soup tasted [all the better] for the long wait.
+      from: entry
+  play: Think of a snack that tastes all the better after a long walk.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

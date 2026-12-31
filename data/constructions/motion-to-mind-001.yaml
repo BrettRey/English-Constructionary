@@ -1,0 +1,55 @@
+id: motion-to-mind-001
+name: A thought occurs with <i>come</i>, <i>spring</i> or <i>leap to mind</i>
+pattern: An expression identifying what is thought of with a motion verb such as <i>come</i>, <i>spring</i> or <i>leap</i>
+  and fixed <i>to mind</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an idea, memory or example as becoming available to someone’s attention.
+    details: The grammatical subject in <i>A tune sprang to mind</i> is the tune. Context can supply the person thinking
+      of it. The motion image can suggest suddenness, especially with <i>spring</i> or <i>leap</i>. In <i>That song
+      brings the picnic to mind</i>, the subject is a prompt and the memory is expressed separately.
+    examples:
+      - form: Joe Queenan [comes to mind]
+        note: A writer is offered as an example.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4417.txt
+            relation: attests
+            bears-on: attestation
+      - form: the phrase "nattering nabob of solipsism" suddenly [springs to mind].
+        note: The adverb makes the suddenness explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4102.txt
+            relation: attests
+            bears-on: attestation
+      - form: suddenly, there [leapt to mind] the memory of a holiday party
+        note: The memory is named after the verb in this presentation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1882.txt
+            relation: attests
+            bears-on: attestation
+      - form: A tune [sprang to mind].
+        note: Constructed illustration.
+      - form: That tune brought our picnic to mind.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: bear-keep-in-mind-001
+    relationship: related-to
+    notes: The occurrence of a thought differs from holding it available for a decision.
+  - id: come-to-think-of-it-reflection-001
+    relationship: related-to
+    notes: The latter introduces an afterthought. Here a clause names what occurs to someone.
+kind:
+  provisional: true
+  projection:
+    target: The expression can answer a request for an example without naming a thinker or an actual destination.
+    evidence: OANC has three motion verbs, including a parenthetical example and a presentation with <i>there</i>.
+      The suggested nuance of suddenness needs a comparison without <i>suddenly</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

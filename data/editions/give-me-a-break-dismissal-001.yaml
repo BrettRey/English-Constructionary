@@ -1,0 +1,38 @@
+id: give-me-a-break-dismissal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Give me a break!
+  summary: The speaker can be telling someone their story is hard to believe.
+  body: The missing dog is a clue. The listener thinks the excuse is ridiculous. Someone who needs time to eat
+    could use the same words to ask for a rest.
+  examples:
+    - text: “The dog ate every page again.” “[Give me a break!] You don’t even have a dog.”
+      from: entry
+    - text: Give me a break after this shift so I can eat.
+      from: constructed
+teacher:
+  summary: Rejects something just said as unreasonable or hard to believe.
+  explain: Compare the retort with a request for a pause. A reason for doubting the excuse supports the first
+    reading. The sharp tone may cause offence in a direct exchange.
+  examples:
+    - text: “The dog ate every page again.” “[Give me a break!] You don’t even have a dog.”
+      from: entry
+  contrasts:
+    - text: Give me a break after this shift so I can eat.
+      from: constructed
+  activity: Give pairs an implausible excuse and a tiring work schedule. Ask for a reply suited to each, then
+    soften the expression of doubt.
+child:
+  hook: Can a dog eat a book when there’s no dog?
+  explain: The listener doubts the story. Saying <i>Give me a break!</i> can sound cross.
+  examples:
+    - text: “The dog ate every page again.” “[Give me a break!] You don’t even have a dog.”
+      from: entry
+  play: Invent an impossible excuse for a puppet. Let a second puppet explain which part is hard to believe.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

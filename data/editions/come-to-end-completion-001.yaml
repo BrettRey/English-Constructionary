@@ -1,0 +1,41 @@
+id: come-to-end-completion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Coming to a close
+  summary: The last part of a concert can still be playing as it comes to a close.
+  body: In the first story the music was over at sunset. In the second we may have arrived in time to catch the last
+    song. Listen for <i>was coming</i> to hear the ending in progress.
+  examples:
+    - text: The concert [came to an end] at sunset.
+      from: entry
+    - text: The concert [was coming to a close] when we arrived.
+      from: entry
+  try: Try <i>came to a close</i> in the sunset example. Does the time of the last note change?
+teacher:
+  summary: Contrast a completed ending with a development in progress.
+  explain: The subject identifies what ends. A simple past report can present the endpoint as reached. The progressive
+    permits a remaining stretch of activity. Both noun choices can refer to the endpoint.
+  examples:
+    - text: The concert [came to an end] at sunset.
+      from: entry
+  contrasts:
+    - text: The concert [was coming to a close] when we arrived.
+      from: entry
+  activity: Keep <i>an end</i> in both examples and compare <i>came</i> with <i>was coming</i>. Ask who might have
+    heard some music.
+child:
+  hook: Did we miss the last song?
+  explain: When the concert came to an end, the music stopped. If we arrived as it was coming to a close, we might
+    still hear a bit.
+  examples:
+    - text: The concert [came to an end] at sunset.
+      from: entry
+  play: Hum a tune. Let a friend say when it’s coming to a close and when it has come to an end.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

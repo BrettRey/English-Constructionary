@@ -1,0 +1,58 @@
+id: gerund-participle-compound-adjective-001
+name: Compound Adjective with a Noun and a Gerund-Participle
+pattern: Adj[noun + gerund-participle], as in <i>thought-provoking</i>
+type: morphological
+meanings:
+  '1':
+    definition: Describes something by an activity, disposition or effect associated with it. The noun inside
+      the adjective supplies a participant or circumstance.
+    details: In a <i>thought-provoking question</i>, the question provokes thought. In a <i>winter-flowering plant</i>,
+      the plant flowers in winter. The noun inside the compound corresponds to an object in the first case and
+      a time adjunct in the second. Some compounds allow degree modification, as in <i>very thought-provoking</i>.
+      Others have a more restricted distribution.
+    examples:
+      - form: it's been [thought-provoking]
+        note: A predicative use in a discussion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3506.txt
+            relation: attests
+            bears-on: attestation
+      - form: European-style [ocean-going] vessels
+        note: The vessels travel on the ocean.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToJapan.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo asked a [thought-provoking] question.
+        note: Constructed illustration.
+      - form: Jo planted a [winter-flowering] shrub.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: synthetic-noun-compound-001
+    relationship: related-to
+    notes: Compare <i>a cost-cutting plan</i> with the noun <i>cost-cutter</i>.
+  - id: progressive-ing-001
+    relationship: related-to
+    notes: A winter-flowering shrub can be dormant now. The form alone need not signal an ongoing event.
+  - id: past-participle-compound-adjective-001
+    relationship: related-to
+    notes: Compare a <i>cost-cutting</i> proposal and a <i>taxpayer-funded</i> proposal.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §4.3.2 [32]
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: In the regular active pattern, the modified noun supplies the subject of a clausal paraphrase. The
+      verb and context guide the interpretation of the internal noun.
+    evidence: CGEL compares object and prepositional readings and notes exceptions such as <i>mouth-watering</i>
+      in note 27. The OANC examples support distinct relations for the internal noun.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

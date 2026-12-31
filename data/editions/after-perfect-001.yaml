@@ -1,0 +1,45 @@
+id: after-perfect-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’m after having my dinner
+  summary: In Newfoundland and Labrador and in Ireland, this can mean the speaker has already eaten.
+  body: A listener might picture someone hoping to get dinner. In the local perfect use, dinner is over. The meal
+    could have ended a moment ago. In Newfoundland and Labrador the pattern can also describe an earlier experience
+    without saying it was recent.
+  examples:
+    - text: I['m after having my dinner].
+      from: entry
+    - text: I[’ve had my dinner].
+      from: constructed
+teacher:
+  summary: In Newfoundland and Labrador and in Ireland, this can mean the speaker has already eaten.
+  explain: A form of <i>be</i> combines with <i>after</i> and a gerund-participial clause. The first example allows
+    a recent event. In the Newfoundland example <i>before</i> points to previous experience. Keep both possibilities
+    available and check the local interpretation.
+  examples:
+    - text: I['m after having my dinner].
+      from: entry
+    - text: '[he''s after bein'' out there before]'
+      from: entry
+  contrasts:
+    - text: I[’ve had my dinner].
+      from: constructed
+      note: The perfect with <i>have</i> and a past participle also allows the meal to be over.
+  activity: Draw a line for a meal just finished and another for a place visited in the past. Ask which example
+    fits each line and where <i>just</i> would add information.
+child:
+  hook: Is the dinner plate empty yet?
+  explain: In Newfoundland and Labrador or Ireland, a friend who says this may have eaten dinner already. You
+    might say <i>I’ve had my dinner</i> for the same thing.
+  examples:
+    - text: I['m after having my dinner].
+      from: entry
+  play: Draw a before-dinner picture and an after-dinner picture. Pick the picture that fits this way of telling
+    someone you’ve eaten.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

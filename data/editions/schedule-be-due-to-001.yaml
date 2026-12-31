@@ -1,0 +1,39 @@
+id: schedule-be-due-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The train is due to leave
+  summary: You can tell someone the scheduled time before you know what actually happens.
+  body: The timetable says noon. A delay could still keep the train at the platform. In the second example, fog explains
+    the delay.
+  examples:
+    - text: The train [is due to leave] at noon.
+      from: entry
+    - text: The delay [is due to fog].
+      from: constructed
+teacher:
+  summary: Ask whether the next words name an event or give a cause.
+  explain: The infinitival <i>to leave</i> gives the scheduled event. In <i>due to fog</i> the fog is the cause. A
+    timetable and a delay report can both be accurate.
+  examples:
+    - text: The train [is due to leave] at noon.
+      from: entry
+  contrasts:
+    - text: The delay [is due to fog].
+      from: constructed
+  activity: Give a pair a timetable and a weather report. Ask for a scheduled departure followed by a reason for a
+    delay.
+child:
+  hook: Will the train leave on time?
+  explain: It’s due to leave at noon. That’s the plan. We might still have to wait a little longer.
+  examples:
+    - text: The train [is due to leave] at noon.
+      from: entry
+  play: Make a timetable for a toy train. Announce when it’s due to leave.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

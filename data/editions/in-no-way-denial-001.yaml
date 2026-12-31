@@ -1,0 +1,41 @@
+id: in-no-way-denial-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In no way helpful
+  summary: Three words can make a firm denial.
+  body: A speaker who calls a change helpful can point to something it improves. Add <i>in no way</i> and the
+    speaker denies that the change helps at all.
+  examples:
+    - text: The change is [in no way] helpful.
+      from: constructed
+    - text: '[In a way], the change is helpful.'
+      from: constructed
+      note: The speaker can see at least one advantage.
+teacher:
+  summary: Identify where the negative force comes from.
+  explain: The phrase contains <i>no</i> and can negate the description without a separate <i>not</i>. Compare
+    the proposed fronting pair <i>This in no way helps</i> and <i>In no way does this help</i>. The inversion
+    prediction is provisional.
+  examples:
+    - text: The change is [in no way] helpful.
+      from: constructed
+  contrasts:
+    - text: '[In a way], the change is helpful.'
+      from: constructed
+      note: The speaker can see at least one advantage.
+  activity: Ask learners to change a qualified compliment into a firm denial. Have them underline the words that
+    carry the change of meaning.
+child:
+  hook: Did the change help at all?
+  explain: You tried moving the lamp. The page is still just as dark. You can say the move didn’t help one bit.
+  examples:
+    - text: Moving the lamp was [in no way] helpful.
+      from: constructed
+  play: Pretend someone offers you a spoon to sweep the floor. Describe how useful that would be.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

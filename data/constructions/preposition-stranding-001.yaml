@@ -1,0 +1,68 @@
+id: preposition-stranding-001
+name: Preposition Stranding
+pattern: PP[Head:P + Obj:gap] linked to an expression outside the PP
+type: syntactic
+meanings:
+  '1':
+    definition: Leaves the preposition in place when its object is understood from elsewhere.
+    details: >-
+      In <i>Who did Jo vote for?</i> the initial <i>who</i> supplies the person understood after <i>for</i>.
+      In <i>a bench to sit on</i>, the head noun supplies the interpretation. Stranding can occur inside a
+      larger phrase, as with <i>a book about</i>. Material can follow the preposition. The availability of a
+      corresponding fronted PP depends on the surrounding construction.
+    examples:
+      - form: 'NZers: Have you decided [who you''re going to vote for]?'
+        note: Embedded open interrogative.
+        grounds:
+          - source: cgelbank
+            locator: datasets/ewt-test_pilot5.cgel, answers-20111106022931AAwpqXm_ans-0001
+            relation: attests
+            bears-on: attestation
+      - form: different [treatments to choose from].
+        note: Infinitival relative.
+        grounds:
+          - source: cgelbank
+            locator: datasets/ewt.cgel, reviews-180886-0004
+            relation: attests
+            bears-on: attestation
+      - form: Lorraine Hansberry [who I am writing a book about] that will be released this spring.
+        note: The object of <i>about</i> is understood as the person. The following relative modifies <i>book</i>.
+        grounds:
+          - source: cgelbank
+            locator: datasets/twitter.cgel, Tree MyFavoritePlaywright-0
+            relation: attests
+            bears-on: attestation
+      - form: good [places to get an ice-cream sundae from] in Invercargill New Zealand?
+        note: The annotator takes the hollow infinitival to be licensed by <i>good</i>.
+        grounds:
+          - source: cgelbank
+            locator: datasets/ewt-test_iaa50.cgel, answers-20111106015552AAj6rCu_ans-0001
+            relation: attests
+            bears-on: attestation
+      - form: '[Who did Jo vote for?]'
+        note: Constructed illustration.
+      - form: '[For whom did Jo vote?]'
+        note: Constructed contrast with PP fronting.
+relatedConstructions:
+  - id: preposition-pied-piping-001
+    relationship: related-to
+  - id: prepositional-passive-001
+    relationship: related-to
+  - id: open-interrogative-clause-001
+    relationship: related-to
+  - id: infinitival-relative-modifier-001
+    relationship: related-to
+  - id: adjective-hollow-infinitival-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>Which chair did Jo sit on after lunch?</i>, the answer identifies the object of <i>on</i>. Moving
+      the time phrase to the end leaves that link intact.
+    evidence: CGELBank marks an object gap in a stranded PP in four environments. The time phrase test is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,57 @@
+id: deprivation-of-001
+name: Loss with <i>deprive</i>, <i>rob</i> or <i>strip X of Y</i>
+pattern: VP[Head:deprive, rob or strip + Od:NP identifying affected party + PP[of + NP identifying loss]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the object referent as losing something or being denied something.
+    details: The person, group or other entity affected comes first. What is lost may be a possession, an entitlement
+      or a prospect. <i>The noise robbed us of sleep</i> allows for sleep that never began. Compare <i>They cleared
+      the path of snow</i>, where removal may benefit the affected party. The loss reading is narrower than removal
+      in general.
+    examples:
+      - form: Such talk [robs Jordan of his due].
+        note: The loss concerns recognition or entitlement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3486.txt
+            relation: attests
+            bears-on: attestation
+      - form: Third, it [deprives us of all physical pleasures].
+        note: The object pronoun identifies those denied the experiences.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_9139.txt
+            relation: attests
+            bears-on: attestation
+      - form: In 1989, he [stripped Kosovo of its cherished autonomy].
+        note: The territory loses a status.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23492.txt
+            relation: attests
+            bears-on: attestation
+      - form: The rain [deprived us of a chance to play].
+        note: Constructed illustration.
+      - form: The coach [provided us with a chance to play].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: provide-recipient-with-001
+    relationship: related-to
+    notes: In <i>provided the team with a chance</i> the team gains an opportunity. In <i>deprived the team of a
+      chance</i> it loses one.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The loss appears in an <i>of</i> phrase selected in these uses.
+kind:
+  provisional: true
+  projection:
+    target: An inanimate cause can take subject position and an unrealized opportunity can appear after <i>of</i>.
+      Earlier possession is therefore an unreliable inference across the frame.
+    evidence: The OANC uses include an abstract cause and several sorts of loss. The prospective reading is tested
+      with a constructed cancellation example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

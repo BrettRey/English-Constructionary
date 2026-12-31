@@ -1,0 +1,38 @@
+id: from-time-to-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: From time to time
+  summary: Something happens now and then, with no timetable given.
+  body: We sometimes go to the mill. You couldn’t use our words to pick the date of our next visit. In the story
+    about flour, the years give us different prices to compare.
+  examples:
+    - text: We visit the old mill [from time to time].
+      from: entry
+    - text: The price of flour varies [from year to year].
+      from: entry
+teacher:
+  summary: Something happens now and then, with no timetable given.
+  explain: Ask what <i>from time to time</i> contributes to the account of visits. It places the visits on scattered occasions. A comparison across years instead asks whether the price stays the same.
+  examples:
+    - text: We visit the old mill [from time to time].
+      from: entry
+  contrasts:
+    - text: The price of flour varies [from year to year].
+      from: entry
+  activity: Draw a calendar with visits on scattered days. Ask which sentence could describe it. Then add prices
+    for different years and ask for a comparison.
+child:
+  hook: When do you visit the mill?
+  explain: We go now and then. You can’t tell from those words when we’ll next be there.
+  examples:
+    - text: We visit the old mill [from time to time].
+      from: entry
+  play: Draw a calendar and put stars on a few days far apart. Invent something you do from time to time on the starred
+    days.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,46 @@
+id: give-me-a-break-dismissal-001
+name: Incredulous <i>Give me a break!</i>
+pattern: Imperative <i>give me a break</i> responding to a claim, characterization or excuse.
+type: pragmatic
+meanings:
+  '1':
+    definition: Rejects something just said as unreasonable or hard to believe.
+    details: The object of the rejection can be an implied position or a description the speaker has just echoed.
+      Compare a request for time off. The skeptical reading can express irritation and can be confrontational
+      when directed at another speaker.
+    examples:
+      - form: Blithe optimism? [Give me a break.]
+        note: The writer rejects the characterization and continues by pointing to the title of the piece.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3842.txt
+            relation: attests
+            bears-on: attestation
+      - form: 'Gore: Bill, I voted against raising the retirement age. Bradley: [Give me a break.]'
+        note: The article quotes a debate exchange. The retort contests the previous speaker’s defence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4231.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The dog ate every page again.” “[Give me a break!] You don’t even have a dog.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: imperative-clause-001
+    relationship: related-to
+    notes: The imperative form can serve as a retort. A request for a pause instead calls for action by the addressee.
+  - id: scalar-challenge-call-001
+    relationship: related-to
+    notes: Both can reject a description. The retort can leave the rejected words entirely in the preceding turn.
+kind:
+  provisional: true
+  projection:
+    target: A reason to doubt the claim can immediately follow the retort. Offering the speaker time to rest would
+      address the literal request instead.
+    evidence: The quoted debate and the writer’s rejection of a label support the response use. The constructed
+      contrast tests whether granting a pause is relevant.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

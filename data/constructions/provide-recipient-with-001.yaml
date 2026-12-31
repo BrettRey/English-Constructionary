@@ -1,0 +1,50 @@
+id: provide-recipient-with-001
+name: Provision with <i>provide</i> or <i>supply X with Y</i>
+pattern: VP[Head:provide or supply + Od:NP denoting recipient + PP[with + NP denoting resource]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the object referent as receiving or gaining access to a resource.
+    details: In <i>We supplied the hikers with maps</i>, the hikers get the maps. Compare <i>We supplied maps to
+      the hikers</i>, with the resource as object. Compare also <i>We guided the hikers with maps</i> on the reading
+      where the guides used maps. In the provision frame the resource can be something abstract, as in <i>provided
+      us with information</i>.
+    examples:
+      - form: In early 2001, New York [provided its firefighters with new digital radios].
+        note: The firefighters get the radios.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.5.txt
+            relation: attests
+            bears-on: attestation
+      - form: Decim [supplied us with the steel dies].
+        note: The authors report receiving equipment.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1472-6831-3-1.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [supplied the hikers with maps].
+        note: Constructed illustration.
+      - form: We [supplied maps to the hikers].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: transitive-to-recipient-001
+    relationship: related-to
+    notes: The resource can instead appear as object with the recipient in a <i>to</i> phrase.
+  - id: locative-location-variant-001
+    relationship: related-to
+    notes: Both put an affected participant before <i>with</i>. Supplying a resource need involve no covering or
+      filling.
+kind:
+  provisional: true
+  projection:
+    target: In the provision reading the <i>with</i> phrase identifies what becomes available to the object referent,
+      even if the provider makes no use of it.
+    evidence: OANC gives equipment and recipient pairings with both verbs. The contrast with an instrument used
+      by the subject is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

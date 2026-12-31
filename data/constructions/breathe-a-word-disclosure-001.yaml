@@ -1,0 +1,56 @@
+id: breathe-a-word-disclosure-001
+name: Disclosure with <i>breathe a word</i>
+pattern: VP with <i>breathe a word</i> in a negative environment, optionally with <i>about</i> + topic.
+type: mixed
+meanings:
+  '1':
+    definition: Uses a tiny act of speech as a measure of disclosure, so that denying even that much conveys complete
+      silence on a point.
+    details: The expression can concern keeping a secret or simply failing to mention a topic. A written account
+      can be the subject. In <i>The report didn’t breathe a word about costs</i>, the complaint is about an omission.
+      A literal whisper is unnecessary. The entry covers the negative use without claiming that every other environment
+      excludes the wording.
+    examples:
+      - form: If I had even one new observation, I would not [breathe a word] about it until I could use it.
+        note: The speaker would withhold information for a particular period.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1802.txt
+            relation: attests
+            bears-on: attestation
+      - form: it doesn't [breathe a word] about what problems are causing the money hemorrhage.
+        note: The subject refers to a news story.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_846.txt
+            relation: attests
+            bears-on: attestation
+      - form: Yet none of them [breathe a word] about the idea of inoculating the civilian population as well.
+        note: The subject with <i>none</i> supplies the negation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_479.txt
+            relation: attests
+            bears-on: attestation
+      - form: Don’t [breathe a word] about the party.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: related-to
+    notes: The small unit is a single word. The idiomatic verb and the possibility of a written source help identify
+      the disclosure use.
+  - id: imperative-negation-do-001
+    relationship: related-to
+    notes: A negative imperative can turn this description of silence into an instruction to keep a secret.
+kind:
+  provisional: true
+  projection:
+    target: A written text can be described as failing to breathe a word. The reader can infer an absence of mention
+      without inferring that anyone intended secrecy.
+    evidence: The OANC examples contrast deliberate withholding with a report about an omission. They show negation
+      in the VP and in the subject. Other polarity environments have not been assessed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

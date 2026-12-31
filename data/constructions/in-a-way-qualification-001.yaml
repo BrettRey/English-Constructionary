@@ -1,0 +1,57 @@
+id: in-a-way-qualification-001
+name: A qualified claim with <i>in a way</i> or <i>in a sense</i>
+pattern: Parenthetical <i>in a way</i> or <i>in a sense</i> qualifying a description or assessment.
+type: pragmatic
+meanings:
+  '1':
+    definition: Presents a description as fitting from a particular point of view while leaving room for other
+      assessments.
+    details: The relevant respect may be left to the listener. In <i>In a way, losing helped us</i>, the benefit
+      can be limited to one aspect of the experience. Compare <i>She folded it in a way that saved space</i>,
+      where the phrase describes how the folding was done. The two qualifying expressions are grouped provisionally
+      without assuming free interchange in every context.
+    examples:
+      - form: '[In a way], I feel as if the conversation is only just getting started.'
+        note: The writer has just called this the last exchange.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3580.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In a sense], this is true.'
+        note: The writer grants part of a claim about the limits of verification.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2019.txt
+            relation: attests
+            bears-on: attestation
+      - form: they're catching people breaking rules that the community had, [in a sense], decided didn't need
+          to be enforced.
+        note: The writer goes on to acknowledge an exaggeration.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3836.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In a way], losing helped us.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-no-way-denial-001
+    relationship: related-to
+    notes: A qualified endorsement can allow one respect in which a claim holds. <i>In no way</i> can rule out
+      any such respect.
+  - id: so-to-speak-wording-001
+    relationship: related-to
+    notes: A reservation about how far a description applies can differ from a comment about a figurative expression.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can specify a respect in which the claim holds and another in which it fails. A question
+      about the manner of an action can miss the point.
+    evidence: OANC supplies the two qualifications in context. The manner comparison and the proposed response
+      test are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

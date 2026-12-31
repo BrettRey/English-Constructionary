@@ -1,0 +1,40 @@
+id: you-know-what-preface-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You know what?
+  summary: A question can tell you that news is coming.
+  body: The person who found the page has something to tell us. A quick <i>What?</i> gives them the floor. They
+    could go straight on with the news too.
+  examples:
+    - text: “[You know what?]” “What?” “I found the missing page!”
+      from: entry
+    - text: You know what I mean?
+      from: constructed
+teacher:
+  summary: Draws attention to a point the speaker is about to make.
+  explain: Contrast a preface that looks forward with a check on understanding that looks back. The listener’s
+    short prompt can invite continuation even when every word was audible. Try <i>You know something?</i> in the
+    same position.
+  examples:
+    - text: “[You know what?]” “What?” “I found the missing page!”
+      from: entry
+  contrasts:
+    - text: You know what I mean?
+      from: constructed
+  activity: Give a speaker a discovery to announce. Play the exchange with an intervening prompt and again with
+    the speaker continuing directly. Ask who supplies the news.
+child:
+  hook: Who found the missing page?
+  explain: When someone says <i>You know what?</i> you can ask <i>What?</i> to hear what comes next.
+  examples:
+    - text: “[You know what?]” “What?” “I found the missing page!”
+      from: entry
+  play: Take turns announcing a surprise. Start with <i>You know something?</i> and see whether your partner jumps
+    in.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

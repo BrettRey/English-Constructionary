@@ -1,0 +1,39 @@
+id: option-on-off-the-table-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On the table
+  summary: Some plans are still up for discussion and others have been set aside.
+  body: We could still go for a picnic. Nobody has said we will. The boat trip has dropped out of the discussion
+    for now, even if someone suggests it again next week.
+  examples:
+    - text: A picnic is still [on the table].
+      from: entry
+    - text: A boat trip is [off the table] for now.
+      from: entry
+teacher:
+  summary: Some plans are still up for discussion and others have been set aside.
+  explain: Ask which plan remains possible and which one the group has accepted. The answer to the second question
+    is open. A phrase such as <i>for now</i> can limit how long an option is excluded.
+  examples:
+    - text: A picnic is still [on the table].
+      from: entry
+  contrasts:
+    - text: A boat trip is [off the table] for now.
+      from: entry
+  activity: Give a committee three possible outings. Set one aside, keep two for discussion and choose none yet.
+    Ask learners to report the status of each outing.
+child:
+  hook: Have we picked the picnic yet?
+  explain: We might go for a picnic. We’re still thinking about it. The only thing we’ve decided so far is to skip
+    the boat trip for now.
+  examples:
+    - text: A picnic is still [on the table].
+      from: entry
+  play: Name three games and put one off the table for today. Ask a friend which games are still on the table.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

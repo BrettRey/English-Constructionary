@@ -1,0 +1,41 @@
+id: comfort-adjective-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Comfortable speaking in public
+  summary: You can say how you feel about doing something before you start.
+  body: Jo feels at ease speaking in public. She might be at home planning a talk for next week. When she says she’s
+    comfortable in a chair, she could be talking about the cushions instead.
+  examples:
+    - text: Jo is [comfortable speaking in public].
+      from: entry
+    - text: Jo is [comfortable in that chair].
+      from: constructed
+teacher:
+  summary: Ask what the person feels at ease doing.
+  explain: In the first example Jo is the understood speaker. The activity can be a prospect. The second sentence
+    allows a physical reading. In <i>Jo was comfortable sitting there</i> the activity and the physical circumstances
+    can be hard to separate.
+  examples:
+    - text: Jo is [comfortable speaking in public].
+      from: entry
+  contrasts:
+    - text: Jo is [comfortable in that chair].
+      from: constructed
+  activity: Have learners choose a role for a play. Ask what they feel comfortable doing on stage and whether they
+    are doing it as they answer.
+child:
+  hook: Is Jo giving a talk right now?
+  explain: She might be sitting at home. We know she feels fine about talking to a crowd, even if her talk is next
+    week.
+  examples:
+    - text: Jo is [comfortable speaking in public].
+      from: entry
+  play: Pick a part in a class show. Say what you feel comfortable doing on stage.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,37 @@
+id: directional-with-directive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On with the show!
+  summary: A direction word can launch a command.
+  body: The break is over. The audience is ready. The speaker wants the show to carry on.
+  examples:
+    - text: '[On with the show!]'
+      from: constructed
+    - text: '[Off with those muddy shoes!]'
+      from: constructed
+teacher:
+  summary: A direction word can launch a command.
+  explain: A directional phrase followed by a <i>with</i> phrase can stand alone. The first part guides the action.
+    <i>Off</i> can call for removal and <i>down</i> can express opposition. Context supplies the rest.
+  examples:
+    - text: '[On with the show!]'
+      from: constructed
+  contrasts:
+    - text: '[Off with those muddy shoes!]'
+      from: constructed
+  activity: Give groups <i>in with</i>, <i>out with</i> and <i>on with</i>. Ask each to invent a scene and paraphrase
+    the directive with a verb.
+child:
+  hook: Is the show ready to start again?
+  explain: The break is over. The audience is ready. The speaker wants the show to carry on.
+  examples:
+    - text: '[On with the show!]'
+      from: constructed
+  play: Pretend to run a circus. Announce the end of the break without using the word <i>start</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

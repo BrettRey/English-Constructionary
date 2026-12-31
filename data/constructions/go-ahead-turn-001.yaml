@@ -1,0 +1,55 @@
+id: go-ahead-turn-001
+name: Giving someone the next turn with <i>Go ahead</i>
+pattern: standalone imperative <i>go ahead</i> when the next speaker is being decided
+type: pragmatic
+meanings:
+  '1':
+    definition: Invites the other person to start speaking or continue a contribution.
+    details: An explicit choice of who speaks first can precede the invitation. A hesitant start can also be
+      enough. The previous speaker can then ask a question or resume an account. The same imperative can give
+      permission for a physical action elsewhere.
+    examples:
+      - form: would you like to go first or [go ahead] all right um i'm pretty young
+        note: Switchboard t10 (B). A offers B the first turn in t9. B gives A the turn and A starts an account
+          in t11.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/36/sw3623-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: well [go ahead] how did you stumble upon the day care center
+        note: Switchboard t58 (B). A starts with <i>well</i> in t57 and asks a question in t59 after B’s invitation.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/30/sw3009-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: i yeah [go ahead] no i was just going to say
+        note: Switchboard t74 (B). A makes a brief start in t73 and introduces a point in t75 after B yields
+          the turn.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2854-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Would you like to tell your story first?” “[Go ahead.]” “All right. It started on a rainy day.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: imperative-clause-001
+    relationship: related-to
+    notes: The action invited here is taking a speaking turn.
+  - id: would-you-mind-request-001
+    relationship: related-to
+    notes: Compare <i>Go ahead</i> giving permission to carry out the requested action.
+kind:
+  provisional: true
+  projection:
+    target: After the invitation, the addressee can take an extended speaking turn without another request
+      for permission.
+    evidence: All three transcripts show the addressee speaking next. Only the first explicitly mentions who
+      goes first. The transcripts alone cannot establish that speakers overlapped.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

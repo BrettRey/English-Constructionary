@@ -1,0 +1,38 @@
+id: from-time-on-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: From then on
+  summary: Point to the start of a new stretch of time.
+  body: A storm caught us without coats. <i>From then on</i> starts the story of what changed after that. We didn’t
+    wear coats all day. We took them along each time we went out.
+  examples:
+    - text: '[From then on], we took coats on our walks.'
+      from: constructed
+    - text: We took coats on that walk.
+      from: constructed
+teacher:
+  summary: Point to the start of a new stretch of time.
+  explain: The contrast singles out one walk. The adjunct with <i>on</i> can establish a practice over later walks.
+    Switch to <i>from now on</i> to announce a rule starting as you speak.
+  examples:
+    - text: '[From then on], we took coats on our walks.'
+      from: constructed
+  contrasts:
+    - text: We took coats on that walk.
+      from: constructed
+  activity: Give groups an event that made a family change its routine. Retell the change as a later narrator
+    and then as a family member announcing it.
+child:
+  hook: Why do we take coats now?
+  explain: One wet walk changed our plans. After that, the coats came along on our walks.
+  examples:
+    - text: '[From then on], we took coats on our walks.'
+      from: constructed
+  play: Invent an adventure that changed a rule. Start the next part of the story with <i>From then on</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

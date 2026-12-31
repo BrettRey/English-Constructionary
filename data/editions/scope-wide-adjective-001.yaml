@@ -1,0 +1,39 @@
+id: scope-wide-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A schoolwide contest
+  summary: A word ending in <i>wide</i> can tell you who gets the chance to join in.
+  body: A schoolwide contest reaches across the whole school. Some children might decide to sit it out. A contest
+    in just one class could still be a school event.
+  examples:
+    - text: The club held a [schoolwide] contest.
+      from: entry
+    - text: The club held a [school] contest for one class.
+      from: entry
+teacher:
+  summary: Marks something as extending across the named domain as a whole.
+  explain: The adjective specifies the scope of the contest. A noun modifier such as <i>school</i> can establish a
+    connection without settling its extent. Compare a citywide plan and a team working across a whole organization.
+  examples:
+    - text: The club held a [schoolwide] contest.
+      from: entry
+  contrasts:
+    - text: The club held a [school] contest for one class.
+      from: entry
+  activity: Ask students to draft invitations for a class contest and a schoolwide contest. Then ask whether everyone
+    who received an invitation had to take part.
+child:
+  hook: Can you sit out a schoolwide contest?
+  explain: The contest is open to children across the school. Some pupils might never enter.
+  examples:
+    - text: The club held a [schoolwide] contest.
+      from: entry
+  play: Invent a contest for your whole school. Draw a poster to show who can enter.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

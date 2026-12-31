@@ -1,0 +1,39 @@
+id: here-how-why-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Here’s how. Here’s why.
+  summary: A tiny signpost tells you what to listen for next.
+  body: The barrel tells us how the family saved water. The well tells us why they wanted to. The words before the
+    signpost can stay exactly the same.
+  examples:
+    - text: We saved water. [Here’s how.] We collected rain in a barrel.
+      from: entry
+    - text: We saved water. [Here’s why.] Our well was running low.
+      from: entry
+  try: Cover the last sentence in each example. Can you supply a new ending for each?
+teacher:
+  summary: Use the same claim to elicit a method and a reason.
+  explain: The short announcement looks back for the issue and ahead for its resolution. In these examples <i>how</i>
+    prepares for a method and <i>why</i> for a reason. The speaker goes on to supply the answer.
+  examples:
+    - text: We saved water. [Here’s how.] We collected rain in a barrel.
+      from: entry
+  contrasts:
+    - text: We saved water. [Here’s why.] Our well was running low.
+      from: entry
+  activity: Mix up the endings of the two examples. Have students restore them and explain which word guided their
+    choice.
+child:
+  hook: How did we save water? Why did we bother?
+  explain: A barrel tells you how we saved water. A well running low tells you why we wanted to save it.
+  examples:
+    - text: We saved water. [Here’s how.] We collected rain in a barrel.
+      from: entry
+  play: Teach a friend a trick with <i>Here’s how</i>. Then say why the trick is useful with <i>Here’s why</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

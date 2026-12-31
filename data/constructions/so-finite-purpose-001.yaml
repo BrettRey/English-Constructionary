@@ -1,0 +1,57 @@
+id: so-finite-purpose-001
+name: Intended outcome with <i>so (that)</i>
+pattern: Action + <i>so</i> + optional <i>that</i> + finite clause expressing a goal.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the outcome someone aims to bring about by taking an action.
+    details: The goal can concern a different participant. In <i>We moved so the children could see</i>, we do
+      the moving and the children stand to gain a view. Whether the children actually see remains open. A modal
+      such as <i>could</i> can help signal a goal, but the clause can also have a simple present verb with future
+      reference. The internal analysis of the sequence <i>so that</i> remains open.
+    examples:
+      - form: he turned down a chance to play for the Detroit Lions [so that he could start his coaching career].
+        note: The clause names the career he meant to pursue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1841.txt
+            relation: attests
+            bears-on: attestation
+      - form: Only those who fail to find private sector jobs are then offered workfare jobs [so they can earn
+          their benefits].
+        note: The offer is intended to enable the recipients to earn benefits. The example omits <i>that</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_99.txt
+            relation: attests
+            bears-on: attestation
+      - form: We moved [so the children could see the stage].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: so-finite-consequence-001
+    relationship: related-to
+    notes: A stated aim can go unrealized. A speaker reporting a consequence presents it as following from the
+      first situation.
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: Compare <i>We moved to get a better view</i>, where the movers themselves are understood to want the
+      view.
+grounds:
+  - source: egt-so-that
+    locator: Opening discussion and examples of future reference
+    relation: discusses
+    bears-on: projection
+    note: Describes purpose with modal and present forms, optional omission of <i>that</i> and a separate result
+      use.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can add that the attempt failed without retracting the purpose. The two clauses can have
+      distinct subjects.
+    evidence: The OANC excerpts illustrate both forms. The grammar discusses finite purpose clauses. The failed-attempt
+      continuation is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

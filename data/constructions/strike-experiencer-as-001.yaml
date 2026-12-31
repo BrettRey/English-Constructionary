@@ -1,0 +1,55 @@
+id: strike-experiencer-as-001
+name: Impressions with <i>X strikes Y as Z</i>
+pattern: Clause[Subject:NPᵢ + strike + Od:NP denoting experiencer + PP[as + AdjP or NP describing NPᵢ]]
+type: mixed
+meanings:
+  '1':
+    definition: Reports the impression that the subject referent makes on an experiencer.
+    details: In <i>The plan struck Jo as risky</i>, the risk is attributed to the plan. Jo is the judge. The speaker
+      can report the impression without endorsing it. Compare <i>Jo regarded the plan as risky</i>, with the judge
+      in subject position. The description can also identify a class, as in <i>a bargain</i>.
+    examples:
+      - form: That [struck me as dubious].
+        note: The adjective records a reaction to what was just mentioned.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3143.txt
+            relation: attests
+            bears-on: attestation
+      - form: This [strikes me as bunk].
+        note: The mass noun supplies the verdict.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4118.txt
+            relation: attests
+            bears-on: attestation
+      - form: But the concern [strikes me as misplaced].
+        note: The concern is what the speaker judges misplaced.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2162.txt
+            relation: attests
+            bears-on: attestation
+      - form: The price [struck Jo as high].
+        note: Constructed illustration.
+      - form: Jo [regarded the price as high].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: The two clauses can describe a similar assessment with reversed order of judge and target.
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: The description applies to the subject here, with an additional NP naming the experiencer.
+kind:
+  provisional: true
+  projection:
+    target: A change of object can change whose impression is reported without changing what the expression after
+      <i>as</i> describes.
+    evidence: OANC illustrates adjective and nominal descriptions. The exchange of named judges is a constructed
+      test of the role assignment.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

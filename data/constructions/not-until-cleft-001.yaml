@@ -1,0 +1,53 @@
+id: not-until-cleft-001
+name: Delayed occurrence with <i>it wasn’t until X that …</i>
+pattern: Clause[it + negative be + until phrase + cleft relative introduced by that]
+type: mixed
+meanings:
+  '1':
+    definition: Foregrounds a time boundary by excluding earlier occurrence of the event described in the cleft
+      relative.
+    details: In <i>It wasn’t until noon that we left</i>, the departure is presented as having taken place. The
+      negative form excludes an earlier departure. Compare <i>It wasn’t at noon that we left</i>, which rejects
+      noon itself and allows an earlier departure. A clause after <i>until</i> can supply the boundary, as in <i>It
+      wasn’t until we got home that I noticed</i>.
+    examples:
+      - form: '[It wasn''t until 1989 that the state even realized what had happened].'
+        note: The year sets the boundary for the realization.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36673.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It wasn’t until 1870 that it was designated a National Monument].'
+        note: The designation is presented as an event in the year named.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Costa-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It wasn’t until noon that we left].'
+        note: Constructed illustration.
+      - form: '[It wasn’t at noon that we left].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: it-cleft-001
+    relationship: specialization-of
+    notes: The time expression occupies the foregrounded position in the cleft.
+  - id: until-time-boundary-001
+    relationship: related-to
+    notes: The endpoint reading of <i>until</i> combines with negation to exclude earlier times.
+  - id: negative-initial-inversion-001
+    relationship: related-to
+    notes: Compare <i>Not until noon did we leave</i>. In the cleft, <i>we</i> precedes <i>left</i>.
+kind:
+  provisional: true
+  projection:
+    target: With a completed event and a time such as noon, replacing <i>until</i> with <i>at</i> can change a claim
+      excluding earlier times into one excluding the named time.
+    evidence: Both OANC examples name years. The controlled contrast with <i>at</i> and the extension to a clausal
+      boundary are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,36 @@
+id: more-than-intensifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: More than happy to help
+  summary: The speaker thinks even <i>happy</i> puts it mildly.
+  body: I’m glad to help and want you to know it. With <i>happier than Jo</i> the question becomes who feels happier.
+  examples:
+    - text: I’m [more than happy to help].
+      from: entry
+    - text: I’m [happier than Jo] about the result.
+      from: constructed
+teacher:
+  summary: Keep the adjective after <i>than</i> in the emphatic reading.
+  explain: Compare <i>more than willing to help</i> with <i>more willing than Jo to help</i>. In the comparison we
+    could both be reluctant. The first phrase expresses strong willingness on its own.
+  examples:
+    - text: I’m [more than happy to help].
+      from: entry
+  contrasts:
+    - text: I’m [happier than Jo] about the result.
+      from: constructed
+  activity: Ask which sentence would reassure a hesitant caller. Then use <i>more than capable</i> to recommend someone.
+child:
+  hook: Is helping a bother?
+  explain: If I’m more than happy to help, I’m very glad to do it. You don’t need to find out who else is happy.
+  examples:
+    - text: I’m [more than happy to help].
+      from: entry
+  play: Pretend someone wants help building a fort. Offer to help and make it sound exciting.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

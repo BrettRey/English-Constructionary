@@ -1,0 +1,43 @@
+id: mixed-measure-half-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An hour and a half
+  summary: There are two handy ways to say how long the same wait lasted.
+  body: The arithmetic tells us how long we waited. It can’t tell us how to say it in English. On its own the extra
+    time is <i>half an hour</i>. Listen for <i>and a half</i> in both longer expressions. Try the same switch with
+    <i>a mile and a half</i> and <i>one and a half miles</i>.
+  examples:
+    - text: We waited [an hour and a half].
+      from: constructed
+    - text: We waited [one and a half hours].
+      from: constructed
+teacher:
+  summary: There are two handy ways to say how long the same wait lasted.
+  explain: Start with <i>half an hour</i>. Add a whole hour. In both versions below, the fractional part comes out
+    as <i>and a half</i>. Circle it. In the first version the listener has already heard the name of the unit. In
+    the second the whole quantity comes before the unit. Try the same pairing with miles. How much of the pattern
+    is predictable from ordinary coordination remains open.
+  examples:
+    - text: We waited [an hour and a half].
+      from: constructed
+  contrasts:
+    - text: We waited [one and a half hours].
+      from: constructed
+  activity: Write the two everyday replies on strips. Ask students to point to the unit and explain what <i>a half</i>
+    measures. Repeat with a day.
+child:
+  hook: Half of what?
+  explain: We waited an hour. Then we waited half an hour more. Put the two waits together and you can say <i>an hour
+    and a half</i> or <i>one and a half hours</i>. Can you hear the bit that stays the same?
+  examples:
+    - text: We waited [an hour and a half].
+      from: constructed
+  play: Draw a clock. Show an hour and then half an hour more. Say the whole time in two ways.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

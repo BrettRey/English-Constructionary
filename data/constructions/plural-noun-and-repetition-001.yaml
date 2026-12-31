@@ -1,0 +1,55 @@
+id: plural-noun-and-repetition-001
+name: Abundance with <i>miles and miles</i>
+pattern: A plural unit or quantity noun repeated with <i>and</i>, optionally with further repetitions.
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes the extent or quantity as large in the circumstances.
+    details: The same unit recurs without a numeral specifying the amount. The result can measure distance or duration
+      or introduce an <i>of</i> phrase identifying what is counted. Adding another copy can heighten the emphasis
+      without supplying another known quantity. Compare the ordinary addition in <i>two miles and three miles</i>.
+    examples:
+      - form: the resort itself was [miles and miles] away.
+        note: The distance is left open.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2444.txt
+            relation: attests
+            bears-on: attestation
+      - form: after [hours and hours and hours] of telephone calls
+        note: A third copy extends the expression.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32221.txt
+            relation: attests
+            bears-on: attestation
+      - form: astrological studies that have been around for [thousands and thousands] of years.
+        note: The repeated noun itself names a magnitude.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4492.txt
+            relation: attests
+            bears-on: attestation
+      - form: We walked [miles and miles].
+        note: Constructed illustration.
+      - form: We walked two miles before lunch and three miles after it.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: coordination-001
+    relationship: related-to
+    notes: Both copies have plural form. Repetition adds emphasis without identifying separate quantities.
+  - id: magnitude-quantifier-001
+    relationship: related-to
+    notes: Repeating <i>thousands</i> intensifies an already approximate magnitude. <i>Miles</i> by itself names
+      a unit of distance.
+kind:
+  provisional: true
+  projection:
+    target: A third copy can reinforce the impression of scale without allowing the listener to calculate a new total.
+    evidence: The OANC examples vary in both unit and number of copies. The effect of adding one copy to an otherwise
+      unchanged sentence remains a proposed contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

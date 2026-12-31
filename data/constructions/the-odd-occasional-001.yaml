@@ -1,0 +1,48 @@
+id: the-odd-occasional-001
+name: Occasional <i>the odd N</i>
+pattern: NP[<i>the odd</i> + singular count nominal] in a context admitting scattered instances
+type: mixed
+meanings:
+  '1':
+    definition: Picks out an occasional instance without requiring the listener to identify any particular one.
+    details: In the sporadic reading a series of occasions can involve different instances. Compare the ordinary
+      descriptive use of <i>odd</i> for something unusual. The context can leave both readings available.
+    examples:
+      - form: Gore still takes [the odd swipe] at Bradley.
+        note: A continuing practice allows the occasional reading.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4436.txt
+            relation: attests
+            bears-on: attestation
+      - form: with running jokes, cuisine by Dunkin Donuts and [the odd unscheduled stop] to shop for local handicrafts.
+        note: The travel account allows stops at different points.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4493.txt
+            relation: attests
+            bears-on: attestation
+      - form: We get [the odd visitor] at our bird feeder.
+        note: Constructed illustration.
+      - form: '[The odd visitor with a habit of walking backwards] came back.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: np-def-001
+    relationship: related-to
+    notes: The article is the same as in <i>the odd sock I found</i>. The occasional use need supply no unique sock
+      or stop.
+  - id: deitality-001
+    relationship: related-to
+    notes: The presence of <i>the</i> leaves the interpretation of this occurrence to be established separately.
+kind:
+  provisional: true
+  projection:
+    target: The same singular phrase can describe several widely separated instances, with each instance entirely
+      ordinary.
+    evidence: Both corpus contexts support a sporadic interpretation. Neither excludes an evaluative reading by
+      form alone. The example with a particular bird supplies a contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

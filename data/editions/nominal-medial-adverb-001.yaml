@@ -1,0 +1,43 @@
+id: nominal-medial-adverb-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The arrival recently of the new year
+  summary: A word telling when something happened can come just after the noun naming the event.
+  body: Try reading <i>the arrival recently of the new year</i> with your finger over <i>recently</i>. You still know
+    what arrived. Put the word back and you also learn when. To say much the same thing before <i>arrival</i>, use
+    <i>recent</i>.
+  examples:
+    - text: '[the arrival recently of the new year]'
+      from: entry
+    - text: '[the recent arrival of the new year]'
+      from: entry
+teacher:
+  summary: A word telling when something happened can come just after the noun naming the event.
+  explain: Ask what arrived and when it arrived. Both answers are inside the noun phrase. The attested version has
+    an adverb after the noun. The other example has an adjective before it. Treat the first version as a reading example.
+    Its use with other adverbs needs checking.
+  examples:
+    - text: '[the arrival recently of the new year]'
+      from: entry
+  contrasts:
+    - text: '[the recent arrival of the new year]'
+      from: entry
+  activity: Make word cards for <i>the</i>, <i>arrival</i>, <i>of the new year</i>, <i>recent</i> and <i>recently</i>.
+    Build each version while leaving one card aside.
+child:
+  hook: What arrived?
+  explain: Read <i>the arrival recently of the new year</i>. Hide <i>recently</i>. Can you still tell what arrived?
+    Put it back to hear when it happened.
+  examples:
+    - text: '[the arrival recently of the new year]'
+      from: entry
+  play: Say <i>the recent arrival of the new year</i>. Swap the places of <i>recent</i> and <i>arrival</i> and add
+    <i>ly</i> to <i>recent</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

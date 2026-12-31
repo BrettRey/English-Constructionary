@@ -1,0 +1,41 @@
+id: oh-i-see-uptake-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Oh, I see
+  summary: Let someone know that an explanation has helped.
+  body: The hall can be too dark to see anything at all. You can still say <i>Oh, I see</i> because you understand
+    why the lights went out. When you spot the moon, <i>I see it</i> tells someone what you can see with your
+    eyes.
+  examples:
+    - text: “Why is the hall dark?” “The show is starting.” “[Oh, I see.]”
+      from: entry
+    - text: “Can you spot the moon?” “Yes, I see it.”
+      from: constructed
+teacher:
+  summary: Shows the speaker that the listener now follows a point.
+  explain: Have learners explain what the listener understands in the hall. Compare the visible object in the
+    moon example. Acknowledging an explanation leaves room for disagreement.
+  examples:
+    - text: “Why is the hall dark?” “The show is starting.” “[Oh, I see.]”
+      from: entry
+  contrasts:
+    - text: “Can you spot the moon?” “Yes, I see it.”
+      from: constructed
+  activity: Ask why a rule exists. After a partner explains it, reply <i>Oh, I see</i>. Then say whether you
+    like the rule and give a reason.
+child:
+  hook: Can you say “I see” in the dark?
+  explain: You can! The lights are out, but now you understand why. That’s what <i>Oh, I see</i> tells your
+    friend.
+  examples:
+    - text: “Why is the hall dark?” “The show is starting.” “[Oh, I see.]”
+      from: entry
+  play: Give a friend a puzzle. After a hint, see if your friend says <i>Oh, I see</i> and can tell you the
+    answer.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

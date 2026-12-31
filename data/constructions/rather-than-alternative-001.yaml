@@ -1,0 +1,56 @@
+id: rather-than-alternative-001
+name: Selecting an alternative with <i>X rather than Y</i>
+pattern: X followed by <i>rather than</i> and a competing alternative Y.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies X as the applicable or selected alternative in a contrast with Y.
+    details: The contrast can concern the source of an action, the way someone acts or a deliberate choice. In <i>The
+      wind rather than the rain damaged the roof</i> there is no chooser. With a shared <i>to</i> before the first
+      option, the second can begin with a plain-form verb. This description leaves the category of <i>rather than</i>
+      open.
+    examples:
+      - form: '[corporations rather than the government] are driving economic policy'
+        note: The alternatives identify possible agents.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3433.txt
+            relation: attests
+            bears-on: attestation
+      - form: chose to [risk a veto on their tax cut rather than settle for a smaller one]
+        note: The second option begins with <i>settle</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3310.txt
+            relation: attests
+            bears-on: attestation
+      - form: both parties are [digging in rather than compromising].
+        note: The two options describe courses of action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3312.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The wind rather than the rain] damaged the roof.'
+        note: Constructed illustration.
+      - form: We chose to [walk rather than drive].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: preference-would-rather-001
+    relationship: related-to
+    notes: <i>Would rather</i> presents a preference. <i>Rather than</i> can also identify the actual cause of an
+      event.
+  - id: instead-of-substitution-001
+    relationship: related-to
+    notes: Both can mark a displaced option. Compare <i>to walk rather than drive</i> and <i>to walk instead of driving</i>.
+kind:
+  provisional: true
+  projection:
+    target: The pattern can single out the cause of an event without implying that anyone prefers that cause.
+    evidence: The OANC examples give an agent contrast and two action contrasts. The inanimate cause illustrates
+      a further prediction about the interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

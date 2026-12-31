@@ -1,0 +1,64 @@
+id: with-regard-respect-to-domain-001
+name: Topic or dimension with <i>with regard to</i> or <i>with respect to</i>
+pattern: <i>With regard to</i> or <i>with respect to</i> + NP setting a topic or specifying a dimension of evaluation.
+type: mixed
+meanings:
+  '1':
+    definition: Delimits what a claim concerns or the feature on which a comparison holds.
+    details: An initial phrase can establish the topic. A later one can narrow the interpretation of a description.
+      <i>The plans differ with respect to cost</i> singles out one dimension without saying whether they differ
+      in other ways. Neither wording here implies admiration or deference. The internal structure of both sequences
+      remains open.
+    examples:
+      - form: '[With respect to interpretation], we wish to emphasize two points.'
+        note: The opening phrase introduces the subject of discussion.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2288-2-10.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[With regard to clinical efficacy], data are limited.'
+        note: The expression restricts a statement about available evidence.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/cc2358.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[With respect to wealth and education], the results were similar in Kisumu.'
+        note: The comparison specifies two dimensions.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1475-2875-1-14.txt
+            relation: attests
+            bears-on: attestation
+      - form: a relatively stable situation [with regard to staff size].
+        note: Staff size supplies the dimension on which the situation is described as stable.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/July11-2001_gg00172r.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[With regard to cost], the two plans are alike.'
+        note: Constructed illustration.
+      - form: The two plans differ [with respect to timing].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: domain-wise-adjunct-001
+    relationship: related-to
+    notes: Compare <i>cost-wise</i>, which can identify the same dimension in a different form.
+  - id: as-for-topic-001
+    relationship: related-to
+    notes: Both can establish a topic at the front of a clause. A specification of dimension can also follow the
+      expression it qualifies.
+kind:
+  provisional: true
+  projection:
+    target: Two items can be described as similar with respect to one feature and different with regard to another
+      without contradiction.
+    evidence: OANC illustrates both expressions in initial position and a later specification of dimension. The
+      paired comparison controls for the items being compared.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

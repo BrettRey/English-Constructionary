@@ -1,0 +1,39 @@
+id: when-it-comes-to-domain-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: When it comes to maps
+  summary: You can say exactly where someone’s skill counts.
+  body: Jo knows maps. If you need help fixing a bike, you’ll have to ask another question. We’ve only heard about
+    one thing Jo knows.
+  examples:
+    - text: '[When it comes to maps], ask Jo.'
+      from: constructed
+    - text: Ask Jo [when it comes to reading maps].
+      from: constructed
+teacher:
+  summary: You can say exactly where someone’s skill counts.
+  explain: The phrase limits the domain of a recommendation. A noun phrase or a gerund-participial clause can follow
+    <i>to</i>. Here <i>when</i> introduces a topic without requiring an arrival time.
+  examples:
+    - text: '[When it comes to maps], ask Jo.'
+      from: constructed
+  contrasts:
+    - text: Ask Jo [when it comes to reading maps].
+      from: constructed
+  activity: Give a broad compliment and invite a listener to ask <i>At what?</i> Add the domain before or after the
+    compliment.
+child:
+  hook: Who can read a map?
+  explain: Jo knows maps. If you need help fixing a bike, you’ll have to ask another question. We’ve only heard about
+    one thing Jo knows.
+  examples:
+    - text: '[When it comes to maps], ask Jo.'
+      from: constructed
+  play: Pick friends for different jobs on a trip. Say who you’d choose when it comes to finding the way.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

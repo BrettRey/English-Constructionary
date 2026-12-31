@@ -1,0 +1,47 @@
+id: there-one-problem-001
+name: Announcing a snag with <i>there’s just one problem</i>
+pattern: Existential there + be + just or only + one problem, optionally with a with phrase, followed by a specification.
+type: mixed
+meanings:
+  '1':
+    definition: Introduces a single objection or obstacle and sets up an account of what it is.
+    details: The restriction to one problem can make the reservation sound small even when it defeats the proposal.
+      The specification can occupy a separate sentence. Compare <i>There’s only one problem left on the worksheet</i>,
+      which can count an exercise without introducing an objection.
+    examples:
+      - form: '[There''s just one problem]: He whistles incessantly.'
+        note: A favourable description of a boss gives way to a complaint.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_38054.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There''s only one problem with this]: It makes no sense.'
+        note: The single objection challenges the proposal as a whole.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2615.txt
+            relation: attests
+            bears-on: attestation
+      - form: It’s a wonderful boat. [There’s just one problem]. It leaks.
+        note: Constructed illustration.
+      - form: '[There’s only one problem left on my worksheet].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: specialization-of
+    notes: The pivot NP introduces a problem. The following material supplies its content.
+  - id: the-thing-is-001
+    relationship: related-to
+    notes: The speaker explicitly labels what follows as a problem here.
+kind:
+  provisional: true
+  projection:
+    target: The wording can precede a decisive objection. Restriction to one obstacle leaves its severity open.
+    evidence: The OANC cases both supply the objection after a colon. A separate sentence and a literal count of
+      exercises provide constructed comparisons.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

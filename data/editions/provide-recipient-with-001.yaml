@@ -1,0 +1,40 @@
+id: provide-recipient-with-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Supply the hikers with maps
+  summary: The same delivery can put the people or the supplies first.
+  body: Read the words right after <i>supplied</i>. If they name the hikers, look for <i>with</i> to find out what
+    they got. If they name the maps, look for <i>to</i> to find who got them.
+  examples:
+    - text: We [supplied the hikers with maps].
+      from: entry
+    - text: We [supplied maps to the hikers].
+      from: entry
+  try: Try <i>guided the hikers with maps</i>. Could the guides keep all the maps in their own hands?
+teacher:
+  summary: Track the same two participants across a change of object.
+  explain: In the first version the recipient is the direct object. The resource follows <i>with</i>. In the second
+    the resource is the object and the recipient follows <i>to</i>. The provision reading differs from an instrumental
+    reading of <i>with</i>.
+  examples:
+    - text: We [supplied the hikers with maps].
+      from: entry
+  contrasts:
+    - text: We [supplied maps to the hikers].
+      from: entry
+  activity: Give pairs cards naming recipients and resources. Ask them to report the same delivery in both orders,
+    changing the preposition too.
+child:
+  hook: Who got the maps?
+  explain: The hikers did. You can name the hikers first or the maps first. Both ways tell the same story.
+  examples:
+    - text: We [supplied the hikers with maps].
+      from: entry
+  play: Hand a pencil to a friend. Tell someone whom you supplied with a pencil.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

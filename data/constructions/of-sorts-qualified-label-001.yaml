@@ -1,0 +1,49 @@
+id: of-sorts-qualified-label-001
+name: Qualified label with <i>of sorts</i>
+pattern: Nominal followed by <i>of sorts</i>, integrated or set off as an afterthought
+type: mixed
+meanings:
+  '1':
+    definition: Offers a label while signalling that the example falls short of, or departs from, what the label
+      might suggest.
+    details: The reservation can concern quality, completeness or resemblance. The plural <i>sorts</i> need imply
+      no inventory of distinct kinds. Compare <i>several sorts of shelter</i>, which does invite a classification.
+    examples:
+      - form: There seems to be a [class system of sorts]
+        note: The label is offered cautiously.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3490.txt
+            relation: attests
+            bears-on: attestation
+      - form: The apparent villain really is a [villain, of sorts]
+        note: The writer adds the qualification after a comma.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3477.txt
+            relation: attests
+            bears-on: attestation
+      - form: We built [a shelter of sorts].
+        note: Constructed illustration.
+      - form: We built [several sorts of shelter].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: something-of-a-description-001
+    relationship: related-to
+    notes: Compare <i>something of a victory</i> and <i>a victory of sorts</i>. The qualification follows the label
+      here.
+  - id: portion-variety-count-001
+    relationship: related-to
+    notes: A variety reading distinguishes kinds. <i>A shelter of sorts</i> can describe a single makeshift shelter.
+kind:
+  provisional: true
+  projection:
+    target: One makeshift example can license the plural form <i>sorts</i> even where only one type of thing is
+      under discussion.
+    evidence: Both cited uses qualify singular labels. The makeshift shelter illustrates one possible basis for
+      qualification.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

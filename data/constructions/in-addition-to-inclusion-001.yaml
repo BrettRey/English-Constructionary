@@ -1,0 +1,57 @@
+id: in-addition-to-inclusion-001
+name: Including another item with <i>in addition to</i>
+pattern: <i>In addition to</i> followed by an NP or a gerund-participial clause naming a further item or circumstance.
+type: mixed
+meanings:
+  '1':
+    definition: Includes the following item or circumstance alongside a contribution made elsewhere in the expression.
+    details: In <i>In addition to fruit, we packed bread</i>, both items went into the bag. The same frame can
+      link two properties of one thing. The additive reading is the subject of this entry. No analysis of the
+      whole sequence as a single word or as a coordinator is required.
+    examples:
+      - form: Tasty fried chicken [in addition to ordinary BBQ ribs].
+        note: The second food remains on offer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3407.txt
+            relation: attests
+            bears-on: attestation
+      - form: now just looks cobbled together [in addition to being old].
+        note: Age and appearance are both at issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3487.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In addition to being analytically sloppy], it can become a self-fulfilling prophecy.'
+        note: The phrase comes first.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2011.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In addition to fruit], we packed bread.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: as-well-as-addition-001
+    relationship: related-to
+    notes: The additive use of <i>as well as</i> can also include both items. Its separate comparison of skill
+      is irrelevant here.
+  - id: in-place-of-replacement-001
+    relationship: related-to
+    notes: The item named after <i>in place of</i> can be displaced. In the additive frame it is retained.
+  - id: in-conjunction-with-joint-001
+    relationship: related-to
+    notes: Simply including two tools need not put them to work in combination.
+kind:
+  provisional: true
+  projection:
+    target: When a packing list is expanded with <i>in addition to</i>, the item following <i>to</i> still belongs
+      on the list.
+    evidence: The food description supports inclusion. The other examples combine descriptions with a gerund-participial
+      clause. The packing-list test is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,45 @@
+id: corrective-x-not-y-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The bus, not the train
+  summary: Say what you want first, then rule out a possible mix-up.
+  body: >-
+    Imagine someone is about to head for the station. In <i>Take the bus, not the train</i>, the instruction
+    is complete by the time you say <i>bus</i>. The rest tells your listener which mistake to avoid.
+  examples:
+    - text: Take [the bus, not the train].
+      from: entry
+    - text: Take [the train, not the bus].
+      from: constructed
+teacher:
+  summary: Say what you want first, then rule out a possible mix-up.
+  explain: >-
+    Have students identify the intended choice. In the version with <i>but</i>, the rejected item comes first.
+    In both versions <i>not</i> goes immediately before the rejected item.
+  examples:
+    - text: Take [the bus, not the train].
+      from: entry
+  contrasts:
+    - text: Take [not the train but the bus].
+      from: entry
+  activity: >-
+    Put two destination cards on the board. Have students give directions both ways while keeping the
+    destination the same.
+child:
+  hook: Which bag should I grab?
+  explain: >-
+    You hear <i>Grab the blue bag, not the red one</i>. By the time you hear <i>blue bag</i> you already know
+    which one to pick. The last bit warns you away from the other bag.
+  examples:
+    - text: Grab [the blue bag, not the red one].
+      from: constructed
+  play: >-
+    Put two toys on the table. Give a friend a clue with <i>not</i> in the middle. Now swap the toys in your
+    clue.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

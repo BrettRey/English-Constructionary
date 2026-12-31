@@ -1,0 +1,38 @@
+id: for-lack-of-cause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For lack of a key
+  summary: A missing thing can explain what went wrong.
+  body: We had the tools and the paint. We couldn’t get into the shed. Either <i>for lack of</i> or <i>for want
+    of</i> can point to the missing key.
+  examples:
+    - text: The job stalled [for lack of a key].
+      from: constructed
+    - text: '[For want of a key], the job stalled.'
+      from: constructed
+teacher:
+  summary: A missing thing can explain what went wrong.
+  explain: The two wordings can give the same reason. Ask students to replace each phrase with a clause beginning
+    <i>because</i>. Then try <i>for lack of a better word</i> and ask what choice the speaker is explaining.
+  examples:
+    - text: The job stalled [for lack of a key].
+      from: constructed
+  contrasts:
+    - text: '[For want of a key], the job stalled.'
+      from: constructed
+  activity: Let one group invent a project that stopped. Another group must supply a missing item and give the
+    reason in both forms.
+child:
+  hook: Why did the painting stop?
+  explain: We couldn’t get into the shed. One little key was missing.
+  examples:
+    - text: The job stalled [for lack of a key].
+      from: constructed
+  play: Draw what you need to make a kite. Leave one thing out and explain why work had to stop.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

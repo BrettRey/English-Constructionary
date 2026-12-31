@@ -1,0 +1,58 @@
+id: in-contrast-to-standard-001
+name: Highlighting a difference with <i>in contrast to</i>
+pattern: <i>In contrast to</i> + NP supplying the other term of a comparison.
+type: mixed
+meanings:
+  '1':
+    definition: Highlights a difference between the item under discussion and the item named after <i>to</i>.
+    details: The dimension may be left to context. In <i>In contrast to the hall, the kitchen was warm</i>, the
+      listener can infer that the hall was cooler. The construction need not specify the size of the difference
+      or express a preference. A comparison can also follow <i>be</i>.
+    examples:
+      - form: Pundits were impressed by the cordial atmosphere, which was [in contrast to last year's].
+        note: The earlier atmosphere supplies the comparison.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1397.txt
+            relation: attests
+            bears-on: attestation
+      - form: The interior could not be more [in contrast to the vast exterior].
+        note: The same structure is viewed from inside and outside.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToEgypt.txt
+            relation: attests
+            bears-on: attestation
+      - form: steady and reliable, [in contrast to Diana's wildness].
+        note: The difference is specified on both sides.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/6/Article247_756.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In contrast to the hall], the kitchen was warm.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: as-opposed-to-contrast-001
+    relationship: related-to
+    notes: Both can mark an alternative for comparison. The comparison here may precede the description or follow
+      <i>be</i>.
+  - id: whereas-while-contrast-001
+    relationship: related-to
+    notes: A <i>whereas</i> clause can spell out the other description explicitly.
+  - id: in-terms-of-dimension-001
+    relationship: related-to
+    notes: Compare <i>in terms of temperature</i>, which names the dimension, with <i>in contrast to the hall</i>,
+      which names the other place.
+kind:
+  provisional: true
+  projection:
+    target: A listener can infer a difference involving a place whose temperature is never directly stated. An
+      exact temperature for that place remains unavailable.
+    evidence: The earlier atmosphere in the first extract is not directly described in the quoted clause. The
+      temperature comparison is a constructed analogue.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,51 @@
+id: it-turns-out-discovery-001
+name: Discovery with <i>it turns out (that) …</i>
+pattern: Clause[Subject:dummy it + turn out + declarative content clause, with or without that]
+type: mixed
+meanings:
+  '1':
+    definition: Presents information as the result of finding out how matters stand.
+    details: The information may overturn a previous impression or simply fill a gap. In an affirmative report the
+      speaker presents the discovery as true. A question such as <i>Did it turn out that the key was missing?</i>
+      leaves that open. Compare <i>The cake turned out well</i>, where a referential subject identifies the thing
+      whose outcome is assessed.
+    examples:
+      - form: '[It turned out this towel had been made in Thailand].'
+        note: The report gives the origin of the towel without an overt <i>that</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It turns out that minority enrollment isn''t falling].'
+        note: The next sentence says that enrolment is increasing.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4239.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It turned out that the spare key was in my bag].'
+        note: Constructed illustration.
+      - form: The cake [turned out well].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Both put the proposition after the predicate and use dummy <i>it</i>. The availability of a matching
+      initial clause is left open here.
+  - id: it-so-happens-001
+    relationship: related-to
+    notes: An apt coincidence can be known in advance. The discovery wording presents information as having come
+      to light.
+kind:
+  provisional: true
+  projection:
+    target: A report can open with <i>it turned out</i> without a prior referent for <i>it</i>. A continuation can
+      name the evidence that brought the proposition to light.
+    evidence: The OANC reports exemplify present and past forms and different choices about <i>that</i>. The proposed
+      contrast with an assessment of a referential subject is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

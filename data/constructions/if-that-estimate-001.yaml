@@ -1,0 +1,40 @@
+id: if-that-estimate-001
+name: Upper estimate with <i>if that</i>
+pattern: An estimate followed by supplementary <i>if that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Questions whether even the stated estimate is reached.
+    details: The estimate can be a round number or a loose description such as <i>a handful</i>. The speaker allows
+      for a lower value, including a positive one.
+    examples:
+      - form: a morning-after count much closer to 5 percent, [if that]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3619.txt
+            relation: attests
+            bears-on: attestation
+      - form: no more than a handful, [if that], will last.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2941.txt
+            relation: attests
+            bears-on: attestation
+      - form: We waited ten minutes, [if that].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-any-hedge-001
+    relationship: related-to
+    notes: The estimate sets the doubtful threshold. With <i>few if any</i> the salient question is whether there
+      are any at all.
+kind:
+  provisional: true
+  projection:
+    target: A downward revision fits after the estimate. An upward one calls for a change of mind.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

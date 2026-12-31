@@ -1,0 +1,58 @@
+id: multiple-modals-001
+name: Multiple modals such as <i>might could</i>
+pattern: Two modal forms in the same clause before the lexical verb, sometimes separated by the subject in questions
+type: mixed
+meanings:
+  '1':
+    definition: Can qualify a possibility, ability or proposed action with a further modal expression.
+    details: In the Southern US pattern illustrated here, <i>might can</i> can present an opportunity as uncertain.
+      The inventory of combinations is restricted and varies between speakers. A question corresponding to a sequence
+      like <i>might could</i> can begin with <i>could</i> and leave <i>might</i> after the subject. Other orders
+      and longer sequences have been reported. This entry leaves the internal analysis of the sequence open.
+    examples:
+      - form: We [might can go] up there next Saturday.
+        note: A possible trip.
+        grounds:
+          - source: ygdp-multiple-modals
+            locator: Example (1b)
+            relation: cites
+            bears-on: attestation
+      - form: '[Could you might go] to the store for me?'
+        note: The subject separates the modal forms.
+        grounds:
+          - source: ygdp-multiple-modals
+            locator: Example (3c), attributed to Hasty (2011, Tennessee)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: modal-plain-complement-001
+    relationship: related-to
+    notes: The single-modal pattern does not predict which modal forms can combine.
+  - id: subject-auxiliary-inversion-001
+    relationship: related-to
+    notes: Compare <i>Could you go?</i> with the question containing a further modal after the subject.
+grounds:
+  - source: ygdp-multiple-modals
+    locator: Observed combinations and Questions, examples (1)–(4)
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-multiple-modals
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Attested in South Midland and Southern US varieties, among others. The combinations and question forms
+      available to one speaker need not extend to another.
+kind:
+  provisional: true
+  projection:
+    target: In some question forms a modal can still occur after the subject when another one precedes it.
+    evidence: Yale illustrates questions with separated modals and others with both before the subject. The semantic
+      paraphrase for the proposed trip is illustrative.
+    confidence: medium
+  variation:
+    speaker_variation: Attested in South Midland and Southern US varieties, among others. The combinations and
+      question forms available to one speaker need not extend to another.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

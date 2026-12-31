@@ -1,0 +1,40 @@
+id: if-need-be-001
+name: Contingency with <i>if need be</i>
+pattern: Fixed <i>if need be</i> as a conditional adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Makes a proposed action conditional on the need for it.
+    details: The form has bare <i>need</i> followed by plain <i>be</i>. Which action might be necessary depends on
+      the attachment. A plan can be firm while one way of carrying it out remains in reserve.
+    examples:
+      - form: the United States will settle the dispute, unilaterally [if need be].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1660.txt
+            relation: attests
+            bears-on: attestation
+      - form: he could get hitched "within 24 hours" [if need be]
+        note: Here the contingency bears on getting married on short notice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3789.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[If need be], we can walk home.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-necessary-possible-001
+    relationship: related-to
+    notes: The close paraphrase <i>if necessary</i> has an adjective where this expression has <i>need be</i>.
+kind:
+  provisional: true
+  projection:
+    target: The expression can move to the front while retaining the same plain form even with a past-tense main clause.
+    evidence: The two Slate examples show the fixed sequence with different actions. Fronting and retention of the
+      form in past contexts remain predictions.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

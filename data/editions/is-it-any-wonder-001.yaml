@@ -1,0 +1,38 @@
+id: is-it-any-wonder-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is it any wonder we won?
+  summary: A question can invite you to agree that a result makes sense.
+  body: The team knows it won. Think of all that practice and the win seems easy to explain. Someone saying <i>I
+    wonder whether we won</i> is still waiting for the score.
+  examples:
+    - text: We practised every day. [Is it any wonder we won?]
+      from: entry
+    - text: I wonder whether we won.
+      from: constructed
+teacher:
+  summary: Presents an outcome as understandable in the circumstances and invites agreement.
+  explain: Identify exactly what is open to discussion. In the rhetorical question it is the degree of surprise.
+    In the second sentence it is the result. Compare <i>No wonder we won</i>.
+  examples:
+    - text: We practised every day. [Is it any wonder we won?]
+      from: entry
+  contrasts:
+    - text: I wonder whether we won.
+      from: constructed
+  activity: Give each pair a result and a reason. Have them present the result as a question about surprise, then
+    as a reaction with <i>no wonder</i>.
+child:
+  hook: Was the win a surprise?
+  explain: We already know who won. We think all the practice explains it.
+  examples:
+    - text: We practised every day. [Is it any wonder we won?]
+      from: entry
+  play: Imagine a cake that disappears in minutes. Name a reason and ask <i>Is it any wonder it’s gone?</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

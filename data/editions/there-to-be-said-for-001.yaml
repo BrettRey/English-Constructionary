@@ -1,0 +1,39 @@
+id: there-to-be-said-for-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s something to be said for the train
+  summary: You can give an idea credit and still choose another one.
+  body: The train might have lovely views. The bus might stop right at your door. You can acknowledge the train’s
+    good points and buy a bus ticket without changing your mind.
+  examples:
+    - text: '[There’s something to be said for the train], but I’d take the bus.'
+      from: entry
+    - text: '[I’m all for taking the train].'
+      from: entry
+  try: Put <i>much</i> in place of <i>something</i>. How enthusiastic does the speaker sound now?
+teacher:
+  summary: Separate acknowledging merit from committing to a choice.
+  explain: The <i>for</i> phrase names the option that has merit. With <i>something</i> the speaker can concede
+    a point and still favour an alternative. <i>I’m all for</i> expresses full support.
+  examples:
+    - text: '[There’s something to be said for the train], but I’d take the bus.'
+      from: entry
+  contrasts:
+    - text: '[I’m all for taking the train].'
+      from: entry
+  activity: Let a pair argue for different routes. Each speaker must acknowledge an advantage of the other route
+    before making a choice.
+child:
+  hook: Can you like the train and still pick the bus?
+  explain: The train has a great view. The bus takes us right to the park. Both ideas have good points.
+  examples:
+    - text: '[There’s something to be said for the train], but I’d take the bus.'
+      from: entry
+  play: Choose between two games. Start with <i>There’s something to be said for</i> the game you didn’t pick.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

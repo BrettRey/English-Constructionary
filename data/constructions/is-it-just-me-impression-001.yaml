@@ -1,0 +1,48 @@
+id: is-it-just-me-impression-001
+name: Checking an impression with <i>Is it just me, or…?</i>
+pattern: <i>Is it just me, or</i> + interrogative clause presenting an impression or asking whether others share
+  it.
+type: pragmatic
+meanings:
+  '1':
+    definition: Invites others to compare an impression with their own.
+    details: The opening entertains the possibility that the impression is peculiar to the speaker. The second
+      part can present the impression directly or ask whether anyone else has noticed something. An apparent choice
+      between two alternatives can thus invite an expression of agreement. The speaker’s actual level of doubt
+      is left open.
+    examples:
+      - form: '[Is it just me, or is this more boring than offensive?]'
+        note: Offers a comparative assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3804.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Is it just me, or has anyone else noticed that fashions are getting a little wacky these days?]'
+        note: Explicitly asks about other observers.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4429.txt
+            relation: attests
+            bears-on: attestation
+      - form: “[Is it just me, or is the room getting colder?]” “I feel it too.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: question-001
+    relationship: related-to
+    notes: The addressee can respond by sharing an observation. A literal question about who is involved calls
+      for identifying participants.
+  - id: closed-interrogative-clause-001
+    relationship: related-to
+    notes: Each part of the illustrated frame has subject–auxiliary inversion.
+kind:
+  provisional: true
+  projection:
+    target: The addressee can confirm the impression with <i>I noticed it too</i> even when the second part says
+      nothing about noticing.
+    evidence: The two attested forms differ in whether noticing is explicit. The agreement response is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

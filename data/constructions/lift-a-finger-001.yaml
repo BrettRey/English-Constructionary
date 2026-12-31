@@ -1,0 +1,40 @@
+id: lift-a-finger-001
+name: Minimal effort with <i>lift a finger</i>
+pattern: <i>Lift a finger</i> under negation or within the scope of a refusal, optionally with a to-infinitival
+  naming the intended action.
+type: mixed
+meanings:
+  '1':
+    definition: Invokes the smallest effort someone might make towards an end.
+    details: In <i>She didn’t lift a finger to help</i> the complaint is that she made no effort to help. She
+      could have been moving her hands all afternoon. In the OANC example <i>refused</i> supplies the rejection
+      without an overt <i>not</i>.
+    examples:
+      - form: a son he refused to [lift a finger to support]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3068.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo didn’t [lift a finger to help us pack].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: specialization-of
+    notes: The movement stands for minimal effort in a particular undertaking.
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: The infinitival can identify what the effort would have been directed towards. The attachment is
+      left open.
+kind:
+  provisional: true
+  projection:
+    target: Moving a finger for an unrelated reason is compatible with the complaint. A small helpful action
+      can challenge it even without hand movement.
+    evidence: The OANC example attests the expression after <i>refused</i>. The direct negative and the literal
+      hand movement are constructed comparisons.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

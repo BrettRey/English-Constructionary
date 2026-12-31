@@ -1,0 +1,50 @@
+id: all-over-the-map-001
+name: Variation with <i>all over the map</i>, <i>place</i> or <i>lot</i>
+pattern: Predicative <i>all over the</i> + <i>map</i>, <i>place</i> or <i>lot</i> with a set of assessments or
+  results.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the members of a set as varying widely.
+    details: In <i>The scores were all over the place</i> the range can be large even if the scores come from
+      one room. A literal map can instead locate objects at many points on its surface. The variation reading
+      here concerns the values or judgments themselves.
+    examples:
+      - form: Critics' reactions are [all over the map].
+        note: The reactions vary.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21065.txt
+            relation: attests
+            bears-on: attestation
+      - form: Reviews for the Ben Affleck-Sandra Bullock romance are [all over the place].
+        note: The subject names reviews.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22463.txt
+            relation: attests
+            bears-on: attestation
+      - form: But the opinions were [all over the lot].
+        note: The same frame with <i>lot</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2168.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our guesses were [all over the map].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: range-pp-determiner-001
+    relationship: related-to
+    notes: An explicit range can give numerical bounds. Here the spread is emphasized without stating its limits.
+kind:
+  provisional: true
+  projection:
+    target: Reports collected in one place can be <i>all over the map</i> if their conclusions differ sharply.
+    evidence: The attestations use all three endings with judgments. The shared-location case tests the distinction
+      from spatial distribution.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

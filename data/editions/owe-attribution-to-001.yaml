@@ -1,0 +1,41 @@
+id: owe-attribution-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What gives a lake its colour?
+  summary: The words after <i>owe … to</i> can help explain a result.
+  body: The minerals help give the lake its colour. The lake has no bill to pay. With an apology, there really is
+    something left to give, and Jo is the person we should give it to.
+  examples:
+    - text: The lake [owes its colour to the minerals].
+      from: entry
+    - text: We [owe an apology to Jo].
+      from: entry
+  try: Try <i>We owe our success to Jo</i>. What role does Jo play now?
+teacher:
+  summary: Distinguish a contributing factor from a person with a claim.
+  explain: The object can name the feature to explain, and the <i>to</i> phrase can give a cause. In the apology
+    example it names the person entitled to an apology. Compare <i>We owe our success to Jo</i>, where the very
+    same person can be the reason for our success.
+  examples:
+    - text: The lake [owes its colour to the minerals].
+      from: entry
+  contrasts:
+    - text: We [owe an apology to Jo].
+      from: entry
+  activity: Offer pairs <i>an apology</i> and <i>our success</i> to fill a gap in <i>We owe … to Jo</i>. Ask what
+    remains to be done in each case.
+child:
+  hook: Does the lake have to pay?
+  explain: The minerals in the lake help give it its colour. The lake owes its colour to them even though it has
+    no money to pay back.
+  examples:
+    - text: The lake [owes its colour to the minerals].
+      from: entry
+  play: Think of a team that owes its win to a clever plan. Explain how the plan helped.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

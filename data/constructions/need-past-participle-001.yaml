@@ -1,0 +1,59 @@
+id: need-past-participle-001
+name: Passive sense with <i>need</i> + past participle
+pattern: Subject + lexical need + past-participial complement with passive interpretation
+type: mixed
+meanings:
+  '1':
+    definition: Says that something needs to be done to or for the subject.
+    details: In the US Midland use, <i>The gate needs painted</i> means that someone needs to paint the gate.
+      The verb <i>need</i> inflects and takes <i>do</i> in the negative example. A purpose phrase can specify
+      why the work is needed. Whether the structure contains any unspoken material is left open.
+    examples:
+      - form: The car [needs repaired].
+        note: Yale illustration. The car is to undergo repair.
+        grounds:
+          - source: ygdp-needs-washed
+            locator: Example (1)
+            relation: cites
+            bears-on: attestation
+      - form: The car [does not need washed].
+        note: Yale illustration. Negation with <i>do</i> supports the lexical verb analysis.
+        grounds:
+          - source: ygdp-needs-washed
+            locator: Example (9b), following Edelstein (2014)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: concealed-passive-ing-001
+    relationship: related-to
+    notes: Compare <i>The car needs repairing</i>, with a gerund-participial complement and a similar interpretation.
+  - id: be-passive-001
+    relationship: related-to
+    notes: Compare <i>The car needs to be repaired</i>, with overt passive <i>be</i>.
+grounds:
+  - source: ygdp-needs-washed
+    locator: Examples (1)–(3), Purpose clauses allowed and Auxiliary need need not apply, examples (6), (8)–(9)
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-needs-washed
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: In the United States, acceptance is particularly strong in Indiana, Ohio and western Pennsylvania. The
+      construction also occurs elsewhere, including Scotland and Northern Ireland. Acceptance with other verbs
+      such as <i>want</i> and <i>like</i> varies.
+kind:
+  provisional: true
+  projection:
+    target: The subject can be inanimate, and negation can use <i>do</i> while the complement stays past-participial.
+    evidence: Yale compares lexical and auxiliary <i>need</i> and reports judgements with a range of subjects
+      and verbs.
+    confidence: medium
+  variation:
+    speaker_variation: In the United States, acceptance is particularly strong in Indiana, Ohio and western Pennsylvania.
+      The construction also occurs elsewhere, including Scotland and Northern Ireland. Acceptance with other verbs
+      such as <i>want</i> and <i>like</i> varies.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

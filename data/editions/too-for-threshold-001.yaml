@@ -1,0 +1,41 @@
+id: too-for-threshold-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Too cold for a swim
+  summary: The words after <i>for</i> help decide how cold is too cold.
+  body: You might still be happy to paddle a boat. In the first version <i>a swim</i> names the activity. In the second,
+    <i>for us to swim</i> spells out the activity and who would do it.
+  examples:
+    - text: The water is [too cold for a swim].
+      from: entry
+    - text: The water is [too cold for us to swim].
+      from: constructed
+teacher:
+  summary: The words after <i>for</i> help decide how cold is too cold.
+  explain: The noun phrase <i>a swim</i> follows a preposition in the first example. In the second <i>us</i> is the
+    subject of <i>to swim</i>. With a thing such as a bicycle in <i>too young for a bicycle</i>, ask which activity
+    the speaker has in mind.
+  examples:
+    - text: The water is [too cold for a swim].
+      from: entry
+  contrasts:
+    - text: The water is [too cold for us to swim].
+      from: constructed
+  activity: Choose a temperature and give two possible plans for a day at the lake. Decide which plan could go ahead.
+    Then express the other with <i>for us to</i> and a verb.
+child:
+  hook: Can we still take the boat out?
+  explain: The lake is so cold that we want to stay out of the water. We might be happy to sit in a boat on top of
+    it.
+  examples:
+    - text: The water is [too cold for a swim].
+      from: entry
+  play: Pick a rainy day. Name something it’s too wet for, then find a game that would still be fun.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

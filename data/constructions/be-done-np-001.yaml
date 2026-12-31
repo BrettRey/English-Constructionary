@@ -1,0 +1,63 @@
+id: be-done-np-001
+name: Completion with <i>be done</i> or <i>be finished</i> + NP
+pattern: Subject + be + (all) + done or finished + NP
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as having finished the activity associated with the following noun phrase.
+    details: In this Canadian and regional US pattern the NP follows directly. Compare <i>I’m done with my homework</i>.
+      The possibility of degree modification by <i>all</i> supports an adjectival analysis. The whole expression
+      can be put in the perfect. Its internal analysis and the relationship to the variant with <i>with</i> remain
+      open here.
+    examples:
+      - form: I[’m done my homework].
+        note: Yale illustration. The assignment names the task.
+        grounds:
+          - source: ygdp-done-my-homework
+            locator: Example (1)
+            relation: cites
+            bears-on: attestation
+      - form: I have [been done my homework] for a while now.
+        note: Yale illustration. The state of being finished has lasted for some time.
+        grounds:
+          - source: ygdp-done-my-homework
+            locator: Example (6)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: perfect-have-001
+    relationship: related-to
+    notes: In <i>I’ve done my homework</i>, <i>have</i> forms the perfect directly with <i>done</i>. Here the
+      perfect can instead be formed with <i>been</i>.
+  - id: adjectival-passive-001
+    relationship: related-to
+    notes: The state reading invites comparison. In this completion pattern the subject can be the person who
+      did the work.
+grounds:
+  - source: ygdp-done-my-homework
+    locator: Syntactic Properties, examples (4)–(9), and discussion of variation across verbs
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-done-my-homework
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Widespread in Canada and also reported in the Philadelphia area, parts of the mid-Atlantic US and northern
+      New England. Some speakers accept <i>finished</i> only. Acceptance of the related <i>started</i> pattern
+      varies separately.
+kind:
+  provisional: true
+  projection:
+    target: For speakers with this completion construction, the state can be intensified with <i>all</i> and can
+      itself be presented in the perfect.
+    evidence: Yale contrasts degree modification and perfect auxiliaries across the two patterns. The lexical
+      range varies by speaker.
+    confidence: medium
+  variation:
+    speaker_variation: Widespread in Canada and also reported in the Philadelphia area, parts of the mid-Atlantic
+      US and northern New England. Some speakers accept <i>finished</i> only. Acceptance of the related <i>started</i>
+      pattern varies separately.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

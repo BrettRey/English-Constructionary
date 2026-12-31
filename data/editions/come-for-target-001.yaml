@@ -1,0 +1,39 @@
+id: come-for-target-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: They’re coming for our title
+  summary: The words can single out the target of a challenge.
+  body: The new team wants to take the top spot. The champions have something to defend, even if nobody is travelling
+    anywhere.
+  examples:
+    - text: The champions are nervous. The new team [is coming for their title].
+      from: constructed
+    - text: I [came for my coat].
+      from: constructed
+teacher:
+  summary: The words can single out the target of a challenge.
+  explain: The target can be a rival’s position or a person facing pursuit or arrest. Retrieving a coat is an ordinary
+    purpose reading. Ask what is at risk in the first example.
+  examples:
+    - text: The champions are nervous. The new team [is coming for their title].
+      from: constructed
+  contrasts:
+    - text: I [came for my coat].
+      from: constructed
+  activity: Have pairs write a sports headline and a lost-property exchange with <i>come for</i>. Identify the threatened
+    target, if any.
+child:
+  hook: Who wants to be champion?
+  explain: The new team wants to take the top spot. The champions have something to defend, even if nobody is travelling
+    anywhere.
+  examples:
+    - text: The champions are nervous. The new team [is coming for their title].
+      from: constructed
+  play: Make up a team name. Announce which prize your team is coming for.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

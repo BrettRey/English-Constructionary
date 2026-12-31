@@ -1,0 +1,57 @@
+id: at-this-point-stage-001
+name: The stage reached with <i>at this point</i>
+pattern: Temporal or discourse-organizing adjunct <i>at this point</i>, optionally with <i>in</i> and an expression
+  naming the process.
+type: mixed
+meanings:
+  '1':
+    definition: Locates an event or limits a judgment to the stage treated as current in a process, account or discussion.
+    details: The relevant stage can be the one reached in a story about the past. A speaker discussing a decision
+      can also limit an assessment to the information available now. In either use, <i>this</i> directs attention
+      to the stage the audience has reached with the speaker. Contrast a physical location on a map. How much is
+      contributed independently by this frame and by the stage sense of <i>point</i> remains open.
+    examples:
+      - form: '[At this point], the Indianapolis controller had no knowledge of the situation'
+        note: The account has reached a particular stage in a past sequence.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At this point in the reasoning process], Justice Field made his striking claim'
+        note: The process is named.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Fletcher/ch6.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At this point], of course, we don''t really know how successful zShops will be'
+        note: The assessment is restricted to current knowledge.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3729.txt
+            relation: attests
+            bears-on: attestation
+      - form: We had lost the map. [At this point], Kim spotted a sign.
+        note: Constructed illustration.
+      - form: '[At this point in the search], we still had no idea where to go.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: at-this-rate-projection-001
+    relationship: related-to
+    notes: The current stage can be identified without projecting an outcome.
+  - id: down-the-road-later-001
+    relationship: related-to
+    notes: The account can contrast the stage reached with a later stage still to come.
+kind:
+  provisional: true
+  projection:
+    target: A past-tense account can use <i>this</i> to locate an earlier stage without moving the events into the
+      speaker’s present.
+    evidence: OANC includes past narrative, a named reasoning process and a statement of current uncertainty. The
+      independent status of the frame is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

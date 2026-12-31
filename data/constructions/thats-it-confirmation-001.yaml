@@ -1,0 +1,57 @@
+id: thats-it-confirmation-001
+name: Confirming a point with <i>That’s it</i>
+pattern: another speaker’s formulation + response <i>that’s it</i> or <i>that is it</i>
+type: pragmatic
+meanings:
+  '1':
+    definition: Signals that the previous speaker has identified the relevant point or put it into words successfully.
+    details: The respondent can endorse a proposed topic, an explanation or a characterization. The speakers
+      may then continue developing the same point. After a list, <i>That’s it</i> can instead mark that nothing
+      remains to be added.
+    examples:
+      - form: so we're supposed to talk about computers [that's it] and you own and you own one
+        note: Switchboard t4 (B). A proposes the topic in t3, B confirms it and A asks about ownership in t5.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/42/sw4269-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: we had to make the fires and dig latrines and everything exactly right right i mean [that is
+          it]
+        note: Switchboard t72 (B). A describes camping tasks in t71. B prefaces the expression with explicit
+          agreement. A continues on camping in t73.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/25/sw2584-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: that's kind of the way they do it yeah [that's it] survival of the fittest or something
+        note: Switchboard t71 (A). B characterizes animal behaviour in t70, A agrees and B develops the thought
+          in t72.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/35/sw3586-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “So our job is to label the jars?” “[That’s it.]” “Where are the labels?”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: end-of-story-closure-001
+    relationship: related-to
+    notes: A closing formula can discourage further debate. The confirming reply here can lead straight into
+      discussion.
+  - id: you-can-say-that-again-001
+    relationship: related-to
+    notes: Both can voice agreement. <i>That’s it</i> can also confirm a routine identification.
+kind:
+  provisional: true
+  projection:
+    target: The speaker whose formulation is confirmed can proceed on that basis. Further talk on the very
+      same topic is compatible with the reply.
+    evidence: All three prior speakers continue developing the topic. The camping exchange gives independent
+      verbal evidence of agreement in the same turn.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

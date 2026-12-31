@@ -1,0 +1,39 @@
+id: intensifying-as-simile-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Quiet as a mouse
+  summary: A familiar picture can tell you how strong a quality is.
+  body: Imagine a mouse slipping across the floor. Now picture a class getting very quiet. You can put that image
+    to work without listening to a real mouse. Comparing two rooms leaves open whether either is quiet.
+  examples:
+    - text: The class went [quiet as a mouse].
+      from: entry
+    - text: This room is [as quiet as the next one].
+      from: constructed
+teacher:
+  summary: Ask whether the speaker is giving a vivid image or comparing two actual cases.
+  explain: A familiar pairing can suggest an extreme. The example with the rooms can simply match noise levels. Try
+    <i>as quiet as a mouse</i> alongside <i>quiet as a mouse</i>. The shorter pattern has only the second <i>as</i>.
+  examples:
+    - text: The class went [quiet as a mouse].
+      from: entry
+  contrasts:
+    - text: This room is [as quiet as the next one].
+      from: constructed
+  activity: Offer a button, an arrow and a mouse. Ask learners which qualities each could help underline, then try
+    an unfamiliar pairing and discuss the image it creates.
+child:
+  hook: Can a whole class sound like a mouse?
+  explain: Imagine everyone turning the pages of a book without making a sound. Saying <i>quiet as a mouse</i> helps
+    a listener picture just how quiet it is.
+  examples:
+    - text: The class went [quiet as a mouse].
+      from: entry
+  play: Draw something very straight. Finish <i>straight as an</i> with a picture instead of a word.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

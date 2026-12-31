@@ -1,0 +1,38 @@
+id: in-addition-to-inclusion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In addition to fruit
+  summary: An extra item joins the list.
+  body: Look in the bag. You should find fruit and bread. Change a few words to <i>in place of fruit</i> and the
+    bread can take the fruit’s spot.
+  examples:
+    - text: '[In addition to fruit], we packed bread.'
+      from: constructed
+    - text: '[In place of fruit], we packed bread.'
+      from: constructed
+teacher:
+  summary: An extra item joins the list.
+  explain: Have learners draw the contents of the bag for each report. In <i>In addition to packing bread, we
+    filled the bottles</i>, a gerund-participial clause follows <i>to</i>. Both actions are included.
+  examples:
+    - text: '[In addition to fruit], we packed bread.'
+      from: constructed
+  contrasts:
+    - text: '[In place of fruit], we packed bread.'
+      from: constructed
+  activity: Ask pairs to extend a picnic list with a noun phrase and a list of jobs with an action. Swap lists
+    and check that the original items remain.
+child:
+  hook: What’s in the picnic bag?
+  explain: We had fruit on our list. We packed bread too. Look for both in the bag.
+  examples:
+    - text: '[In addition to fruit], we packed bread.'
+      from: constructed
+  play: Name something to pack. Let a friend start with <i>In addition to</i> that item and add a new one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

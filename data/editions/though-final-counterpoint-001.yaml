@@ -1,0 +1,42 @@
+id: though-final-counterpoint-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The view is lovely, though
+  summary: One word at the end can bring another side of the story into view.
+  body: Your friend notices the steep path. You agree about the climb and point out the view. The word at the
+    end reminds your friend to weigh the two things together.
+  examples:
+    - text: “The path is steep.” “The view is lovely, [though].”
+      from: constructed
+    - text: '[Though the path is steep], the view is lovely.'
+      from: constructed
+      note: One speaker can put both sides in a single sentence.
+teacher:
+  summary: Track which point comes before the marker.
+  explain: In the exchange, final <i>though</i> follows the benefit. In the single sentence it introduces the
+    drawback. Try <i>although</i> at the start. It does not share the final use. Leave the lexical category of
+    final <i>though</i> open.
+  examples:
+    - text: “The path is steep.” “The view is lovely, [though].”
+      from: constructed
+  contrasts:
+    - text: '[Though the path is steep], the view is lovely.'
+      from: constructed
+      note: One speaker can put both sides in a single sentence.
+  activity: Ask partners to alternate a complaint and a positive reply ending in <i>though</i>. Then let one speaker
+    tell both sides using initial <i>though</i>.
+child:
+  hook: Was the climb worth it?
+  explain: Your friend says the path is steep. You point to a lovely view. The word at the end helps your friend
+    remember both sides.
+  examples:
+    - text: “It’s steep.” “The view is lovely, [though].”
+      from: constructed
+  play: Pick a game with one tricky part and one fun part. Put the fun part last and finish with <i>though</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

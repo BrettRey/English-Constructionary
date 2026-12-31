@@ -1,0 +1,50 @@
+id: on-the-part-of-attribution-001
+name: Attributing conduct with <i>on the part of X</i>
+pattern: An expression naming conduct, an attitude or a property followed by <i>on the part of</i> + NP identifying
+  the participant.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies whose conduct or attitude is being described.
+    details: In <i>criticism on the part of the judges</i>, the judges make the criticism. In <i>criticism of the
+      judges</i>, they can be its target. The longer expression also allows a separate <i>of</i> phrase for the
+      material being compared or assessed. The participant need have no control over a feeling attributed to them.
+    examples:
+      - form: Second, it shows a shrill desperation [on the part of some reviewers].
+        note: The reviewers are the ones who are desperate.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3873.txt
+            relation: attests
+            bears-on: attestation
+      - form: This then prompts an extended comparison [on the part of Fluellen] of Henry V and Alexander the Great.
+        note: Fluellen makes the comparison. The following <i>of</i> phrase names the people compared.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_67972.txt
+            relation: attests
+            bears-on: attestation
+      - form: There was criticism [on the part of the judges].
+        note: Constructed illustration.
+      - form: There was criticism [of the judges].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: deverbal-noun-of-argument-001
+    relationship: related-to
+    notes: A short <i>of</i> phrase can name an affected participant. The longer phrase can single out the one performing
+      the act.
+  - id: genitive-s-001
+    relationship: related-to
+    notes: Compare <i>the reviewers’ desperation</i>, which places the participant before the noun.
+kind:
+  provisional: true
+  projection:
+    target: When a comparison identifies its maker with <i>on the part of</i>, another phrase beginning with <i>of</i>
+      can independently identify the objects of comparison.
+    evidence: OANC distinguishes a feeling from an act of comparison. The paired criticism examples test the predicted
+      direction of attribution.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

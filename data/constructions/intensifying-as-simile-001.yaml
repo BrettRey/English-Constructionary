@@ -1,0 +1,56 @@
+id: intensifying-as-simile-001
+name: Intensifying similes such as <i>cute as a button</i>
+pattern: Adjective or manner adverb + <i>as</i> + NP evoking a conventional standard, optionally preceded by another
+  <i>as</i> before the adjective or adverb.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a quality as strikingly pronounced by comparing it with a familiar image.
+    details: The standard can be a stock association, as with straightness and arrows. The listener need not investigate
+      how cute buttons are. Particular pairings matter. A post in <i>dumb as a post</i> helps evoke stupidity, while
+      in <i>deaf as a post</i> it suggests unresponsiveness to sound. This entry concerns intensifying readings. Irony
+      in <i>clear as mud</i> calls for a further inference.
+    examples:
+      - form: she was [cute as a button] too.
+        note: The quality is attributed to a person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_17803.txt
+            relation: attests
+            bears-on: attestation
+      - form: consumers are [dumb as a post]
+        note: The writer quotes a label for an advertising trend.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4047.txt
+            relation: attests
+            bears-on: attestation
+      - form: Travelling [straight as an arrow] almost 2.4 km
+        note: The comparison characterizes a route.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Budapest-WhereoGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The class went [quiet as a mouse].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: A measured comparison such as <i>as wide as the door</i> need not convey a high degree.
+  - id: manner-like-simile-001
+    relationship: related-to
+    notes: In <i>sleep like a log</i> the quality of the sleep is inferred. In <i>quiet as a mouse</i> the quality
+      is named.
+kind:
+  provisional: true
+  projection:
+    target: The listener can recover a high degree without a measured standard, and the clause can lack the first
+      <i>as</i> found in an ordinary equative.
+    evidence: OANC supplies three different pairings without initial <i>as</i>. The interpretation as a stock image
+      and the variant with both occurrences of <i>as</i> are proposed analyses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

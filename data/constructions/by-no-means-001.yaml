@@ -1,0 +1,51 @@
+id: by-no-means-001
+name: Emphatic denial with <i>by no means</i>
+pattern: Clause with <i>by no means</i> preceding the expression whose applicability is denied.
+type: mixed
+meanings:
+  '1':
+    definition: Strongly rejects a description or conclusion.
+    details: The rejected description can be a property, an identification or a state of affairs. In <i>by no
+      means wealthy</i> the speaker may concede some success. The denial concerns the word <i>wealthy</i>. Compare
+      instrumental <i>by means of a pulley</i>, which specifies how something is achieved.
+    examples:
+      - form: While my father has done well, he is [by no means] wealthy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31331.txt
+            relation: attests
+            bears-on: attestation
+      - form: The work is [by no means] at an end.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: That was [by no means] his only problem.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2460.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bridge is [by no means] finished.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: no-determiner-001
+    relationship: related-to
+    notes: The negative determinative occurs inside the fixed expression, but the denial bears on a description
+      elsewhere in the clause.
+  - id: negative-initial-inversion-001
+    relationship: related-to
+    notes: Compare the constructed fronted variant <i>By no means is the work complete</i>.
+kind:
+  provisional: true
+  projection:
+    target: Rejecting a high standard can coexist with accepting a more modest description, even without a separate
+      negative on the verb.
+    evidence: The OANC examples show several kinds of following expression. The contrast with an instrumental
+      phrase and the fronted variant are editorial comparisons.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

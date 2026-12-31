@@ -1,0 +1,63 @@
+id: high-time-overdue-001
+name: Overdue action with <i>it’s high time</i> and <i>it’s about time</i>
+pattern: <i>It</i> + <i>be</i> + <i>high time</i> or <i>about time</i> with a clause identifying the action, or
+  with that action recoverable.
+type: mixed
+meanings:
+  '1':
+    definition: Presents action as due, with the suggestion that someone has waited long enough.
+    details: A preterite in <i>It’s about time we left</i> can press for a departure still to come. Other realizations
+      include a <i>that</i> clause or a to-infinitival. A short <i>It’s about time!</i> can greet a development
+      that has finally happened. An ordinary approximation of a scheduled time in <i>It’s about time for lunch</i>
+      need carry no complaint.
+    examples:
+      - form: '[It''s about time somebody did].'
+        note: The surrounding exchange supplies what to do.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3613.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it is high time that we establish direct contact with all alumni]'
+        note: An action proposed in a letter.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/509C-L115.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it was about time to award the prize in economics for game theory]'
+        note: The action is given in a to-infinitival.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3068.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It''s about time].'
+        note: The words can stand alone.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_942.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s about time we left].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: imminent-be-about-to-001
+    relationship: related-to
+    notes: <i>We’re about to leave</i> predicts an imminent departure. <i>It’s about time we left</i> can urge
+      one.
+  - id: matter-of-time-before-001
+    relationship: related-to
+    notes: The judgment here concerns what is due. Inevitability is a separate assessment.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can use <i>left</i> after present <i>it’s about time</i> while still waiting for people
+      to leave.
+    evidence: The examples document the finite, infinitival and standalone forms. The still-pending departure
+      is a constructed test of temporal interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

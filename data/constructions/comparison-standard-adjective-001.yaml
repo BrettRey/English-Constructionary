@@ -1,0 +1,53 @@
+id: comparison-standard-adjective-001
+name: Noun as Standard in a Compound Adjective
+pattern: Adj[noun naming a standard + adjective naming a property]
+type: morphological
+meanings:
+  '1':
+    definition: Uses a salient example of a property to describe its degree or shade.
+    details: In <i>paper-thin</i>, paper supplies a standard specifically for thinness. The comparison can intensify,
+      as in <i>ice-cold</i>, or narrow down a colour, as in <i>brick-red</i>. The choice of standard is conventional
+      in individual pairings. A substance named by the noun need not be present.
+    examples:
+      - form: tumblers of [ice-cold] milk
+        note: The standard concerns temperature.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: She had [jet-black] hair.
+        note: The description concerns colour.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/MillerFlora.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo cut a [paper-thin] slice of apple.
+        note: Constructed illustration.
+      - form: Jo found a paper-like coating on the apple.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: resemblance-like-adjective-001
+    relationship: related-to
+    notes: A paper-like surface might resemble paper in texture. A paper-thin surface is compared for thickness.
+  - id: landmark-extent-adjective-001
+    relationship: related-to
+    notes: An ankle can mark the level reached by water without exemplifying depth.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §4.3.1 [26]
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A familiar compound can carry the same standard across different subjects. Describing a metal sheet
+      as paper-thin predicts little about its colour or texture.
+    evidence: CGEL distinguishes intensification from specification of colour. The OANC passages illustrate the
+      temperature and colour uses. The material contrast is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

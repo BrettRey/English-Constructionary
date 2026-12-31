@@ -1,0 +1,47 @@
+id: corrective-x-not-y-001
+name: Corrective <i>X, not Y</i>
+pattern: Coordination[Coordinate:XP + Coordinate:not XP]
+type: syntactic
+meanings:
+  '1':
+    definition: Gives the intended choice first and then explicitly rules out an alternative.
+    details: >-
+      In <i>Take the bus, not the train</i>, the instruction to take the bus stands. The negative applies to
+      the rival choice. CGELBank analyses the contrasted NPs together as object, with <i>not</i> inside the
+      second coordinate. A separate afterthought may instead be a supplement. Punctuation alone need not
+      settle the analysis.
+    examples:
+      - form: You need to check out [the French Indochina War (1946-1954) not the Vietnam War (1957-1975)].
+        note: >-
+          The tree labels the object as a coordination. The written example has no comma between the
+          alternatives.
+        grounds:
+          - source: cgelbank
+            locator: datasets/ewt-test_iaa50.cgel, answers-20111107164802AAq8nhF_ans-0007
+            relation: attests
+            bears-on: attestation
+      - form: Take [the bus, not the train].
+        note: Constructed illustration with the chosen alternative first.
+      - form: Take [not the train but the bus].
+        note: Constructed contrast with the rejected alternative first.
+relatedConstructions:
+  - id: coordination-001
+    relationship: related-to
+  - id: corrective-but-coordination-001
+    relationship: related-to
+  - id: constituent-not-negation-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Switch the order of the two NPs while leaving <i>not</i> in place and the preferred choice changes. To
+      keep the original preference while putting the rejected choice first, use <i>not Y but X</i>.
+    evidence: >-
+      The adjudicated example supports the coordination analysis for an object. The reversal test and the
+      alternative order are constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

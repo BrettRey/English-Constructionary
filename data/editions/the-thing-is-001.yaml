@@ -1,0 +1,42 @@
+id: the-thing-is-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The thing is, my train leaves early
+  summary: The speaker is about to tell you what matters here.
+  body: An invitation sounds wonderful. Then comes the train timetable. You can understand why the speaker brought
+    it up without looking around for an object called <i>the thing</i>. In the clock example you know just which
+    object is broken.
+  examples:
+    - text: I’d love to come. [The thing is, my train leaves early].
+      from: entry
+    - text: I found the old clock. [The thing is broken].
+      from: entry
+  try: Try adding <i>the thing is</i> to a reply about an invitation. Can your listener guess why you might have
+    to leave?
+teacher:
+  summary: Distinguish a discourse opening from a reference to an object.
+  explain: The train clause gives a reason for hesitation. In the clock example <i>the thing</i> refers back to
+    the clock. In the discourse use, the punctuation alone cannot decide precisely how the following clause fits
+    syntactically.
+  examples:
+    - text: I’d love to come. [The thing is, my train leaves early].
+      from: entry
+  contrasts:
+    - text: I found the old clock. [The thing is broken].
+      from: entry
+  activity: Give one student an invitation and another a scheduling problem. Ask for a reply that leaves the listener
+    to work out the answer.
+child:
+  hook: Why might I miss the party?
+  explain: I want to go. Here’s the part that matters. My train leaves early, so I may have to miss the fun.
+  examples:
+    - text: I’d love to come. [The thing is, my train leaves early].
+      from: entry
+  play: Imagine you want to join a game but have a chore to do. Tell a friend about it after <i>The thing is</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

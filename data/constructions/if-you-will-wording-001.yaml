@@ -1,0 +1,40 @@
+id: if-you-will-wording-001
+name: Offering a description with <i>if you will</i>
+pattern: Parenthetical <i>if you will</i> associated with a choice of words.
+type: mixed
+meanings:
+  '1':
+    definition: Invites the listener to go along with a proposed description.
+    details: The wording may be a metaphor, a coinage or a revised label. The invitation can concern just one expression
+      inside a larger claim. Excluded here is the request to perform an action in <i>Imagine, if you will, a city
+      without cars</i>.
+    examples:
+      - form: the fact (or belief, [if you will])
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3903.txt
+            relation: attests
+            bears-on: attestation
+      - form: the sense of overness, [if you will].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13664.txt
+            relation: attests
+            bears-on: attestation
+      - form: The shed was his palace, [if you will].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: Compare a condition on an action in <i>I’ll come if you will drive</i>.
+kind:
+  provisional: true
+  projection:
+    target: Someone can reject the proposed label while accepting the rest of the description.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

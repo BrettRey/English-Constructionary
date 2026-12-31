@@ -1,0 +1,41 @@
+id: come-to-think-of-it-reflection-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Come to think of it, I did see it
+  summary: A speaker can make a memory sound as though it’s just come back.
+  body: You’re sure you haven’t seen the missing scarf. Then you picture the hall. You can share your change of mind
+    as it happens.
+  examples:
+    - text: I haven’t seen it. [Come to think of it], I saw it in the hall.
+      from: constructed
+    - text: I saw the scarf in the hall. [Come to think of it], the gloves were there too.
+      from: constructed
+      note: The new thought fits the first memory.
+teacher:
+  summary: Identify the thought the speaker presents as new.
+  explain: One recollection reverses an earlier claim. Another adds a related detail. The wording presents the thought
+    as fresh, even in a carefully written account.
+  examples:
+    - text: I haven’t seen it. [Come to think of it], I saw it in the hall.
+      from: constructed
+  contrasts:
+    - text: I saw the scarf in the hall. [Come to think of it], the gloves were there too.
+      from: constructed
+      note: The new thought fits the first memory.
+  activity: Tell a story about missing objects. Pause to add one memory that fits and one that forces a correction.
+child:
+  hook: Where did you last see that scarf?
+  explain: At first you can’t remember. Then you picture the scarf hanging by the door. You tell your friend as soon
+    as the memory comes back.
+  examples:
+    - text: '[Come to think of it], I saw it by the door!'
+      from: constructed
+  play: Pretend you’ve forgotten where a toy is. Remember suddenly and tell a friend.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

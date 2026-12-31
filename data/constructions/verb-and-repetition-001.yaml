@@ -1,0 +1,55 @@
+id: verb-and-repetition-001
+name: Persistence with <i>waited and waited</i>
+pattern: The same verb form repeated with <i>and</i>, with a shared subject and potentially more than two copies.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an activity as prolonged or an action as repeatedly undertaken.
+    details: A single stretch of waiting can fill the entire period. A series of attempts supplies another reading.
+      Repeating the verb need not introduce a distinct bounded event for each copy. Explicit times or separate complements
+      can instead give the coordinates distinct jobs, as in <i>waited at the station and waited at the dock</i>.
+    examples:
+      - form: He [waited and waited]. Minutes passed.
+        note: The next sentence evokes the passage of time.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3489.txt
+            relation: attests
+            bears-on: attestation
+      - form: friends who [try and try] but just don't get it
+        note: Persistent effort can involve further attempts.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3664.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[talk and talk and talk] about nothing interesting.'
+        note: The subject matter comes after the last copy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2487.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [waited and waited] for the bus.
+        note: Constructed illustration.
+      - form: We waited at the station and waited at the dock.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: coordination-001
+    relationship: related-to
+    notes: The coordination can build up the impression of persistence.
+  - id: coordinate-degree-reduplication-001
+    relationship: related-to
+    notes: A repeated comparative invokes change on a scale. Continued waiting can leave the situation unchanged.
+kind:
+  provisional: true
+  projection:
+    target: A single uninterrupted activity can satisfy the repeated verb description. With a verb of trying, the
+      same form can suggest successive attempts.
+    evidence: The OANC examples suggest duration and repeated effort. Whether an interruption occurred in the waiting
+      example cannot be determined from the quotation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

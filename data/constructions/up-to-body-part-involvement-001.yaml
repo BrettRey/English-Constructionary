@@ -1,0 +1,49 @@
+id: up-to-body-part-involvement-001
+name: "Up to your ears in work"
+pattern: "<i>up to</i> + genitive + body-part noun, with an <i>in</i> phrase identifying what surrounds or occupies someone"
+type: mixed
+meanings:
+  "1":
+    definition: "Presents someone as deeply involved in a situation, sometimes to the point of being overwhelmed."
+    details: "The body part supplies an imagined depth. The genitive picks out the person involved. Work, debt and other abstract circumstances can fill the place of the surrounding material. The phrase naming the circumstances can come first. Compare literal <i>up to my knees in water</i>. A high degree of involvement need not amount to a refusal to put up with any more."
+    examples:
+      - form: "we're [in debt up to our eyeballs]."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/48/ArticleIP_8699.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "He's [up to his neck in all that stuff out there right now]."
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/45/ArticleIP_3539.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "get [up to our elbows in the real mix of real movies, real audiences, and real motives for going to the movies]"
+        grounds:
+          - source: oanc
+            locator: "written_1/journal/slate/19/Article247_4208.txt"
+            relation: attests
+            bears-on: attestation
+      - form: "I’m [up to my ears in work] and loving it."
+        note: "Constructed test of whether annoyance is required."
+relatedConstructions:
+  - id: had-it-up-to-here-001
+    relationship: related-to
+    notes: "Compare <i>I’ve had it up to here with work</i>, which presents a limit of tolerance."
+grounds:
+  - source: wiktionary-en-live
+    locator: "https://en.wiktionary.org/wiki/up_to_here#English"
+    relation: discusses
+    bears-on: projection
+    note: "The alternatives listed under the same headword suggest a family. The distribution of individual body parts is open."
+kind:
+  provisional: true
+  projection:
+    target: "With an abstract circumstance and a body part associated with the person involved, a depth expression can convey extensive involvement without requiring literal immersion or exhausted patience."
+    evidence: "Three written uses vary the body part. The constructed continuation tests the stronger claim about tolerance."
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: "2026-12-31"
+  model: "OpenAI Codex"

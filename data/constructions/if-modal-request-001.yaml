@@ -1,0 +1,52 @@
+id: if-modal-request-001
+name: A request with <i>if you could</i> or <i>if you’ll</i>
+pattern: Independent request with <i>if</i> + <i>you</i> + <i>will</i>, <i>would</i>, <i>can</i> or <i>could</i>
+  + plain-form VP, with no overt main clause.
+type: mixed
+meanings:
+  '1':
+    definition: Invites the addressee to perform the action named in the conditional wording.
+    details: The listener can respond by acting. A preceding directive, a gesture or <i>please</i> can make the
+      intended action clear. The word order differs from <i>Could you sign?</i> A stretch of the same form can
+      also begin an ordinary conditional. Whether the independent use involves a recoverable but unspoken main
+      clause is left open.
+    examples:
+      - form: This way, please. [If you'll just step this way.]
+        note: The writer quotes a crew directing people through a crowd. The quotation closes without a stated
+          consequence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3330.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[If you could just sign here, please.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: An overt consequence can complete an ordinary conditional using the same opening words.
+  - id: modal-interrogative-request-001
+    relationship: related-to
+    notes: The modal follows the subject in the <i>if</i> request and precedes it in <i>Could you sign?</i>.
+  - id: if-you-will-wording-001
+    relationship: related-to
+    notes: Parenthetical <i>if you will</i> can invite acceptance of a description. The present request names
+      an action.
+grounds:
+  - source: egt-conditionals-if
+    locator: Conditionals in speaking
+    relation: discusses
+    bears-on: projection
+    note: Discusses polite requests with a modal after <i>if</i> and no expressed main clause.
+kind:
+  provisional: true
+  projection:
+    target: An addressee can treat a turn ending after the action as complete and comply immediately, without
+      seeking a consequence.
+    evidence: The printed quotation supports the form with contracted <i>will</i>. Cambridge describes the modal
+      range. The listener’s response and the syntax of the independent use need further evidence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: preference-would-as-soon-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’d just as soon wait
+  summary: You can say what suits you without setting a time.
+  body: The choice might be between leaving and waiting. I’m happy to wait and may actually prefer it. In the example
+    about the bus, <i>soon</i> does tell you about time.
+  examples:
+    - text: I [would just as soon wait].
+      from: entry
+    - text: I’ll go [as soon as the bus arrives].
+      from: constructed
+teacher:
+  summary: Give listeners a choice to recover.
+  explain: The plain form <i>wait</i> follows the expression of preference. Compare <i>I would as soon walk as ride</i>,
+    where both alternatives appear. The bus example identifies a time for leaving.
+  examples:
+    - text: I [would just as soon wait].
+      from: entry
+  contrasts:
+    - text: I’ll go [as soon as the bus arrives].
+      from: constructed
+  activity: Offer to start a game now or after lunch. Ask for a reply with <i>just as soon</i> and a follow-up about
+    the other option.
+child:
+  hook: Do we have to hurry?
+  explain: Someone who says <i>I’d just as soon wait</i> may prefer waiting to the other choice. The word <i>soon</i>
+    here doesn’t tell you when to start.
+  examples:
+    - text: I [would just as soon wait].
+      from: entry
+  play: Offer two games. Let a friend pick by saying <i>I’d just as soon play</i> and naming a game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

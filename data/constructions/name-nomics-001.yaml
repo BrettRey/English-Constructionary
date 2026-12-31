@@ -1,0 +1,64 @@
+id: name-nomics-001
+name: Economic policy labels modelled on <i>Reaganomics</i>
+pattern: A politician’s name combined with material from <i>economics</i> on the model of <i>Reaganomics</i>,
+  with the recurring ending <i>-nomics</i>.
+type: morphological
+meanings:
+  '1':
+    definition: Labels an approach to economic policy by associating it with the person named.
+    details: The form <i>Reaganomics</i> allows the final <i>n</i> of <i>Reagan</i> to do double duty in the spelling.
+      In <i>Thatchernomics</i>, the full sequence <i>nomics</i> follows the name. The entry leaves the status
+      of this element as affix or base open. The label alone leaves the speaker’s approval or disapproval to context.
+    examples:
+      - form: '[Reaganomics]'
+        note: CGEL identifies the model as a blend of the name and <i>economics</i>.
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 19 §2.4, p. 1637, discussion following [14]
+            relation: attests
+            bears-on: attestation
+      - form: '[Thatchernomics]'
+        note: CGEL gives this as an analogous formation.
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 19 §2.4, p. 1637, discussion following [14]
+            relation: attests
+            bears-on: attestation
+      - form: '[Reaganomics] and [Clintonomics]'
+        note: Two labels coordinated in a list of economic developments.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1908.txt
+            relation: attests
+            bears-on: attestation
+      - form: She wrote in favour of [Reaganomics].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: proper-name-001
+    relationship: related-to
+    notes: The name identifies a person. The larger expression can name an approach associated with that person.
+  - id: stance-pro-anti-prefix-001
+    relationship: related-to
+    notes: A label such as <i>anti-Reagan</i> explicitly marks a stance. Here the name can be used by supporters
+      and critics alike.
+  - id: boundary-blend-001
+    relationship: related-to
+    notes: A recurrent model may allow a more specific interpretation than the general observation that two inputs
+      contribute material.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §2.4, p. 1637, discussion of analogy and the boundary between affix and base
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: In a discussion of a politician’s economic programme, a fresh label modelled on <i>Reaganomics</i>
+      may identify whose policies are at issue without telling the listener which policies they are.
+    evidence: CGEL describes analogy and the uncertain status of the recurring element. The coordinated labels
+      give an independent use. Interpreting an unfamiliar coinage remains a prediction.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

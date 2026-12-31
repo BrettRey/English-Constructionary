@@ -1,0 +1,52 @@
+id: side-by-side-001
+name: Adjacency and coexistence with <i>side by side</i>
+pattern: Fixed <i>side by side</i> with the things related supplied together or with one introduced by <i>with</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Places things next to each other or presents them as coexisting.
+    details: The spatial reading can put two pictures in a position for direct comparison. A more abstract reading
+      allows two arrangements to operate together. In either case the relation can hold at a single moment. The expression
+      need not describe progress through a series of sides.
+    examples:
+      - form: Serve stew and greens [side by side].
+        note: The food is to be placed together.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: these two regimes, public and private, operating [side by side]
+        note: Two arrangements coexist.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4413.txt
+            relation: attests
+            bears-on: attestation
+      - form: Homo sapiens lived [side by side] with Neanderthals
+        note: The second group follows <i>with</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3076.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lay the pictures [side by side].
+        note: Constructed illustration.
+      - form: Check the album [page by page].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: repeated-noun-preposition-001
+    relationship: related-to
+    notes: Contrast <i>page by page</i>, which gives successive steps. <i>Side by side</i> specifies a relation between
+      things present together.
+kind:
+  provisional: true
+  projection:
+    target: The repeated bare noun with <i>by</i> is compatible with a static arrangement. Replacing <i>side</i>
+      by the name of a unit can give a successive reading instead.
+    evidence: OANC attests spatial placement and coexistence. The contrast with inspecting pages is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

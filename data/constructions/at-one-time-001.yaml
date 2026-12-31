@@ -1,0 +1,74 @@
+id: at-one-time-001
+name: A past period or a shared occasion with <i>at one time</i>
+pattern: Temporal <i>at one time</i>, locating an earlier situation or grouping participants within a common interval.
+type: mixed
+meanings:
+  '1':
+    definition: Locates a situation in an unspecified earlier period.
+    details: The speaker can contrast a former situation with a different present one. The period may be extended.
+      The expression alone supplies no precise date or count of events. Compare <i>at no time</i>, which denies occurrence
+      throughout the relevant period.
+    examples:
+      - form: '[At one time] I was interested in bird-watching'
+        note: The speaker identifies an earlier interest.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2955.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At one time] this was called the Batphone , but that term has dropped out of use.'
+        note: The later change is made explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At one time], this was a school.'
+        note: Constructed illustration.
+  '2':
+    definition: Groups participants or operations within a shared interval.
+    details: In a statement of capacity, the number concerns what can be accommodated simultaneously. The total over
+      a longer period can be larger. The same reading can occur in a description of past work carried out on several
+      items together.
+    examples:
+      - form: Nassau can accommodate 15 large ships [at one time].
+        note: The count concerns simultaneous capacity.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bahamas-Intro.txt
+            relation: attests
+            bears-on: attestation
+      - form: Because cutters worked on multiple layers of fabric [at one time], their errors were likely to be costly.
+        note: Processing the layers together raises the cost of a mistake.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Abernathy/ch2.txt
+            relation: attests
+            bears-on: attestation
+      - form: The hall can hold four classes [at one time].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: number-at-a-time-001
+    relationship: related-to
+    notes: <i>Three at a time</i> fixes the size of a group. <i>At one time</i> can emphasize simultaneity or refer
+      to a former period.
+  - id: time-at-a-time-001
+    relationship: related-to
+    notes: <i>For hours at a time</i> measures duration on each occasion. Neither reading here requires a measure
+      of duration.
+  - id: in-no-time-quickly-001
+    relationship: related-to
+    notes: A third phrase, <i>at no time</i>, has a negative reading distinct from the rapid-result use of <i>in
+      no time</i>.
+kind:
+  provisional: true
+  projection:
+    target: With a present capacity claim, <i>at one time</i> can mean simultaneously without placing the capacity
+      in the past. A past description can identify a former state without counting simultaneous participants.
+    evidence: OANC includes a former name contrasted with current use and a present capacity expressed in ships.
+      Context, especially the predicate and what is being counted, helps distinguish the readings.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

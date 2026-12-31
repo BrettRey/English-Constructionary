@@ -1,0 +1,38 @@
+id: response-quick-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Quick to offer help
+  summary: You can be quick to volunteer for a job that takes all day.
+  body: Jo put up a hand straight away. We still don’t know how long the painting took. When the job itself is quick
+    to do, we learn about the time it takes to finish.
+  examples:
+    - text: Jo was [quick to volunteer] for the painting.
+      from: entry
+    - text: The gate was [quick to paint].
+      from: constructed
+teacher:
+  summary: Ask who acts and which part of the event is timed.
+  explain: Jo volunteers. Someone paints the gate. The subject plays a different part in each infinitival. <i>Slow
+    to respond</i> can suggest reluctance, although a delay can also have an ordinary practical cause.
+  examples:
+    - text: Jo was [quick to volunteer] for the painting.
+      from: entry
+  contrasts:
+    - text: The gate was [quick to paint].
+      from: constructed
+  activity: Give groups an eager volunteer and a difficult task. Ask for a sentence that makes the offer prompt and
+    the work slow.
+child:
+  hook: Can a quick volunteer take all day?
+  explain: Jo offered to help right away. Painting the gate might still take hours. The offer was quick.
+  examples:
+    - text: Jo was [quick to volunteer] for the painting.
+      from: entry
+  play: Mime putting your hand up fast, then painting a fence very slowly. Ask a friend which part was quick.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

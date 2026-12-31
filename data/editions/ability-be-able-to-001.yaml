@@ -1,0 +1,37 @@
+id: ability-be-able-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Will we be able to go?
+  summary: Being able to do something can depend on skill or opportunity.
+  body: We already know how to swim. What we need is an open pool. Other times we really do mean a skill we’ve learned.
+  examples:
+    - text: We’ll [be able to swim] when the pool opens.
+      from: constructed
+    - text: Mina [is able to swim] across the pool now.
+      from: constructed
+teacher:
+  summary: Being able to do something can depend on skill or opportunity.
+  explain: Compare <i>can swim</i> with <i>will be able to swim</i>. The form of <i>be</i> fits the surrounding verbs
+    and <i>able</i> takes a to-infinitival. Context separates opportunity from skill.
+  examples:
+    - text: We’ll [be able to swim] when the pool opens.
+      from: constructed
+  contrasts:
+    - text: Mina [is able to swim] across the pool now.
+      from: constructed
+  activity: Give one swimmer lessons and another a key to the pool. Ask what each is now able to do and why.
+child:
+  hook: What’s keeping us out of the pool?
+  explain: We already know how to swim. What we need is an open pool. Other times we really do mean a skill we’ve
+    learned.
+  examples:
+    - text: We’ll [be able to swim] when the pool opens.
+      from: constructed
+  play: Name something you know how to do but can’t do right here. Say where you’d be able to do it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

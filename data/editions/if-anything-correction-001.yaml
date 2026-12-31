@@ -1,0 +1,37 @@
+id: if-anything-correction-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If anything, it’s louder
+  summary: A speaker can gently turn a comparison around.
+  body: It may sound just the same. But if you can hear a difference, the speaker thinks it goes the other way. A
+    speaker could also volunteer the comparison without anyone asking about the noise.
+  examples:
+    - text: Is the fan quieter? [If anything], it’s louder.
+      from: constructed
+    - text: '[If anything rattles], switch it off.'
+      from: constructed
+teacher:
+  summary: A speaker can gently turn a comparison around.
+  explain: In the reply, <i>if anything</i> qualifies the comparison as a whole. In the instruction <i>anything</i>
+    is the subject of <i>rattles</i>. The first example leaves room for no change.
+  examples:
+    - text: Is the fan quieter? [If anything], it’s louder.
+      from: constructed
+  contrasts:
+    - text: '[If anything rattles], switch it off.'
+      from: constructed
+  activity: Ask whether the fan is definitely louder. Then have pairs reverse a claim about a new recipe.
+child:
+  hook: Did the fan get quieter?
+  explain: It may sound just the same. But if you can hear a difference, the speaker thinks it goes the other way.
+  examples:
+    - text: Is the fan quieter? [If anything], it’s louder.
+      from: constructed
+  play: Say that a bag feels lighter. Ask a friend to disagree gently using <i>if anything</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

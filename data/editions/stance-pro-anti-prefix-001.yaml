@@ -1,0 +1,41 @@
+id: stance-pro-anti-prefix-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two views on a new road
+  summary: The start of a word can tell you which side a group takes.
+  body: People are debating a new road. Both groups are talking about the road. One wants it built and the other
+    wants to stop the plan. The clues are <i>pro-</i> and <i>anti-</i>.
+  examples:
+    - text: The [pro-road] group wants work to begin.
+      from: entry
+    - text: The [anti-road] group wants the plan dropped.
+      from: entry
+teacher:
+  summary: Presents someone or something as supporting the named cause or policy with <i>pro-</i>, or opposing it
+    with <i>anti-</i>.
+  explain: Keep <i>road</i> and <i>group</i> fixed. Changing the prefix reverses the stance attributed to the group.
+    A neutral label such as <i>road committee</i> can identify the topic while leaving views open. The stance reading
+    has limits, as in <i>anti-lock brakes</i>.
+  examples:
+    - text: The [pro-road] group wants work to begin.
+      from: entry
+  contrasts:
+    - text: The [anti-road] group wants the plan dropped.
+      from: entry
+  activity: Stage a debate on a proposed road. Invite students to label two leaflets by stance, then write a heading
+    for a neutral account.
+child:
+  hook: Who wants to build the road?
+  explain: The pro-road group wants the new road. The anti-road group wants to stop the plan. Listen to the start
+    of each word.
+  examples:
+    - text: The [pro-road] group wants work to begin.
+      from: entry
+  play: Draw a sign for each side. Ask a friend to match the signs with the two groups.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

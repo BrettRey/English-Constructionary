@@ -1,0 +1,53 @@
+id: as-many-as-number-001
+name: High and low figures with <i>as many as</i> and <i>as few as</i>
+pattern: <i>as many/few/much/little as</i> + numerical expression, with or without a following noun.
+type: mixed
+meanings:
+  '1':
+    definition: Highlights a figure as high or low relative to expectations or a range of possibilities.
+    details: The same number can be presented as high with <i>many</i> or low with <i>few</i>. For an amount such
+      as a price, compare <i>much</i> and <i>little</i>. A reported figure may be an actual observation or a possibility
+      under a modal. The construction alone does not establish a hard upper or lower limit.
+    examples:
+      - form: sessions with [as many as 50] and [as few as 4] people have occurred.
+        note: The report gives observed attendance extremes.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/May1998_ai98068.txt
+            relation: attests
+            bears-on: attestation
+      - form: The check may be [as little as $40].
+        note: The low figure is a possibility.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2481.txt
+            relation: attests
+            bears-on: attestation
+      - form: At elite academies, it can be [as much as $12,000] per year.
+        note: The high figure is an amount.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3665.txt
+            relation: attests
+            bears-on: attestation
+      - form: One canoe held [as many as ten] people.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: Compare <i>as many seats as guests</i>, where another group supplies the standard.
+  - id: numerical-pp-determiner-001
+    relationship: related-to
+    notes: Compare a limit in <i>up to ten seats</i>. Its contribution differs from presenting ten as a high figure.
+kind:
+  provisional: true
+  projection:
+    target: Switching <i>many</i> and <i>few</i> can reverse the evaluation of the same count without changing the
+      reported number.
+    evidence: OANC provides a contrast within one report and two amount examples. The fixed-count comparison below
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

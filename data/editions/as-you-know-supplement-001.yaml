@@ -1,0 +1,40 @@
+id: as-you-know-supplement-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: As you know
+  summary: A speaker can treat a fact as old news to the listener.
+  body: The coach assumes you’ve heard about the new time. You might reply <i>Actually, nobody told me!</i> without
+    doubting that practice starts early. In the other example the coach leaves room for a mistake about the time.
+  examples:
+    - text: '[As you know], practice starts early.'
+      from: entry
+    - text: '[As far as I know], practice starts early.'
+      from: constructed
+teacher:
+  summary: Ask whose knowledge matters in each sentence.
+  explain: The first speaker treats the information as familiar to the listener. The second qualifies a claim by reference
+    to the speaker’s own knowledge. Move <i>as you know</i> after <i>practice</i> or to the end and compare the three
+    positions.
+  examples:
+    - text: '[As you know], practice starts early.'
+      from: entry
+  contrasts:
+    - text: '[As far as I know], practice starts early.'
+      from: constructed
+  activity: Give partners a change of plan. One assumes the news has spread and the other corrects that assumption
+    while accepting the plan.
+child:
+  hook: Did anyone tell you?
+  explain: Your coach thinks you already know about the early start. You might be hearing the news for the first time.
+  examples:
+    - text: '[As you know], practice starts early.'
+      from: entry
+  play: Start a reminder with <i>As you know</i>. Let a friend pretend the news is a surprise.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

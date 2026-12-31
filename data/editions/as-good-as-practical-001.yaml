@@ -1,0 +1,39 @@
+id: as-good-as-practical-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The game is as good as lost
+  summary: Something can count as settled while there’s still a chance of a different outcome.
+  body: The team could still score. The speaker thinks the odds are so poor that we might as well call it a loss.
+    In the comparison with last year’s team, we’re judging how well the teams play.
+  examples:
+    - text: The game is [as good as lost].
+      from: entry
+    - text: Our team is [as good as last year’s team].
+      from: constructed
+teacher:
+  summary: Ask whether the speaker is judging quality or treating a description as close enough.
+  explain: Try replacing <i>as good as</i> with <i>effectively</i>. It fits the loss example. For the teams, the second
+    team supplies the standard for judging the first. The adverse outcome in the first example helps separate the
+    readings.
+  examples:
+    - text: The game is [as good as lost].
+      from: entry
+  contrasts:
+    - text: Our team is [as good as last year’s team].
+      from: constructed
+  activity: Offer a last-minute goal as a continuation. Ask whether the earlier speaker had ruled out a comeback.
+child:
+  hook: Has the final whistle blown?
+  explain: A team is a long way behind. A fan thinks it has almost no chance. There’s still a little time left to
+    score.
+  examples:
+    - text: The game is [as good as lost].
+      from: entry
+  play: Act out a game where the team that was as good as beaten comes back to win.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

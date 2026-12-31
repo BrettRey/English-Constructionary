@@ -1,0 +1,38 @@
+id: inform-person-of-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Inform someone of a change
+  summary: Who gets the message? Look just after <i>inform</i> or <i>notify</i> in an active sentence.
+  body: The club sends the news and the players receive it. Start with the players instead and the news still
+    follows <i>of</i>.
+  examples:
+    - text: The club [notified the players of a change].
+      from: constructed
+    - text: The players were notified of a change.
+      from: constructed
+teacher:
+  summary: Who gets the message? Look just after <i>inform</i> or <i>notify</i> in an active sentence.
+  explain: Have learners underline the addressee in both versions. It switches from object to subject. Keep the
+    content together with <i>of</i> in both.
+  examples:
+    - text: The club [notified the players of a change].
+      from: constructed
+  contrasts:
+    - text: The players were notified of a change.
+      from: constructed
+  activity: Give each pair a sender, an audience and a timetable change. Ask them to report the message starting
+    first with the sender and then with the audience.
+child:
+  hook: Who got the news?
+  explain: The players did. Look after <i>of</i> to find out what the news was about.
+  examples:
+    - text: The club [notified the players of a change].
+      from: constructed
+  play: Make up a surprise change to a game. Who should the club tell? Put their name after <i>notified</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

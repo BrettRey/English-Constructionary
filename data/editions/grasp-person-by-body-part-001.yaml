@@ -1,0 +1,38 @@
+id: grasp-person-by-body-part-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Take someone by the hand
+  summary: The person being held tells you whose hand it is.
+  body: Read the sentences aloud. You say <i>the hand</i> both times. As soon as you change the name after <i>took</i>,
+    the hand belongs to somebody else.
+  examples:
+    - text: Jo [took Lee by the hand].
+      from: constructed
+    - text: Jo [took Sam by the hand].
+      from: constructed
+teacher:
+  summary: The person being held tells you whose hand it is.
+  explain: Ask who takes hold and whose hand is held. Compare <i>Jo took Lee’s hand</i>. The grammatical object
+    changes from the person to the hand.
+  examples:
+    - text: Jo [took Lee by the hand].
+      from: constructed
+  contrasts:
+    - text: Jo [took Sam by the hand].
+      from: constructed
+  activity: Replace Lee with <i>me</i>, then <i>us</i>. Discuss whose hand or hands the listener imagines and
+    what stays constant in the wording.
+child:
+  hook: Whose hand is Jo holding?
+  explain: Look for the name just after <i>took</i>. It tells you who has a hand in Jo’s hand.
+  examples:
+    - text: Jo [took Lee by the hand].
+      from: constructed
+  play: Draw Jo holding Lee’s hand. Now tell the story with Lee holding Jo by the hand.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

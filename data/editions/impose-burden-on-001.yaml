@@ -1,0 +1,38 @@
+id: impose-burden-on-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Impose a cost on someone
+  summary: Paying for a problem and getting the blame for it are different things.
+  body: Who has to cover the cost in the first sentence? Who gets the blame in the second? The shop appears after
+    <i>on</i> both times, but the verbs give it different roles.
+  examples:
+    - text: The new rule [imposed an extra cost on the shop].
+      from: constructed
+    - text: The council blamed the extra cost on the shop.
+      from: constructed
+teacher:
+  summary: Paying for a problem and getting the blame for it are different things.
+  explain: Mark the burden and the party that bears it. Ask whether <i>The shop did nothing wrong</i> fits the
+    first sentence and whether the second one reports a payment.
+  examples:
+    - text: The new rule [imposed an extra cost on the shop].
+      from: constructed
+  contrasts:
+    - text: The council blamed the extra cost on the shop.
+      from: constructed
+  activity: Have groups write a short story in which a delay imposes costs on one team and a different team gets
+    the blame.
+child:
+  hook: Does the shop have to pay more?
+  explain: Yes. The rule makes things cost more for the shop. The shop might have done everything right.
+  examples:
+    - text: The new rule [imposed an extra cost on the shop].
+      from: constructed
+  play: Invent a rule that makes a club buy more supplies. Finish <i>The rule imposed an extra cost on…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

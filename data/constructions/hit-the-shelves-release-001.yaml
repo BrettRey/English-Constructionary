@@ -1,0 +1,56 @@
+id: hit-the-shelves-release-001
+name: Release with <i>hit the shelves</i>, <i>the newsstands</i> or <i>the streets</i>
+pattern: Publication or product as subject + hit + direct object the shelves, the newsstands or the streets.
+type: mixed
+meanings:
+  '1':
+    definition: Marks the point at which a work or product becomes available to the public.
+    details: The location can stand for a channel of distribution without identifying particular shelves or streets.
+      <i>The book hit the shelves in May</i> can report a release date. With a moving object such as a ball, a collision
+      is possible instead. A person hitting the shops to make purchases falls outside this entry.
+    examples:
+      - form: But when that next book does [hit the shelves], I'll pick it up and remember this exchange with pleasure.
+        note: The writer anticipates the opportunity to obtain a copy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3300.txt
+            relation: attests
+            bears-on: attestation
+      - form: when the actual magazine [hits the newsstands].
+        note: The release concerns a magazine.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3315.txt
+            relation: attests
+            bears-on: attestation
+      - form: after the Times story [hit the streets].
+        note: The story is the item reaching the public.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2069.txt
+            relation: attests
+            bears-on: attestation
+      - form: The new comic [hit the shelves] on Friday.
+        note: Constructed illustration.
+      - form: A ball [hit the shelves] on Friday.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: monotransitive-vp-001
+    relationship: related-to
+    notes: The distribution expression is a direct object despite its association with a place.
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: The definite NP can evoke a conventional activity without picking out a particular set of shelves. Whether
+      the two uses have the same analysis remains open.
+kind:
+  provisional: true
+  projection:
+    target: The frame allows a date of publication to answer <i>When?</i> even when the speaker cannot identify
+      particular shelves or streets.
+    evidence: OANC gives three ways to describe the appearance of publications. The collision reading provides a
+      constructed contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

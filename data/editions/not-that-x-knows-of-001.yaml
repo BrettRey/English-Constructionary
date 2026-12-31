@@ -1,0 +1,36 @@
+id: not-that-x-knows-of-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not that I know of
+  summary: A careful negative answer leaves room for news.
+  body: I haven’t heard about a call. Someone might have called while I was out. I could find out later.
+  examples:
+    - text: “Has anyone called?” “[Not that I know of.]”
+      from: constructed
+    - text: “Has anyone called?” “No.”
+      from: constructed
+teacher:
+  summary: A careful negative answer leaves room for news.
+  explain: The qualification limits the answer to the speaker’s knowledge. A later report of a call is compatible
+    with the original answer. Compare <i>Not that we know of</i> for a group.
+  examples:
+    - text: “Has anyone called?” “[Not that I know of.]”
+      from: constructed
+  contrasts:
+    - text: “Has anyone called?” “No.”
+      from: constructed
+  activity: Introduce a missed call after each answer. Ask which speaker needs to correct their earlier claim.
+child:
+  hook: Did anyone call while you were out?
+  explain: I haven’t heard about a call. Someone might have called while I was out. I could find out later.
+  examples:
+    - text: “Has anyone called?” “[Not that I know of.]”
+      from: constructed
+  play: Put a toy behind your back. Ask a friend who can’t see it if anything is hidden there. Try a careful answer.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

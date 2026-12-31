@@ -1,0 +1,41 @@
+id: if-not-for-001
+name: Counterfactual <i>if not for X</i>
+pattern: <i>If not for</i> + NP as an adjunct to a remote consequence.
+type: mixed
+meanings:
+  '1':
+    definition: Asks what would hold in the absence of an actual factor.
+    details: The factor can prevent an outcome or make it possible. Compare <i>if it weren’t for</i> and past <i>if
+      it hadn’t been for</i>. The short form leaves the time to context. No particular ellipsis analysis is assumed.
+    examples:
+      - form: It might pass for deserted, [if not for the peacocks and pheasants who inhabit the botanical gardens,
+          and the visitors strolling amidst the palms and rhododendrons].
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToItaly.txt
+            relation: attests
+            bears-on: attestation
+      - form: weather systems would form inside [if not for the high-tech fiberglass and Teflon double skin].
+        note: The covering prevents the imagined outcome.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3619.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[If not for the map], we would have got lost.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-not-escalation-001
+    relationship: related-to
+    notes: In <i>good if not great</i> a stronger description is entertained. There is no imagined removal of a factor.
+kind:
+  provisional: true
+  projection:
+    target: The phrase can single out an obstacle or a safeguard without a verb marking tense inside it.
+    evidence: The guidebook and magazine give remote consequences with different modals. The past interpretation is
+      illustrated by the constructed map example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

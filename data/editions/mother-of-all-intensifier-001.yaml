@@ -1,0 +1,37 @@
+id: mother-of-all-intensifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The mother of all storms
+  summary: A speaker picks out an extreme example of its kind.
+  body: Picture rain coming sideways and trees bending in the wind. This storm stands out even beside other big storms.
+  examples:
+    - text: We got caught in [the mother of all storms].
+      from: constructed
+    - text: We faced [the mother of all puzzles].
+      from: constructed
+teacher:
+  summary: A speaker picks out an extreme example of its kind.
+  explain: The plural after <i>all</i> sets the comparison class. The property that makes the example extreme depends
+    on that class. A puzzle might stand out for difficulty and a storm for force.
+  examples:
+    - text: We got caught in [the mother of all storms].
+      from: constructed
+  contrasts:
+    - text: We faced [the mother of all puzzles].
+      from: constructed
+  activity: Collect several nouns and ask what would count as extreme for each. Contrast a literal family description.
+child:
+  hook: How wild was that storm?
+  explain: Picture rain coming sideways and trees bending in the wind. This storm stands out even beside other big
+    storms.
+  examples:
+    - text: We got caught in [the mother of all storms].
+      from: constructed
+  play: Invent the mother of all sandwiches. Tell a friend what makes it so special.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

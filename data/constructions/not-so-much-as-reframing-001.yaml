@@ -1,0 +1,57 @@
+id: not-so-much-as-reframing-001
+name: Reframing with <i>not so much X as Y</i>
+pattern: <i>Not so much</i> + first description + <i>as</i> + competing description.
+type: mixed
+meanings:
+  '1':
+    definition: Offers the second description as a better account of what matters in the situation.
+    details: The speaker can grant some relevance to the first description. The alternatives may identify the problem,
+      a motive or a reason. Compare <i>They objected not so much to the idea as to the cost</i>. The objection to
+      the idea need not be wholly withdrawn. This entry concerns the paired alternatives, leaving aside <i>didn’t
+      so much as wave</i>.
+    examples:
+      - form: Here the potential problem is [not so much excessive spending as excessive caution]
+        note: The writer revises the diagnosis.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2052.txt
+            relation: attests
+            bears-on: attestation
+      - form: dislike people like me [not so much for our conclusions as for our style]
+        note: The proposed reasons both begin with <i>for</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1911.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[not so much to embarrass Giuliani on the homeless issue as to bait him into an angry outburst].'
+        note: The alternatives identify motives.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4301.txt
+            relation: attests
+            bears-on: attestation
+      - form: It’s [not so much the climb as the heat] that worries me.
+        note: Constructed illustration.
+      - form: It’s [not the climb but the heat] that worries me.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: corrective-but-coordination-001
+    relationship: related-to
+    notes: <i>Not X but Y</i> can reject the first description outright. The paired <i>as</i> form leaves more room
+      for the first one.
+  - id: metalinguistic-more-than-001
+    relationship: related-to
+    notes: The two patterns can recommend a better description. Here the recommended description comes last.
+kind:
+  provisional: true
+  projection:
+    target: An acknowledgment that the first consideration also matters can be compatible with recommending the second
+      as a better diagnosis.
+    evidence: OANC attests three kinds of competing descriptions. The test of retaining the first one is an interpretation
+      proposed for the constructed example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

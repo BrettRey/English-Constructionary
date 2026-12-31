@@ -1,0 +1,52 @@
+id: by-far-superlative-001
+name: A large margin with <i>by far the best</i>
+pattern: <i>by far</i> before <i>the</i> + superlative.
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes the gap between the extreme member and its nearest rival on the relevant scale.
+    details: A small lead can decide which tower is tallest. Adding <i>by far</i> presents that lead as substantial,
+      without specifying its size. The direction of the scale comes from the superlative, as in <i>by far the easiest</i>
+      and <i>by far the worst</i>.
+    examples:
+      - form: '[By far the largest] feature of the park is Kunming Lake.'
+        note: The comparison concerns size.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/China-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: For ordering, Politics and Prose was [by far the easiest].
+        note: The domain is restricted to ordering.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2411.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[By far the worst] bar we tried.'
+        note: The judgement is adverse.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3884.txt
+            relation: attests
+            bears-on: attestation
+      - form: The red tower was [by far the tallest].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: The superlative gives the ranking. The extra expression draws attention to the margin.
+  - id: differential-measure-comparative-001
+    relationship: related-to
+    notes: A phrase such as <i>ten metres taller</i> gives an explicit difference between heights.
+kind:
+  provisional: true
+  projection:
+    target: The ranking can stay constant when <i>by far</i> is removed, while the commitment to a large margin drops
+      out.
+    evidence: OANC attests the position before <i>the</i>. The comparison of a small lead and a large one is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

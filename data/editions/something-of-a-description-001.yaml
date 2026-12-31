@@ -1,0 +1,40 @@
+id: something-of-a-description-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Something of an expert
+  summary: You can give someone credit for knowing a subject and leave open how much they know.
+  body: Jo can name the birds by their songs. Calling Jo <i>something of an expert</i> lets you try out the word
+    <i>expert</i>. Without the opening words you give Jo the title outright.
+  examples:
+    - text: Jo is [something of an expert] on birds.
+      from: entry
+    - text: Jo is [an expert] on birds.
+      from: entry
+teacher:
+  summary: Offers a description with some reservation about how fully it applies.
+  explain: Ask which speaker leaves more room for debate about the label. <i>Something of</i> can qualify how far
+    the description applies. The article still goes with the following singular expression, as in <i>something of
+    a puzzle</i>.
+  examples:
+    - text: Jo is [something of an expert] on birds.
+      from: entry
+  contrasts:
+    - text: Jo is [an expert] on birds.
+      from: entry
+  activity: Give learners brief descriptions of people’s hobbies. Let them try a label first on its own and then
+    with <i>something of</i>. Ask what further evidence would make them drop the qualification.
+child:
+  hook: Can Jo name every bird?
+  explain: Jo knows a lot about birds. You might call Jo <i>something of an expert</i> while you’re still wondering
+    how many birds Jo can name.
+  examples:
+    - text: Jo is [something of an expert] on birds.
+      from: entry
+  play: Think of a skill a friend has been practising. Try out a title for your friend with <i>something of a</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

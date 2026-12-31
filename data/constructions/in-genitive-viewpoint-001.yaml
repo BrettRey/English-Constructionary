@@ -1,0 +1,46 @@
+id: in-genitive-viewpoint-001
+name: Viewpoint with <i>in my view</i> or <i>in my opinion</i>
+pattern: PP[<i>in</i> + genitive + <i>view</i> or <i>opinion</i>] framing a claim or question
+type: mixed
+meanings:
+  '1':
+    definition: Identifies whose judgment is being reported or requested.
+    details: The person identified by the genitive can differ from the speaker and from the subject of the clause.
+      With <i>your</i>, a question can solicit the addressee’s judgment. The same words can also occur inside the
+      complementation of another expression, as in <i>confidence in her opinion</i>.
+    examples:
+      - form: '[In his view], this includes all kinds of public service.'
+        note: The reporter attributes an interpretation to someone else.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3715.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In your opinion], what exactly is the "counterculture" today?'
+        note: The question solicits an assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3427.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In Jo’s view], the path is safe.'
+        note: Constructed illustration.
+      - form: '[In my opinion], the path is safe.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: if-you-ask-me-001
+    relationship: related-to
+    notes: The speaker can volunteer a personal assessment with either <i>if you ask me</i> or <i>in my view</i>.
+      The viewpoint phrase also allows another person as source.
+kind:
+  provisional: true
+  projection:
+    target: Changing the genitive can change who is answerable for an assessment while the rest of the claim remains
+      fixed.
+    evidence: Both the reported assessment and the direct question are attested. The fixed-clause comparison tests
+      how the source changes.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

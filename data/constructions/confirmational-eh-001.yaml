@@ -1,0 +1,58 @@
+id: confirmational-eh-001
+name: Checking with final <i>eh</i>
+pattern: Declarative clause + final eh in a request for confirmation
+type: mixed
+meanings:
+  '1':
+    definition: Asks a listener to confirm a claim or to indicate awareness of something the speaker already knows.
+    details: In informal Canadian English the speaker can ask whether the listener owns a new dog. A speaker talking
+      about their own dog can instead check whether the listener has noticed it. The same <i>eh</i> fits both
+      subjects. Narrative uses and uses with imperatives are outside this entry.
+    examples:
+      - form: You have a new dog, [eh]?
+        note: The listener can confirm ownership.
+        grounds:
+          - source: ygdp-canadian-eh
+            locator: Example (18), attributed to Wiltschko and Heim (2016, p. 334)
+            relation: cites
+            bears-on: attestation
+      - form: I have a new dog, [eh]?
+        note: The speaker can check whether the listener has noticed.
+        grounds:
+          - source: ygdp-canadian-eh
+            locator: Example (19), attributed to Wiltschko and Heim (2016, p. 334)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: tag-question-001
+    relationship: related-to
+    notes: An auxiliary and pronoun in a tag such as <i>don’t you?</i> can vary with the main clause. The form
+      <i>eh</i> stays fixed.
+  - id: question-001
+    relationship: related-to
+    notes: The declarative anchor can be used to seek confirmation without rearranging the words in it.
+grounds:
+  - source: ygdp-canadian-eh
+    locator: As a confirmational, examples (6)–(7), and Special confirmational use, examples (18)–(20)
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-canadian-eh
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Reported across Canada, especially in informal speech. Related uses occur outside Canada. The range
+      of uses can differ between varieties.
+kind:
+  provisional: true
+  projection:
+    target: When the speaker already knows the fact, an answer acknowledging awareness can satisfy the request.
+    evidence: Yale contrasts confirmation of a fact with confirmation of the listener’s awareness and compares
+      the fixed form with clausal tags.
+    confidence: medium
+  variation:
+    speaker_variation: Reported across Canada, especially in informal speech. Related uses occur outside Canada.
+      The range of uses can differ between varieties.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

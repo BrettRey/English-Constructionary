@@ -1,0 +1,47 @@
+id: preposition-stranding-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who did Jo vote for?
+  summary: A preposition can stay behind when the person or thing that goes with it comes earlier.
+  body: >-
+    Answer <i>Who did Jo vote for?</i> with a name. In the reply <i>Jo voted for Sam</i>, that name comes
+    after <i>for</i>. The question puts <i>who</i> up front and leaves <i>for</i> behind. You can hear the
+    same separation in <i>a bench to sit on</i>.
+  examples:
+    - text: '[Who did Jo vote for?]'
+      from: entry
+    - text: We need [a bench to sit on].
+      from: constructed
+teacher:
+  summary: A preposition can stay behind when the person or thing that goes with it comes earlier.
+  explain: >-
+    Start with <i>Jo voted for Sam</i>. The object of <i>for</i> is the person the question asks about.
+    English allows the whole phrase <i>for whom</i> at the front here too. Try adding <i>in the election</i>
+    at the end to show why “stranded” needn’t mean “last”.
+  examples:
+    - text: '[Who did Jo vote for?]'
+      from: entry
+  contrasts:
+    - text: '[For whom did Jo vote?]'
+      from: entry
+  activity: >-
+    Give pairs a reply like <i>Lee sat on the blue chair</i>. Ask for a question beginning with <i>Which
+    chair</i>. Have them point to the word that stays behind.
+child:
+  hook: Who is the present for?
+  explain: >-
+    Say <i>The present is for Jo</i>. Now ask who will get it. The word <i>who</i> goes all the way to the
+    front and <i>for</i> stays behind.
+  examples:
+    - text: '[Who is the present for?]'
+      from: constructed
+  play: >-
+    Wrap an empty box. Ask the question, then answer with a friend’s name. Listen for the word just before the
+    name.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

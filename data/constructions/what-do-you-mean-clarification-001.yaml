@@ -1,0 +1,51 @@
+id: what-do-you-mean-clarification-001
+name: Asking for clarification with <i>What do you mean?</i>
+pattern: prior turn + <i>what do you mean</i> + optional words picked up from the prior turn
+type: pragmatic
+meanings:
+  '1':
+    definition: Asks a speaker to explain what they intended, sometimes singling out particular words.
+    details: A listener can leave the source of difficulty implicit or repeat enough of it to focus the request.
+      A definition or a concrete example may help. The same wording can also challenge a remark. The examples
+      here illustrate clarification and leave the boundary with challenge open.
+    examples:
+      - form: '[what do you mean] um deliberate childbirth by surrogate mother'
+        note: Switchboard t23 (A). B uses <i>surrogacy</i> in t22 and explains it in t24. A quotes none of
+          B’s words.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2145-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: they get people to do it for them yeah [what do you mean they get people]
+        note: Switchboard t85 (A). A repeats part of B’s t84. B describes a possible arrangement in t86.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2853-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The game is off.” “[What do you mean, off?]” “We can’t play today.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-repair-001
+    relationship: related-to
+    notes: Simply repeating a missed expression can resolve <i>What?</i>. A question about the sense of the
+      expression can survive repetition.
+  - id: how-so-elaboration-001
+    relationship: related-to
+    notes: A request for grounds can concern a claim whose wording is already clear.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: The requested interpretation remains open.
+kind:
+  provisional: true
+  projection:
+    target: Repeating a stretch after <i>mean</i> directs attention to that stretch. A paraphrase or an illustration
+      can resolve the difficulty even if the listener heard the original wording accurately.
+    evidence: The two Switchboard exchanges contrast a bare request followed by a definition and a selective
+      pickup followed by a scenario. They do not establish a separate syntax for the quoted stretch.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

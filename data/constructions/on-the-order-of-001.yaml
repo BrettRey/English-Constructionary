@@ -1,0 +1,68 @@
+id: on-the-order-of-001
+name: Rough scale or benchmark with <i>on the order of</i>
+pattern: <i>On the order of</i> followed by a quantity, or by an example used for comparison.
+type: mixed
+meanings:
+  '1':
+    definition: Gives a rough magnitude without committing to the exact number.
+    details: The expression can precede a numeral directly or follow <i>something</i>. Context supplies the relevant
+      precision. A report of <i>on the order of a thousand</i> does not itself specify an error interval. The function
+      and internal constituency of the numerical expression are left open.
+    examples:
+      - form: Both families contain [on the order of 100] copies genome-wide.
+        note: The number gives an approximate scale.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/gb-2002-3-10-research0053.txt
+            relation: attests
+            bears-on: attestation
+      - form: my wife has estimated that I own something [on the order of 14,000] books
+        note: The expression follows <i>something</i> in a report of an estimate.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2048.txt
+            relation: attests
+            bears-on: attestation
+      - form: The hall holds [on the order of a thousand] people.
+        note: Constructed illustration.
+  '2':
+    definition: Provides a benchmark for the kind or standing of something.
+    details: The comparison can appeal to the stature of a recognized work or simply offer a possible wording. The
+      reference example need not itself be selected.
+    examples:
+      - form: You treat The Green Mile as if it's a humanist milestone [on the order of To Kill a Mockingbird] .
+        note: The second work supplies a benchmark.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4200.txt
+            relation: attests
+            bears-on: attestation
+      - form: The likeliest payoff is a slogan [on the order of "Get it Over."]
+        note: The quoted words illustrate the sort of slogan envisaged.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2364.txt
+            relation: attests
+            bears-on: attestation
+      - form: We need a slogan [on the order of “Let’s go!”]
+        note: Constructed comparison.
+relatedConstructions:
+  - id: numerical-pp-determiner-001
+    relationship: related-to
+    notes: In the quantity reading compare <i>about a hundred copies</i>. Similarity in meaning does not establish
+      the same syntax.
+  - id: the-likes-of-exemplars-001
+    relationship: related-to
+    notes: The non-numerical reading can evoke a class or level through a salient example.
+kind:
+  provisional: true
+  projection:
+    target: With a quantity, a nearby value can be compatible with the report. With a quoted slogan, different words
+      can realize the sort of example envisaged.
+    evidence: OANC includes two estimates and two qualitative comparisons. The shared entry is a lookup decision
+      and leaves a possible structural difference open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

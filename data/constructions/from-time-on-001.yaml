@@ -1,0 +1,55 @@
+id: from-time-on-001
+name: Starting point with <i>from X on</i>
+pattern: Temporal adjunct <i>from</i> + time expression + <i>on</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Sets a starting point and extends the claim over a following stretch whose endpoint the expression
+      leaves open.
+    details: <i>Now</i> can anchor a new practice to the moment of speaking. <i>Then</i> and <i>that moment</i>
+      can refer back to an event in a story. What continues may be a habit with gaps between occasions. The expression
+      itself supplies no final date.
+    examples:
+      - form: '[From now on], I''ll be traveling with Lonely Planet and Insight.'
+        note: The writer announces a practice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3582.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[From then on] I could see the bird in two ways'
+        note: A point in the narrative anchors the change.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2955.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[from that moment on], their interpretations of events diverge'
+        note: The anchor can be an NP.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3042.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[From then on], we took coats on our walks.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: since-time-anchor-001
+    relationship: related-to
+    notes: <i>Since then</i> can look back at an interval from a later time. <i>From then on</i> directs attention
+      forward from the starting point.
+  - id: until-time-boundary-001
+    relationship: related-to
+    notes: An <i>until</i> adjunct can supply an endpoint instead.
+kind:
+  provisional: true
+  projection:
+    target: The expression can set a new practice in force across separate occasions even when the underlying
+      activity is intermittent.
+    evidence: The travel example suggests separate occasions. A continuing ability and a narrative development
+      illustrate other possible hosts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

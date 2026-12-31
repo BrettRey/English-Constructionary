@@ -1,0 +1,39 @@
+id: if-you-ask-me-001
+name: Personal verdict with <i>if you ask me</i>
+pattern: Parenthetical <i>if you ask me</i> with an assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an assessment as the speaker’s own opinion.
+    details: The assessment can be volunteered. The speaker can even add the expression after delivering the verdict,
+      without leaving any action for the listener to perform.
+    examples:
+      - form: '[If you ask me], this fire thing isn''t gonna last.'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4431.txt
+            relation: attests
+            bears-on: attestation
+      - form: The real victim in all this, [if you ask me]!
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_969.txt
+            relation: attests
+            bears-on: attestation
+      - form: It needs salt, [if you ask me].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: In <i>I’ll explain if you ask me</i> the request can still be a prerequisite.
+kind:
+  provisional: true
+  projection:
+    target: An unsolicited verdict can be complete even if the addressee never asks a question.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

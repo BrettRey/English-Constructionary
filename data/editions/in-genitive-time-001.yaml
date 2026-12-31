@@ -1,0 +1,39 @@
+id: in-genitive-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In a week’s time
+  summary: A week can tell us how far away an event is.
+  body: We have a week to wait until the play opens. We could also say <i>in a week</i>. With a task like building
+    the stage, a week might tell us how long the work takes instead.
+  examples:
+    - text: The play opens [in a week’s time].
+      from: constructed
+    - text: We can build the stage [in a week’s time].
+      from: constructed
+teacher:
+  summary: A week can tell us how far away an event is.
+  explain: Use an onset such as <i>opens</i> to bring out the delay reading. In the second example ask whether
+    a week is enough to complete the work. Compare the genitive in <i>a week’s time</i> with the plain form in
+    <i>in a week</i>.
+  examples:
+    - text: The play opens [in a week’s time].
+      from: constructed
+  contrasts:
+    - text: We can build the stage [in a week’s time].
+      from: constructed
+  activity: Draw a line for building the stage and a star for opening night. Show two different jobs the same
+    measure can do.
+child:
+  hook: How long until opening night?
+  explain: Wait a week and the play will open. That tells us when it starts. It could be a very short play.
+  examples:
+    - text: The play opens [in a week’s time].
+      from: constructed
+  play: Circle today on a calendar. Find the day you mean by <i>in a week’s time</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

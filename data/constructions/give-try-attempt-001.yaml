@@ -1,0 +1,49 @@
+id: give-try-attempt-001
+name: Trying something with <i>give it a try</i>
+pattern: VP[<i>give</i> + NP identifying what is tried + NP headed by <i>try</i>, <i>go</i> or <i>whirl</i>]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an attempt at an activity or a trial of something as a bounded event.
+    details: In <i>give the recipe a try</i> the subject tries the recipe. The recipe is the proposed course of
+      action or the item tested. In <i>give Jo a chance</i> it can be Jo who acts. <i>Give it a whirl</i> need involve
+      no rotation. The extension to <i>go</i> remains provisional.
+    examples:
+      - form: I'll [give it a try].
+        note: The proposed activity is growing a beard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3423.txt
+            relation: attests
+            bears-on: attestation
+      - form: Grace Kelly and Audrey Hepburn [gave it a whirl]
+        note: The two people in subject function are the ones who tried it.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3095.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [gave the recipe a try].
+        note: Constructed illustration.
+      - form: Jo [gave Kim a chance] to cook.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: give-event-ditransitive-001
+    relationship: related-to
+    notes: Compare <i>give Jo a call</i>. Jo is the intended recipient. The recipe in <i>give the recipe a try</i>
+      is what the cook tries.
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The second object supplies the attempt reading.
+kind:
+  provisional: true
+  projection:
+    target: A proposed course of action can occupy the first object position without a recipient taking possession
+      of anything. The subject makes the attempt.
+    evidence: The OANC tokens have <i>it</i> and two different event nouns. A full NP in place of <i>it</i> is illustrated
+      by the constructed recipe example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

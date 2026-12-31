@@ -1,0 +1,39 @@
+id: all-too-degree-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: All too easy to forget
+  summary: Something can be easier than we’d like.
+  body: If a tiny key slips out of your pocket, you may have trouble finding it again. The owner wishes losing it
+    took more effort. Saying it’s very easy to find gives the ease a happier role.
+  examples:
+    - text: The key is [all too easy to lose].
+      from: entry
+    - text: The key is [very easy to find].
+      from: constructed
+teacher:
+  summary: Separate the size of the degree from the speaker’s attitude.
+  explain: Try <i>very easy to lose</i> and <i>all too easy to lose</i>. Both convey ease. The second draws attention
+    to the risk. An adverb also fits, as in <i>The lock jams all too often</i>.
+  examples:
+    - text: The key is [all too easy to lose].
+      from: entry
+  contrasts:
+    - text: The key is [very easy to find].
+      from: constructed
+  activity: Write a delighted and a worried comment about an app that makes buying things easy. Which comment suits
+    <i>all too easy</i>?
+child:
+  hook: What’s wrong with easy?
+  explain: A tiny key can be very easy to lose. That’s bad news. The words <i>all too</i> help you hear why the owner
+    is worried.
+  examples:
+    - text: The key is [all too easy to lose].
+      from: entry
+  play: Find something in a picture that would be all too easy to drop.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,55 @@
+id: mind-you-qualification-001
+name: Qualification with <i>mind you</i>
+pattern: Parenthetical <i>mind you</i> before, within or after a qualifying remark.
+type: pragmatic
+meanings:
+  '1':
+    definition: Calls attention to a qualification that may change the impression left by the preceding talk.
+    details: The qualification can block a conclusion the speaker anticipates or call attention to a complication.
+      Compare <i>I’ll mind you while Dad shops</i>, where <i>you</i> identifies the person to be looked after.
+      The internal syntax of the parenthetical is left open.
+    examples:
+      - form: I'm not a defeatist, [mind you]. Measured optimism is warranted.
+        note: The writer qualifies an earlier warning about HIV.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2080.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Mind you], it was difficult to find a restaurant in the first place, the word for restaurant
+          being étterem in Hungarian.'
+        note: The writer has just reported recognizing a word on a Hungarian menu.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: These are not, [mind you], actual existing bridges
+        note: The phrase interrupts a description of bridges.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3477.txt
+            relation: attests
+            bears-on: attestation
+      - form: The beach is lovely. [Mind you], it’s a long walk.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: not-that-denial-001
+    relationship: related-to
+    notes: <i>Not that</i> can explicitly deny a possible inference. A <i>mind you</i> qualification can do that
+      or simply add a complication.
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: Both invite the listener to allow for another consideration.
+kind:
+  provisional: true
+  projection:
+    target: The preceding point can remain true after a qualification that changes the listener’s assessment of
+      it.
+    evidence: The OANC excerpts attest different positions, including an explicit denial and a complication in
+      a travel anecdote.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

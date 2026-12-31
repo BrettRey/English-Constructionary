@@ -1,0 +1,38 @@
+id: on-genitive-own-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On our own
+  summary: People can work together and still do something on their own.
+  body: The children helped each other build the fort. Nobody outside the group helped. In the second sentence,
+    <i>our own land</i> tells us where the fort went and leaves the question of help open.
+  examples:
+    - text: We built the fort [on our own].
+      from: entry
+    - text: We built the fort [on our own land].
+      from: entry
+teacher:
+  summary: Presents a person or group as acting or being without relevant help or company.
+  explain: The first phrase can mean without outside help. <i>On my own</i> can also mean alone. In the second sentence
+    <i>land</i> is part of the phrase, and a location is supplied. Check what context makes each reading available.
+  examples:
+    - text: We built the fort [on our own].
+      from: entry
+  contrasts:
+    - text: We built the fort [on our own land].
+      from: entry
+  activity: Ask whether visitors could watch someone solve a puzzle on their own. Then ask what would change if
+    the visitors supplied clues.
+child:
+  hook: Could two friends build a fort on their own?
+  explain: Yes. Each friend can help the other. They can say <i>We did it on our own</i> if nobody else helped.
+  examples:
+    - text: We built the fort [on our own].
+      from: entry
+  play: Tell a friend about something your team did on its own. Name the people who were part of the team.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

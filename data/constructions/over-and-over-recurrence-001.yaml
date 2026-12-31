@@ -1,0 +1,56 @@
+id: over-and-over-recurrence-001
+name: Recurrence with <i>over and over</i> and <i>again and again</i>
+pattern: Adjunct <i>over and over</i>, <i>over and over again</i> or <i>again and again</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an event or situation as recurring on an open series of occasions.
+    details: The word <i>again</i> can be added after the repeated <i>over</i>. Repeating <i>again</i> itself with
+      <i>and</i> gives a related way of presenting recurrence. A single <i>again</i> can describe just one return
+      to a previous activity. The longer forms invite the listener to picture a series.
+    examples:
+      - form: You can hear it [over and over] by clicking repeatedly.
+        note: Each click offers a new hearing.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3363.txt
+            relation: attests
+            bears-on: attestation
+      - form: making the same mistakes [over and over again].
+        note: The longer form includes final <i>again</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3944.txt
+            relation: attests
+            bears-on: attestation
+      - form: the problem surfaces in her interviews [again and again].
+        note: The same issue recurs across interviews.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3812.txt
+            relation: attests
+            bears-on: attestation
+      - form: We played the song [over and over].
+        note: Constructed illustration.
+      - form: We played the song again.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: verb-and-repetition-001
+    relationship: related-to
+    notes: <i>Waited and waited</i> can present a single long wait. <i>Had to wait over and over</i> invites a reading
+      with distinct waits.
+  - id: coordination-001
+    relationship: related-to
+    notes: The repeated items flank <i>and</i>. The recurrence reading depends on the particular words used.
+kind:
+  provisional: true
+  projection:
+    target: In a context with a single replay, <i>again</i> can describe the replay directly. <i>Over and over</i>
+      invites further replays.
+    evidence: OANC attests all three expressions. The one-replay comparison is constructed. The grouping is based
+      on interpretation and leaves internal structure open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

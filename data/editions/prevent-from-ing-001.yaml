@@ -1,0 +1,40 @@
+id: prevent-from-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Keep it from running
+  summary: A single word can change what happens to an engine.
+  body: The fault stopped the engine from working. The battery helped it run on. In each example the engine does
+    the running, if any. Watch for <i>from</i> to spot the obstacle.
+  examples:
+    - text: The fault [kept the engine from running].
+      from: entry
+    - text: The battery [kept the engine running].
+      from: entry
+  try: Try <i>kept the ball rolling</i> and <i>kept the ball from rolling</i>. Which one fits a block in its path?
+teacher:
+  summary: Compare prevention with continuation using the same object.
+  explain: The object of <i>keep</i> identifies what might run. The <i>from</i> phrase introduces the blocked event.
+    In the version without <i>from</i>, running continues. A report of an attempt to prevent the event leaves success
+    open.
+  examples:
+    - text: The fault [kept the engine from running].
+      from: entry
+  contrasts:
+    - text: The battery [kept the engine running].
+      from: entry
+  activity: Have students write captions for a doorstop that keeps a door from closing and a spring that keeps it
+    closing after each use.
+child:
+  hook: Is the engine running?
+  explain: A fault can keep the engine from running. A battery can keep it running. Listen for <i>from</i>.
+  examples:
+    - text: The fault [kept the engine from running].
+      from: entry
+  play: Roll a ball. Put a book in its path. Tell someone what kept it from rolling farther.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

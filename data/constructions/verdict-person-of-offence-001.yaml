@@ -1,0 +1,55 @@
+id: verdict-person-of-offence-001
+name: Verdict with <i>acquit</i> or <i>convict X of Y</i>
+pattern: VP[acquit or convict + Od:NP denoting accused party + PP[of + NP or gerund-participial clause denoting
+  alleged offence]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the party judged and the charge at issue, with opposite outcomes distinguished by the
+      verb.
+    details: The same <i>of</i> phrase can name the charge after either verb. <i>Convict</i> reports a finding
+      of guilt. <i>Acquit</i> reports a not-guilty verdict. An accusation or suspicion can also take this form
+      without reporting a decision.
+    examples:
+      - form: jurors who [acquitted him of tax fraud]
+        note: A noun phrase names the charge.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3620.txt
+            relation: attests
+            bears-on: attestation
+      - form: The Senate has not yet [convicted any members of violating this rule].
+        note: A gerund-participial clause specifies the conduct. Negation has scope over the verdict.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4365.txt
+            relation: attests
+            bears-on: attestation
+      - form: The jury [acquitted Jo of theft].
+        note: Constructed illustration.
+      - form: The jury [convicted Jo of theft].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: blame-alternation-001
+    relationship: related-to
+    notes: Assigning blame need involve no formal decision.
+  - id: inform-person-of-content-001
+    relationship: related-to
+    notes: In <i>informed Jo of the charge</i>, Jo receives information. The sentence gives no verdict.
+grounds:
+  - source: cobuild-v-acquit-and-convict
+    locator: Verb list and discussion of the acquit and convict group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Changing only the verdict verb can reverse the reported outcome while retaining the same party and
+      the same description of the charge.
+    evidence: The COBUILD discussion covers the two verdict verbs alongside accusation and suspicion. Corpus examples
+      illustrate both complement forms. The controlled reversal is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,48 @@
+id: to-genitive-credit-001
+name: Approval with <i>to someone’s credit</i>
+pattern: Supplementary <i>to</i> + genitive + <i>credit</i> accompanying a report of an action or fact
+type: mixed
+meanings:
+  '1':
+    definition: Presents a fact as reflecting favourably on the person or group identified by the genitive.
+    details: The speaker can praise a particular action while criticizing the same person on other grounds. In <i>Jo
+      has two inventions to her credit</i> the phrase instead helps attribute achievements to Jo. A separate approving
+      comment need make no such inventory.
+    examples:
+      - form: He did, [to his credit], write back.
+        note: The speaker approves of the reply.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1928.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To its credit], the Daily News sued'
+        note: The newspaper is the party receiving credit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4309.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To her credit], Jo admitted the mistake.'
+        note: Constructed illustration.
+      - form: '[In her view], admitting the mistake was wise.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: evaluative-sentence-adverb-001
+    relationship: related-to
+    notes: A supplementary evaluation can accompany a report. The genitive here identifies the party whose standing
+      benefits.
+  - id: in-genitive-viewpoint-001
+    relationship: related-to
+    notes: <i>In her view</i> identifies the source of a judgment. <i>To her credit</i> identifies the person praised.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can praise the person named by the genitive without attributing any opinion to that person.
+    evidence: The two cited comments occur in different positions. The viewpoint contrast tests which role the genitive
+      supplies.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

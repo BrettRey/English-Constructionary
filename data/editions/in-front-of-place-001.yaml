@@ -1,0 +1,40 @@
+id: in-front-of-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In front of the bus
+  summary: A tiny word can move you from the street into the bus.
+  body: Picture Jo standing ahead of a parked bus. Now put Jo inside near the driver. The second picture is a
+    good match for <i>in the front of the bus</i>.
+  examples:
+    - text: Jo stood [in front of the parked bus].
+      from: constructed
+    - text: Jo stood [in the front of the parked bus].
+      from: constructed
+teacher:
+  summary: A tiny word can move you from the street into the bus.
+  explain: Have learners notice the article before <i>front</i>. The first description uses the bus as a landmark.
+    The second can identify a part of the bus. A person can also supply a direction, as in <i>in front of me</i>.
+  examples:
+    - text: Jo stood [in front of the parked bus].
+      from: constructed
+  contrasts:
+    - text: Jo stood [in the front of the parked bus].
+      from: constructed
+  activity: Use a toy bus and a small figure. Move the figure as a partner adds or removes the article. Turn the
+    bus and ask where its front is now.
+child:
+  hook: Is Jo inside the bus?
+  explain: Imagine Jo standing ahead of the parked bus. To put Jo inside near the driver, try saying <i>in the
+    front of the bus</i>.
+  examples:
+    - text: Jo stood [in front of the parked bus].
+      from: constructed
+  play: Draw a bus and its driver. Put a tree in front of the bus. Where would you draw a seat in the front of
+    the bus?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

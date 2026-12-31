@@ -1,0 +1,40 @@
+id: in-other-words-reformulation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In other words, we’re stuck
+  summary: You can offer a new way to understand what someone just said.
+  body: A broken lift sounds like a problem. Calling the group stuck goes a step further. Someone who knows about
+    the stairs might accept the first statement and question the second.
+  examples:
+    - text: The lift is broken. [In other words], we’re stuck.
+      from: constructed
+    - text: The lift is broken. [What’s more], the stairs are blocked.
+      from: constructed
+      note: A separate piece of news strengthens the case.
+teacher:
+  summary: Ask whether a second sentence restates, interprets or adds information.
+  explain: A speaker can pass off an inference as a restatement. Have listeners test the connection. A simpler
+    case is <i>a dozen, or in other words, twelve</i>.
+  examples:
+    - text: The lift is broken. [In other words], we’re stuck.
+      from: constructed
+  contrasts:
+    - text: The lift is broken. [What’s more], the stairs are blocked.
+      from: constructed
+      note: A separate piece of news strengthens the case.
+  activity: Give pairs a fact and an interpretation. Let the listener reply <i>I agree about the first part, but…</i>
+    and supply an alternative.
+child:
+  hook: Can you say it a simpler way?
+  explain: A dozen might sound puzzling. The next words tell you the number of eggs to count.
+  examples:
+    - text: We need a dozen eggs. [In other words], we need twelve.
+      from: constructed
+  play: Describe a square in a long way. Let someone give its name after <i>in other words</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

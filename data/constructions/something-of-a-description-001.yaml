@@ -1,0 +1,49 @@
+id: something-of-a-description-001
+name: Qualified description with <i>something of a</i>
+pattern: <i>something of</i> + <i>a</i> or <i>an</i> + singular count nominal used to characterize a referent
+type: mixed
+meanings:
+  '1':
+    definition: Offers a description with some reservation about how fully it applies.
+    details: The qualification may concern degree or fit. <i>Something of an expert</i> can credit a person with
+      expertise while leaving their standing open. In <i>something of the old house</i> the speaker can instead
+      refer to an unspecified part or trace.
+    examples:
+      - form: is [something of a stretch].
+        note: The writer qualifies a judgment about a claim.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3417.txt
+            relation: attests
+            bears-on: attestation
+      - form: My sister, who is [something of an amateur expert on beaches]
+        note: The description can include modifiers and a complement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1880.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [something of an expert] on birds.
+        note: Constructed illustration.
+      - form: Jo is [an expert] on birds.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: evaluative-binominal-001
+    relationship: related-to
+    notes: In <i>a gem of a teacher</i> a teacher is called a gem. In <i>something of a teacher</i> the speaker
+      qualifies the description <i>teacher</i> itself.
+  - id: true-partitive-001
+    relationship: related-to
+    notes: An unspecified portion of an established whole gives a different reading of <i>something of</i>.
+kind:
+  provisional: true
+  projection:
+    target: The referent can be a whole individual even when the speaker is unwilling to endorse the label without
+      qualification.
+    evidence: The corpus examples qualify descriptions of a claim and a person. The degree of reservation in each
+      is inferred from context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

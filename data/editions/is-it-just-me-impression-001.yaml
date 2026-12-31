@@ -1,0 +1,39 @@
+id: is-it-just-me-impression-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is it just me, or…?
+  summary: You can offer a thought and check whether someone else shares it.
+  body: The speaker feels a chill and wants to compare notes. In the question about the team, <i>just me</i> asks
+    whether the speaker is the only player.
+  examples:
+    - text: “[Is it just me, or is the room getting colder?]” “I feel it too.”
+      from: entry
+    - text: Is it just me on the team, or is Jo playing too?
+      from: constructed
+teacher:
+  summary: Invites others to compare an impression with their own.
+  explain: Try replacing the opening with <i>Does anyone else think…?</i> in the cold room. The team question asks
+    whether Jo is playing too. A speaker can invite agreement even when fairly confident.
+  examples:
+    - text: “[Is it just me, or is the room getting colder?]” “I feel it too.”
+      from: entry
+  contrasts:
+    - text: Is it just me on the team, or is Jo playing too?
+      from: constructed
+  activity: Describe a room together. Ask about a sound, colour or temperature using the frame. Let partners say which
+    impressions they share.
+child:
+  hook: Does it feel colder to you too?
+  explain: When you feel a chill, you can check whether your friend feels it too. You might both reach for a sweater.
+  examples:
+    - text: “[Is it just me, or is the room getting colder?]” “I feel it too.”
+      from: entry
+  play: Imagine the room smells like popcorn. Ask someone if they notice it too, starting with <i>Is it just me, or</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,38 @@
+id: on-frequency-basis-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On a regular basis
+  summary: You can say there’s a routine without giving the timetable.
+  body: Our club meets regularly. That could mean every month. If we say <i>on a weekly basis</i>, we know to
+    look for a meeting each week.
+  examples:
+    - text: Our club meets [on a regular basis].
+      from: constructed
+    - text: Our club meets [on a weekly basis].
+      from: constructed
+teacher:
+  summary: You can say there’s a routine without giving the timetable.
+  explain: Ask learners to paraphrase the first with <i>regularly</i> and the second with <i>weekly</i>. Compare
+    <i>on a voluntary basis</i>, which leaves the question of frequency unanswered.
+  examples:
+    - text: Our club meets [on a regular basis].
+      from: constructed
+  contrasts:
+    - text: Our club meets [on a weekly basis].
+      from: constructed
+  activity: Give pairs a monthly and a weekly calendar. Ask which descriptions fit each one and add a specific
+    count of meetings.
+child:
+  hook: When does the club meet?
+  explain: We know the club has a routine. We still need to ask whether it meets every week or every month.
+  examples:
+    - text: Our club meets [on a regular basis].
+      from: constructed
+  play: Draw a calendar for a club. Mark a meeting every week and tell someone how often the club meets.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,41 @@
+id: it-take-duration-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It took us an hour
+  summary: Measure the time a job took, with room to say who did it.
+  body: We can tell you how long the kite took to build without mentioning the builders. Put <i>us</i> after <i>took</i>
+    and you know who did the work. The first example tells you the kite was built. In the second, we might still
+    have work to do.
+  examples:
+    - text: '[It took us an hour to build the kite].'
+      from: entry
+    - text: We [spent an hour building the kite].
+      from: entry
+  try: Leave out <i>us</i>. What can you still tell about the job?
+teacher:
+  summary: Separate the person doing the work from the time required.
+  explain: In the first example <i>it</i> is a dummy subject. The builders appear before the duration and the task
+    comes last as a to-infinitival. With <i>spent</i> the builders are the subject. The time can run out before
+    the task is complete.
+  examples:
+    - text: '[It took us an hour to build the kite].'
+      from: entry
+  contrasts:
+    - text: We [spent an hour building the kite].
+      from: entry
+  activity: Give learners a time and a task. Ask for versions with and without the builder, then ask which version
+    with <i>spend</i> fits an unfinished job.
+child:
+  hook: How long until the kite was ready?
+  explain: The hour tells us how long the job took. The little word <i>us</i> tells us who built the kite.
+  examples:
+    - text: '[It took us an hour to build the kite].'
+      from: entry
+  play: Pick something you made. Say how long it took you. Say it again without naming the person who made it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

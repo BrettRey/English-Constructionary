@@ -1,0 +1,47 @@
+id: as-long-as-condition-001
+name: A proviso with <i>as long as</i> or <i>so long as</i>
+pattern: Conditional adjunct with <i>as long as</i> or <i>so long as</i> followed by a finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Sets a condition under which a proposal, permission or claim is to hold.
+    details: The condition may be a single requirement that need have no length comparable to that of the main
+      situation. A signature can be a condition for borrowing a bike. Compare the duration reading in <i>Stay
+      as long as you like</i>.
+    examples:
+      - form: permitted to travel outside of the United States [as long as they satisfy the documentary requirements
+          for admission into the United States].
+        note: The requirement concerns documentation.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/About_LSC/commission_report.txt
+            relation: attests
+            bears-on: attestation
+      - form: able to identify spatial structure and geographic associations [so long as the relative values of
+          the OPRs are correct].
+        note: The claim about the method depends on the correctness of relative values.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1476-072X-2-4.txt
+            relation: attests
+            bears-on: attestation
+      - form: You can borrow the bike [as long as you sign first].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: sufficiency-provided-that-001
+    relationship: related-to
+    notes: In the proviso reading, <i>provided that</i> can preserve the intended condition.
+  - id: only-if-restriction-001
+    relationship: related-to
+    notes: <i>Only if</i> makes necessity explicit. The force of a proviso depends in part on what is being offered.
+kind:
+  provisional: true
+  projection:
+    target: A one-off act can satisfy the proviso even when the permission is for a much longer activity.
+    evidence: The two OANC passages illustrate non-temporal requirements with different initial words. The one-off
+      condition is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

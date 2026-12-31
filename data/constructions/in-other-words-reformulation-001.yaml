@@ -1,0 +1,44 @@
+id: in-other-words-reformulation-001
+name: Reformulation with <i>in other words</i>
+pattern: Supplementary <i>in other words</i> introducing a second formulation, optionally after <i>or</i>.
+type: pragmatic
+meanings:
+  '1':
+    definition: Presents what follows as another way of understanding an earlier expression or claim.
+    details: The new formulation may be more explicit, easier to understand or more pointed. A speaker can even
+      present a debatable inference as a restatement. The second formulation can be a phrase within a clause.
+      Compare the instruction <i>Put the request in other words</i>, where no second version need have been offered
+      yet.
+    examples:
+      - form: They were genuinely wounded. [In other words], they half believed their critics.
+        note: The writer offers an interpretation of the hurt.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4071.txt
+            relation: attests
+            bears-on: attestation
+      - form: or [in other words], a poker hand with no value, a losing hand.
+        note: The expression introduces a noun phrase in a discussion of the word <i>pachuca</i>.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chP.txt
+            relation: attests
+            bears-on: attestation
+      - form: The lift is broken. [In other words], we’re stuck.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: whats-more-001
+    relationship: related-to
+    notes: <i>What’s more</i> introduces an additional point. <i>In other words</i> invites the reader to take
+      the second point as a version of the first.
+kind:
+  provisional: true
+  projection:
+    target: A listener can challenge the equivalence of the two formulations while accepting the first one.
+    evidence: The context in Slate illustrates an inferential step. The OUP text illustrates a reformulation inside
+      a sentence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

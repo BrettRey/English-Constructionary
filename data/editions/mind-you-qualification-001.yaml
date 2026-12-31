@@ -1,0 +1,40 @@
+id: mind-you-qualification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Mind you, it’s a long walk
+  summary: You can give someone a reason to think twice about what you just said.
+  body: The beach is still lovely. Before your friend packs a bag, you want them to know about the walk. That
+    might affect their decision.
+  examples:
+    - text: The beach is lovely. [Mind you], it’s a long walk.
+      from: constructed
+    - text: The beach is lovely. It’s a long walk, [mind you].
+      from: constructed
+      note: The warning comes before the words that draw attention to it.
+teacher:
+  summary: Use a second comment to qualify a first impression.
+  explain: Ask which point the speaker still stands by. Then move <i>mind you</i> to the end of the qualification.
+    Compare the ordinary verb in <i>I’ll mind you while Dad shops</i>.
+  examples:
+    - text: The beach is lovely. [Mind you], it’s a long walk.
+      from: constructed
+  contrasts:
+    - text: The beach is lovely. It’s a long walk, [mind you].
+      from: constructed
+      note: The warning comes before the words that draw attention to it.
+  activity: Let a group recommend a place and a partner add a detail that might change somebody’s mind without
+    disputing the recommendation.
+child:
+  hook: Should we pack our beach bags?
+  explain: You like the beach. Your friend needs to know about the long walk too. Both things can be true.
+  examples:
+    - text: The beach is lovely. [Mind you], it’s a long walk.
+      from: constructed
+  play: Tell someone what you like about a game. Add a tricky part that starts with <i>mind you</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

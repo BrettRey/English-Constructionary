@@ -1,0 +1,39 @@
+id: i-kid-you-not-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I kid you not
+  summary: A storyteller can ask you to take an unlikely detail seriously.
+  body: A dog in goal sounds like a joke. The speaker insists it really happened. You still get to decide whether
+    to believe the story.
+  examples:
+    - text: Our goalkeeper was, [I kid you not], a dog.
+      from: entry
+    - text: I’m not kidding you. Our goalkeeper was a dog.
+      from: constructed
+teacher:
+  summary: Asks the listener to take a surprising claim seriously.
+  explain: Point out the fixed order <i>kid you not</i>. Compare the position of <i>not</i> in the second example.
+    The first example lets the listener know an unlikely detail is coming.
+  examples:
+    - text: Our goalkeeper was, [I kid you not], a dog.
+      from: entry
+  contrasts:
+    - text: I’m not kidding you. Our goalkeeper was a dog.
+      from: constructed
+  activity: Pause a story just before the surprising word. Insert the assurance, finish the story, then remove it.
+    Ask what changed about the claim and about the speaker’s attitude.
+child:
+  hook: A dog in goal?
+  explain: The story sounds like a joke. The speaker says <i>I kid you not</i> to tell you they mean it.
+  examples:
+    - text: Our goalkeeper was, [I kid you not], a dog.
+      from: entry
+  play: Tell a friend something surprising that really happened. Slip in <i>I kid you not</i> just before the surprise.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

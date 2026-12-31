@@ -1,0 +1,40 @@
+id: in-no-time-quickly-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In no time
+  summary: Change the first word and you can turn a quick result into a denial.
+  body: The first speaker says Kim got ready very quickly. Perhaps it took a minute. The other says there was never
+    a moment when Kim was ready. Notice where <i>was</i> goes in each sentence.
+  examples:
+    - text: '[In no time], Kim was ready.'
+      from: entry
+    - text: At no time was Kim ready.
+      from: entry
+teacher:
+  summary: Change the first word and you can turn a quick result into a denial.
+  explain: The first sentence reports a positive result despite <i>no</i>. The fronted negative phrase in the second
+    triggers subject–auxiliary inversion. Try replacing the phrases with <i>very soon</i> and <i>never</i>.
+  examples:
+    - text: '[In no time], Kim was ready.'
+      from: entry
+  contrasts:
+    - text: At no time was Kim ready.
+      from: entry
+  activity: Read the reports without showing the spelling. Ask which speaker could go ahead with a plan that required
+    Kim to be ready. Then compare the word orders.
+child:
+  hook: Was Kim ready to go?
+  explain: If Kim was ready in no time, we hardly had to wait. If Kim was ready at no time, Kim wasn’t ready at any
+    point.
+  examples:
+    - text: '[In no time], Kim was ready.'
+      from: entry
+  play: Pretend to get ready for a trip as fast as you can. Tell someone what you did in no time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

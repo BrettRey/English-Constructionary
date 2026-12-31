@@ -1,0 +1,38 @@
+id: have-you-know-emphasis-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’ll have you know
+  summary: A speaker can insist on a fact someone seems to have missed.
+  body: Someone thought the cake came from a shop. The baker is proud of the work and wants to set the record straight.
+  examples:
+    - text: '[I’ll have you know I baked that cake myself.]'
+      from: constructed
+    - text: '[I baked that cake myself, I’ll have you know.]'
+      from: constructed
+teacher:
+  summary: A speaker can insist on a fact someone seems to have missed.
+  explain: The formula can introduce an assertion with or without <i>that</i>, or follow it. Ask what impression the
+    speaker is correcting. The claim here concerns something the baker already did.
+  examples:
+    - text: '[I’ll have you know I baked that cake myself.]'
+      from: constructed
+  contrasts:
+    - text: '[I baked that cake myself, I’ll have you know.]'
+      from: constructed
+  activity: Give one student a mistaken belief and another the facts. Have the second move the formula to the end
+    and compare the emphasis.
+child:
+  hook: Who really made the cake?
+  explain: Someone thought the cake came from a shop. The baker is proud of the work and wants to set the record straight.
+  examples:
+    - text: '[I’ll have you know I baked that cake myself.]'
+      from: constructed
+  play: Pretend someone thinks a machine built your tower. Start your reply with <i>I’ll have you know</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

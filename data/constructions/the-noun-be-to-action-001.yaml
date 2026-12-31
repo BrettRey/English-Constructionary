@@ -1,0 +1,55 @@
+id: the-noun-be-to-action-001
+name: Labelling an action with <i>the goal is to</i> or <i>the trick is to</i>
+pattern: Subject NP with <i>the</i> and an action label + finite <i>be</i> + to-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Introduces an action by giving it a role, such as an aim or an effective method.
+    details: In <i>The trick is to listen</i>, the listener must recover who could listen. The trick itself does
+      no listening. Compare <i>The guard is to listen</i>, which can assign the guard a duty. An action presented
+      as a goal may remain unrealized.
+    examples:
+      - form: '[The trick is to clear the salad plate and place the dinner plate without being noticed.]'
+        note: The action is presented as an effective technique.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3563.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the goal was to see life a little more clearly.]'
+        note: A desired outcome is identified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2989.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The trick is to turn the key slowly.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: specificational-copular-001
+    relationship: related-to
+    notes: The infinitival identifies the action described by the subject.
+  - id: quasi-modal-be-to-001
+    relationship: related-to
+    notes: A quasi-modal can give an instruction to a participant identified by the subject.
+  - id: the-noun-be-that-001
+    relationship: related-to
+    notes: Both introduce a label first. Here the following clause presents an action as an aim or technique.
+kind:
+  provisional: true
+  projection:
+    target: The person understood to act can be absent from the subject NP. A change from an action label to a
+      participant can favour an instruction reading.
+    evidence: The two labels are attested. The comparison with a guard is a constructed test of the proposed distinction.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-nouns-the-n-be-to-inf
+    locator: the N be to-inf
+    relation: discusses
+    bears-on: projection
+    note: The inventory distinguishes action labels and notes that use after <i>be</i> does not guarantee a direct
+      infinitival dependent of the noun.

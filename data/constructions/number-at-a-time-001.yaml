@@ -1,0 +1,57 @@
+id: number-at-a-time-001
+name: Batch size with <i>one at a time</i> and <i>two at a time</i>
+pattern: A count expression with <i>at a time</i>, with the counted kind stated or understood from context.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies how many members of a larger group are involved together on a given occasion.
+    details: In <i>Let them in two at a time</i> the visitors are understood. The count can also be part of a larger
+      expression with an overt noun, as in <i>two students at a time</i>. The instruction specifies group size. The
+      length of the wait between groups is a separate matter. This use is distinct from a duration such as <i>for
+      hours at a time</i>.
+    examples:
+      - form: senators spoke [one at a time] for or against the two impeachment articles.
+        note: Each turn belongs to one speaker.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_852.txt
+            relation: attests
+            bears-on: attestation
+      - form: the sewing room is making garments [one at a time]
+        note: The objects supply what is being counted.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Abernathy/ch8.txt
+            relation: attests
+            bears-on: attestation
+      - form: compelled [two or three students at a time] to put themselves in commonplace situations
+        note: The sized group is named explicitly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: Let the visitors in [two at a time].
+        note: Constructed illustration.
+      - form: Let two visitors in every minute.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: distributive-rate-apiece-001
+    relationship: related-to
+    notes: <i>Two tickets apiece</i> assigns tickets to individuals. <i>Two visitors at a time</i> groups the visitors.
+  - id: one-after-another-succession-001
+    relationship: related-to
+    notes: <i>One after another</i> foregrounds succession. Substituting a larger number in the <i>at a time</i>
+      pattern specifies a larger group.
+kind:
+  provisional: true
+  projection:
+    target: The same batch description can apply at different speeds. A count can describe the agents or the things
+      affected by an action.
+    evidence: OANC provides both participant types and an overt noun. The contrast between batch size and elapsed
+      time is a proposed diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: all-the-way-to-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: All the way to the lake
+  summary: These words draw attention to how far something goes.
+  body: The path could have ended at the woods. Instead it reaches the lake itself. You could walk the whole distance
+    or trace it on a map without taking a step.
+  examples:
+    - text: The path runs [all the way to the lake].
+      from: constructed
+    - text: The path runs [towards the lake].
+      from: constructed
+teacher:
+  summary: These words draw attention to how far something goes.
+  explain: Ask whether the path could stop short. <i>All the way to</i> highlights the full extent up to the endpoint.
+    Try replacing the path with a line of sight in <i>We can see all the way to the lake</i>.
+  examples:
+    - text: The path runs [all the way to the lake].
+      from: constructed
+  contrasts:
+    - text: The path runs [towards the lake].
+      from: constructed
+  activity: Draw two paths pointing at a lake. Stop one at the woods. Have partners choose which descriptions fit
+    each path.
+child:
+  hook: Does the path reach the water?
+  explain: Yes. It goes right up to the lake. It could have stopped at the trees, but it keeps going.
+  examples:
+    - text: The path runs [all the way to the lake].
+      from: constructed
+  play: Draw a lake and a path that goes all the way to it. Add another path that stops short.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,66 @@
+id: postposed-nonverbal-complement-001
+name: Complement Postposing within an Adjective Phrase or Noun Phrase
+pattern: AdjP or nominal[head + intervening modifier + postposed complement of the head]
+type: syntactic
+meanings:
+  '1':
+    definition: >-
+      Allows a modifier to intervene before the complement that completes the description begun by an
+      adjective or noun.
+    details: >-
+      In <i>intent for years upon establishing …</i>, the phrase beginning with <i>upon</i> supplies the aim
+      associated with <i>intent</i>. In <i>strong hints in the country that …</i>, the clause gives the
+      content of the hints. In each tree CGELBank links a complement gap to a later constituent inside the
+      phrase. This grouping records a shared ordering possibility. It leaves open whether the two environments
+      have the same restrictions.
+    examples:
+      - form: >-
+          Damascus has been [intent for years upon establishing significant military strength to serve as a
+          counterweight to Israel's overwhelming capabilities].
+        note: The PP beginning with <i>upon</i> is analysed as complement of <i>intent</i>.
+        grounds:
+          - source: cgelbank
+            locator: >-
+              datasets/ewt.cgel,
+              newsgroup-groups.google.com_misc.consumers_a534e32067078b08_ENG_20060116_030800-0066
+            relation: attests
+            bears-on: attestation
+      - form: >-
+          But there are [strong hints in the country that a new Indo-Sri Lanka defense deal could be in the
+          making].
+        note: >-
+          The content clause is analysed as a delayed complement of the noun, with <i>in the country</i>
+          intervening.
+        grounds:
+          - source: cgelbank
+            locator: datasets/ewt.cgel, weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0033
+            relation: attests
+            bears-on: attestation
+      - form: We found [a hint in the letter that Jo might come home].
+        note: Constructed illustration. The clause gives the content of the hint.
+      - form: We found [a hint that Jo might come home].
+        note: Constructed contrast without the modifier.
+relatedConstructions:
+  - id: content-clause-in-np-001
+    relationship: related-to
+  - id: heavy-np-shift-001
+    relationship: related-to
+  - id: extraposed-relative-001
+    relationship: related-to
+  - id: adjective-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>a hint in the letter that Jo might come home</i>, removing <i>in the letter</i> preserves the
+      relation between <i>hint</i> and its content clause. The clause supplies a complete proposition, with no
+      missing participant corresponding to <i>hint</i>.
+    evidence: >-
+      The two trees show postposition in different phrase types. They do not establish a weight threshold or
+      exclude alternative attachments in other contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

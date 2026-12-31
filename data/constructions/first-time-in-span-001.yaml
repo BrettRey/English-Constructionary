@@ -1,0 +1,47 @@
+id: first-time-in-span-001
+name: A gap with <i>for the first time in years</i>
+pattern: Temporal adjunct <i>for the first time in</i> + expression measuring a span.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an occurrence with no earlier instance in the preceding span under consideration.
+    details: The span restricts what counts as first. A speaker may be describing a return after a long break.
+      A previous occurrence before the span is compatible with the wording. Compare <i>for the first time in Paris</i>,
+      where the restriction can concern place.
+    examples:
+      - form: The Etats généraux convened [for the first time in 175 years].
+        note: The meeting is set against a measured gap.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[For the first time in many years], Afghans have reason to hope.'
+        note: An indefinite span sets the comparison period.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-12.txt
+            relation: attests
+            bears-on: attestation
+      - form: Yesterday we skated together [for the first time in years].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: experiential-perfect-001
+    relationship: related-to
+    notes: The experiential perfect can report an occurrence in a relevant span. Here a restriction on earlier
+      instances is explicit.
+  - id: elapsed-time-since-001
+    relationship: related-to
+    notes: The elapsed-time frame can report the length of a gap without reporting a new occurrence at its end.
+kind:
+  provisional: true
+  projection:
+    target: A speaker reporting an event <i>for the first time in years</i> can go on to describe a similar event
+      long ago.
+    evidence: The meeting example shows the restriction to a measured span. The contrast with an unrestricted
+      first occurrence is a proposed interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

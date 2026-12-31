@@ -1,0 +1,82 @@
+id: reciprocal-verb-alternation-001
+name: Joint and split participants with <i>collide</i> and <i>clash</i>
+pattern: Plural or coordinated subject + reciprocal verb, alternating with subject + the same verb + <i>with</i>
+  + NP naming the other participant.
+type: mixed
+meanings:
+  '1':
+    definition: Presents one encounter through a group of participants or by singling out one participant and
+      identifying the other separately.
+    details: For a collision involving two cars, both cars can be named in a single subject or one can appear
+      after <i>with</i>. The two accounts need not differ over who was at fault. The joint reading requires
+      the participants to stand in the relevant relation to one another. A plural subject alone does not guarantee
+      this. In <i>The cars collided with separate barriers</i>, the cars need never have touched. A physical
+      collision and a political clash differ in what the verb contributes.
+    examples:
+      - form: when [two cars collide]
+        note: The two participants share the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_12950.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Princess Diana''s car collided with a black Fiat]'
+        note: One car is the subject and the other appears in the PP. The source presents this as a possibility.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/26/ArticleIP_1478.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[they clashed] over health care and gun control'
+        note: The subject groups the participants in the disagreement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68142.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Singapore soon clashed with Kuala Lumpur] over Malay privileges'
+        note: The PP with <i>with</i> names the other party and the PP with <i>over</i> names the issue.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryMalaysia.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The red cart and the blue cart collided].'
+        note: Constructed illustration.
+      - form: '[The red cart collided with the blue cart].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: reciprocal-noun-with-001
+    relationship: related-to
+    notes: Both patterns can separate the parties using <i>with</i>. The reciprocal predicate here is headed
+      by a verb.
+  - id: np-pron-reciprocal-001
+    relationship: related-to
+    notes: Adding <i>with each other</i> can make the joint interpretation explicit. The reading is available
+      without a reciprocal pronoun.
+grounds:
+  - source: fillmore-lee-goldman-rhomieux-2012
+    locator: §4.9, discussion surrounding (62a–b)
+    relation: discusses
+    bears-on: projection
+    note: The comparison with symmetric verbal predicates includes <i>collide</i> and illustrates the joint
+      and split alternatives with <i>fight</i>.
+  - source: lee-goldman-petruck-2018
+    locator: §5, p. 33, discussion of the Reciprocity frame
+    relation: discusses
+    bears-on: projection
+    note: Discusses a valence alternation with reciprocal predicates. The extension to <i>clash</i> is proposed
+      here.
+kind:
+  provisional: true
+  projection:
+    target: When two parties interact with each other, moving one from the subject into a <i>with</i> phrase
+      can preserve the event. When each interacts with a separate outsider, the same paraphrase can misrepresent
+      the event.
+    evidence: The OANC examples show both arrangements with each verb in different reports. The matched cart
+      sentences test the proposed equivalence. The evidence does not determine which other verbs participate.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

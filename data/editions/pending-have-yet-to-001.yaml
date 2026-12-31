@@ -1,0 +1,39 @@
+id: pending-have-yet-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We have yet to agree
+  summary: The decision is still open.
+  body: We haven’t agreed so far. Maybe we will later. Leave out <i>yet</i> and the words can tell us that we must
+    agree.
+  examples:
+    - text: We [have yet to agree] on a name.
+      from: entry
+    - text: We [have to agree] on a name.
+      from: constructed
+teacher:
+  summary: One small word changes what the group is reporting.
+  explain: Try <i>We haven’t agreed yet</i> as a paraphrase of the first sentence. The second can express necessity.
+    The first leaves the prospect of agreement open, even if the speaker is doubtful.
+  examples:
+    - text: We [have yet to agree] on a name.
+      from: entry
+  contrasts:
+    - text: We [have to agree] on a name.
+      from: constructed
+  activity: Give students an unfinished list of jobs. Ask what they have yet to do and what they have to do before
+    leaving.
+child:
+  hook: Have we chosen a name?
+  explain: We have yet to agree. We haven’t agreed on a name so far.
+  examples:
+    - text: We [have yet to agree] on a name.
+      from: entry
+  play: Make a list for a trip. Cross out one job and say what you have yet to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,65 @@
+id: embedded-interrogative-inversion-001
+name: Inversion in embedded questions
+pattern: Verb taking an interrogative complement + (interrogative phrase +) auxiliary + subject + remainder, if
+  any
+type: mixed
+meanings:
+  '1':
+    definition: Presents an issue within a larger clause using auxiliary-before-subject order.
+    details: In varieties with this pattern a speaker can report a question using the order of a direct question.
+      A closed interrogative can have inversion without <i>if</i> or <i>whether</i>. In an open interrogative
+      a phrase such as <i>what color</i> can precede the auxiliary. The examples are interpreted as part of the
+      larger sentence, without requiring a direct quotation.
+    examples:
+      - form: I don’t know [what color are we], but it doesn’t matter.
+        note: The speaker states a lack of knowledge.
+        grounds:
+          - source: ygdp-inversion-embedded-questions
+            locator: Example (1), attributed to Fought (2003, p. 98, Chicano English)
+            relation: cites
+            bears-on: attestation
+      - form: She asked [could she go to the movies]
+        note: A reported yes-or-no question.
+        grounds:
+          - source: ygdp-inversion-embedded-questions
+            locator: Illustration within the quotation from Wolfram and Schilling (2016, p. 388), Who says this?
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: subject-auxiliary-inversion-001
+    relationship: related-to
+    notes: Here the inversion occurs inside an interrogative complement.
+  - id: closed-interrogative-if-001
+    relationship: related-to
+    notes: Compare <i>She asked if she could go</i>, with the subject before the auxiliary.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: Compare <i>I don’t know what color we are</i>, with the same issue and a different order.
+grounds:
+  - source: ygdp-inversion-embedded-questions
+    locator: Examples (1), (4)–(5) and Who says this?
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-inversion-embedded-questions
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Reported in informal US speech, including African American, Appalachian and Chicano English, and in
+      Irish varieties. Acceptance can vary with the embedding verb, including differences between <i>ask</i> and
+      <i>tell</i>.
+kind:
+  provisional: true
+  projection:
+    target: A clause with inverted order can appear inside a statement of uncertainty without turning the whole
+      utterance into a question.
+    evidence: Yale gives a first-person report of uncertainty and discusses differences across embedding verbs.
+      The account does not assume that all verbs allow inversion equally.
+    confidence: medium
+  variation:
+    speaker_variation: Reported in informal US speech, including African American, Appalachian and Chicano English,
+      and in Irish varieties. Acceptance can vary with the embedding verb, including differences between <i>ask</i>
+      and <i>tell</i>.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

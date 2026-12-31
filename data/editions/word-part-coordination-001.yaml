@@ -1,0 +1,39 @@
+id: word-part-coordination-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A five- or six-sided shape
+  summary: Two descriptions can share the same ending.
+  body: You can draw a shape with five sides or one with six sides. Say <i>sided</i> just once and it still goes with
+    both numbers.
+  examples:
+    - text: Draw a [five- or six-sided] shape.
+      from: constructed
+    - text: Draw a [five-sided or six-sided] shape.
+      from: constructed
+teacher:
+  summary: Two descriptions can share the same ending.
+  explain: The coordination can join parts of words. Expand both alternatives to recover the shared material. The
+    hanging hyphen in writing has no sound of its own. This pattern has limits on which parts can combine.
+  examples:
+    - text: Draw a [five- or six-sided] shape.
+      from: constructed
+  contrasts:
+    - text: Draw a [five-sided or six-sided] shape.
+      from: constructed
+  activity: Give students <i>short- and long-term plans</i>. Have them write out both descriptions and mark the repeated
+    material.
+child:
+  hook: How many sides will you draw?
+  explain: You can draw a shape with five sides or one with six sides. Say <i>sided</i> just once and it still goes
+    with both numbers.
+  examples:
+    - text: Draw a [five- or six-sided] shape.
+      from: constructed
+  play: Give a friend a choice of two shapes. Say the ending <i>sided</i> only once.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

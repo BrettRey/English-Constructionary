@@ -1,0 +1,38 @@
+id: unit-for-unit-correspondence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Word for word
+  summary: One set of words can match another all the way through.
+  body: If you change <i>cat</i> to <i>kitten</i>, the message may be much the same, but the words no longer match
+    exactly. Reading <i>word by word</i> tells us how you read.
+  examples:
+    - text: Jo copied the note [word for word].
+      from: entry
+    - text: Jo read the note [word by word].
+      from: entry
+teacher:
+  summary: One set of words can match another all the way through.
+  explain: In copying, <i>for</i> invites a check against the original. With <i>by</i> the repeated noun marks successive
+    steps. In a matching gift, <i>dollar for dollar</i> sets the amount the second donor contributes.
+  examples:
+    - text: Jo copied the note [word for word].
+      from: entry
+  contrasts:
+    - text: Jo read the note [word by word].
+      from: entry
+  activity: Give partners slightly different versions of a sentence. Have them read word by word to find out whether
+    the versions match word for word.
+child:
+  hook: Does every word match?
+  explain: You can copy a note so that each word is exactly where it was. Swapping in a new word breaks the match.
+  examples:
+    - text: Jo copied the note [word for word].
+      from: entry
+  play: Copy a short message. Change one word and let a friend find it by checking the two messages word for word.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

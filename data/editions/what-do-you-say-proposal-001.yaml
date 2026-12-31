@@ -1,0 +1,36 @@
+id: what-do-you-say-proposal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What do you say we go?
+  summary: A question can put a plan up for a vote.
+  body: A nod would be a good answer. The speaker has a plan and wants to find out if you like it.
+  examples:
+    - text: '[What do you say we take a break?]'
+      from: constructed
+    - text: '[What do you say] when someone gives you a gift?'
+      from: constructed
+teacher:
+  summary: A question can put a plan up for a vote.
+  explain: The proposal can follow directly as a finite clause, follow <i>to</i> as in <i>What do you say to a break?</i>,
+    or come first in <i>Let’s stop. What do you say?</i> The contrast asks for words to use.
+  examples:
+    - text: '[What do you say we take a break?]'
+      from: constructed
+  contrasts:
+    - text: '[What do you say] when someone gives you a gift?'
+      from: constructed
+  activity: Invite students to propose the same outing in all three ways. Have listeners accept or suggest an alternative.
+child:
+  hook: Ready for a break?
+  explain: A nod would be a good answer. The speaker has a plan and wants to find out if you like it.
+  examples:
+    - text: '[What do you say we take a break?]'
+      from: constructed
+  play: Start with <i>What do you say we</i> and suggest a game. Let someone answer with a nod or a shake of the head.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

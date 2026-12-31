@@ -1,0 +1,49 @@
+id: here-how-why-001
+name: Pointing ahead with <i>here’s how</i> or <i>here’s why</i>
+pattern: Standalone here is or here’s followed by how or why, with a preceding issue and a following explanation.
+type: mixed
+meanings:
+  '1':
+    definition: Promises a method or explanation for something already mentioned and directs attention to what follows.
+    details: The earlier discourse supplies what is to be done or explained. <i>How</i> can set up a procedure and
+      <i>why</i> a reason. The speaker can thus signal the question and undertake to answer it in the same turn.
+      Compare <i>Here’s your bag</i>, where the speaker may be handing over a physical object. The internal structure
+      of the short expression is left open.
+    examples:
+      - form: '[Here''s how.] Start with a poll indicating that 25 percent of voters think Clinton deserves to be
+          sacked.'
+        note: An instruction supplies a first step.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2103.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Here is why.] The author of this feature, Scott Shuger, lives in Los Angeles.'
+        note: The writer begins to explain an answer just given.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2206.txt
+            relation: attests
+            bears-on: attestation
+      - form: We saved water. [Here’s how.] We collected rain in a barrel.
+        note: Constructed illustration.
+      - form: We saved water. [Here’s why.] Our well was running low.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: deictic-here-there-inversion-001
+    relationship: related-to
+    notes: The pointing is directed into the following discourse. The account does not require a postverbal NP here.
+  - id: interrogative-word-001
+    relationship: related-to
+    notes: The choice between <i>how</i> and <i>why</i> cues the kind of information to come.
+kind:
+  provisional: true
+  projection:
+    target: Keeping the preceding claim fixed while changing <i>how</i> to <i>why</i> can shift the expected continuation
+      from a procedure to a rationale.
+    evidence: OANC gives one example of each transition. The same-topic contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

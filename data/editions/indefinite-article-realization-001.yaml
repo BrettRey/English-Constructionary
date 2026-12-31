@@ -1,0 +1,42 @@
+id: indefinite-article-realization-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An apple, a green apple
+  summary: The sound right after the article can change which form we use.
+  body: Say <i>an apple</i>. Put <i>green</i> in front of <i>apple</i> and listen to what changes. It’s still one
+    apple. Now you hear the sound at the start of <i>green</i> right after the little word <i>a</i>.
+  examples:
+    - text: I packed [a green apple].
+      from: constructed
+    - text: I packed [an apple].
+      from: constructed
+teacher:
+  summary: The sound right after the article can change which form we use.
+  explain: In the variety described here the following sound conditions the form of the indefinite article. Compare
+    <i>an hour</i> with <i>a university</i>. In the first, the written h is silent. The second begins with the sound
+    at the start of <i>yes</i>. Ask learners what they could still understand if the article came out in the wrong
+    form.
+  examples:
+    - text: I packed [a green apple].
+      from: constructed
+  contrasts:
+    - text: I packed [an apple].
+      from: constructed
+  activity: Keep <i>apple</i> and change only the word before it. Alternate <i>green</i> and <i>enormous</i>. Ask
+    which sound predicts the article each time.
+child:
+  hook: What happens when the apple turns green?
+  explain: Say <i>an apple</i>. Put <i>green</i> in front of <i>apple</i> and listen to what changes. It’s still one
+    apple. Now you hear the sound at the start of <i>green</i> right after the little word <i>a</i>.
+  examples:
+    - text: I packed [a green apple].
+      from: constructed
+  play: Take turns adding <i>green</i> or <i>enormous</i> before <i>apple</i>. Choose <i>a</i> or <i>an</i> each time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

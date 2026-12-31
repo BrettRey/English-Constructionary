@@ -1,0 +1,40 @@
+id: if-at-all-001
+name: Reopening the question with <i>if at all</i>
+pattern: Supplementary <i>if at all</i> alongside a specification of degree, time or manner.
+type: mixed
+meanings:
+  '1':
+    definition: Leaves open whether the underlying situation holds at all.
+    details: A speaker can qualify a low degree or question a premise of a request for information. In <i>When will
+      it open, if at all?</i> a possible answer is <i>Never</i>.
+    examples:
+      - form: use lemon sparingly [if at all].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3530.txt
+            relation: attests
+            bears-on: attestation
+      - form: At what point does the mental health profession step in, [if at all], when cops hear this kind of violent
+          fantasy from an obviously violent man?
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3396.txt
+            relation: attests
+            bears-on: attestation
+      - form: When will the road reopen, [if at all]?
+        note: Constructed illustration.
+relatedConstructions:
+  - id: rarely-if-ever-001
+    relationship: related-to
+    notes: Both allow zero. The host of <i>if at all</i> need not be a frequency expression.
+kind:
+  provisional: true
+  projection:
+    target: The supplement can put occurrence in doubt even when the host asks only about timing.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

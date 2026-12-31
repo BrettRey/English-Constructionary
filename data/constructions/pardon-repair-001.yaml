@@ -1,0 +1,57 @@
+id: pardon-repair-001
+name: Requesting a repeat with <i>Pardon me?</i> or <i>I’m sorry?</i>
+pattern: prior turn + standalone <i>pardon me</i>, <i>I beg your pardon</i> or <i>I’m sorry</i> + possible
+  redo
+type: pragmatic
+meanings:
+  '1':
+    definition: Uses an expression also familiar from apologies to invite another speaker to say something
+      again.
+    details: The listener need not identify which words caused difficulty. The next turn can repeat the entire
+      question or put a point another way. The same expressions can serve as apologies, and <i>I beg your pardon</i>
+      can convey indignation. A transcript alone may leave the force uncertain.
+    examples:
+      - form: have y'all been able to do much as a family these days [pardon me] have y'all been able to do
+          much as a as a full family these days all of you
+        note: Switchboard t6 (B). A asks about family activities in t5 and makes the scope more explicit in
+          t7.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2035-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: did i reach the Dallas area [i beg your pardon] did i reach the Dallas area
+        note: Switchboard t6 (B). A asks the same question in t5 and t7.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2160-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: i'm from Maine originally [i'm sorry] i said i'm from Maine originally
+        note: Switchboard t24 (B). A repeats part of t23 with an explicit <i>I said</i> in t25.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2463-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Meet us by the fountain.” “[Pardon me?]” “By the fountain.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-repair-001
+    relationship: related-to
+    notes: Both leave the source of trouble open. These expressions have independent uses in apologizing.
+  - id: what-do-you-mean-clarification-001
+    relationship: related-to
+    notes: A request for the sense of a phrase can call for more than another hearing.
+kind:
+  provisional: true
+  projection:
+    target: A listener can use apology wording without taking responsibility for any harm. A repeat of the
+      preceding turn can satisfy the request.
+    evidence: After each expression the original speaker repeats or expands the earlier wording. This supports
+      a shared use but does not settle whether all variants belong in one entry.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

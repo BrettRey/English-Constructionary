@@ -1,0 +1,45 @@
+id: confirmational-eh-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You have a new dog, eh?
+  summary: In informal Canadian English, <i>eh</i> can check a fact or find out whether someone has noticed it.
+  body: Suppose your neighbour is walking an unfamiliar dog. You can check whether the dog is theirs. Now imagine
+    you’re walking your own new dog. With <i>I have a new dog, eh?</i> you can check whether your neighbour has
+    noticed the newcomer.
+  examples:
+    - text: You have a new dog, [eh]?
+      from: entry
+    - text: You have a new dog, [don’t you]?
+      from: constructed
+teacher:
+  summary: In informal Canadian English, <i>eh</i> can check a fact or find out whether someone has noticed it.
+  explain: The two examples switch subjects and keep <i>eh</i> fixed. The first invites confirmation of ownership.
+    In the second, the owner can be checking the listener’s awareness. This account concerns the use after a declarative.
+    Related uses outside Canada can have different limits.
+  examples:
+    - text: You have a new dog, [eh]?
+      from: entry
+    - text: I have a new dog, [eh]?
+      from: entry
+  contrasts:
+    - text: You have a new dog, [don’t you]?
+      from: constructed
+      note: A clausal tag has a pronoun and an auxiliary that can change with the preceding clause.
+  activity: Give one partner the role of owner and the other the role of neighbour. Ask each to use <i>eh</i>
+    and explain what they hope to learn from the reply.
+child:
+  hook: Did you spot my new dog?
+  explain: In Canada you might hear <i>eh</i> at the end of a sentence about a new dog. Your neighbour may be
+    checking whether the dog belongs to you.
+  examples:
+    - text: You have a new dog, [eh]?
+      from: entry
+  play: Pretend to walk a new dog past a friend. Take turns as the walker and the friend and try a question with
+    <i>eh</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

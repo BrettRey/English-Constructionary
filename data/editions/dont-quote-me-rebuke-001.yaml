@@ -1,0 +1,39 @@
+id: dont-quote-me-rebuke-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Don’t “maybe” me!
+  summary: You can throw someone’s own words back at them.
+  body: The first speaker says <i>maybe</i>. The next one grabs that very word and uses it to tell them to stop putting
+    off the choice.
+  examples:
+    - text: “Maybe.” “[Don’t ‘maybe’ me!] I need an answer.”
+      from: constructed
+    - text: “Of course, darling.” “[Don’t ‘darling’ me!]”
+      from: constructed
+teacher:
+  summary: You can throw someone’s own words back at them.
+  explain: The echoed expression fills a position associated with a verb even when it has no ordinary verbal use there.
+    The point is to reject the way the other person just spoke.
+  examples:
+    - text: “Maybe.” “[Don’t ‘maybe’ me!] I need an answer.”
+      from: constructed
+  contrasts:
+    - text: “Of course, darling.” “[Don’t ‘darling’ me!]”
+      from: constructed
+  activity: Supply a nickname and then a hesitant reply. Have partners echo each in the frame and identify the objection.
+child:
+  hook: What happens when someone keeps saying <i>maybe</i>?
+  explain: The first speaker says <i>maybe</i>. The next one grabs that very word and uses it to tell them to stop
+    putting off the choice.
+  examples:
+    - text: “Maybe.” “[Don’t ‘maybe’ me!] I need an answer.”
+      from: constructed
+  play: Let a puppet keep saying <i>later</i>. Have another puppet answer <i>Don’t ‘later’ me!</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

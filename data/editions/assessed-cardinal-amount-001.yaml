@@ -1,0 +1,41 @@
+id: assessed-cardinal-amount-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A mere two hours or a full two hours?
+  summary: The same stretch of time can sound short or surprisingly long.
+  body: If you expected the trip to take all day, two hours sounds quick. If you expected twenty minutes, you might
+    stress that it took the full two hours. The clock gives the same answer either way.
+  examples:
+    - text: The trip took [a mere two hours].
+      from: entry
+    - text: The trip took [a full two hours].
+      from: entry
+teacher:
+  summary: Presents a measured quantity as small with <i>mere</i> or stresses that the whole amount is reached with
+    <i>full</i>.
+  explain: Draw attention to the article before the adjective and the plural noun after the numeral. <i>Mere</i>
+    presents the amount as small. <i>Full</i> emphasizes reaching the whole amount and can make the trip sound long.
+    Hold the actual time constant.
+  examples:
+    - text: The trip took [a mere two hours].
+      from: entry
+  contrasts:
+    - text: The trip took [a full two hours].
+      from: entry
+  activity: Give one group an all-day itinerary and another a timetable for a short ride. Announce an actual journey
+    of two hours and ask each group for a report.
+child:
+  hook: Can two hours feel short and long?
+  explain: You might think a party lasted a mere two hours. Waiting a full two hours for a bus can feel like a very
+    long time.
+  examples:
+    - text: The trip took [a mere two hours].
+      from: entry
+  play: Name a game and a chore. Imagine doing each for two hours. Which one would you talk about with <i>mere</i>?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

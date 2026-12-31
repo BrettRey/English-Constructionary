@@ -1,0 +1,65 @@
+id: posthead-adjp-dependent-001
+name: Post-head modification with an expanded adjective phrase
+pattern: Nom[Head:Nom + Mod:AdjP[Head:Adj + dependent PP or to-infinitival]].
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a property of the noun’s referent while keeping the adjective and its following dependent
+      together after the noun.
+    details: In <i>students willing to help</i>, <i>willing</i> heads the adjective phrase. The entire phrase modifies
+      <i>students</i>. In <i>students with time to help</i>, the modifier begins with the preposition <i>with</i>
+      instead. The pattern here can alternate with a shorter pre-head adjective, as in <i>willing students</i>, with
+      some loss of detail. The entry does not require a derivation from a relative clause.
+    examples:
+      - form: students [willing to study technology management]
+        note: The infinitival specifies the proposed activity.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d01376g.txt
+            relation: attests
+            bears-on: attestation
+      - form: English-speaking students [eager to meet foreigners] are numerous here.
+        note: The finite predicate follows the whole subject NP.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cuba-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: gain-sharing programs [similar to GSA's, IRS', and Justice's].
+        note: The preposition introduces the comparison standard.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/ffm.txt
+            relation: attests
+            bears-on: attestation
+      - form: Students [willing to paint the hall] signed up.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: nom-adjp-mod-001
+    relationship: related-to
+    notes: A shorter adjective phrase can occur before the noun.
+  - id: postposed-nonverbal-complement-001
+    relationship: related-to
+    notes: Here the whole adjective phrase follows a noun. The adjective and its complement need not be separated
+      by an intervening modifier.
+  - id: posthead-relevance-001
+    relationship: related-to
+    notes: Some short expressions also occur after the noun without an explicit following dependent.
+kind:
+  provisional: true
+  projection:
+    target: The adjective’s dependent can remain inside a modifier following the noun. Asking <i>willing to do what?</i>
+      or <i>similar to what?</i> identifies what the dependent supplies.
+    evidence: COBUILD identifies a productive post-noun use. OANC illustrates two kinds of dependent. The constituent
+      analysis and attachment tests are editorial proposals.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-adj-productive
+    locator: n ADJ / Productive use
+    relation: discusses
+    note: Identifies a productive position after a noun for adjective phrases with following dependents.
+    bears-on: projection

@@ -1,0 +1,69 @@
+id: by-way-of-001
+name: Routes and communicative roles with <i>by way of</i>
+pattern: <i>By way of</i> + a route or intermediate point, or + an expression identifying what an utterance or action
+  does.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies an intermediate point or route on a journey.
+    details: The destination can be named separately. In <i>to the coast by way of York</i>, York lies on the route
+      and the coast is the destination. Either a place or a stretch of path can follow <i>of</i>. This entry groups
+      two uses for lookup and leaves the internal structure of the sequence open.
+    examples:
+      - form: Desaru is accessible by road [by way of Kota Tinggi], or by following the coast road from Johor Bahru.
+        note: A town marks a stage of the journey.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMalaysia.txt
+            relation: attests
+            bears-on: attestation
+      - form: surfers find their way to Canggu Beach [by way of narrow tracks through the rice fields].
+        note: The tracks identify a route.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bali-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: We travelled to the coast [by way of York].
+        note: Constructed illustration.
+  '2':
+    definition: Identifies the purpose or communicative role of an utterance or action.
+    details: In <i>she said by way of introduction</i>, the words themselves serve as the introduction. The formulation
+      leaves open whether they achieved what the speaker intended.
+    examples:
+      - form: '"I hear you," she said [by way of introduction].'
+        note: The expression identifies the role of the words just quoted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_57518.txt
+            relation: attests
+            bears-on: attestation
+      - form: '"I believe the eyes are the soul," Bakker says [by way of explanation].'
+        note: The reported words serve as an explanation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34354.txt
+            relation: attests
+            bears-on: attestation
+      - form: “I’m the new guide,” Jo said [by way of introduction].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: path-complement-001
+    relationship: related-to
+    notes: The route reading supplies path information. Whether the phrase is a complement in a given clause requires
+      separate evidence.
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: The second reading can characterize the communicative function of words supplied by a quotation.
+kind:
+  provisional: true
+  projection:
+    target: A route phrase can coexist with a separately named destination. After a report of speech the same opening
+      can identify the job done by the words rather than the path they travelled.
+    evidence: Two OANC travel directions and two reports of speech illustrate the contrast. The grouping makes no
+      historical claim.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

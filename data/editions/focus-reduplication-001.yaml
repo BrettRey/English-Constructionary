@@ -1,0 +1,43 @@
+id: focus-reduplication-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did you mean a BOOK-book?
+  summary: Saying a word twice can tell someone which kind you have in mind.
+  body: Suppose you’ve been listening to an audiobook. A friend wants to know whether you also have a printed copy.
+    With a strong beat on the first <i>book</i>, the doubled wording can pick out the kind your friend was picturing.
+    The answer depends on what you were comparing.
+  examples:
+    - text: I have the audiobook. Do you have a [BOOK-book]?
+      from: constructed
+    - text: Do you have two books?
+      from: constructed
+teacher:
+  summary: Saying a word twice can tell someone which kind you have in mind.
+  explain: Contrast the number of copies with the kind of object. The first question can seek one printed book in
+    the imagined exchange. Ask what counts as the typical case in this context. A sequence such as <i>colder and colder</i>
+    instead describes changing degree. The dictionary leaves the exact structural limits of copying open.
+  examples:
+    - text: I have the audiobook. Do you have a [BOOK-book]?
+      from: constructed
+  contrasts:
+    - text: Do you have two books?
+      from: constructed
+  activity: Ask learners to invent a situation with fruit salad and green salad. Have a partner ask for <i>SALAD-salad</i>
+    and explain what they took it to mean. Would another group choose the same dish?
+child:
+  hook: Which salad goes in the bowl?
+  explain: There’s fruit salad on the table. Your friend wants the kind with lettuce. Saying the first <i>salad</i>
+    louder can help you hear the difference they have in mind.
+  examples:
+    - text: We have fruit salad. Did you want [SALAD-salad]?
+      from: constructed
+  play: Give two very different toys the same name. Ask for one by saying the name twice. What clue would help a friend
+    choose?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

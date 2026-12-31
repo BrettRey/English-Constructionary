@@ -1,0 +1,49 @@
+id: give-event-ditransitive-001
+name: Directed action with <i>give someone a look</i> or <i>a call</i>
+pattern: VP[Head:give + Oi:NP denoting target + Od:NP headed by an event noun]
+type: mixed
+meanings:
+  '1':
+    definition: Packages a directed action as something given to the participant it is aimed at.
+    details: In <i>Jo gave me a puzzled look</i>, Jo looked at me. In <i>Jo gave me a call</i>, Jo called me. A
+      modifier inside the second object can describe how the act was performed. The corresponding verb may take
+      a preposition or a direct object. The proposal is restricted to directed actions. <i>Give the plan a try</i>
+      raises a separate question about the role of the plan.
+    examples:
+      - form: He [gave me a sideways look].
+        note: The look is directed at the speaker.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2134.txt
+            relation: attests
+            bears-on: attestation
+      - form: Hey, now that you're in town, [give me a call].
+        note: The speaker is the intended recipient of the call.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4395.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [gave me a puzzled look].
+        note: Constructed illustration.
+      - form: Jo [looked at me] in puzzlement.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: ditransitive-vp-001
+    relationship: specialization-of
+    notes: A double-object use in which the second NP names the action.
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The event noun supplies the specific action. The additional NP identifies its target.
+kind:
+  provisional: true
+  projection:
+    target: The first object can retain its role as the target of the act even when the corresponding simple verb
+      takes that participant in a PP.
+    evidence: OANC gives <i>look</i> and <i>call</i>. The corresponding verbal paraphrases point to different ways
+      of expressing the target. The range of event nouns remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,58 @@
+id: from-the-start-boundary-001
+name: The opening stage with <i>from the start</i> or <i>from the outset</i>
+pattern: Temporal adjunct <i>from the start</i> or <i>from the outset</i>, optionally followed by <i>of</i> and an
+  expression naming the undertaking or period.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a feature or attitude as already in place when the relevant activity or period began.
+    details: The context can supply what began. A phrase such as <i>of the show</i> can also name it. The point of
+      the expression can be to deny a later onset. The phrase need not give a date for the end of the state or guarantee
+      that it still holds. In <i>Read it from the start</i>, the same words can specify where in a text to begin reading.
+    examples:
+      - form: I suspected as much [from the start].
+        note: The relevant period is recoverable from context.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4028.txt
+            relation: attests
+            bears-on: attestation
+      - form: Committee Democrats objected to this arrangement [from the outset].
+        note: The objection was present at the opening stage.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2304.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[From the start of the show], two opposing tendencies are immediately evident.'
+        note: The <i>of</i> phrase identifies the event.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_9298.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo had doubts [from the outset] but came round later.
+        note: Constructed illustration.
+      - form: Jo had doubts [from the start of the trip].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: from-time-on-001
+    relationship: related-to
+    notes: <i>From that day on</i> can set a new boundary partway through a project. <i>From the outset</i> selects
+      the project’s own beginning.
+  - id: at-first-impression-001
+    relationship: related-to
+    notes: An initial impression need only concern a first look. A suspicion held from the start can persist through
+      later observations.
+kind:
+  provisional: true
+  projection:
+    target: The expression can reject a suggested late onset without entailing that the original attitude survives
+      today.
+    evidence: OANC attests the two nouns and an explicit <i>of</i> phrase. A later change of mind is a constructed
+      test of the endpoint. Much of the interpretation may follow from the nouns and temporal <i>from</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

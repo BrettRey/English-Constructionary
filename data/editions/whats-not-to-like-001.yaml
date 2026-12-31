@@ -1,0 +1,36 @@
+id: whats-not-to-like-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s not to like?
+  summary: A question about faults can be a vote in favour.
+  body: The speaker likes the sound of this place. You might have to think hard to find anything wrong with it.
+  examples:
+    - text: Free books and a cosy chair. [What’s not to like?]
+      from: constructed
+    - text: '[What don’t you like about the chair?]'
+      from: constructed
+teacher:
+  summary: A question about faults can be a vote in favour.
+  explain: The expected answer to the first question is close to <i>nothing</i>. An <i>about</i> phrase can identify
+    the target explicitly. The contrast invites an actual complaint.
+  examples:
+    - text: Free books and a cosy chair. [What’s not to like?]
+      from: constructed
+  contrasts:
+    - text: '[What don’t you like about the chair?]'
+      from: constructed
+  activity: Have a group design a reading corner. End the pitch with the question and let another group find a drawback.
+child:
+  hook: Would you like to read here?
+  explain: The speaker likes the sound of this place. You might have to think hard to find anything wrong with it.
+  examples:
+    - text: Free books and a cosy chair. [What’s not to like?]
+      from: constructed
+  play: List the best things about a park. Finish with <i>What’s not to like?</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

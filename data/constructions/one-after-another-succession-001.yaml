@@ -1,0 +1,49 @@
+id: one-after-another-succession-001
+name: A succession with <i>one (N) after another</i>
+pattern: <i>One</i> + optional singular nominal + <i>after another</i>, with the kind of item recoverable when omitted.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a series by picking out a succession of individual members.
+    details: The nominal may be expressed just once. In <i>one book after another</i>, each new item is a book. Where
+      the kind is already clear, <i>one after another</i> can describe how the members of a group take part. The
+      expression leaves the total open.
+    examples:
+      - form: I could write [one book after another] in my 20s
+        note: The entire sequence functions as object.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2059.txt
+            relation: attests
+            bears-on: attestation
+      - form: the planes of various countries were taking off [one after another]
+        note: The subject supplies the group.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo opened [one box after another].
+        note: Constructed illustration.
+      - form: The boxes fell [one after another].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: repeated-noun-preposition-001
+    relationship: related-to
+    notes: <i>Book after book</i> repeats the noun. Here <i>another</i> supplies the next member.
+  - id: another-additive-measure-001
+    relationship: related-to
+    notes: In <i>another two hours</i> an amount is added. The succession pattern introduces no fixed increment of
+      that kind.
+kind:
+  provisional: true
+  projection:
+    target: An overt plural subject can supply the series for <i>one after another</i>, while the longer pattern
+      can itself identify the things affected by the verb.
+    evidence: OANC attests both a direct object naming the kind and an adjunct with an overt plural subject. Wider
+      distribution remains to be tested.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

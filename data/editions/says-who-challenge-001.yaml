@@ -1,0 +1,39 @@
+id: says-who-challenge-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Says who?
+  summary: A question about who said something can challenge a rule.
+  body: A passenger doubts the rule about sitting at the back. Naming the driver helps explain why the rule counts.
+    In a question about a play you might simply be looking for a character’s name.
+  examples:
+    - text: “You have to sit at the back.” “[Says who?]” “It’s the driver’s rule.”
+      from: entry
+    - text: Who says the opening line in the play?
+      from: constructed
+teacher:
+  summary: Challenges the authority or grounds for a claim by asking who backs it.
+  explain: Draw attention to the order of <i>says</i> and <i>who</i>. A request for a speaker’s identity and a
+    challenge to someone’s authority can both prompt a name. Look at whether the claim itself is in dispute.
+  examples:
+    - text: “You have to sit at the back.” “[Says who?]” “It’s the driver’s rule.”
+      from: entry
+  contrasts:
+    - text: Who says the opening line in the play?
+      from: constructed
+  activity: Post an invented classroom rule. Ask one learner to challenge it and another to defend it with a reason
+    or a source.
+child:
+  hook: Who made that rule?
+  explain: A passenger wonders why they have to sit at the back. They want to know who can tell them where to
+    sit.
+  examples:
+    - text: “You have to sit at the back.” “[Says who?]” “It’s the driver’s rule.”
+      from: entry
+  play: Make up a silly rule for a game. Have a friend ask <i>Says who?</i> and explain where the rule came from.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

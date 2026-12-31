@@ -1,0 +1,56 @@
+id: though-final-counterpoint-001
+name: Counterpoint with final <i>though</i>
+pattern: <i>Though</i> at the end of a contribution, with no following complement.
+type: mixed
+meanings:
+  '1':
+    definition: Invites the listener to weigh the current point against something already in play.
+    details: The earlier point can come from the same speaker or another one. A speaker can allow a drawback and
+      then supply a benefit. Compare <i>Though the path is steep, the view is lovely</i>, where <i>though</i>
+      introduces the drawback. In <i>The path is steep. The view is lovely, though</i>, the marker follows the
+      benefit. The final use is distinguished here by position and contribution. Its lexical category is left
+      open.
+    examples:
+      - form: We're lucky, they're Florida guys and don't know me. I bet they know what you look like, [though].
+        note: The speaker contrasts recognition of two different people.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: One thing still bothers me, [though].
+        note: A reservation follows an account of an idea coming to seem obvious.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3382.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The path is steep.” “The view is lovely, [though].”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: although-concessive-001
+    relationship: related-to
+    notes: <i>Although</i> can introduce a concession but does not share the final counterpoint use described
+      here.
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: <i>That said</i> can signal a similar shift before the new point.
+grounds:
+  - source: egt-although-or-though
+    locator: Though meaning ‘however’
+    relation: discusses
+    bears-on: projection
+    note: Distinguishes final <i>though</i> from clause-introducing <i>though</i> and excludes <i>although</i>
+      and <i>even though</i> in the counterpoint use.
+kind:
+  provisional: true
+  projection:
+    target: A listener can identify the earlier point being qualified even if it was made by a different speaker.
+      Replacing final <i>though</i> with <i>although</i> should lose this use.
+    evidence: The OANC examples show final placement. Cambridge distinguishes the final use and gives an exchange
+      across speakers. The category question remains separate.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

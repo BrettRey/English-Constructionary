@@ -1,0 +1,53 @@
+id: landmark-extent-adjective-001
+name: Height and Depth by Body Landmark
+pattern: Adj[body-part noun + <i>high</i> or <i>deep</i>]
+type: morphological
+meanings:
+  '1':
+    definition: Locates a surface or upper limit approximately level with the named part of a reference body.
+    details: In <i>waist-deep water</i>, the water reaches someone’s waist. The person can be supplied by the
+      context. The same water can be waist-deep for a child and knee-deep for an adult. Even ankle-deep water
+      can be shallow. Figurative immersion is outside this literal use.
+    examples:
+      - form: wade [waist-deep] in waters of the Gihon Spring
+        note: The visitors supply the reference bodies.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToJerusalem.txt
+            relation: attests
+            bears-on: attestation
+      - form: The [knee-high] walls that trace the outline
+        note: The comparison assumes a person standing beside the walls.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Algarve-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The water was [knee-deep] for Jo.
+        note: Constructed illustration.
+      - form: It was [waist-deep] for her little brother.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: measure-adjective-001
+    relationship: related-to
+    notes: Compare <i>two feet deep</i>, with a numerical measure.
+  - id: scope-wide-adjective-001
+    relationship: related-to
+    notes: A body landmark fixes a level where <i>citywide</i> identifies a domain.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §4.3.1 [27]
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Changing the reference person can change the apt description while the physical extent remains constant.
+      The compound need not entail a high degree of the property.
+    evidence: CGEL explicitly discusses the lack of entailment. The two corpus contexts illustrate different ways
+      to supply a reference person.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

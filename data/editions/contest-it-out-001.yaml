@@ -1,0 +1,40 @@
+id: contest-it-out-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Fought it out
+  summary: You can describe a contest without saying who won.
+  body: The clubs are rivals for the same cup. We can put both clubs together at the start or save one for the phrase
+    after <i>with</i>. Either way, the result is still a mystery.
+  examples:
+    - text: The two clubs [fought it out] for the cup.
+      from: entry
+    - text: Our club [fought it out] with theirs for the cup.
+      from: entry
+teacher:
+  summary: You can describe a contest without saying who won.
+  explain: Ask learners to identify the opponents and the prize. The phrase with <i>for</i> names the prize. The word
+    <i>it</i> need have no object already named in the conversation. Compare <i>Take it out of the box</i>.
+  examples:
+    - text: The two clubs [fought it out] for the cup.
+      from: entry
+  contrasts:
+    - text: Our club [fought it out] with theirs for the cup.
+      from: entry
+  activity: Give partners the names of two teams and a prize. Have them announce the contest in both ways, then add
+    a separate sentence with the result.
+child:
+  hook: Who won the cup?
+  explain: The two clubs competed against each other. They could have played a game without anyone getting into a
+    real fight. Can you tell who won?
+  examples:
+    - text: The two clubs [fought it out] for the cup.
+      from: entry
+  play: Give two teams funny names. Say they fought it out for a prize and let a friend invent the score.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

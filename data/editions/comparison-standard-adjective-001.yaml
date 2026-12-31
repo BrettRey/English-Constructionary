@@ -1,0 +1,39 @@
+id: comparison-standard-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Paper-thin and ice-cold
+  summary: The second part tells you which feature to compare.
+  body: Think of a slice of apple. Paper might remind you of its colour or the way it feels. Add <i>thin</i> and
+    you know exactly which feature the speaker has in mind.
+  examples:
+    - text: Jo cut a [paper-thin] slice of apple.
+      from: constructed
+    - text: Jo found a paper-like coating on the apple.
+      from: constructed
+teacher:
+  summary: The second part tells you which feature to compare.
+  explain: Ask which feature of paper matters in each example. Extend the comparison to <i>ice-cold milk</i> and
+    <i>brick-red paint</i>. One suggests an extreme temperature, the other a particular shade.
+  examples:
+    - text: Jo cut a [paper-thin] slice of apple.
+      from: constructed
+  contrasts:
+    - text: Jo found a paper-like coating on the apple.
+      from: constructed
+  activity: Give groups the words <i>razor</i>, <i>paper</i>, <i>ice</i>, <i>thin</i>, <i>cold</i> and <i>sharp</i>.
+    Have them build familiar pairs and explain each comparison.
+child:
+  hook: Is there paper in my apple?
+  explain: The slice is so thin that it reminds you of a sheet of paper. You can still eat it!
+  examples:
+    - text: Jo cut a [paper-thin] slice of apple.
+      from: constructed
+  play: Draw something rock-hard and something feather-light. Which part of each word tells you what to draw attention
+    to?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

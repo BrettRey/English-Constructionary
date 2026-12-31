@@ -1,0 +1,38 @@
+id: just-a-minute-pause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Just a minute
+  summary: A few words about time can ask someone to wait.
+  body: When you’re looking for your boots, <i>Just a minute</i> asks your friend to give you a little more
+    time. After <i>How long did it take?</i> the same words can tell your friend how fast you were.
+  examples:
+    - text: “Are you ready?” “[Just a minute.] I need my boots.” “OK.”
+      from: entry
+    - text: “How long did it take?” “Just a minute.”
+      from: constructed
+teacher:
+  summary: Asks someone to wait briefly while the speaker attends to something else.
+  explain: Compare the questions before the short replies. In the boots exchange the friend can grant or refuse
+    the extra time. A question about elapsed time calls for a measure.
+  examples:
+    - text: “Are you ready?” “[Just a minute.] I need my boots.” “OK.”
+      from: entry
+  contrasts:
+    - text: “How long did it take?” “Just a minute.”
+      from: constructed
+  activity: Have a partner ask if you are ready. Request a pause with <i>Just a second</i> and give a reason.
+    Then ask how long the task took and reuse the phrase.
+child:
+  hook: Where are my boots?
+  explain: Someone is ready to leave. Say <i>Just a minute</i> to ask them to wait while you find your boots.
+  examples:
+    - text: “Are you ready?” “[Just a minute.] I need my boots.” “OK.”
+      from: entry
+  play: Pretend you are getting ready for school. Ask a friend to wait and tell them what you still need.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

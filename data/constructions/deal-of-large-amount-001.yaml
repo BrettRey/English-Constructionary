@@ -1,0 +1,48 @@
+id: deal-of-large-amount-001
+name: Large amount with <i>a great deal of</i> or <i>a good deal of</i>
+pattern: NP[<i>a great deal of</i> or <i>a good deal of</i> + non-count expression]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an amount as substantial in context.
+    details: In this use <i>good</i> and <i>great</i> bear on quantity. Even an unwelcome experience such as trouble
+      can occur after <i>of</i>. In <i>We got a good deal on the chairs</i>, by contrast, the speaker assesses a
+      transaction.
+    examples:
+      - form: has [a good deal of trouble] describing the actual experience
+        note: The difficulty is substantial.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2991.txt
+            relation: attests
+            bears-on: attestation
+      - form: I've devoted [a great deal of time and energy] over a decade
+        note: Two coordinated nouns name resources.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2499.txt
+            relation: attests
+            bears-on: attestation
+      - form: We had [a good deal of trouble] fixing the bike.
+        note: Constructed illustration.
+      - form: We got [a good deal] on the bike.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: n-non-count-001
+    relationship: related-to
+    notes: The amount reading groups <i>time</i>, <i>trouble</i> and <i>money</i> by their non-count uses.
+  - id: measure-pseudopartitive-001
+    relationship: related-to
+    notes: Compare <i>two hours of work</i>. The amount is assessed without naming a unit of measurement.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can describe an unwelcome amount as <i>a good deal of</i> something without a positive evaluation
+      of it.
+    evidence: The example with trouble supports the quantity reading of <i>good</i>. The transaction contrast is
+      constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

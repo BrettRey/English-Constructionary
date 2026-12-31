@@ -1,0 +1,39 @@
+id: by-means-of-method-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: By means of a rope
+  summary: You can say how the bell rang without saying who rang it.
+  body: The rope explains how someone could ring a bell high up in a tower. The visitor tells us who did it. Both
+    pieces of information could be true of the very same ring.
+  examples:
+    - text: The bell was rung [by means of a long rope].
+      from: entry
+    - text: The bell was rung [by a visitor].
+      from: entry
+  try: Change the rope example to <i>by pulling a long rope</i>. Which version names the action?
+teacher:
+  summary: Distinguish an instrument from the person who acts.
+  explain: The longer expression can introduce a tool directly. In <i>by pulling a long rope</i> a gerund-participial
+    clause names the action. In the second example the short <i>by</i> phrase identifies the agent.
+  examples:
+    - text: The bell was rung [by means of a long rope].
+      from: entry
+  contrasts:
+    - text: The bell was rung [by a visitor].
+      from: entry
+  activity: Give students a tool and a person. Ask them to explain how a job was done, then who did it, keeping
+    the passive clause.
+child:
+  hook: How can you ring a bell high in a tower?
+  explain: The rope tells us how someone rang the bell. We still need a clue to know who pulled it.
+  examples:
+    - text: The bell was rung [by means of a long rope].
+      from: entry
+  play: Imagine a heavy box. Choose a tool to move it and finish <i>We moved it by means of</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

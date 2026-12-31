@@ -1,0 +1,50 @@
+id: drive-exasperation-001
+name: Exasperation with <i>drive someone crazy</i>
+pattern: VP[<i>drive</i> + object NP + predicative <i>crazy</i>, <i>mad</i> or <i>nuts</i>] on an irritation reading
+type: mixed
+meanings:
+  '1':
+    definition: Presents a stimulus as extremely irritating to the person identified by the object.
+    details: An ongoing irritation can license the description even when no lasting change in the person results.
+      The same words can be used of other intense reactions. The entry is limited to complaints. It makes no inference
+      about anyone’s mental health.
+    examples:
+      - form: the smell [drives me nuts].
+        note: The correspondent objects to the smell of smoke.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/52/ArticleIP_44138.txt
+            relation: attests
+            bears-on: attestation
+      - form: why does Hillary Clinton [drive me mad]?
+        note: The writer questions a personal reaction to a public figure.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/9/Article247_3286.txt
+            relation: attests
+            bears-on: attestation
+      - form: That clicking fan [drives me crazy].
+        note: Constructed illustration.
+      - form: That clicking fan [drives Jo nuts].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The property expressed after the object concerns that object’s referent. In a complaint, the speaker
+      need report no completed change of state.
+  - id: intensifying-taboo-out-of-001
+    relationship: related-to
+    notes: Both frames can intensify an effect on a person. Here the stimulus is subject and the experiencer is
+      direct object.
+kind:
+  provisional: true
+  projection:
+    target: A repeating stimulus can be described in the present tense as driving someone crazy even if the irritation
+      ends as soon as the stimulus stops.
+    evidence: The smell example supports a complaint reading. The fan example tests whether the reaction can be
+      temporary.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

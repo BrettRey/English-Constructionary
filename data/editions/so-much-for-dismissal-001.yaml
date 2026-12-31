@@ -1,0 +1,39 @@
+id: so-much-for-dismissal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: So much for our picnic
+  summary: A few words can tell us that a plan has fallen through.
+  body: The speaker had plans to eat outdoors. The rain has put an end to that idea. We can hear the disappointment
+    in the words.
+  examples:
+    - text: It’s pouring. [So much for our picnic!]
+      from: constructed
+    - text: The quiet room is full of drummers. [So much for peace and quiet!]
+      from: constructed
+teacher:
+  summary: A few words can tell us that a plan has fallen through.
+  explain: The complement of <i>for</i> names an expectation that events have undermined.
+  examples:
+    - text: It’s pouring. [So much for our picnic!]
+      from: constructed
+  contrasts:
+    - text: The quiet room is full of drummers. [So much for peace and quiet!]
+      from: constructed
+  activity: Give each group a plan and a setback. Ask another group to infer the original expectation from the final
+    remark.
+child:
+  hook: What happened to our picnic?
+  explain: The speaker had plans to eat outdoors. The rain has put an end to that idea. We can hear the disappointment
+    in the words.
+  examples:
+    - text: It’s pouring. [So much for our picnic!]
+      from: constructed
+  play: Plan a quiet afternoon and invent a noisy surprise. Finish with <i>So much for</i> your plan.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

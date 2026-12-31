@@ -1,0 +1,55 @@
+id: around-the-corner-place-001
+name: Nearby place with <i>around the corner</i>
+pattern: Locative <i>around the corner</i> or <i>round the corner</i>, optionally with <i>just</i> and a <i>from</i>
+  phrase naming a landmark.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a place as nearby by way of a turn.
+    details: The listener may have to recover the starting point from a route already being described. A <i>from</i>
+      phrase can make it explicit. <i>Just</i> highlights the short distance. Compare a path description such
+      as <i>the truck swung around the corner</i>, which traces movement without necessarily locating a nearby
+      destination.
+    examples:
+      - form: '[Just around the corner from the station] is the Tourist Information Centre'
+        note: A named landmark supplies the starting point.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Around the corner] is a trio of impossibly pretty plazas.'
+        note: The route supplies the reference point.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Barcelona-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The port is virtually [round the corner from the passeig].
+        note: The shorter form <i>round</i> occurs with a landmark.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIbiza.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bakery is [just around the corner from the bus stop].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: next-door-001
+    relationship: related-to
+    notes: An adjoining building can be next door. A place around the corner need only be close by way of a turn.
+  - id: path-complement-001
+    relationship: related-to
+    notes: The same words can specify a route followed by a moving object.
+kind:
+  provisional: true
+  projection:
+    target: In answer to <i>Where is it?</i>, a speaker can leave the landmark implicit when the listener already
+      has a starting point.
+    evidence: The guidebooks alternate between implicit and named reference points. The tendency to infer a short
+      distance is the proposed contribution of the locative use.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

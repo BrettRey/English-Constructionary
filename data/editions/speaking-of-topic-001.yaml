@@ -1,0 +1,39 @@
+id: speaking-of-topic-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Speaking of trains
+  summary: A word from one conversation can lead into the next topic.
+  body: The first person is thinking about trips they enjoy. Trains remind the next person of a job we still need
+    to do.
+  examples:
+    - text: I love train journeys. [Speaking of trains], have you booked our tickets?
+      from: constructed
+    - text: I heard them [speaking of trains] in the hall.
+      from: constructed
+teacher:
+  summary: A word from one conversation can lead into the next topic.
+  explain: The opening phrase signals a topic shift based on a live association. In the second example the same words
+    describe what people were doing. A very short transition can rely on context for the topic.
+  examples:
+    - text: I love train journeys. [Speaking of trains], have you booked our tickets?
+      from: constructed
+  contrasts:
+    - text: I heard them [speaking of trains] in the hall.
+      from: constructed
+  activity: Start a chain of remarks. Each speaker borrows a topic from the last remark and asks something new about
+    it.
+child:
+  hook: How did we get from holidays to tickets?
+  explain: The first person is thinking about trips they enjoy. Trains remind the next person of a job we still need
+    to do.
+  examples:
+    - text: I love train journeys. [Speaking of trains], have you booked our tickets?
+      from: constructed
+  play: Talk about a favourite meal. Let a friend pick out a word and start a new question with <i>Speaking of</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

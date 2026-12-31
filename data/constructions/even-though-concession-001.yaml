@@ -1,0 +1,49 @@
+id: even-though-concession-001
+name: Acknowledged obstacle with <i>even though</i>
+pattern: Concessive adjunct with <i>even though</i> + finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a circumstance as holding and draws attention to the expectation that it might count
+      against the main point.
+    details: In a straightforward assertion the speaker acknowledges the obstacle. With <i>even if</i> the speaker
+      can leave its existence open. The point can be a surprising contrast between facts without a literal obstacle.
+      Whether the emphasis warrants a separate entry from a more general concessive pattern is provisional.
+    examples:
+      - form: '[Even though we know the end], the story is filled with suspense, and we turn the pages intently.'
+        note: Knowledge of the ending might be expected to reduce suspense.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2955.txt
+            relation: attests
+            bears-on: attestation
+      - form: Everyone feels the need to do something, [even though no one agrees on what that should be].
+        note: A shared sense of urgency contrasts with disagreement about action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3403.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Even though it’s raining], we’ll walk.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: although-concessive-001
+    relationship: related-to
+    notes: Both acknowledge a counterconsideration. The entry singles out the wording with <i>even</i> for its
+      emphasis.
+  - id: even-if-concessive-conditional-001
+    relationship: related-to
+    notes: The condition in <i>even if</i> can be left open.
+kind:
+  provisional: true
+  projection:
+    target: A speaker who says <i>Even though the path is wet, we’ll go</i> normally lets the listener take wetness
+      for granted. A continuation expressing ignorance of whether the path is wet should fit more readily after
+      <i>even if</i>.
+    evidence: The OANC passages present acknowledged circumstances. The matched comparison with <i>even if</i>
+      remains a proposed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

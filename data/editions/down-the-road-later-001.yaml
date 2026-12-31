@@ -1,0 +1,39 @@
+id: down-the-road-later-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two years down the road
+  summary: A road can tell you when the next part of a story happened.
+  body: Where would you start counting the two years? On the trip with the drums, the road
+    can be a real street. You could ask how far we carried the drums.
+  examples:
+    - text: We met at school. [Two years down the road], we started a band.
+      from: entry
+    - text: We carried the drums down the road.
+      from: entry
+teacher:
+  summary: A road can tell you when the next part of a story happened.
+  explain: Ask what unit could go before <i>down the road</i>. A time measure places the event in the story. The second
+    example describes a physical route. <i>Further down the line</i> can leave the timing open.
+  examples:
+    - text: We met at school. [Two years down the road], we started a band.
+      from: entry
+  contrasts:
+    - text: We carried the drums down the road.
+      from: entry
+  activity: Give students a story with a meeting and a reunion. Have them put a time gap before <i>down the road</i>,
+    then use the same words to give directions to the reunion.
+child:
+  hook: Did the band start on a road?
+  explain: We met at school. Two years after we met, we started a band. The road here helps us picture time passing.
+  examples:
+    - text: We met at school. [Two years down the road], we started a band.
+      from: entry
+  play: Draw a path for a story. Put the first event at one end and tell a friend what happened further down the road.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

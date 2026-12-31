@@ -1,0 +1,59 @@
+id: invariant-habitual-be-001
+name: Habitual <i>be</i>
+pattern: Subject + invariant be + predicate, including an AdjP, a PP or a gerund-participial clause
+type: mixed
+meanings:
+  '1':
+    definition: Describes what happens repeatedly or what characteristically holds on relevant occasions.
+    details: In the African American English pattern illustrated here, <i>be</i> can introduce a characteristic
+      state as well as a recurring activity. The statement can hold when the particular occasion at hand is an
+      exception. The description concerns the habitual reading. Identical spelling alone cannot identify it.
+    examples:
+      - form: The eggs [be soft].
+        note: The characteristic texture is at issue.
+        grounds:
+          - source: ygdp-invariant-be
+            locator: Example (9a), attributed to Green (2011, p. 51)
+            relation: cites
+            bears-on: attestation
+      - form: The marbles [be in the jar].
+        note: The phrase after <i>be</i> supplies a customary location.
+        grounds:
+          - source: ygdp-invariant-be
+            locator: Example (13), attributed to Green (2011, p. 51)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: recurrent-progressive-always-001
+    relationship: related-to
+    notes: A recurring event can also be described with <i>always</i> and a progressive. Habitual <i>be</i> can
+      precede an adjective or a location phrase.
+  - id: habitual-used-to-001
+    relationship: related-to
+    notes: <i>Used to</i> locates a habit in the past. Invariant <i>be</i> can describe a current habit.
+grounds:
+  - source: ygdp-invariant-be
+    locator: Examples (1)–(2), (5)–(13) and the comparison with New England be
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-invariant-be
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Characteristic of African American English. Related habitual uses occur in other varieties, including
+      some Southern US varieties. The historically documented nonhabitual New England pattern is separate.
+kind:
+  provisional: true
+  projection:
+    target: A customary location can be expressed even when the objects are elsewhere at speech time. No progressive
+      ending is needed for that reading.
+    evidence: Yale gives habitual paraphrases with adjective and preposition phrase predicates. The exceptional
+      occasion is an inference from those readings.
+    confidence: medium
+  variation:
+    speaker_variation: Characteristic of African American English. Related habitual uses occur in other varieties,
+      including some Southern US varieties. The historically documented nonhabitual New England pattern is separate.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

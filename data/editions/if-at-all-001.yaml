@@ -1,0 +1,38 @@
+id: if-at-all-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: When, if at all?
+  summary: A question about when something will happen can leave room for it never happening.
+  body: You could answer <i>in January</i>. You could also say <i>It might stay open all winter</i>. The question
+    leaves room for both. Saying that the pond froze late settles the question of whether it froze.
+  examples:
+    - text: When will the pond freeze, [if at all]?
+      from: constructed
+    - text: The pond froze late.
+      from: constructed
+teacher:
+  summary: A question about when something will happen can leave room for it never happening.
+  explain: The supplement can call the premise of a question into doubt. In <i>Use salt sparingly if at all</i> it
+    opens up the option of using none. The contrast sentence commits the speaker to freezing.
+  examples:
+    - text: When will the pond freeze, [if at all]?
+      from: constructed
+  contrasts:
+    - text: The pond froze late.
+      from: constructed
+  activity: Have learners give a date and then challenge the premise. Try the same move with <i>How often</i>.
+child:
+  hook: Will we get to skate?
+  explain: You could answer <i>in January</i>. You could also say <i>It might stay open all winter</i>. The question
+    leaves room for both.
+  examples:
+    - text: When will the pond freeze, [if at all]?
+      from: constructed
+  play: Ask when the snow will come. Add <i>if at all</i> and give two very different answers.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

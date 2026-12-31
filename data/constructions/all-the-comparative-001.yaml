@@ -1,0 +1,53 @@
+id: all-the-comparative-001
+name: An extra reason with <i>all the better</i> and <i>all the more</i>
+pattern: <i>all the</i> + comparative expression, optionally with a phrase or clause identifying a contributing circumstance.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a circumstance as increasing the degree of a property, attitude or response.
+    details: The source of the increase can appear as the subject of <i>make</i>, in an explicit reason or in the
+      preceding discourse. The extra degree can concern an unwelcome property, as in <i>all the harder</i>. Compare
+      <i>all the better seats</i>, where <i>all</i> can quantify over a set of seats.
+    examples:
+      - form: But the richness of the goal makes the journey [all the more rewarding].
+        note: The subject identifies the reason for the increase.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0030105.txt
+            relation: attests
+            bears-on: attestation
+      - form: This makes the John Goodman impression on Saturday Night Live [all the better].
+        note: The comparative is a single word.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4328.txt
+            relation: attests
+            bears-on: attestation
+      - form: Which makes me like him [all the more], of course.
+        note: The increase concerns the strength of an attitude.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3490.txt
+            relation: attests
+            bears-on: attestation
+      - form: The soup tasted [all the better] for the long wait.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: comparative-correlative-001
+    relationship: related-to
+    notes: The paired construction relates variation on two scales. Here a single circumstance can supply the reason.
+  - id: prenominal-all-the-001
+    relationship: related-to
+    notes: In <i>all the better seats</i> the speaker can mean every seat of the better kind.
+kind:
+  provisional: true
+  projection:
+    target: A reason for an increase can be recovered without an overt <i>than</i> standard or a second comparative
+      clause.
+    evidence: The OANC examples show <i>better</i>, <i>more</i> with an adjective and <i>more</i> with a verb. The
+      contrast with quantity is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

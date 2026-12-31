@@ -1,0 +1,49 @@
+id: former-role-ex-prefix-001
+name: Former roles with <i>ex-</i>
+pattern: N[<i>ex-</i> + noun denoting a role, status or relationship]
+type: morphological
+meanings:
+  '1':
+    definition: Identifies someone by a role or relationship they held earlier and no longer hold in the relevant
+      setting.
+    details: With a relational noun such as <i>boss</i> the change can be specific to a relationship. My ex-boss
+      may still be somebody else’s boss. With a title such as <i>president</i>, the relevant office must be supplied
+      by context. The expression says nothing by itself about why the role ended.
+    examples:
+      - form: my [ex-boss], Tina Brown
+        note: The speaker supplies the other party in the relationship.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3330.txt
+            relation: attests
+            bears-on: attestation
+      - form: their [ex-coach]
+        note: The players provide the context for identifying the role.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21944.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our [ex-coach] now coaches the Blues.
+        note: Constructed illustration.
+      - form: Our [coach] used to coach the Reds.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: n-common-001
+    relationship: related-to
+    notes: The prefixed noun can retain the relational interpretation of its base.
+  - id: genitive-s-001
+    relationship: related-to
+    notes: In <i>Jo’s ex-coach</i> the genitive can identify the person whose relationship to the coach has changed.
+kind:
+  provisional: true
+  projection:
+    target: The same person can be an ex-coach relative to one team and a current coach relative to another without
+      contradiction.
+    evidence: The attestations identify the former relationship through <i>my</i> and <i>their</i>. The two-team
+      example tests the proposed restriction to a context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

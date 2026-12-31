@@ -1,0 +1,40 @@
+id: for-all-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For all her skill
+  summary: A speaker can grant someone a real strength and point out a surprising result.
+  body: Jo is a skilful player. You might expect her to win. The speaker acknowledges that skill even while reporting
+    her loss.
+  examples:
+    - text: '[For all her skill], Jo lost the match.'
+      from: constructed
+    - text: Jo brought snacks [for all her teammates].
+      from: constructed
+      note: The phrase names everyone the snacks are for.
+teacher:
+  summary: Contrast concession and benefit in phrases beginning with <i>for all</i>.
+  explain: Ask whether <i>despite</i> keeps the point. Jo’s skill makes a loss surprising. Her teammates are recipients
+    of the snacks. The two phrases can look alike at the start.
+  examples:
+    - text: '[For all her skill], Jo lost the match.'
+      from: constructed
+  contrasts:
+    - text: Jo brought snacks [for all her teammates].
+      from: constructed
+      note: The phrase names everyone the snacks are for.
+  activity: Write a sentence with a strength and a setback. Then try a weakness and a success. Identify the expectation
+    in each.
+child:
+  hook: Can a great player lose?
+  explain: Jo plays really well. You might have picked her to win. This time she lost.
+  examples:
+    - text: '[For all her skill], Jo lost the match.'
+      from: constructed
+  play: Give a story hero a special power. Imagine a surprise that happens in spite of it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

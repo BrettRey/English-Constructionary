@@ -1,0 +1,52 @@
+id: owe-attribution-to-001
+name: Causal credit with <i>owe X to Y</i>
+pattern: Clause[Subject:NP + owe + Od:NP denoting feature, outcome or extent of dependence + PP[to + NP denoting
+  contributing factor]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a factor that helps account for a feature or outcome associated with the subject.
+    details: In <i>The lake owes its colour to the minerals</i>, the minerals help explain the colour. No payment
+      is due. An object such as <i>something</i> or <i>a great deal</i> can instead indicate the extent of a contribution.
+      In <i>We owe an apology to Jo</i>, Jo is entitled to an act that remains outstanding. A person can also be
+      a contributing factor, so animacy alone cannot distinguish the readings.
+    examples:
+      - form: Perhaps their clarity [owes something to their subject].
+        note: The subject matter may partly explain the clarity of the essays.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: It [owes its reputation to its youthful, moreso than present, beauty].
+        note: The object names the feature to be explained.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMadeira.txt
+            relation: attests
+            bears-on: attestation
+      - form: The lake [owes its colour to the minerals].
+        note: Constructed illustration.
+      - form: We [owe an apology to Jo].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: response-obligation-ditransitive-001
+    relationship: related-to
+    notes: Compare the obligation in <i>We owe Jo an apology</i>. The phrase naming a contributing factor in the
+      causal use identifies no entitlement.
+  - id: blame-alternation-001
+    relationship: related-to
+    notes: In <i>blame the delay on the fog</i> the alleged cause follows <i>on</i>. Here the contributing factor
+      follows <i>to</i>.
+kind:
+  provisional: true
+  projection:
+    target: An inanimate subject and a contributing circumstance can co-occur without a creditor or a future transfer.
+      An extent expression can measure the attributed contribution.
+    evidence: OANC gives an attribution with <i>something</i> and one with a named feature. The obligation comparison
+      holds <i>owe</i> and <i>to</i> constant in constructed examples.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

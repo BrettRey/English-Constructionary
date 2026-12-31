@@ -1,0 +1,54 @@
+id: for-lack-of-cause-001
+name: Missing condition with <i>for lack of</i> or <i>for want of</i>
+pattern: Causal adjunct <i>for lack of</i> or <i>for want of</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the absence or shortage of something as a reason for an outcome.
+    details: What is missing may be a physical item, adequate evidence or a satisfactory alternative. In <i>for
+      want of a nail</i>, <i>want</i> concerns a lack. In <i>for lack of a better word</i>, the phrase can explain
+      a speaker’s choice of wording.
+    examples:
+      - form: '[For lack of evidence], all of these derivations are essentially guesses.'
+        note: The evidence is insufficient.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[For want of a nail], the shoe was lost'
+        note: The missing item is offered as the cause.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch5.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[For lack of a better word], this is the most lifelike biography I''ve ever read.'
+        note: The limitation concerns the choice of description.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2989.txt
+            relation: attests
+            bears-on: attestation
+      - form: The job stalled [for lack of a key].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: content-because-adjunct-001
+    relationship: related-to
+    notes: A corresponding reason can be given in a clause with <i>because</i>.
+  - id: out-of-supply-001
+    relationship: related-to
+    notes: A cause can be a shortage of something that was never available. The transition in <i>run out of</i>
+      suggests a prior supply.
+kind:
+  provisional: true
+  projection:
+    target: The phrase can answer a why-question even when nobody desired the item in the sense conveyed by the
+      verb <i>want</i>.
+    evidence: The nail and evidence examples give reasons for outcomes. The biography example suggests an extension
+      to a reason for wording a remark in a particular way.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

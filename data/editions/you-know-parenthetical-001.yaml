@@ -1,0 +1,38 @@
+id: you-know-parenthetical-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It was, you know, a bit odd
+  summary: A speaker can pause to help you follow a thought.
+  body: The speaker might be trying to find the right words. They might also hope you can picture a place like that.
+  examples:
+    - text: It was, [you know], the sort of place where everyone whispers.
+      from: constructed
+    - text: You know [that the place is quiet].
+      from: constructed
+teacher:
+  summary: A speaker can pause to help you follow a thought.
+  explain: The parenthetical can invite recognition or hold a place in the turn while the speaker formulates a description.
+    In the contrast the speaker says what the listener knows.
+  examples:
+    - text: It was, [you know], the sort of place where everyone whispers.
+      from: constructed
+  contrasts:
+    - text: You know [that the place is quiet].
+      from: constructed
+  activity: Read both examples aloud. Remove <i>you know</i> and ask what is left of the main message in each.
+child:
+  hook: Can you picture a whispery place?
+  explain: The speaker might be trying to find the right words. They might also hope you can picture a place like
+    that.
+  examples:
+    - text: It was, [you know], the sort of place where everyone whispers.
+      from: constructed
+  play: Describe a place to a friend. Pause with <i>you know</i> while you look for just the right word.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

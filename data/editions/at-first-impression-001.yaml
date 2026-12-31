@@ -1,0 +1,38 @@
+id: at-first-impression-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: At first glance
+  summary: First impressions can change.
+  body: The puzzle looks easy when you open the box. Then you find out that all the pieces are the same colour.
+    You could also discover that your first guess was right.
+  examples:
+    - text: '[At first glance], the puzzle looked easy.'
+      from: constructed
+    - text: After checking every piece, we thought the puzzle was easy.
+      from: constructed
+teacher:
+  summary: First impressions can change.
+  explain: The first judgment is limited to an early impression. The second follows inspection. Try <i>at first
+    sight</i> or <i>at first blush</i> when assessing a proposal to bring out the reading without literal looking.
+  examples:
+    - text: '[At first glance], the puzzle looked easy.'
+      from: constructed
+  contrasts:
+    - text: After checking every piece, we thought the puzzle was easy.
+      from: constructed
+  activity: Ask pairs to complete the first story twice, once with a surprise and once with confirmation.
+child:
+  hook: Can a puzzle fool you?
+  explain: It looks easy when you first see it. You might change your mind when you start.
+  examples:
+    - text: '[At first glance], the puzzle looked easy.'
+      from: constructed
+  play: Look quickly at a puzzle and say what you think. Try a few pieces and compare your answer with your first
+    guess.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

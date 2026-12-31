@@ -1,0 +1,45 @@
+id: multiple-modals-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We might can go
+  summary: In parts of the southern US, a speaker can put <i>might</i> and <i>can</i> together to talk about a
+    possible outing.
+  body: Imagine a family waiting to hear whether the car will be ready. They think there’s a chance they can make
+    the trip. Which pairs of words work together depends on the speaker and the variety of English.
+  examples:
+    - text: We [might can go] up there next Saturday.
+      from: entry
+    - text: We [might be able to go] up there next Saturday.
+      from: constructed
+teacher:
+  summary: In parts of the southern US, a speaker can put <i>might</i> and <i>can</i> together to talk about a
+    possible outing.
+  explain: The first example has two adjacent modal forms. In the Tennessee question the subject <i>you</i> separates
+    <i>could</i> and <i>might</i>. Other question patterns are reported too. A familiar pair gives limited guidance
+    about which other pairs a speaker accepts.
+  examples:
+    - text: We [might can go] up there next Saturday.
+      from: entry
+    - text: '[Could you might go] to the store for me?'
+      from: entry
+  contrasts:
+    - text: We [might be able to go] up there next Saturday.
+      from: constructed
+      note: Another way of leaving the trip open uses <i>be able to</i> after <i>might</i>.
+  activity: Ask learners to underline each modal and circle the subject in the two examples. Where does the subject
+    fall?
+child:
+  hook: Can we go next Saturday?
+  explain: In parts of the southern US you might hear a friend put <i>might</i> and <i>can</i> together. There’s
+    a chance the trip will work out.
+  examples:
+    - text: We [might can go] up there next Saturday.
+      from: entry
+  play: Plan a trip with a friend. Think of a reason you might be able to go and one thing you still need to check.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

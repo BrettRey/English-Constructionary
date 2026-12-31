@@ -1,0 +1,50 @@
+id: for-genitive-part-001
+name: Shifting the focus with <i>for my part</i>
+pattern: Supplementary <i>for</i> + genitive + <i>part</i> selecting a participant in a discussion or account
+type: mixed
+meanings:
+  '1':
+    definition: Turns attention to what a particular participant thinks, does or intends, against a background of
+      other possible participants.
+    details: The phrase can introduce a personal stance or shift from one organization’s plans to another’s. It
+      need imply no disagreement. In <i>I apologized for my part in the delay</i> the noun instead identifies a
+      contribution to an event.
+    examples:
+      - form: '[For my part], I knew there would be little left to see.'
+        note: The speaker turns to a personal expectation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2444.txt
+            relation: attests
+            bears-on: attestation
+      - form: Cisco, [for its part], wants to build on its already commanding position in data networking
+        note: A company’s plans are set alongside other developments.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3438.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo will bring lunch. [For my part], I’ll bring water.
+        note: Constructed illustration.
+      - form: I apologized [for my part in the delay].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: in-genitive-viewpoint-001
+    relationship: related-to
+    notes: Both can introduce a view. <i>For my part</i> can also introduce what I will do in a shared undertaking.
+  - id: as-for-topic-001
+    relationship: related-to
+    notes: <i>As for Jo</i> can simply introduce Jo as a topic. The genitive here selects a participant’s side of
+      the account.
+kind:
+  provisional: true
+  projection:
+    target: The expression can introduce complementary actions by cooperating participants without attributing a
+      difference of opinion.
+    evidence: The first example gives a personal expectation and the second an organizational plan. Cooperation
+      without disagreement is tested by the constructed dialogue.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

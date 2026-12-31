@@ -1,0 +1,54 @@
+id: assessed-cardinal-amount-001
+name: Assessed quantities with <i>a mere</i> and <i>a full</i>
+pattern: <i>a</i> + <i>mere</i> or <i>full</i> + cardinal + plural measure noun
+type: mixed
+meanings:
+  '1':
+    definition: Presents a measured quantity as small with <i>mere</i> or stresses that the whole amount is reached
+      with <i>full</i>.
+    details: The same duration can be framed either way. <i>A full two weeks</i> can convey that the duration is
+      considerable. The article coexists with plural <i>weeks</i>. This entry leaves the internal grouping open
+      and covers measured quantities only.
+    examples:
+      - form: NBC's new drama has been on for [a mere two weeks]
+        note: The writer emphasizes how little time has elapsed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_933.txt
+            relation: attests
+            bears-on: attestation
+      - form: focus group sessions lasted [a full 2 hours]
+        note: The surrounding discussion concerns demands on participants.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1472-6947-1-2.txt
+            relation: attests
+            bears-on: attestation
+      - form: The trip took [a mere two hours].
+        note: Constructed illustration.
+      - form: The trip took [a full two hours].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: another-additive-measure-001
+    relationship: related-to
+    notes: <i>Another two weeks</i> adds time. <i>A full two weeks</i> emphasizes the extent of a duration without
+      requiring a previous interval.
+  - id: numerical-pp-determiner-001
+    relationship: related-to
+    notes: Compare <i>about two weeks</i>. A speaker can assess the size of a quantity and still be precise about
+      the number.
+  - id: extent-measure-np-001
+    relationship: related-to
+    notes: The duration can supply a measure of how long something lasts.
+kind:
+  provisional: true
+  projection:
+    target: A fixed duration can be evaluated differently when the expected length changes, with the same article
+      and plural measure noun in both versions.
+    evidence: The two attestations give different time units. The proposed substitution holds the duration constant
+      in the constructed example pair.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

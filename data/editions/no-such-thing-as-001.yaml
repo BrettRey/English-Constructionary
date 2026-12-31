@@ -1,0 +1,39 @@
+id: no-such-thing-as-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s no such thing as a perfect map
+  summary: You can challenge the very idea of a kind of thing.
+  body: The speaker thinks every map has a flaw. That leaves plenty of room for useful maps. When someone says the
+    drawer has no map, the search can continue in the next drawer.
+  examples:
+    - text: '[There’s no such thing as a perfect map.]'
+      from: constructed
+    - text: There’s [no map in this drawer].
+      from: constructed
+teacher:
+  summary: You can challenge the very idea of a kind of thing.
+  explain: The phrase after <i>as</i> names the kind under discussion. Compare a local absence with a denial that
+    any example qualifies. Dropping <i>perfect</i> would make a much bigger claim.
+  examples:
+    - text: '[There’s no such thing as a perfect map.]'
+      from: constructed
+  contrasts:
+    - text: There’s [no map in this drawer].
+      from: constructed
+  activity: Choose a useful object. Ask students to debate whether a perfect one could exist and then report whether
+    an ordinary one is in the room.
+child:
+  hook: Could a map be perfect?
+  explain: The speaker thinks every map has a flaw. A map can still help you find your way.
+  examples:
+    - text: '[There’s no such thing as a perfect map.]'
+      from: constructed
+  play: Draw a map of your room. Trade maps and see what your partner left out.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

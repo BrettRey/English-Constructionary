@@ -1,0 +1,41 @@
+id: caused-motion-displaced-object-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Shake the crumbs onto a plate
+  summary: The words after the verb can tell you what moved while leaving you to guess what someone held.
+  body: We know what landed on the plate. Was Jo holding a bag, a box or a napkin? In the shorter sentence we know
+    what Jo shook. Did anything come out?
+  examples:
+    - text: Jo [shook the crumbs onto a plate].
+      from: entry
+    - text: Jo [shook the bag].
+      from: constructed
+teacher:
+  summary: The words after the verb can tell you what moved while leaving you to guess what someone held.
+  explain: The direct object identifies the moving crumbs in the first example and the container in the second. The
+    source can be made explicit in <i>Jo shook the crumbs out of the bag</i>. This reading leaves room for other uses
+    in which the person doing the shaking handles the moving object directly.
+  examples:
+    - text: Jo [shook the crumbs onto a plate].
+      from: entry
+  contrasts:
+    - text: Jo [shook the bag].
+      from: constructed
+  activity: Act out the same scene with an empty bag and imaginary crumbs. Ask what moved onto the plate, what Jo
+    held and which sentence tells us each answer.
+child:
+  hook: What landed on the plate?
+  explain: Crumbs landed there. Maybe Jo tipped a bag and shook it. The sentence leaves the bag a mystery.
+  examples:
+    - text: Jo [shook the crumbs onto a plate].
+      from: entry
+  play: Pretend to shake some crumbs onto a plate. Ask a friend to guess what you were holding. Try again with a different
+    pretend container.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

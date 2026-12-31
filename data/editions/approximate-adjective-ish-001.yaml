@@ -1,0 +1,38 @@
+id: approximate-adjective-ish-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A longish walk
+  summary: Adding <i>ish</i> gives you room to qualify a description.
+  body: A longish walk sounds somewhat long by your standards. A friend who goes hiking every day might judge it
+    differently. With <i>brownish</i> the uncertainty can concern which colour name fits.
+  examples:
+    - text: We went for a [longish] walk.
+      from: entry
+    - text: We went for a [long] walk.
+      from: entry
+teacher:
+  summary: Presents a property as holding to some extent or as a rough fit for a description.
+  explain: Ask how firmly each speaker describes the walk as long. The suffix leaves room for a qualified description.
+    It supplies no particular distance. Change to <i>brownish</i> and ask how close a shade has to be to count.
+  examples:
+    - text: We went for a [longish] walk.
+      from: entry
+  contrasts:
+    - text: We went for a [long] walk.
+      from: entry
+  activity: Give groups a set of colour samples. Have them choose one to call green and another to call greenish.
+    Compare where different groups draw the boundary.
+child:
+  hook: How far is a longish walk?
+  explain: A longish walk feels a little long. You still have to ask how far it is.
+  examples:
+    - text: We went for a [longish] walk.
+      from: entry
+  play: Find something that looks greenish. Ask a friend what colour they would call it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

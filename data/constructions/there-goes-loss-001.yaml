@@ -1,0 +1,48 @@
+id: there-goes-loss-001
+name: A prospect lost with <i>there goes X</i>
+pattern: There goes followed by an NP identifying a prospect, resource or valued possibility.
+type: mixed
+meanings:
+  '1':
+    definition: Registers the apparent loss of something in response to a new development.
+    details: The speaker can react to a setback by treating a plan as finished even while its actual fate is uncertain.
+      In <i>There goes our afternoon off</i>, no movement need be visible. Compare <i>There goes our bus</i>, which
+      can point to a departure and also imply that a chance to catch the bus has vanished.
+    examples:
+      - form: '[There goes our ability to get quick decisions].'
+        note: The speaker anticipates losing the ability to obtain quick decisions.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Well [there goes my re-election!]
+        note: The speaker treats a future result as lost.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23471.txt
+            relation: attests
+            bears-on: attestation
+      - form: The field is flooded. [There goes our picnic!]
+        note: Constructed illustration.
+      - form: '[There goes our bus] round the corner.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: deictic-here-there-inversion-001
+    relationship: related-to
+    notes: The full NP comes after the verb. The loss reading extends beyond physical departures.
+  - id: so-much-for-dismissal-001
+    relationship: related-to
+    notes: Both can mark a failed plan. <i>There goes</i> presents it as slipping out of reach.
+kind:
+  provisional: true
+  projection:
+    target: A noun phrase naming a hoped-for result can follow <i>goes</i> even though no physical path or location
+      can be assigned to the result.
+    evidence: OANC gives an ability and an election prospect as the postverbal NP. The bus example tests a possible
+      overlap with a literal departure.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

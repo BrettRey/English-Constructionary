@@ -1,0 +1,40 @@
+id: spend-time-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: We spent the morning packing
+  summary: A stretch of time can be spent on a job that still needs work.
+  body: Think of a morning full of boxes and tape. <i>Packing</i> tells you where the time went. The last box might
+    still be empty at noon. With <i>it took us the morning to pack</i>, the job sounds done.
+  examples:
+    - text: We [spent the morning packing] and still had a box to fill.
+      from: entry
+    - text: '[It took us the morning to pack].'
+      from: entry
+  try: Try <i>spent the afternoon looking for a key</i>. Did anyone find it?
+teacher:
+  summary: Contrast time occupied with time to completion.
+  explain: The time expression is the direct object of <i>spend</i>. The subject also identifies who did the packing.
+    An activity in the gerund-participial clause can be left unfinished. Ask whether a continuation about an empty
+    box fits each version.
+  examples:
+    - text: We [spent the morning packing] and still had a box to fill.
+      from: entry
+  contrasts:
+    - text: '[It took us the morning to pack].'
+      from: entry
+  activity: Draw a bar for the morning. Have pairs mark the end of the work period and decide whether they can also
+    mark the end of the task.
+child:
+  hook: Is the last box full?
+  explain: We packed all morning. We can say what we spent the morning doing even if we have more to pack.
+  examples:
+    - text: We [spent the morning packing] and still had a box to fill.
+      from: entry
+  play: Name something you spent time doing after school. Ask a friend to guess whether you finished.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

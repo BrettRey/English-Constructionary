@@ -1,0 +1,38 @@
+id: touch-person-on-body-part-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Tap someone on the shoulder
+  summary: A few words after the person’s name tell us exactly where the tap landed.
+  body: In the first scene we know whose shoulder it was. In the second we know where the tap happened, but the tap
+    could have landed anywhere on Lee.
+  examples:
+    - text: Jo [tapped Lee on the shoulder].
+      from: constructed
+    - text: Jo tapped Lee on the platform.
+      from: constructed
+teacher:
+  summary: A few words after the person’s name tell us exactly where the tap landed.
+  explain: Both sentences end in <i>on</i> plus a definite noun phrase. Only the body part identifies the site on
+    Lee. The platform locates the event.
+  examples:
+    - text: Jo [tapped Lee on the shoulder].
+      from: constructed
+  contrasts:
+    - text: Jo tapped Lee on the platform.
+      from: constructed
+  activity: Ask learners to combine the two locations in a single sentence, then move the platform phrase to the front.
+child:
+  hook: Where did the tap land?
+  explain: Jo tapped Lee. The words <i>on the shoulder</i> tell you where the tap landed.
+  examples:
+    - text: Jo [tapped Lee on the shoulder].
+      from: constructed
+  play: Draw a robot and name a spot where Jo could tap it. Finish <i>Jo tapped the robot on the…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

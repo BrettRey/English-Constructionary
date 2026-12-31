@@ -1,0 +1,40 @@
+id: wait-a-minute-objection-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Wait a minute. What about Jo?
+  summary: A speaker spots a problem with a plan.
+  body: The cake is about to be shared. When you say <i>Wait a minute</i> and mention Jo, the others have a reason
+    to change the plan. In the example about plates, the plan can stay the same while everyone waits.
+  examples:
+    - text: “Let’s divide the cake between us.” “[Wait a minute.] Jo hasn’t had any yet.”
+      from: entry
+    - text: “Wait a minute while I find the plates.”
+      from: constructed
+teacher:
+  summary: Calls for a rethink by drawing attention to something that seems wrong or overlooked.
+  explain: Ask what the listeners could change in each scene. In the first, waiting and then making the same division
+    would miss the point. A speaker can also quote this reaction when retelling a story.
+  examples:
+    - text: “Let’s divide the cake between us.” “[Wait a minute.] Jo hasn’t had any yet.”
+      from: entry
+  contrasts:
+    - text: “Wait a minute while I find the plates.”
+      from: constructed
+  activity: Suggest a plan that leaves someone out. Ask a partner to object with <i>Wait a minute</i> and explain
+    why. Tell the story again from the partner’s viewpoint.
+child:
+  hook: Did we forget Jo?
+  explain: In this story, the second friend has spotted a problem. Who’s missing out on the cake?
+  examples:
+    - text: “Let’s divide the cake between us.” “[Wait a minute.] Jo hasn’t had any yet.”
+      from: entry
+  play: Pretend you are packing for a picnic. Leave out something important. Let a friend stop you and explain what
+    is missing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

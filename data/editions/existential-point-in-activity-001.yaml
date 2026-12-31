@@ -1,0 +1,38 @@
+id: existential-point-in-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s no point in moving it
+  summary: Something can be easy to do and still be a waste of effort.
+  body: You can move the box to a different patch of wet floor. What would that achieve? In the second story the
+    weight of the box stops you from moving it at all.
+  examples:
+    - text: '[There’s no point in moving the box.] The floor is wet everywhere.'
+      from: entry
+    - text: There’s no moving the box. It weighs too much.
+      from: constructed
+teacher:
+  summary: Assesses an activity as offering little benefit or having little justification.
+  explain: Draw attention to <i>point in</i> between <i>no</i> and the activity. Contrast a lack of benefit with
+    an obstacle to action. Try <i>There’s no sense in moving it</i> as a further judgment about what is sensible.
+  examples:
+    - text: '[There’s no point in moving the box.] The floor is wet everywhere.'
+      from: entry
+  contrasts:
+    - text: There’s no moving the box. It weighs too much.
+      from: constructed
+  activity: Offer three tasks. One is easy but useless, another is impossible and a third is difficult but worthwhile.
+    Match each with a sentence and ask for reasons.
+child:
+  hook: Can you move it? Is it worth moving?
+  explain: The box is easy to lift. But the whole floor is wet, so the box will get wet wherever you put it.
+  examples:
+    - text: '[There’s no point in moving the box.] The floor is wet everywhere.'
+      from: entry
+  play: Find a reason to move the box that would make the effort worthwhile.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

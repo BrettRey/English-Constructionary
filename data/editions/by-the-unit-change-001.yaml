@@ -1,0 +1,38 @@
+id: by-the-unit-change-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Colder by the minute
+  summary: A change can seem to keep going with each tick of the clock.
+  body: You keep wanting another blanket. <i>By the minute</i> suggests that the cold keeps increasing. We still
+    don’t know how far the temperature has fallen.
+  examples:
+    - text: The room was getting colder [by the minute].
+      from: constructed
+    - text: The temperature fell [by two degrees].
+      from: constructed
+teacher:
+  summary: A change can seem to keep going with each tick of the clock.
+  explain: In the first sentence <i>colder</i> supplies a direction and the phrase with <i>by</i> highlights progression.
+    The second example gives a difference on the temperature scale. Ask which speaker would need a numerical estimate.
+  examples:
+    - text: The room was getting colder [by the minute].
+      from: constructed
+  contrasts:
+    - text: The temperature fell [by two degrees].
+      from: constructed
+  activity: Draw two falling lines with different slopes. Ask how both could fit the first report and what extra
+    information the second gives.
+child:
+  hook: Is it getting colder in here?
+  explain: Every little while the room feels colder again. You might want another blanket.
+  examples:
+    - text: The room was getting colder [by the minute].
+      from: constructed
+  play: Pretend you’re in a room getting colder by the minute. Show how you feel as a friend ticks like a clock.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

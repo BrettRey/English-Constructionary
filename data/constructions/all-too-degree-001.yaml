@@ -1,0 +1,51 @@
+id: all-too-degree-001
+name: Unwelcome degree with <i>all too</i>
+pattern: <i>all too</i> + adjective or adverb.
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes a degree the speaker regards as regrettable or excessive.
+    details: The property itself can be desirable in another setting. In <i>all too easy to forget</i> it is the ease
+      of forgetting that causes concern. In <i>all too often</i> the objection concerns frequency. The expression
+      can accompany an adjective before a noun.
+    examples:
+      - form: Examples, unfortunately, are [all too easy to provide].
+        note: The adverb <i>unfortunately</i> makes the judgement explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Unfortunately, this is an [all too common] scenario.
+        note: The adjective modifies a noun.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/534C-L252.txt
+            relation: attests
+            bears-on: attestation
+      - form: This is a question asked [all too often] these days.
+        note: Here the speaker comments on frequency.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: The key is [all too easy to lose].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: too-degree-infinitival-001
+    relationship: related-to
+    notes: In <i>too cold to swim</i> a degree can prevent an outcome. In <i>all too easy to forget</i> the speaker
+      sees forgetting as a real risk.
+kind:
+  provisional: true
+  projection:
+    target: The expression can make a high degree sound unwelcome even with a property such as ease that could otherwise
+      be praised.
+    evidence: The OANC examples show the adjective and adverb uses. Two contain explicit evaluations supporting the
+      proposed reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

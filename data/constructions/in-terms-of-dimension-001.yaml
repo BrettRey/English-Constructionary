@@ -1,0 +1,56 @@
+id: in-terms-of-dimension-001
+name: Dimension of assessment with <i>in terms of</i>
+pattern: <i>In terms of</i> followed by a specification of the dimension at issue, before or after the assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Restricts the respect in which a description, comparison or judgment applies.
+    details: In <i>better in terms of cost</i> the advantage concerns cost. Speed can favour the other option.
+      The dimension can be specified by an NP or a gerund-participial clause. The entry leaves aside explanatory
+      uses such as <i>account for the result in terms of friction</i> and makes no claim that the sequence is
+      one preposition.
+    examples:
+      - form: '[In terms of growth and employment], this is probably as good as it gets.'
+        note: The initial phrase sets the criteria.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4410.txt
+            relation: attests
+            bears-on: attestation
+      - form: It's a wash, [in terms of effort and cash].
+        note: The criteria follow the judgment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_17517.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In terms of being systematic], there isn''t much of a case.'
+        note: A gerund-participial clause names the relevant respect.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2251.txt
+            relation: attests
+            bears-on: attestation
+      - form: The train is better [in terms of cost].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: domain-wise-adjunct-001
+    relationship: related-to
+    notes: Compare <i>cost-wise</i> with <i>in terms of cost</i>. The longer frame also accommodates <i>being
+      easy to repair</i>.
+  - id: when-it-comes-to-domain-001
+    relationship: related-to
+    notes: Both can restrict a claim. The comparison here singles out a dimension along which alternatives are
+      assessed.
+kind:
+  provisional: true
+  projection:
+    target: Two apparently opposite rankings can both stand when the dimensions introduced by <i>in terms of</i>
+      differ.
+    evidence: The examples identify criteria for judgments in several positions. Reversing the ranking on another
+      criterion is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: certainty-be-bound-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s bound to happen
+  summary: The speaker sees an outcome as almost certain.
+  body: Look at all the water coming down. The speaker can hardly imagine the river staying at the same level.
+  examples:
+    - text: With that much rain, the river [is bound to rise].
+      from: constructed
+    - text: The builder [is bound by contract to finish the work].
+      from: constructed
+teacher:
+  summary: The speaker sees an outcome as almost certain.
+  explain: In this predictive use <i>bound</i> with a to-infinitival conveys strong confidence. The river has no duty
+    to rise. The contract in the second example imposes an obligation.
+  examples:
+    - text: With that much rain, the river [is bound to rise].
+      from: constructed
+  contrasts:
+    - text: The builder [is bound by contract to finish the work].
+      from: constructed
+  activity: Ask students which example makes a prediction and which one reports a duty.
+child:
+  hook: Will the river rise?
+  explain: Look at all the water coming down. The speaker can hardly imagine the river staying at the same level.
+  examples:
+    - text: With that much rain, the river [is bound to rise].
+      from: constructed
+  play: Stack blocks in a very wobbly tower. Predict what’s bound to happen.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

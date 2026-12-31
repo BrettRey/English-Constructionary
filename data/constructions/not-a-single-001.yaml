@@ -1,0 +1,44 @@
+id: not-a-single-001
+name: Emphatic zero with <i>not a single</i>
+pattern: <i>Not a single</i> + singular count nominal, including in subject and object NPs.
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes the absence of even one instance meeting the description.
+    details: The relevant unit comes from the nominal. In <i>not a single red bead</i>, a blue bead does nothing
+      to upset the denial. In <i>not a single room but a double</i>, the contrast concerns the kind of accommodation.
+      That use of <i>single</i> falls outside the emphatic reading.
+    examples:
+      - form: Yet [not a single word] has been murmured on his behalf.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1838.txt
+            relation: attests
+            bears-on: attestation
+      - form: Flipping through my seven guidebooks, I found [not a single negative restaurant review].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3571.txt
+            relation: attests
+            bears-on: attestation
+      - form: We found [not a single red bead].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: specialization-of
+    notes: Here the limiting quantity is one instance of a countable kind supplied by the speaker.
+  - id: no-determiner-001
+    relationship: related-to
+    notes: Compare <i>no red beads</i>, which can express the same count with a plural nominal.
+kind:
+  provisional: true
+  projection:
+    target: One qualifying counterexample defeats the emphatic zero reading. A contrast with <i>double</i> can
+      instead leave the number of rooms booked open.
+    evidence: The OANC subject and object examples both target a count of zero. The alternative room reading
+      is a constructed contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

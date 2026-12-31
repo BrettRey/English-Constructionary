@@ -1,0 +1,40 @@
+id: drop-in-bucket-insignificance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A drop in the bucket
+  summary: A gift can be generous and still cover very little of the cost.
+  body: Picture a drop of water in a bucket or in the ocean. Compare our donation with the cost of a whole roof.
+    Now compare the very same donation with the cost of a single tile. It might pay for that easily.
+  examples:
+    - text: Our donation was [a drop in the bucket] beside the cost of the new roof.
+      from: entry
+    - text: Our donation was [a drop in the ocean] beside the cost of the new roof.
+      from: entry
+  try: Think of a job so large that an hour of work would be a drop in the ocean.
+teacher:
+  summary: Ask which larger quantity supplies the comparison.
+  explain: The images of a bucket and an ocean can both present a contribution as small. The standard can be supplied
+    in the surrounding talk. Neither wording sets a numerical cutoff or requires actual liquid.
+  examples:
+    - text: Our donation was [a drop in the bucket] beside the cost of the new roof.
+      from: entry
+  contrasts:
+    - text: Our donation was [a drop in the ocean] beside the cost of the new roof.
+      from: entry
+  activity: Give pairs a fixed donation and two very different fundraising targets. Have them explain when they
+    would describe the gift as a drop in the bucket.
+child:
+  hook: Can a big gift feel tiny?
+  explain: The gift might buy a roof tile. Beside the cost of a whole roof, it can seem as small as a drop of water
+    in a bucket.
+  examples:
+    - text: Our donation was [a drop in the bucket] beside the cost of the new roof.
+      from: entry
+  play: Imagine filling a toy cup and a swimming pool with the same spoon. Which job makes each spoonful seem tiny?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

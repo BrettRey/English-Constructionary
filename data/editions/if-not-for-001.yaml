@@ -1,0 +1,37 @@
+id: if-not-for-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If not for the map
+  summary: Imagine taking away something that made a difference.
+  body: We had a map. It helped us find our way. Now imagine the same trip without it.
+  examples:
+    - text: '[If not for the map], we’d have got lost.'
+      from: constructed
+    - text: '[If not for the rain], we’d be outside.'
+      from: constructed
+teacher:
+  summary: Imagine taking away something that made a difference.
+  explain: The factor can help or hinder. The main clause helps locate the alternative in time. Compare <i>if it hadn’t
+    been for the map</i> with <i>if it weren’t for the rain</i>. The short form leaves its internal structure open.
+  examples:
+    - text: '[If not for the map], we’d have got lost.'
+      from: constructed
+  contrasts:
+    - text: '[If not for the rain], we’d be outside.'
+      from: constructed
+  activity: Ask students to reconstruct the actual situation in each example. Identify which factor they would be
+    glad to lose.
+child:
+  hook: What saved our trip?
+  explain: We had a map. It helped us find our way. Now imagine the same trip without it.
+  examples:
+    - text: '[If not for the map], we’d have got lost.'
+      from: constructed
+  play: Pick something that helped you today. Imagine what would have happened without it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

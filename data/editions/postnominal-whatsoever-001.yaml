@@ -1,0 +1,39 @@
+id: postnominal-whatsoever-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Any colour whatsoever
+  summary: One word can make a choice sound wide open or a denial sound absolute.
+  body: Even a very unusual shade will do. Now try <i>no colour whatsoever</i>. This time even a faint trace
+    of colour would be too much.
+  examples:
+    - text: Pick [any colour whatsoever].
+      from: constructed
+    - text: The glass has [no colour whatsoever].
+      from: constructed
+teacher:
+  summary: One word can make a choice sound wide open or a denial sound absolute.
+  explain: The expression comes after <i>colour</i> in both examples. It reinforces free choice with <i>any</i>
+    and exclusion with <i>no</i>. Compare <i>nothing whatsoever</i>, where the negative expression stands on
+    its own before the emphatic word.
+  examples:
+    - text: Pick [any colour whatsoever].
+      from: constructed
+  contrasts:
+    - text: The glass has [no colour whatsoever].
+      from: constructed
+  activity: Suggest an unlikely colour and ask whether each example leaves room for it. Remove <i>whatsoever</i>
+    and compare the force.
+child:
+  hook: Can I choose glittery green?
+  explain: Yes. Even the strangest colour you can imagine is allowed.
+  examples:
+    - text: Pick [any colour whatsoever].
+      from: constructed
+  play: Offer a friend any snack whatsoever in an imaginary shop. See what they invent.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

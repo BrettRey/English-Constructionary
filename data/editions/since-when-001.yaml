@@ -1,0 +1,39 @@
+id: since-when-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Since when?
+  summary: A question about time can challenge a claim.
+  body: The second player doubts that anyone made this rule. The first player might have to explain who decided it
+    and why.
+  examples:
+    - text: “I get to choose every game.” “[Since when?]”
+      from: constructed
+    - text: '[Since when have you lived here?] I’m filling in the form.'
+      from: constructed
+teacher:
+  summary: A question about time can challenge a claim.
+  explain: The challenge can stand alone or open a full question. A date can answer the literal inquiry. A defence
+    of the speaker’s authority may be more relevant to the challenge.
+  examples:
+    - text: “I get to choose every game.” “[Since when?]”
+      from: constructed
+  contrasts:
+    - text: '[Since when have you lived here?] I’m filling in the form.'
+      from: constructed
+  activity: Use the same question in a friendly interview and a dispute. Have listeners decide whether to offer a
+    date or justify a claim.
+child:
+  hook: Who said you get to choose?
+  explain: The second player doubts that anyone made this rule. The first player might have to explain who decided
+    it and why.
+  examples:
+    - text: “I get to choose every game.” “[Since when?]”
+      from: constructed
+  play: Invent a silly new rule. Let someone challenge it with <i>Since when?</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

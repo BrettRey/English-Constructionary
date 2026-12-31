@@ -1,0 +1,40 @@
+id: regard-object-as-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Seeing a delay as a chance
+  summary: A way of looking at something may be a matter of opinion.
+  body: We could be angry about the wait or delighted to have a break. The delay stays the same. Our view of it changes.
+    Seeing a bus coming is a different matter. We might actually be watching the road.
+  examples:
+    - text: We [saw the delay as a chance to rest].
+      from: entry
+    - text: We [saw the bus coming].
+      from: entry
+  try: Replace <i>saw</i> with <i>viewed</i> in the delay example. Who still gets to decide what the wait means?
+teacher:
+  summary: Use the expression after <i>as</i> to find the classification.
+  explain: The subject supplies a viewpoint. The phrase after <i>as</i> characterizes the object. In the contrast
+    the bus is a participant in a perceived event. The first example can be paraphrased with <i>regarded</i>.
+  examples:
+    - text: We [saw the delay as a chance to rest].
+      from: entry
+  contrasts:
+    - text: We [saw the bus coming].
+      from: entry
+  activity: Offer pairs the same delay. Have one pair see it as a problem and another as an opportunity. Ask what
+    changed between their reports.
+child:
+  hook: Is waiting a chance for a rest?
+  explain: We have to wait. We can see the wait as a problem or as a chance to sit down and relax.
+  examples:
+    - text: We [saw the delay as a chance to rest].
+      from: entry
+  play: Imagine a rainy day. Finish the sentence <i>I see rain as a chance to…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,53 @@
+id: touch-person-on-body-part-001
+name: Contact with Someone <i>on the Shoulder</i>
+pattern: VP[contact verb + Od:NP denoting person + PP[on + the + body part]]
+type: mixed
+meanings:
+  '1':
+    definition: Names the person touched as object and locates the contact on that person’s body.
+    details: In <i>Jo tapped Lee on the shoulder</i> the shoulder belongs to Lee. In <i>Jo tapped Lee’s shoulder</i>
+      the body part becomes the object. This entry covers physical contact, leaving the praise reading of <i>pat
+      someone on the back</i> aside.
+    examples:
+      - form: i [patted her on the head]
+        note: The head belongs to the person identified by the object pronoun.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2273-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[tapped him on the shoulder]'
+        note: The phrase with <i>on</i> specifies the point of contact.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2399.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [tapped Lee on the shoulder].
+        note: Constructed illustration.
+      - form: Jo tapped Lee on the platform.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: grasp-person-by-body-part-001
+    relationship: related-to
+    notes: Compare the grip in <i>took her by the arm</i> with brief contact in <i>tapped her on the arm</i>.
+  - id: monotransitive-vp-001
+    relationship: related-to
+    notes: A direct object can instead name the body part itself, as in <i>tapped her arm</i>.
+grounds:
+  - source: cobuild-v-pat-on-the-back
+    locator: Verb list and discussion of the pat on the back group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: When a body part appears with <i>the</i> in this contact frame, the object supplies its possessor.
+      A location outside the body need not have this relation.
+    evidence: COBUILD describes the person and contact site. OANC supplies patting and tapping examples. The extra
+      location contrast is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

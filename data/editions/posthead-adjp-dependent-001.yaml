@@ -1,0 +1,41 @@
+id: posthead-adjp-dependent-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Students willing to help
+  summary: You can put a description after a noun to keep its details together.
+  body: Which students signed up? The ones who were willing to help paint the hall. In <i>willing students</i> we
+    hear about willingness, but we have to find out elsewhere what they were willing to do.
+  examples:
+    - text: Students [willing to paint the hall] signed up.
+      from: entry
+    - text: '[Willing] students signed up.'
+      from: constructed
+teacher:
+  summary: Mark the whole description after the noun.
+  explain: On this analysis, <i>willing</i> is the head of an adjective phrase and the whole phrase modifies <i>students</i>.
+    The infinitival tells us what they were willing to do. Then compare <i>plans similar to ours</i>, where a preposition
+    introduces the standard.
+  examples:
+    - text: Students [willing to paint the hall] signed up.
+      from: entry
+  contrasts:
+    - text: '[Willing] students signed up.'
+      from: constructed
+  activity: Have pairs start with <i>eager helpers</i>. Move the description after <i>helpers</i> and add what they’re
+    eager to do.
+child:
+  hook: Which students signed up?
+  explain: We hear about students. The next words pick out the ones willing to paint the hall. Now we know which students
+    signed up.
+  examples:
+    - text: Students [willing to paint the hall] signed up.
+      from: entry
+  play: Make up another job. Finish <i>Students willing to</i> with the job, then announce what those students did.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

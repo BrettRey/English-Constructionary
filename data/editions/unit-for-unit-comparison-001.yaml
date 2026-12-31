@@ -1,0 +1,39 @@
+id: unit-for-unit-comparison-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Ounce for ounce
+  summary: The price of a whole jar and the price of an equal scoop can tell different stories.
+  body: The large jar could cost more at the checkout and still be a bargain. Compare equal weights from each jar
+    to see which is dearer that way.
+  examples:
+    - text: '[Ounce for ounce], the small jar costs more.'
+      from: entry
+    - text: The large jar costs more in total.
+      from: entry
+teacher:
+  summary: The price of a whole jar and the price of an equal scoop can tell different stories.
+  explain: Ask what stays equal and what can vary. Here weight stays equal and price varies. In <i>minute for minute</i>,
+    duration stays equal. The pattern can accompany a superlative as well as a comparative.
+  examples:
+    - text: '[Ounce for ounce], the small jar costs more.'
+      from: entry
+  contrasts:
+    - text: The large jar costs more in total.
+      from: entry
+  activity: Show prices and weights for two packs. Ask learners to rank them first by total price and then by price
+    for the same weight.
+child:
+  hook: Which jar is the better buy?
+  explain: A big jar might cost more than a little jar. But a spoonful from the big jar might cost less than the
+    same amount from the little jar.
+  examples:
+    - text: '[Ounce for ounce], the small jar costs more.'
+      from: entry
+  play: Make two pretend shops. Compare the prices of whole bags of sweets and then compare the prices of equal weights.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

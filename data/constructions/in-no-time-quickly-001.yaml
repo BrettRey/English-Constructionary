@@ -1,0 +1,67 @@
+id: in-no-time-quickly-001
+name: Short delay with <i>in no time</i>
+pattern: Temporal adjunct <i>in no time</i>, optionally reinforced by <i>at all</i> or <i>flat</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the interval before an event or result as strikingly short.
+    details: The phrase can report a rapid result or predict that little time will pass. It need not denote zero
+      elapsed time. Compare <i>at no time</i>, which rules out occurrence during the relevant period. When the negative
+      adjunct <i>at no time</i> is fronted, the general negative inversion pattern applies. Initial <i>in no time</i>
+      in the quick-result use can retain subject-first order.
+    examples:
+      - form: '[In no time flat], she turned it into the most talked about magazine in America.'
+        note: The initial phrase is followed by the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1868.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[in no time at all] he was a football field in front of me.'
+        note: The speaker presents the change as rapid.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32532.txt
+            relation: attests
+            bears-on: attestation
+      - form: The kids will be gone [in no time].
+        note: The result is predicted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2981.txt
+            relation: attests
+            bears-on: attestation
+      - form: he [at no time] committed any federal offences.
+        note: Contrast only. A medial negative temporal adjunct denies occurrence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35730.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In no time], Kim was ready.'
+        note: Constructed illustration.
+      - form: At no time was Kim ready.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: in-duration-completion-001
+    relationship: related-to
+    notes: A measured span can state how long it took. The idiomatic form gives a judgment of speed.
+  - id: negative-initial-inversion-001
+    relationship: related-to
+    notes: The fronted <i>at no time</i> illustration shows the inversion associated with negative adjuncts.
+  - id: never-adv-negation-001
+    relationship: related-to
+    notes: <i>Never</i> can paraphrase <i>at no time</i> in a denial. It would reverse the intended message of a
+      quick-result report.
+kind:
+  provisional: true
+  projection:
+    target: In a past-tense report, <i>In no time she finished</i> presents completion as achieved. <i>At no time
+      did she finish</i> denies it.
+    evidence: OANC attests initial and final placements of the rapid-result phrase and a medial occurrence of the
+      negative contrast. The fronted negative comparison is constructed and follows the general inversion entry.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

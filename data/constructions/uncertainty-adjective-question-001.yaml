@@ -1,0 +1,60 @@
+id: uncertainty-adjective-question-001
+name: Unresolved questions after <i>unsure</i> and <i>uncertain</i>
+pattern: Predicative adjective of uncertainty + subordinate interrogative clause, finite or infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an issue whose answer remains unsettled for the person described.
+    details: In <i>They’re unsure whether Jo left</i>, the open issue is whether the departure occurred. In <i>They’re
+      unsure where to go</i>, it is a choice of destination. The question can follow the adjective directly. Compare
+      <i>They’re unsure about the route</i>, with a PP that names the topic without spelling out the question. This
+      grouping makes no claim that every adjective of doubt admits every clause type.
+    examples:
+      - form: She's also [uncertain whether natural nicotine has been studied enough].
+        note: A finite closed question.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020404.txt
+            relation: attests
+            bears-on: attestation
+      - form: To this day historians are [unsure what those resonant syllables actually mean].
+        note: A finite open question.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: we are [unsure where to turn].
+        note: The infinitival concerns a possible course of action.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Fletcher/ch10.txt
+            relation: attests
+            bears-on: attestation
+      - form: We’re [unsure which path to take].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: closed-interrogative-whether-001
+    relationship: related-to
+    notes: The subordinate question after <i>uncertain</i> can give a yes-or-no choice.
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: In <i>unsure which train to take</i> the choice concerns a prospective action.
+kind:
+  provisional: true
+  projection:
+    target: The listener can identify a question at issue without taking the sentence to supply its answer. A contemplated
+      choice can appear in infinitival form.
+    evidence: COBUILD identifies finite and infinitival interrogatives after selected adjectives. OANC provides three
+      combinations. The distribution over individual adjectives remains to be tested.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-adj-uncertain
+    locator: ADJ wh / The 'uncertain' group
+    relation: discusses
+    note: Distinguishes finite questions and infinitival alternatives after selected adjectives.
+    bears-on: projection

@@ -1,0 +1,46 @@
+id: the-likes-of-exemplars-001
+name: Exemplars with <i>the likes of</i>
+pattern: NP[<i>the likes of</i> + expression naming one or more examples]
+type: mixed
+meanings:
+  '1':
+    definition: Evokes a class through one or more conspicuous examples, which can themselves be included.
+    details: The named individuals can be among the people actually involved. In another context they may just illustrate
+      the sort of person at issue. Praise or disdain can come from the surrounding assessment. The pattern also
+      extends to things and activities.
+    examples:
+      - form: unprepared to deal with [the likes of Sidney Blumenthal and James Carville].
+        note: Names two people as examples.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3416.txt
+            relation: attests
+            bears-on: attestation
+      - form: channel the money thus saved into [the likes of education and health].
+        note: The examples are fields of spending.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3716.txt
+            relation: attests
+            bears-on: attestation
+      - form: The club attracts [the likes of Jo and Kim].
+        note: Constructed illustration.
+      - form: The club attracts [only Jo and Kim].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: true-partitive-001
+    relationship: related-to
+    notes: In <i>some of the athletes</i>, the complement supplies a domain from which members are selected. The
+      names in <i>the likes of Jo and Kim</i> can suggest a wider class.
+kind:
+  provisional: true
+  projection:
+    target: A list introduced by <i>the likes of</i> can leave room for further examples even when all the named
+      ones are included.
+    evidence: The two lists attest personal and non-personal exemplars. The contrast with a closed list is a proposed
+      interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

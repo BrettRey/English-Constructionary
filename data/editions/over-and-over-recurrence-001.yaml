@@ -1,0 +1,38 @@
+id: over-and-over-recurrence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Over and over
+  summary: You can tell someone the song kept coming back without counting the plays.
+  body: If the song ends and you play it once more, you’ve played it <i>again</i>. With <i>over and over</i> or <i>again
+    and again</i>, picture a finger going back to the play button.
+  examples:
+    - text: We played the song [over and over].
+      from: entry
+    - text: We played the song again.
+      from: entry
+teacher:
+  summary: You can tell someone the song kept coming back without counting the plays.
+  explain: Keep the verb and the song constant. Change only the adjunct and ask whether just one replay would tell
+    the story. The final <i>again</i> in <i>over and over again</i> belongs to the longer expression.
+  examples:
+    - text: We played the song [over and over].
+      from: entry
+  contrasts:
+    - text: We played the song again.
+      from: entry
+  activity: Use a row of play buttons to show possible histories for each sentence. Ask groups whether the words
+    tell them exactly how long to make the row.
+child:
+  hook: Did the song start all over again?
+  explain: The song keeps ending and you keep starting it again. You could say you played it <i>again and again</i>.
+  examples:
+    - text: We played the song [over and over].
+      from: entry
+  play: Make up a tiny rhythm. Tap it once, then again. Now tap it over and over.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

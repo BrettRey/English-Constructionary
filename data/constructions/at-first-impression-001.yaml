@@ -1,0 +1,50 @@
+id: at-first-impression-001
+name: Initial assessment with <i>at first glance</i>, <i>sight</i> or <i>blush</i>
+pattern: <i>At first</i> + <i>glance</i>, <i>sight</i> or <i>blush</i> qualifying an assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Limits an assessment to the impression formed before closer consideration.
+    details: The subject of the assessment can be an argument or an idea. No visual encounter is required on this
+      reading. The speaker may go on to change the verdict or stand by it. The use in <i>fell in love at first
+      sight</i> can instead specify the occasion on which something happened.
+    examples:
+      - form: Today, [at first glance] nothing seems to have changed.
+        note: The impression concerns a place.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Athens-Intro.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At first sight], it might seem obvious that pollution taxes will reduce GDP.'
+        note: The assessment concerns a proposition.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1919.txt
+            relation: attests
+            bears-on: attestation
+      - form: is not, [at first blush], a fetching object.
+        note: The expression can interrupt a judgment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3116.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At first glance], the puzzle looked easy.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: A speaker can use <i>that said</i> to introduce a qualification after an earlier claim. Here the speaker
+      limits the assessment from the outset.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can continue with <i>and a closer look confirmed it</i> or introduce a change of mind.
+    evidence: The samples show initial judgments with each of the three nouns. The two possible continuations
+      are proposed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

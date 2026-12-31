@@ -1,0 +1,39 @@
+id: you-too-reciprocal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You too!
+  summary: Send a good wish back to the person who offered it.
+  body: You both have a weekend coming up, so it makes sense to wish each other a good one. Now imagine someone
+    at the airport wishing you a good flight. If they’re staying behind, <i>You too!</i> might make you both
+    laugh.
+  examples:
+    - text: “Have a great weekend!” “[You too!]”
+      from: entry
+    - text: “Enjoy your flight!” “Thanks!”
+      from: constructed
+teacher:
+  summary: Returns a wish or a friendly sentiment to the person who just expressed it.
+  explain: Ask who will have the experience named in the wish. In the weekend exchange, the reply is short
+    for a wish in the other direction. A simple <i>Thanks!</i> works even if the speaker is staying home.
+  examples:
+    - text: “Have a great weekend!” “[You too!]”
+      from: entry
+  contrasts:
+    - text: “Enjoy your flight!” “Thanks!”
+      from: constructed
+  activity: Give pairs a departure scene. Try it with both people travelling, then with only the listener travelling.
+    Discuss when the reply fits.
+child:
+  hook: Who gets a great weekend?
+  explain: A friend wishes you a great weekend. Say <i>You too!</i> to wish your friend a great weekend back.
+  examples:
+    - text: “Have a great weekend!” “[You too!]”
+      from: entry
+  play: Think of something you and a friend will both do today. Trade good wishes about it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

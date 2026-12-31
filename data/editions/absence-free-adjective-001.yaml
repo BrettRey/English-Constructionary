@@ -1,0 +1,40 @@
+id: absence-free-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Traffic-free and still expensive
+  summary: The word before <i>free</i> tells you what’s missing.
+  body: A traffic-free island can charge you to visit. The island has no traffic. If the ticket itself is free, you
+    can keep your money.
+  examples:
+    - text: A ticket to the [traffic-free] island costs ten dollars.
+      from: entry
+    - text: We got a [free] ticket to the island.
+      from: entry
+teacher:
+  summary: Describes something as lacking or being exempt from what the first element names.
+  explain: Ask what is absent in each example. The adjective concerns traffic on the island. In the second example
+    the separate adjective applies to the price of a ticket. Try <i>interest-free loan</i> to show how the relation
+    can change with the noun.
+  examples:
+    - text: A ticket to the [traffic-free] island costs ten dollars.
+      from: entry
+  contrasts:
+    - text: We got a [free] ticket to the island.
+      from: entry
+  activity: Make a sign for a noise-free playroom that charges admission. Have a visitor explain what the sign promises
+    and what they still have to pay.
+child:
+  hook: Will you need money to visit?
+  explain: A traffic-free island has no traffic. You might still have to buy a ticket to go there.
+  examples:
+    - text: A ticket to the [traffic-free] island costs ten dollars.
+      from: entry
+  play: Make a sign for a mud-free room. Tell a friend what has to stay outside.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

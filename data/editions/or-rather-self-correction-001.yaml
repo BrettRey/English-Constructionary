@@ -1,0 +1,39 @@
+id: or-rather-self-correction-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Tuesday, or rather, Wednesday
+  summary: You can correct a slip as soon as you hear yourself make it.
+  body: Write Wednesday in your diary. That’s the day the speaker settled on. A question about Tuesday or Wednesday
+    would leave you free to suggest either day.
+  examples:
+    - text: Meet me on [Tuesday, or rather, Wednesday].
+      from: entry
+    - text: Can you meet on Tuesday or Wednesday?
+      from: entry
+teacher:
+  summary: You can correct a slip as soon as you hear yourself make it.
+  explain: In the revised instruction, the listener should act on the second date. In the question, both dates are
+    candidates. A revision can also keep part of the first description, as in <i>learned, or rather, relearned</i>.
+  examples:
+    - text: Meet me on [Tuesday, or rather, Wednesday].
+      from: entry
+  contrasts:
+    - text: Can you meet on Tuesday or Wednesday?
+      from: entry
+  activity: Have one student dictate a meeting time and correct it midway. Ask listeners to write down the time they
+    plan to arrive. Then ask them to offer two possible times.
+child:
+  hook: Which day goes in the diary?
+  explain: I said Tuesday by mistake. When I say <i>or rather, Wednesday</i>, Wednesday is the day to keep.
+  examples:
+    - text: Meet me on [Tuesday, or rather, Wednesday].
+      from: entry
+  play: Make up a date for a party. Change your mind halfway through the message and use <i>or rather</i> to fix
+    the date.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

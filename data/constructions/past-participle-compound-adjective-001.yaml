@@ -1,0 +1,55 @@
+id: past-participle-compound-adjective-001
+name: Compound Adjective with a Noun and a Passive Past Participle
+pattern: Adj[noun + past participle] with a passive interpretation
+type: morphological
+meanings:
+  '1':
+    definition: Describes something by what is done to it, with a noun specifying a participant or circumstance
+      of the process.
+    details: In a <i>taxpayer-funded project</i>, taxpayers provide the funds. In a <i>home-made pie</i>, home
+      is the place of manufacture. The understood relation may also express purpose, as in <i>safety-tested</i>.
+      A compound with an active interpretation, such as <i>well-travelled</i> of a person, falls outside this
+      pattern.
+    examples:
+      - form: '[taxpayer-funded] health care expenditures'
+        note: The first noun identifies the source of funding.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0010039.txt
+            relation: attests
+            bears-on: attestation
+      - form: sample the monks’ [home-made] wine
+        note: The first noun suggests where the wine was made. The genitive identifies the monks separately.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIstanbul.txt
+            relation: attests
+            bears-on: attestation
+      - form: We ate a [home-made] pie.
+        note: Constructed illustration.
+      - form: We visited a [taxpayer-funded] library.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: adjectival-passive-001
+    relationship: related-to
+    notes: An adjective with a passive interpretation can itself be morphologically complex.
+  - id: gerund-participle-compound-adjective-001
+    relationship: related-to
+    notes: A <i>money-saving</i> scheme saves money. A <i>taxpayer-funded</i> scheme receives funding.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §4.3.2 [34i]
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The subject of a passive paraphrase can be recovered from what the adjective describes. The noun inside
+      the compound need not identify the agent.
+    evidence: CGEL illustrates several relations with distinct prepositions. The corpus passages illustrate a
+      source of funding and a place of production.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

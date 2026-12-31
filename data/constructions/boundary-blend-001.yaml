@@ -1,0 +1,73 @@
+id: boundary-blend-001
+name: Word blending at the join in <i>stagflation</i> and <i>motel</i>
+pattern: A word formed from the beginning of one base and the end of another, with both reduced or with material
+  shared across the join.
+type: morphological
+meanings:
+  '1':
+    definition: Names a concept drawing on two source expressions. The relation between their contributions depends
+      on the particular coinage.
+    details: In <i>stagflation</i>, <i>stagnation</i> and <i>inflation</i> each contribute part of their form.
+      In <i>motel</i>, the spellings of <i>motor</i> and <i>hotel</i> share <i>ot</i> at the join. The two routes
+      are grouped provisionally. A spelling overlap is no guarantee of the same overlap in speech. An account
+      of how a word was formed leaves open whether present-day speakers recognize its sources.
+    examples:
+      - form: '[stagflation]'
+        note: CGEL pairs the beginning of <i>stagnation</i> with the end of <i>inflation</i>.
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 19 §2.4, p. 1636 [14iii]
+            relation: attests
+            bears-on: attestation
+      - form: '[motel]'
+        note: CGEL gives the inputs <i>motor</i> and <i>hotel</i> and classifies the result with overlaps.
+        grounds:
+          - source: cgel-2002
+            locator: Ch. 19 §2.4, p. 1636 [14iv]
+            relation: attests
+            bears-on: attestation
+      - form: '[stagflation] was predicted as a possibility'
+        note: A use of the finished word.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1936.txt
+            relation: attests
+            bears-on: attestation
+      - form: get Dad a [motel] room for the holidays
+        note: A use inside a larger expression.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_64694.txt
+            relation: attests
+            bears-on: attestation
+      - form: We stopped at a [motel].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: name-nomics-001
+    relationship: related-to
+    notes: A family built on a particular model can give a stronger clue to the intended meaning than the form
+      of blending alone.
+  - id: synthetic-noun-compound-001
+    relationship: related-to
+    notes: In <i>window-cleaner</i> the relation between cleaning and its object is recoverable from a more specific
+      pattern.
+  - id: embellished-clipping-001
+    relationship: related-to
+    notes: A clipping plus a conventional ending can be formed without combining two independent source bases.
+grounds:
+  - source: cgel-2002
+    locator: Ch. 19 §2.4, pp. 1636–1637 [14iii–iv] and discussion
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Given two proposed source forms, their order can be tested against the initial and final material
+      in the result. That test alone cannot establish the source history or predict the precise meaning.
+    evidence: CGEL distinguishes reduction of both bases from overlap and notes a possible divergence between
+      spelling and speech. The corpus tokens attest use of the outputs only.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

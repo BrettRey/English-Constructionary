@@ -1,0 +1,44 @@
+id: be-done-np-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’m done my homework
+  summary: In Canada and parts of the US, <i>I’m done my homework</i> can mean the work is finished.
+  body: The words <i>my homework</i> follow <i>done</i> directly. You might also hear <i>I’m all done my homework</i>.
+    Some people who say <i>I’m finished my homework</i> would use a different expression with <i>done</i>.
+  examples:
+    - text: I[’m done my homework].
+      from: entry
+    - text: I[’ve done my homework].
+      from: constructed
+teacher:
+  summary: In Canada and parts of the US, <i>I’m done my homework</i> can mean the work is finished.
+  explain: The completion pattern has <i>be</i> and a following noun phrase. It describes a state that can last. The
+    second example shows the perfect of <i>be</i> within that pattern. The proposal that <i>done</i> is adjectival
+    draws support from the possibility of <i>all</i>. Allow for differences between speakers.
+  examples:
+    - text: I[’m done my homework].
+      from: entry
+    - text: I have [been done my homework] for a while now.
+      from: entry
+  contrasts:
+    - text: I[’ve done my homework].
+      from: constructed
+      note: Here <i>have</i> combines directly with <i>done</i>.
+  activity: Draw a timeline for finishing the work and waiting for a friend. Ask which example tells us that some
+    time has gone by since the work ended.
+child:
+  hook: Is the homework finished?
+  explain: In Canada and some parts of the US you might hear a friend say this. They’ve finished the work. Another
+    friend might say <i>I’m done with my homework</i>.
+  examples:
+    - text: I[’m done my homework].
+      from: entry
+  play: Pick a task you’ve finished. Tell a friend in the words you’d use at home.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

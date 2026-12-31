@@ -1,0 +1,40 @@
+id: and-or-inclusive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Pencils and/or markers
+  summary: A small slash can keep several choices open.
+  body: You could pack just pencils or just markers. Bringing both would work too. A request for <i>both pencils and
+    markers</i> asks you to find room for everything.
+  examples:
+    - text: Please bring [pencils and/or markers].
+      from: entry
+    - text: Please bring [both pencils and markers].
+      from: entry
+teacher:
+  summary: A small slash can keep several choices open.
+  explain: Spell out the inclusive reading as <i>pencils or markers or both</i>. Compare what a learner has to pack
+    to meet each instruction. The example illustrates a reading of the written form and says nothing about how to
+    pronounce it.
+  examples:
+    - text: Please bring [pencils and/or markers].
+      from: entry
+  contrasts:
+    - text: Please bring [both pencils and markers].
+      from: entry
+  activity: Ask students to draw a bag that satisfies only the first request and another that satisfies both. Rewrite
+    the first instruction without a slash.
+child:
+  hook: What can go in your pencil case?
+  explain: You can bring pencils. You can bring markers. You can bring both kinds if you like.
+  examples:
+    - text: Please bring [pencils and/or markers].
+      from: entry
+  play: Draw three different pencil cases that all fit the note.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,41 @@
+id: from-noun-to-same-noun-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: From room to room
+  summary: The same expression can lead you through a building or help you compare its rooms.
+  body: Follow the guide and you move between different rooms. Compare temperatures and you use each room as a place
+    to check. The readings could come out alike or quite different.
+  examples:
+    - text: The guide walked [from room to room].
+      from: entry
+    - text: The temperature stayed the same [from room to room].
+      from: entry
+teacher:
+  summary: The same expression can lead you through a building or help you compare its rooms.
+  explain: The repeated noun picks out the kind of place in both examples. Movement comes from <i>walked</i>. A comparison
+    can be made without any movement by a particular person. Try <i>varied</i> in place of <i>stayed the same</i>.
+  examples:
+    - text: The guide walked [from room to room].
+      from: entry
+  contrasts:
+    - text: The temperature stayed the same [from room to room].
+      from: entry
+  activity: Draw a simple floor plan. Have students trace a route, then add temperatures and report how they vary
+    or stay the same across rooms.
+child:
+  hook: Where will the guide go next?
+  explain: A guide who goes <i>from room to room</i> visits different rooms. You can use those same words to compare
+    how warm the rooms are.
+  examples:
+    - text: The guide walked [from room to room].
+      from: entry
+  play: Draw some rooms and give each a colour. Trace a path and tell a friend whether the colour changes from room
+    to room.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,54 @@
+id: doors-down-place-001
+name: Counting locations with <i>two doors down</i>
+pattern: Count expression + <i>door</i> or <i>doors</i> + <i>down</i>, optionally followed by <i>from</i> + landmark
+  NP.
+type: mixed
+meanings:
+  '1':
+    definition: Locates a place by counting positions along a row of rooms or buildings from a starting point.
+    details: The doors serve as units for locating premises. Context can supply the direction along a level corridor
+      or street. The count may be loose, as in <i>a few doors down</i>. No uniform length for each step or downward
+      slope is required.
+    examples:
+      - form: My office is [two doors down from his], so there's no escaping the sound.
+        note: The other office anchors the count.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_38054.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[A few doors down] is the charming Mansion House'
+        note: A loose count with an implicit starting point.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToDublin.txt
+            relation: attests
+            bears-on: attestation
+      - form: the $1.6 billion Bellagio is [one door down]
+        note: A single step in the sequence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_7884.txt
+            relation: attests
+            bears-on: attestation
+      - form: The art room is [two doors down from the office].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: next-door-001
+    relationship: related-to
+    notes: <i>Next door</i> identifies an immediate neighbour. The count with <i>down</i> can go beyond it.
+  - id: extent-measure-np-001
+    relationship: related-to
+    notes: Length units can measure a uniform distance. Frontages and spaces between entrances can vary.
+kind:
+  provisional: true
+  projection:
+    target: Two offices can be two doors down from one another on a level floor even if one intervening office
+      has an unusually wide frontage.
+    evidence: The written examples show exact and loose counts. The level corridor and unequal spacing are proposed
+      tests of the positional reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

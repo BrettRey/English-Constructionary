@@ -1,0 +1,39 @@
+id: in-the-wake-of-aftermath-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In the wake of a storm
+  summary: An event can set the scene for what follows.
+  body: The storm came first. Later, people started buying more candles. Perhaps the power went out. We’d need
+    to ask a few more questions to find out why sales rose.
+  examples:
+    - text: Candle sales rose [in the wake of the storm].
+      from: constructed
+    - text: Candle sales rose because the storm cut the power.
+      from: constructed
+teacher:
+  summary: An event can set the scene for what follows.
+  explain: Draw the sequence of events. In the first report a reader may suspect a connection. The second supplies
+    an explicit reason. A boat’s wake offers a separate literal reading when the subject is water.
+  examples:
+    - text: Candle sales rose [in the wake of the storm].
+      from: constructed
+  contrasts:
+    - text: Candle sales rose because the storm cut the power.
+      from: constructed
+  activity: Write a short news report using the first sentence. Ask another group for a possible explanation and
+    a question that would help check it.
+child:
+  hook: Which happened first?
+  explain: First came the storm. Then people bought more candles. We can guess why they wanted them, but we could
+    ask the shopkeeper to find out more.
+  examples:
+    - text: Candle sales rose [in the wake of the storm].
+      from: constructed
+  play: Draw a storm and a busy shop. Put the pictures in order and tell a story that links them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

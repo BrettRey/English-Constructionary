@@ -1,0 +1,60 @@
+id: response-quick-to-001
+name: Readiness or delay with <i>quick to</i> and <i>slow to</i>
+pattern: Subject + linking verb + <i>quick</i> or <i>slow</i> + to-infinitival naming a response or development.
+type: mixed
+meanings:
+  '1':
+    definition: Assesses how promptly a response or change comes about, sometimes suggesting readiness or reluctance.
+    details: In <i>She was quick to offer help</i>, the offer can come promptly even when the help takes hours. An
+      inanimate subject, as in <i>The idea was slow to develop</i>, allows an assessment of progress without implying
+      any choice. Compare <i>The book was quick to read</i>, where the book is what someone reads.
+    examples:
+      - form: he was [quick to brag about his high-tech accomplishments].
+        note: A person is presented as readily carrying out an action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2674.txt
+            relation: attests
+            bears-on: attestation
+      - form: The Québécois were [slow to jump on the wagon of industrial progress].
+        note: The writer describes a delay in a collective response.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Canada-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: Without those conversations, this level of insight is [slow to develop].
+        note: The subject denotes what develops. Readiness to act is not at issue.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch2.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo was [quick to volunteer] for the painting.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: adjective-hollow-infinitival-001
+    relationship: related-to
+    notes: In <i>The form was quick to fill in</i>, the form is the object of filling in. In <i>Jo was quick to reply</i>,
+      Jo replies.
+  - id: adjectival-raising-001
+    relationship: related-to
+    notes: An infinitival can also follow <i>likely</i>, which assesses likelihood rather than timing.
+kind:
+  provisional: true
+  projection:
+    target: The subject is understood as the one responding or the thing developing. A prompt response need not entail
+      speedy completion of a further task.
+    evidence: COBUILD highlights a connection with willingness. The OANC example about insight supports keeping willingness
+      optional. The timing contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-adj-quick-slow
+    locator: ADJ to-inf / The 'quick' and 'slow' group
+    relation: discusses
+    note: Relates promptness and delay to willingness. This entry allows an inanimate subject without that implication.
+    bears-on: projection

@@ -1,0 +1,65 @@
+id: when-time-adjunct-001
+name: Locating an event in time with <i>when</i>
+pattern: Temporal adjunct with <i>when</i> + finite clause, preceding or following the main clause.
+type: mixed
+meanings:
+  '1':
+    definition: Uses one situation to locate another in time.
+    details: In a prediction, a present form in the <i>when</i> clause can point to the future even without a
+      timetable. In <i>I’ll call when the parcel arrives</i> the arrival supplies the time for the call. In <i>I
+      wonder when the parcel will arrive</i> the arrival time is the unknown value in an embedded question. The
+      contrast concerns these uses of <i>when</i>. It gives no general ban on a following <i>will</i>.
+    examples:
+      - form: '[When he leaves], the market will hiccup.'
+        note: The departure provides a time for a predicted reaction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3400.txt
+            relation: attests
+            bears-on: attestation
+      - form: the Fed will raise interest rates [when they meet in February].
+        note: The meeting anchors the forecast.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3837.txt
+            relation: attests
+            bears-on: attestation
+      - form: you begin to wonder [when it will be bath time]
+        note: Comparison only. The clause after <i>wonder</i> presents a question about the time.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1331.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’ll call [when the parcel arrives].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: A question asks for a time. The temporal adjunct supplies one.
+  - id: present-futurate-001
+    relationship: related-to
+    notes: A present form in this adjunct can locate an event in the future without presenting it as a scheduled
+      arrangement.
+  - id: if-and-when-contingency-001
+    relationship: related-to
+    notes: Adding <i>if</i> can explicitly leave the occurrence in doubt.
+grounds:
+  - source: egt-when
+    locator: 'When as a question word, When as a conjunction and When: typical errors'
+    relation: discusses
+    bears-on: projection
+    note: Distinguishes embedded questions with <i>will</i> from temporal uses with present forms referring to
+      future events.
+kind:
+  provisional: true
+  projection:
+    target: In a prediction the <i>when</i> clause can answer a question about the timing of the main event while
+      its own verb has present form. A question embedded after <i>wonder</i> leaves the time to be supplied.
+    evidence: OANC provides predictions with the adjunct in each position and a contrasting embedded question.
+      Cambridge illustrates the difference in verb forms.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

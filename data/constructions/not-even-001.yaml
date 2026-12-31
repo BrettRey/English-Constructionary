@@ -1,0 +1,46 @@
+id: not-even-001
+name: Rejecting an expected exception with <i>not even</i>
+pattern: <i>Not even</i> associated with a focused expression, including a subject NP or a supplementary phrase.
+type: mixed
+meanings:
+  '1':
+    definition: Highlights a case that might have been especially likely to escape a negative generalization.
+    details: In <i>Not even Jo found it</i>, Jo can be the group’s best searcher. In <i>It won’t work, not even
+      as parody</i>, parody offers a possible fallback. The relevant ordering comes from context. The expression
+      can invite a broader conclusion without identifying all the alternatives.
+    examples:
+      - form: '[Not even the federal government] has the power to override the laws of arithmetic.'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3856.txt
+            relation: attests
+            bears-on: attestation
+      - form: It won't work, [not even as parody].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1838.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Not even Jo] found the key.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: let-alone-001
+    relationship: related-to
+    notes: <i>Not even</i> can single out the seemingly easiest case. <i>Let alone</i> can go on to dismiss
+      a harder one.
+  - id: negative-initial-inversion-001
+    relationship: related-to
+    notes: When <i>not even</i> introduces the subject itself, the OANC example keeps the subject before the
+      finite verb.
+kind:
+  provisional: true
+  projection:
+    target: With an unchanged negative outcome, adding <i>even</i> invites a reason why this particular failure
+      was surprising.
+    evidence: The OANC examples illustrate a prominent candidate and a possible fallback. The matched search
+      examples test the role of context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: what-repair-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What?
+  summary: One word can ask for a second try.
+  body: Maybe the first speaker mumbled. Saying the last part again gives the listener another chance to catch it.
+    Someone who heard every word about the castle could still be astonished.
+  examples:
+    - text: “Meet me by the gate.” “[What?]” “By the gate.”
+      from: constructed
+    - text: “I bought a castle.” “[What?]”
+      from: constructed
+teacher:
+  summary: One word can ask for a second try.
+  explain: A repetition or rewording in the next turn supports a repair reading. A listener who heard perfectly can
+    also express surprise. <i>Meet you where?</i> narrows the trouble to the location.
+  examples:
+    - text: “Meet me by the gate.” “[What?]” “By the gate.”
+      from: constructed
+  contrasts:
+    - text: “I bought a castle.” “[What?]”
+      from: constructed
+  activity: Read a muffled direction and then an astonishing announcement. Ask the listener to say <i>What?</i> and
+    compare what the first speaker does next.
+child:
+  hook: Did you catch that?
+  explain: Maybe the first speaker mumbled. Saying the last part again gives the listener another chance to catch
+    it.
+  examples:
+    - text: “Meet me by the gate.” “[What?]” “By the gate.”
+      from: constructed
+  play: Whisper a pretend meeting place. When a partner says <i>What?</i>, give the same direction in clearer words.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,59 @@
+id: after-perfect-001
+name: Perfect with <i>be after</i> + <i>-ing</i>
+pattern: Subject + be + after + gerund-participial clause
+type: mixed
+meanings:
+  '1':
+    definition: Reports an earlier event or experience relative to a reference time.
+    details: In varieties with this perfect, <i>I’m after having my dinner</i> can report a meal already eaten.
+      Recency is one possible reading. In Newfoundland and Labrador English the expression can also report an
+      experience on an earlier occasion. Elsewhere the same words can suggest pursuit of a goal.
+    examples:
+      - form: I['m after having my dinner].
+        note: The speaker has eaten.
+        grounds:
+          - source: ygdp-after-perfects
+            locator: Example (1), attributed to Dolan (2012, p. 3)
+            relation: cites
+            bears-on: attestation
+      - form: '[he''s after bein'' out there before]'
+        note: The word <i>before</i> locates this as a previous experience in the Newfoundland data.
+        grounds:
+          - source: ygdp-after-perfects
+            locator: Excerpt from example (3a), attributed to Bismark (2008, p. 104)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: perfect-have-001
+    relationship: related-to
+    notes: The perfect with <i>have</i> uses a past participle. The after-perfect uses <i>be</i> with <i>after</i>
+      and an <i>-ing</i> form.
+  - id: experiential-perfect-001
+    relationship: related-to
+    notes: The two patterns overlap when the speaker reports an earlier experience.
+grounds:
+  - source: ygdp-after-perfects
+    locator: Examples (1) and (3a), Existential, Hot news/recency and Other interpretations
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-after-perfects
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Documented in Newfoundland and Labrador English and Irish English. Also reported in Prince Edward Island
+      and the Ottawa Valley. The range and prominence of particular readings vary by community.
+kind:
+  provisional: true
+  projection:
+    target: The pattern can combine with <i>before</i> to report prior experience without requiring an event in
+      the immediate past.
+    evidence: Yale distinguishes recent news from earlier experience and reports both for Newfoundland and Labrador
+      English. This entry leaves the full range of perfect readings open.
+    confidence: medium
+  variation:
+    speaker_variation: Documented in Newfoundland and Labrador English and Irish English. Also reported in Prince
+      Edward Island and the Ottawa Valley. The range and prominence of particular readings vary by community.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

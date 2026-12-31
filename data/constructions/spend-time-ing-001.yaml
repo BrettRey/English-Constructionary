@@ -1,0 +1,48 @@
+id: spend-time-ing-001
+name: Time allocation with <i>spend</i> + time + <i>-ing</i>
+pattern: VP[Head:spend + Od:NP denoting time + gerund-participial clause]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the activity that occupies a stretch of someone’s time.
+    details: The subject supplies the participant in the activity. <i>We spent the morning packing</i> describes
+      how the morning was used and leaves completion open. A time NP may give an amount (<i>hours</i>) or identify
+      an interval (<i>the morning</i>). The analysis leaves open the complement or adjunct status of the gerund-participial.
+    examples:
+      - form: In between she also [spent one year studying in Spain].
+        note: The subject identifies the student.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chC.txt
+            relation: attests
+            bears-on: attestation
+      - form: It’s possible to [spend hours browsing for the perfect souvenir].
+        note: The indefinite duration measures browsing. Finding a souvenir remains open.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToGreek.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [spent the morning packing] and still had a box to fill.
+        note: Constructed illustration.
+      - form: '[It took us the morning to pack].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: it-take-duration-001
+    relationship: related-to
+    notes: Compare <i>It took us the whole morning to pack</i>, which measures time to completion.
+  - id: time-away-001
+    relationship: related-to
+    notes: Both can have a time object. In <i>dance the night away</i> the lexical verb names the activity.
+kind:
+  provisional: true
+  projection:
+    target: An activity that has a possible endpoint can follow <i>spend</i> and a duration while leaving that endpoint
+      unreached.
+    evidence: The OANC browsing example motivates the distinction. The unfinished packing continuation is a constructed
+      test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

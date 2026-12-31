@@ -1,0 +1,37 @@
+id: high-time-overdue-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s about time we left
+  summary: Someone has waited long enough and wants action.
+  body: The bags are packed and the taxi is waiting. You might still be in the hall when someone says <i>It’s
+    about time we left</i>. Or you might finally walk out and hear <i>It’s about time!</i>
+  examples:
+    - text: '[It’s about time we left].'
+      from: constructed
+    - text: We left before lunch.
+      from: constructed
+teacher:
+  summary: Someone has waited long enough and wants action.
+  explain: The preterite <i>left</i> in the first example can name an action being urged now. In the second it
+    reports a past departure. Try <i>It’s high time we left</i> as another way to press for action.
+  examples:
+    - text: '[It’s about time we left].'
+      from: constructed
+  contrasts:
+    - text: We left before lunch.
+      from: constructed
+  activity: Have groups act out the moment before leaving and the moment afterwards. Choose a line for each.
+child:
+  hook: Are we still in the hall?
+  explain: We might be. Someone thinks we’ve waited long enough and wants us to leave now.
+  examples:
+    - text: '[It’s about time we left].'
+      from: constructed
+  play: Line up toys for a trip. Give the one who is ready first a line starting with <i>It’s about time</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

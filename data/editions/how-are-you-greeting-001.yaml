@@ -1,0 +1,38 @@
+id: how-are-you-greeting-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Hi, how are you?
+  summary: A question about someone’s day can help start a conversation.
+  body: Jo can give a short answer and ask the same thing back. A friend who remembers an injury may want to hear
+    more about how Jo feels. A greeting can show real concern too.
+  examples:
+    - text: “Hi, Jo. [How are you?]” “Fine, thanks. And you?”
+      from: entry
+    - text: You hurt your ankle last week. How are you doing now?
+      from: constructed
+teacher:
+  summary: Greets a person by asking how they are getting on.
+  explain: Compare the opening with a follow-up about an injury. <i>How are you doing?</i> can serve in either
+    place. Position and prior knowledge help the listener judge how detailed an answer is welcome.
+  examples:
+    - text: “Hi, Jo. [How are you?]” “Fine, thanks. And you?”
+      from: entry
+  contrasts:
+    - text: You hurt your ankle last week. How are you doing now?
+      from: constructed
+  activity: Act out two meetings. In one, exchange greetings on the way to class. In the other, ask a friend about
+    a recent injury. Compare the replies without treating either length as compulsory.
+child:
+  hook: How’s your day going?
+  explain: You can say hello and ask how a friend feels. A friend can answer and ask about you too.
+  examples:
+    - text: “Hi, Jo. [How are you?]” “Fine, thanks. And you?”
+      from: entry
+  play: Greet someone with <i>Hi, how are you doing?</i> See how they pass the question back.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,46 @@
+id: at-the-time-limit-001
+name: Time limits with <i>at the earliest</i> or <i>at the latest</i>
+pattern: A time expression qualified by <i>at the earliest</i> or <i>at the latest</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Sets an early or late limit on the times under consideration.
+    details: In <i>Friday at the earliest</i>, earlier days are excluded and later ones remain open. <i>Friday
+      at the latest</i> reverses the direction. The limit can be a prediction, an estimate in a historical account
+      or a deadline. A preceding <i>by</i> can already indicate the upper limit.
+    examples:
+      - form: These clothes dated back to about 1960 [at the earliest] and to the early 1990s [at the latest].
+        note: The same sentence gives both limits.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3100.txt
+            relation: attests
+            bears-on: attestation
+      - form: was expected to arrive in East Timor by Monday [at the latest].
+        note: The expression reinforces a bound introduced by <i>by</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35072.txt
+            relation: attests
+            bears-on: attestation
+      - form: The parcel will arrive Friday [at the latest].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: at-best-at-worst-001
+    relationship: related-to
+    notes: The scale here is temporal order. An earlier outcome need not be a better one.
+  - id: by-the-time-boundary-001
+    relationship: related-to
+    notes: A finite clause after <i>by the time</i> can locate a boundary by reference to an event instead.
+kind:
+  provisional: true
+  projection:
+    target: Changing only the superlative can reverse which side of the named day remains available while leaving
+      the day itself possible.
+    evidence: The paired clothing dates show both directions of the scale. The same-day test holds the time expression
+      constant.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

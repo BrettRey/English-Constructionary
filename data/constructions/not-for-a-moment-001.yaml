@@ -1,0 +1,41 @@
+id: not-for-a-moment-001
+name: Emphatic denial with <i>not for a moment</i>
+pattern: <i>Not for a moment</i> with a predicate of thought or belief.
+type: mixed
+meanings:
+  '1':
+    definition: Rejects a thought or attitude even as a passing possibility for the person concerned.
+    details: In <i>I did not for a moment doubt her</i>, a moment serves as an imagined minimum. The speaker
+      can convey sustained confidence without timing an episode. In an instruction, <i>Do not for a moment think…</i>
+      warns the listener against drawing an inference. A literal correction of duration, as in <i>not for a
+      moment but for an hour</i>, has a different effect.
+    examples:
+      - form: Readers should [not for a moment] think that my adverse criticism of Jeans's book has anything
+          remotely to do with my own
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: I did [not for a moment] doubt her.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: specialization-of
+    notes: A time interval supplies the minimal unit for an attitude.
+  - id: negative-initial-inversion-001
+    relationship: related-to
+    notes: In the constructed <i>Not for a moment did I doubt her</i>, fronting the negative expression puts
+      <i>did</i> before the subject.
+kind:
+  provisional: true
+  projection:
+    target: An admission of a brief doubt retracts the emphatic denial. Correcting a short wait to a long one
+      can instead maintain that the wait occurred.
+    evidence: The OANC warning attests the sequence with <i>think</i>. Extending this to a report of an attitude
+      and separating duration correction are working hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: far-from-description-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Far from finished
+  summary: A speaker can make it clear that there’s a long way to go.
+  body: Imagine a puzzle with just the corners in place. We’ve made a start, yet calling it finished would be way
+    off. In the example about the window we can measure a real distance.
+  examples:
+    - text: The puzzle is [far from finished].
+      from: entry
+    - text: The puzzle is [far from the window].
+      from: constructed
+teacher:
+  summary: Compare distance from a description with distance from a place.
+  explain: The first example rejects <i>finished</i> emphatically. A question about metres would make sense in the
+    second example. An action can also supply the description, as in <i>We’re far from giving up</i>.
+  examples:
+    - text: The puzzle is [far from finished].
+      from: entry
+  contrasts:
+    - text: The puzzle is [far from the window].
+      from: constructed
+  activity: Show work in progress and ask students to say what is already done and what is still far from finished.
+child:
+  hook: Have you found the corner pieces?
+  explain: Your puzzle can be far from finished even after you’ve found the corners. There’s a lot left to do.
+  examples:
+    - text: The puzzle is [far from finished].
+      from: entry
+  play: Pretend to build something huge. Pause early to say why it’s still far from finished.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

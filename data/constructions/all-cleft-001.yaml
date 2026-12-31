@@ -1,0 +1,56 @@
+id: all-cleft-001
+name: Restrictive specification with <i>all I did was …</i>
+pattern: Clause[Subject:NP beginning with all and containing a relative + be + expression specifying the value]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the value after <i>be</i> as exhausting the relevant actions, needs, wishes or other possibilities.
+    details: In <i>All I did was wave</i> the speaker limits the account of their actions to a wave. That can play
+      down their involvement. <i>All I want is a day off</i> limits a wish, without claiming that it has been granted.
+      A relative with <i>do</i> can be followed after <i>be</i> by a plain-form verb. The precise analysis of the
+      head in the subject NP remains open.
+    examples:
+      - form: '[All he did was play the cards].'
+        note: The plain form <i>play</i> specifies the action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31711.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[All they do is appraise antiques].'
+        note: The present-tense version restricts the description of a regular activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_938.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[All I wanted was to follow her everywhere to listen to others say her name].'
+        note: A to-infinitival specifies a wish.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[All I did was open the gate].'
+        note: Constructed illustration.
+      - form: '[What I did was open the gate].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: pseudo-cleft-001
+    relationship: related-to
+    notes: Compare <i>What I did was wave</i>. The <i>all</i> wording makes the limit explicit.
+  - id: specificational-copular-001
+    relationship: specialization-of
+    notes: The expression after <i>be</i> identifies the value of the description in subject position.
+kind:
+  provisional: true
+  projection:
+    target: An additional action within the same scope can prompt a correction of an <i>all I did</i> claim. An
+      additional wish can challenge <i>all I wanted</i> even if neither wish came true.
+    evidence: OANC supplies a contrast between two forms of <i>do</i> and a report of wanting. The challenge with
+      a further item is a proposed diagnostic for the restrictive reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

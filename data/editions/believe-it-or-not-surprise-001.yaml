@@ -1,0 +1,41 @@
+id: believe-it-or-not-surprise-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Believe it or not, the cat swims
+  summary: A speaker can tell you something they expect you’ll find surprising.
+  body: The cat really does swim, according to the speaker. The speaker can still expect you to raise an eyebrow.
+    In a list, the surprise can be just one item.
+  examples:
+    - text: '[Believe it or not], our cat swims.'
+      from: constructed
+    - text: Our cat likes naps, warm chairs and, [believe it or not], swimming.
+      from: constructed
+      note: The last activity stands out from the other two.
+teacher:
+  summary: Identify exactly what the speaker expects to surprise the listener.
+  explain: On this reading the speaker puts the claim forward as true and anticipates doubt from the listener. Compare
+    <i>You can believe it or not</i> after an earlier claim, where the speaker may be leaving the choice to the listener.
+  examples:
+    - text: '[Believe it or not], our cat swims.'
+      from: constructed
+  contrasts:
+    - text: Our cat likes naps, warm chairs and, [believe it or not], swimming.
+      from: constructed
+      note: The last activity stands out from the other two.
+  activity: Write a list of familiar facts with a surprising item in the middle. Ask learners to insert the phrase
+    where it points to that item.
+child:
+  hook: Would you expect a cat to swim?
+  explain: You have seen your cat paddle across a pond. You’re sure it happened. Your friend might be amazed.
+  examples:
+    - text: '[Believe it or not], our cat swims.'
+      from: constructed
+  play: Think of a true story that might surprise a friend. Begin with <i>Believe it or not</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

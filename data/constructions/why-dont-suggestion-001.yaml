@@ -1,0 +1,57 @@
+id: why-dont-suggestion-001
+name: Suggesting with <i>Why don’t we…?</i> and <i>Why don’t you…?</i>
+pattern: Open interrogative with <i>why don’t</i> + <i>we</i> or <i>you</i> + plain-form VP proposing a course
+  of action.
+type: pragmatic
+meanings:
+  '1':
+    definition: Offers a course of action for the group or for the addressee to consider.
+    details: With inclusive <i>we</i>, the suggestion includes the speaker. With <i>you</i>, it can be advice
+      to the addressee. The negation in the question leaves the proposed action positive. The same wording can
+      request an explanation for an established absence of action. Compare a volunteer organizing a trip with
+      a newcomer asking about the group’s habits.
+    examples:
+      - form: So [why don't we leave poor Morris behind to enjoy his Robert Frost and Edna Millay?]
+        note: The writer moves on to another topic with a further proposal beginning with <i>let’s</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3775.txt
+            relation: attests
+            bears-on: attestation
+      - form: As long as you're in Los Angeles, [why don't you go ahead and sell the idea this afternoon to Barry
+          Diller or Rupert Murdoch or somebody.]
+        note: The writer names a possible next move for the addressee. The source has a full stop.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3630.txt
+            relation: attests
+            bears-on: attestation
+      - form: "Why don't we hear more of these stories? Is it because they are so rare?"
+        note: "Comparison. The second question offers a possible explanation for the first."
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4481.txt
+            relation: attests
+            bears-on: attestation
+      - form: “[Why don’t we take the ferry?]” “Great, I’ll get tickets.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: why-not-proposal-001
+    relationship: related-to
+    notes: Compare the subjectless <i>Why not take the ferry?</i> Here the overt subject identifies whose action
+      is proposed.
+  - id: lets-inclusive-001
+    relationship: related-to
+    notes: The version with inclusive <i>we</i> can propose the same joint action as <i>Let’s take the ferry</i>.
+kind:
+  provisional: true
+  projection:
+    target: Acceptance followed by a step towards doing the named action fits a suggestion even though the question
+      contains <i>don’t</i>.
+    evidence: The two proposals illustrate the choice of subject. The third example supplies candidate
+      reasons instead. The response to the ferry proposal is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

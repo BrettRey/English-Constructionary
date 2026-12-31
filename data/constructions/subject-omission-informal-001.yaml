@@ -1,0 +1,52 @@
+id: subject-omission-informal-001
+name: Subject Omission in Informal Declaratives
+pattern: Independent declarative clause with finite VP and no overt subject
+type: syntactic
+meanings:
+  '1':
+    definition: Leaves the subject unspoken or unwritten when the context suggests whose situation is being described.
+    details: >-
+      In a personal update such as <i>Just got home</i>, the writer is a natural candidate for the person who
+      arrived. A past-tense verb or a modal can distinguish this pattern from an imperative. The two short
+      posts here supply no overt subject. Their wording alone does not uniquely identify an intended referent
+      or establish a deletion mechanism.
+    examples:
+      - form: '[Kinda want to take my huge IKEA plastic storage box lid out and go sledding.]'
+        note: The tree gives <i>want</i> a present-tense analysis. The initial modifier precedes the VP.
+        grounds:
+          - source: cgelbank
+            locator: datasets/twitter.cgel, Tree KindaWantTo-0
+            relation: attests
+            bears-on: attestation
+      - form: '[should probably read books more and Twitter less]'
+        note: The modal heads the finite VP.
+        grounds:
+          - source: cgelbank
+            locator: datasets/twitter.cgel, Tree ShouldProbably-0
+            relation: attests
+            bears-on: attestation
+      - form: '[Just got home.]'
+        note: Constructed personal update.
+      - form: '[Get home before dark.]'
+        note: Constructed imperative contrast.
+relatedConstructions:
+  - id: declarative-clause-001
+    relationship: related-to
+  - id: imperative-clause-001
+    relationship: related-to
+  - id: clause-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In a text exchange about the sender’s journey, <i>Just got home</i> invites recovery of <i>I</i> and
+      reports a past event. Substitution of plain <i>get</i> opens up a directive reading.
+    evidence: >-
+      Two short posts show finite VPs with no expressed subject. Contextual recovery and the imperative
+      contrast are illustrated with constructed examples.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

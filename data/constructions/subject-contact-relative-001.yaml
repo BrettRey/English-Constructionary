@@ -1,0 +1,61 @@
+id: subject-contact-relative-001
+name: Subject contact relatives such as <i>There’s a girl wants to see you</i>
+pattern: A nominal followed directly by a finite predicate with no overt relative marker or separate subject
+type: mixed
+meanings:
+  '1':
+    definition: Describes a person or thing by supplying a predicate that applies to that person or thing.
+    details: In the varieties described, the person introduced by <i>there’s</i> can also be understood as the
+      one who wants something. A close paraphrase supplies <i>who</i>. The label follows the literature. Whether
+      every example has the structure of an integrated relative remains disputed.
+    examples:
+      - form: There’s [a girl wants to see you].
+        note: The girl does the wanting.
+        grounds:
+          - source: ygdp-subject-contact-relatives
+            locator: Example (1), attributed to Doherty (1993, p. 155)
+            relation: cites
+            bears-on: attestation
+      - form: I know [a man lives in Reno].
+        note: On the intended reading the speaker knows the man. The man lives in Reno.
+        grounds:
+          - source: ygdp-subject-contact-relatives
+            locator: Example (8b)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: integrated-relative-modifier-001
+    relationship: related-to
+    notes: Compare <i>a man who lives in Reno</i>. In <i>a man Jo knows</i> the relative has an overt subject
+      and the man corresponds to the object.
+  - id: existential-there-001
+    relationship: related-to
+    notes: An existential can introduce the person to whom the following predicate applies.
+grounds:
+  - source: ygdp-subject-contact-relatives
+    locator: Examples (1)–(2) and (8)–(10), Common environments and Syntactic analyses
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-subject-contact-relatives
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Reported in Appalachian, Ozark, African American and Newfoundland English among other varieties. Some
+      speakers allow a narrower range of environments than others. The cited examples illustrate the pattern without
+      locating each one in a North American community.
+kind:
+  provisional: true
+  projection:
+    target: An existential introduction can be followed immediately by a finite verb whose understood subject
+      is the person just introduced.
+    evidence: Yale contrasts subject and object contact patterns, illustrates existential contexts and reviews
+      competing analyses.
+    confidence: medium
+  variation:
+    speaker_variation: Reported in Appalachian, Ozark, African American and Newfoundland English among other varieties.
+      Some speakers allow a narrower range of environments than others. The cited examples illustrate the pattern
+      without locating each one in a North American community.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

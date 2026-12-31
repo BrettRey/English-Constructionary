@@ -1,0 +1,41 @@
+id: not-until-cleft-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It wasn’t until noon
+  summary: A negative sentence can tell you that something finally happened.
+  body: In the first version we did leave, and noon was when it happened. We didn’t leave any earlier. Change <i>until</i>
+    to <i>at</i> and suddenly noon is the time we’re ruling out.
+  examples:
+    - text: '[It wasn’t until noon that we left].'
+      from: entry
+    - text: '[It wasn’t at noon that we left].'
+      from: entry
+  try: Someone says you left in the morning. Which version could still fit their story?
+teacher:
+  summary: Show how changing the preposition changes the times ruled out.
+  explain: In the cleft the negative form of <i>be</i> precedes <i>until</i>. The event is reported in the following
+    relative. Compare the order in <i>Not until noon did we leave</i>, where the initial negative phrase triggers
+    inversion.
+  examples:
+    - text: '[It wasn’t until noon that we left].'
+      from: entry
+  contrasts:
+    - text: '[It wasn’t at noon that we left].'
+      from: entry
+  activity: Mark morning, noon and evening on a line. Ask learners to mark possible departure times for each sentence.
+    Then rewrite the first sentence beginning with <i>Not until</i>.
+child:
+  hook: Were we still there in the morning?
+  explain: We stayed through the morning. The word <i>wasn’t</i> might fool you, but we really did leave at noon.
+  examples:
+    - text: '[It wasn’t until noon that we left].'
+      from: entry
+  play: Choose a time when you finally found a lost toy. Begin <i>It wasn’t until</i> and tell a friend when you
+    found it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

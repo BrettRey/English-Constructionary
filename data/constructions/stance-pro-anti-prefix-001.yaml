@@ -1,0 +1,50 @@
+id: stance-pro-anti-prefix-001
+name: Support and opposition with <i>pro-</i> and <i>anti-</i>
+pattern: Modifier formed with <i>pro-</i> or <i>anti-</i> before a base naming the target of a stance
+type: morphological
+meanings:
+  '1':
+    definition: Presents someone or something as supporting the named cause or policy with <i>pro-</i>, or opposing
+      it with <i>anti-</i>.
+    details: The target can stay fixed while the stance changes. A <i>pro-war lobby</i> advocates war and <i>anti-war
+      sentiment</i> opposes it. A label can express a writer’s characterization without being the group’s own name.
+      This entry covers stance, leaving uses such as <i>anti-lock brakes</i> outside its scope.
+    examples:
+      - form: the American [pro-war] lobby
+        note: The writer describes a lobby by the position it promotes.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23575.txt
+            relation: attests
+            bears-on: attestation
+      - form: Russian [anti-war] sentiment
+        note: The opposing position is attributed to a sentiment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3649.txt
+            relation: attests
+            bears-on: attestation
+      - form: The [pro-road] group wants work to begin.
+        note: Constructed illustration.
+      - form: The [anti-road] group wants the plan dropped.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: nom-n-mod-001
+    relationship: related-to
+    notes: A <i>war correspondent</i> covers war. The subject matter alone need imply no position for or against
+      it.
+  - id: word-part-coordination-001
+    relationship: related-to
+    notes: Compare <i>pro- and anti-war groups</i>, where a single base can serve both prefixes.
+kind:
+  provisional: true
+  projection:
+    target: Switching between the two prefixes with a fixed target and head can reverse the attributed stance while
+      preserving the topic.
+    evidence: The two corpus examples share the target. The constructed pair also keeps the head noun fixed to isolate
+      the effect of changing the prefix.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

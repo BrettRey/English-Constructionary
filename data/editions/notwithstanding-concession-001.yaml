@@ -1,0 +1,40 @@
+id: notwithstanding-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The delay notwithstanding
+  summary: One long word can come on either side of the problem it introduces.
+  body: Our train was late, so you might expect us to miss the show. We got there in time. You can move <i>notwithstanding</i>
+    from one side of <i>the delay</i> to the other and keep the surprise.
+  examples:
+    - text: '[The delay notwithstanding], we caught the show.'
+      from: constructed
+    - text: '[Notwithstanding the delay], we caught the show.'
+      from: constructed
+      note: The same problem is acknowledged in the opposite word order.
+teacher:
+  summary: Move the preposition without moving the whole phrase.
+  explain: Keep the concessive phrase at the beginning. In one version <i>notwithstanding</i> follows its NP and
+    in the other it precedes it. Then try moving the whole phrase to the end.
+  examples:
+    - text: '[The delay notwithstanding], we caught the show.'
+      from: constructed
+  contrasts:
+    - text: '[Notwithstanding the delay], we caught the show.'
+      from: constructed
+      note: The same problem is acknowledged in the opposite word order.
+  activity: Put the preposition, the delay and the main clause on three cards. Change the order inside the first
+    phrase before moving it as a unit.
+child:
+  hook: Did we miss the show?
+  explain: Our train was late. We saw the show anyway! Here’s a long word that can help tell that story.
+  examples:
+    - text: '[The delay notwithstanding], we saw the show.'
+      from: constructed
+  play: Say <i>notwithstanding the delay</i> instead. Did we still see the show?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,48 @@
+id: there-to-be-said-for-001
+name: Qualified endorsement with <i>there’s something to be said for X</i>
+pattern: Existential there + be + something or much + to be said for + NP identifying an option or position.
+type: mixed
+meanings:
+  '1':
+    definition: Credits an option or position with some merit while leaving the speaker’s final choice open.
+    details: The speaker can grant another person a good point without endorsing the whole proposal. <i>Much</i>
+      increases the weight of the endorsement. Compare <i>There’s something to be said about the trip</i>, which
+      can announce a remark of any kind. No prior statement in favour of the option is required.
+    examples:
+      - form: To be sure, [there is something to be said for the emergence of diasporan identities].
+        note: The writer goes on to distinguish benefits from reservations.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2413.txt
+            relation: attests
+            bears-on: attestation
+      - form: That's why [there is much to be said for rail travel].
+        note: The writer makes a favourable case for a way to travel.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56460.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s something to be said for the train], but I’d take the bus.'
+        note: Constructed illustration.
+      - form: '[I’m all for taking the train].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: specialization-of
+    notes: The construction combines an existential with a positive evaluation of the option after <i>for</i>.
+  - id: be-all-for-endorsement-001
+    relationship: related-to
+    notes: Full support goes further than conceding some merit.
+kind:
+  provisional: true
+  projection:
+    target: A favourable assessment with <i>something</i> can be followed by a preference for an alternative without
+      a retraction.
+    evidence: OANC supplies a concession and a stronger recommendation. The competing-preference continuation is
+      constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

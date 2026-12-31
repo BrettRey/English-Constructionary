@@ -1,0 +1,56 @@
+id: for-sake-appeal-001
+name: Emphatic <i>for X’s sake</i>
+pattern: <i>For</i> + genitive expression + <i>sake</i> used independently or set off from a directive, question
+  or assertion.
+type: pragmatic
+meanings:
+  '1':
+    definition: Presses a point or urges action with a show of impatience or urgency.
+    details: The appeal draws on a restricted set of expressions including <i>for heaven’s sake</i>, <i>for goodness’
+      sake</i> and <i>for Pete’s sake</i>. Pete need have no part in the situation. In the ordinary beneficiary
+      reading of <i>for Pete’s sake</i>, the speaker has a particular Pete in mind and the action is meant to
+      benefit him. The setting and the speaker’s delivery can distinguish readings.
+    examples:
+      - form: Well, edit [for heaven's sake].
+        note: The writer urges editors to act.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_7367.txt
+            relation: attests
+            bears-on: attestation
+      - form: Why, [for goodness' sake], would anyone actually read a book like this?
+        note: The expression interrupts the question.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4070.txt
+            relation: attests
+            bears-on: attestation
+      - form: Weekend calling rates, [for Pete's sake!]
+        note: The writer stresses a detail of a complaint.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35916.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[For Pete’s sake], close the window!'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: exclamation-001
+    relationship: related-to
+    notes: The appeal can stand alone as an exclamation or accompany an utterance.
+  - id: interrogative-emotive-modifier-001
+    relationship: related-to
+    notes: An appeal can interrupt a question. In <i>why on earth</i>, the modifier belongs inside the interrogative
+      phrase.
+kind:
+  provisional: true
+  projection:
+    target: The wording with <i>Pete</i> can intensify an appeal even when the participants know nobody called
+      Pete.
+    evidence: The rates complaint supplies no beneficiary named Pete. The matched window examples test how a beneficiary
+      reading can be supported.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

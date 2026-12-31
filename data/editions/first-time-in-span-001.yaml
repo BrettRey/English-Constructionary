@@ -1,0 +1,38 @@
+id: first-time-in-span-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For the first time in years
+  summary: A first can come after a long break.
+  body: We used to skate together. Then we stopped. Yesterday we skated again. The words <i>in years</i> let the
+    old outings count as part of our story.
+  examples:
+    - text: Yesterday we skated together [for the first time in years].
+      from: constructed
+    - text: Yesterday we skated together [for the first time ever].
+      from: constructed
+teacher:
+  summary: A first can come after a long break.
+  explain: Ask whether an old photograph of the same people skating together would cause a problem. <i>In years</i>
+    restricts the claim to a span. <i>Ever</i> invites a much wider search.
+  examples:
+    - text: Yesterday we skated together [for the first time in years].
+      from: constructed
+  contrasts:
+    - text: Yesterday we skated together [for the first time ever].
+      from: constructed
+  activity: Give the group a photo album with a long gap between skating trips. Write a caption that acknowledges
+    the gap.
+child:
+  hook: Can we do something again for the first time?
+  explain: We skated long ago. Then we took a long break. This was our first trip back on the ice in years.
+  examples:
+    - text: Yesterday we skated together [for the first time in years].
+      from: constructed
+  play: Name a game you played after a break. Tell someone it was the first time in weeks or months.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

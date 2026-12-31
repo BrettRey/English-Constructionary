@@ -1,0 +1,39 @@
+id: rather-than-alternative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The wind rather than the rain
+  summary: One possibility wins out, even when nobody makes a choice.
+  body: The storm left us with a puzzle about the roof. Which part of the storm did the damage? When we walk, the
+    two possibilities are ways of travelling and we make the choice ourselves.
+  examples:
+    - text: '[The wind rather than the rain] damaged the roof.'
+      from: entry
+    - text: We chose to [walk rather than drive].
+      from: entry
+teacher:
+  summary: One possibility wins out, even when nobody makes a choice.
+  explain: Distinguish a contrast between explanations from a decision between actions. In the travel example <i>to</i>
+    occurs before <i>walk</i> and <i>drive</i> is a plain form. This leaves the grammatical status of <i>rather than</i>
+    open.
+  examples:
+    - text: '[The wind rather than the rain] damaged the roof.'
+      from: entry
+  contrasts:
+    - text: We chose to [walk rather than drive].
+      from: entry
+  activity: Write two questions, <i>What caused the damage?</i> and <i>How did you decide to go?</i> Ask pairs to
+    include the discarded alternative in each answer.
+child:
+  hook: Was it the wind or the rain?
+  explain: Both came with the storm. The speaker thinks the wind did the damage and rules out the rain as the cause.
+  examples:
+    - text: '[The wind rather than the rain] damaged the roof.'
+      from: entry
+  play: Pretend a ball knocked down a tower. Explain that the ball rather than the cat did it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

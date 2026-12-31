@@ -1,0 +1,38 @@
+id: bear-keep-in-mind-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Bear in mind that the gate closes at dusk
+  summary: A reminder can put the important information before or after the words <i>in mind</i>.
+  body: We need to get back before the gate closes. One speaker works that fact into the reminder. The other tells
+    us first and uses <i>that</i> to point back to it.
+  examples:
+    - text: '[Bear in mind that the gate closes at dusk].'
+      from: entry
+    - text: The gate closes at dusk. [Keep that in mind].
+      from: entry
+teacher:
+  summary: A reminder can put the important information before or after the words <i>in mind</i>.
+  explain: In the first reminder <i>that</i> introduces a clause stating the information. In the second <i>that</i>
+    picks up a whole message already given. Switch the verbs to test whether the information still comes through.
+  examples:
+    - text: '[Bear in mind that the gate closes at dusk].'
+      from: entry
+  contrasts:
+    - text: The gate closes at dusk. [Keep that in mind].
+      from: entry
+  activity: Give each pair a warning about a closing time. Ask them to turn it into a single reminder and then into
+    a statement followed by a short reminder.
+child:
+  hook: Can we stay out until dark?
+  explain: The gate will close when it gets dark. Keep that in mind when you decide how long to stay.
+  examples:
+    - text: '[Bear in mind that the gate closes at dusk].'
+      from: entry
+  play: Think of a rule for visitors to a park. Say the rule and add <i>Bear that in mind</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

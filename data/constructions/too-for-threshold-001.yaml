@@ -1,0 +1,59 @@
+id: too-for-threshold-001
+name: Threshold with <i>too</i> + adjective + <i>for</i> + NP
+pattern: AdjP with <i>too</i> before a gradable adjective and a following PP headed by <i>for</i> with an NP
+  complement.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a degree as excessive for a purpose, occasion or requirement identified by the NP.
+    details: In <i>too cold for a swim</i> the NP names an activity. In <i>too young for a bicycle</i> the listener
+      may supply an activity such as riding it. No particular missing verb is assumed. Compare <i>too cold for
+      us to swim</i>, where <i>us</i> is the subject of an overt infinitival clause. A comparison with a typical
+      member of a class, as in one reading of <i>too tall for a child</i>, raises a separate question.
+    examples:
+      - form: Is your child [too young for a Furby]?
+        note: The following question asks whether the toy would cause more frustration than happiness.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_923.txt
+            relation: attests
+            bears-on: attestation
+      - form: this letter is long enough, possibly [too long for the format]
+        note: The format supplies the relevant limit on length.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3689.txt
+            relation: attests
+            bears-on: attestation
+      - form: The water is [too cold for a swim].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: too-degree-infinitival-001
+    relationship: related-to
+    notes: The same excess interpretation is possible with the activity given as an infinitival clause.
+  - id: for-infinitival-001
+    relationship: related-to
+    notes: Compare <i>for a child</i> as a PP with <i>for a child to ride</i> as an infinitival clause with
+      an overt subject.
+  - id: gradation-001
+    relationship: related-to
+    notes: An adjective such as <i>cold</i> supplies the scale while the intended activity helps set the limit.
+grounds:
+  - source: fillmore-lee-goldman-rhomieux-2012
+    locator: §4.5, (44f) and discussion of the PP alternative following (44)
+    relation: discusses
+    bears-on: projection
+    note: Discusses how a PP can specify the relevant activity directly or by association. The draft leaves
+      the relation between the example set and the analysis under revision.
+kind:
+  provisional: true
+  projection:
+    target: The same temperature may exceed the limit for one activity while remaining acceptable for another.
+      With an object such as a toy, two listeners may supply different activities.
+    evidence: The OANC examples attest the toy and format contexts. The FrameNet discussion motivates a shared
+      threshold analysis, whose limits have yet to be tested.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

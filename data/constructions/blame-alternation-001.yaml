@@ -1,0 +1,57 @@
+id: blame-alternation-001
+name: Assigning blame with <i>blame X on Y</i> and <i>blame Y for X</i>
+pattern: VP[blame + Od:NP denoting outcome + PP[on + NP denoting attributed cause]] or VP[blame + Od:NP denoting
+  attributed cause + PP[for + expression denoting outcome or conduct]]
+type: mixed
+meanings:
+  '1':
+    definition: Assigns responsibility by making either the outcome or the alleged cause the object of <i>blame</i>.
+    details: The subject makes the attribution. The construction leaves open whether that attribution is correct.
+      In the <i>for</i> version the expression after the preposition can be a gerund-participial clause specifying
+      conduct. The alternation proposed here concerns comparable nominal pairs. A speaker can also use <i>blame</i>
+      playfully to account for a welcome outcome.
+    examples:
+      - form: '[Blame the good manners on Christmas spirit].'
+        note: An apparently favourable outcome is attributed to a cause.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1665.txt
+            relation: attests
+            bears-on: attestation
+      - form: Many promoters [blame general Y2K dread for the sluggish sales].
+        note: The cause proposed by the promoters is object.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4252.txt
+            relation: attests
+            bears-on: attestation
+      - form: Then she [blamed the customer for misunderstanding what he heard].
+        note: The customer is also the one alleged to have misunderstood.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28117.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [blamed the delay on the fog].
+        note: Constructed illustration.
+      - form: We [blamed the fog for the delay].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: Changing the preposition goes together with a change in what the object identifies.
+  - id: owe-attribution-to-001
+    relationship: related-to
+    notes: Compare <i>owe our success to the weather</i>. Both can assign a causal role to a circumstance.
+kind:
+  provisional: true
+  projection:
+    target: In a pair with the same judge and the same two nominal participants, switching between <i>on</i> and
+      <i>for</i> and exchanging the NPs can preserve the direction of the attribution.
+    evidence: OANC supplies both frames and a clausal example with <i>for</i>. Only the constructed pair controls
+      the lexical content of both NPs.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

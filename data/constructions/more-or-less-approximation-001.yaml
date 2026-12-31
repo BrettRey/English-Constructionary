@@ -1,0 +1,54 @@
+id: more-or-less-approximation-001
+name: Approximation with <i>more or less</i>
+pattern: Fixed <i>more or less</i> before an expression or added after a statement.
+type: mixed
+meanings:
+  '1':
+    definition: Allows a description to stand despite possible differences in detail or degree.
+    details: In <i>more or less deserted</i>, a few people may remain. After a statement the expression can qualify
+      the whole account. In <i>Would you like more or less rice?</i> the two words can instead offer a choice between
+      quantities.
+    examples:
+      - form: Ever since then, Masada has been [more or less] deserted.
+        note: The approximation applies to the description of the site.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIsrael.txt
+            relation: attests
+            bears-on: attestation
+      - form: All these names are English, [more or less].
+        note: The qualification comes after the claim.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Horse-race journalism has [more or less] the same effect.
+        note: The effects need not match in every detail.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3771.txt
+            relation: attests
+            bears-on: attestation
+      - form: The project is [more or less] finished.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: or-so-approximative-001
+    relationship: related-to
+    notes: <i>Ten minutes or so</i> qualifies a numerical expression. <i>More or less</i> can also qualify a description
+      such as <i>deserted</i>.
+  - id: same-as-comparison-001
+    relationship: related-to
+    notes: <i>More or less the same</i> leaves room for differences.
+kind:
+  provisional: true
+  projection:
+    target: Where the phrase approximates, a paraphrase with <i>roughly</i> or <i>on the whole</i> can fit without
+      offering a choice.
+    evidence: OANC illustrates different positions and scopes. The literal choice between quantities is a constructed
+      comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

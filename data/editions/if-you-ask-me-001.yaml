@@ -1,0 +1,38 @@
+id: if-you-ask-me-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If you ask me
+  summary: You can give an opinion before anyone asks.
+  body: The cook may never have asked a question. These words tell us whose idea it is to add salt. With the secret,
+    you may have to ask before you hear a thing.
+  examples:
+    - text: '[If you ask me], the soup needs salt.'
+      from: constructed
+    - text: I’ll tell you the secret [if you ask me].
+      from: constructed
+teacher:
+  summary: You can give an opinion before anyone asks.
+  explain: An opinion can precede or follow the parenthetical. In the promise the listener may have to ask before
+    the speaker acts. Position alone does not settle the reading.
+  examples:
+    - text: '[If you ask me], the soup needs salt.'
+      from: constructed
+  contrasts:
+    - text: I’ll tell you the secret [if you ask me].
+      from: constructed
+  activity: Ask learners to supply a situation in which nobody has asked anything. Which speaker has already given
+    a view?
+child:
+  hook: Who wants more salt?
+  explain: The cook may never have asked a question. These words tell us whose idea it is to add salt.
+  examples:
+    - text: '[If you ask me], the soup needs salt.'
+      from: constructed
+  play: Give your verdict on a snack. Move <i>if you ask me</i> to the end and say it again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

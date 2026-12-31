@@ -1,0 +1,46 @@
+id: who-needs-dismissal-001
+name: Dismissing a need with <i>Who needs X?</i>
+pattern: Open interrogative <i>who needs</i> + NP, used to dismiss a need.
+type: pragmatic
+meanings:
+  '1':
+    definition: Suggests that the people under discussion can do without something.
+    details: The context can supply an alternative or make the item seem dispensable. A speaker can put the attitude
+      in someone else’s mouth. A literal allocation question with the same wording invites names of people who
+      need the item.
+    examples:
+      - form: 'The Rules: None. [Who needs ''em?]'
+        note: The pronoun picks up the discarded rules.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3460.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Who needs the beach for the ritual summer thrill?]'
+        note: The writer has just described other places offering a similar experience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3098.txt
+            relation: attests
+            bears-on: attestation
+      - form: We can walk there in a minute. [Who needs a car?]
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-do-i-care-001
+    relationship: related-to
+    notes: Both can dismiss a concern. <i>Who needs X?</i> questions the practical need for X.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: The same interrogative subject can ask for the identity of a person who needs something.
+kind:
+  provisional: true
+  projection:
+    target: A workable alternative can settle the practical point without identifying anyone. An allocation question
+      calls for identifying those with a need.
+    evidence: The first attestation follows an explicit assertion of absence and the other follows alternatives.
+      The allocation contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

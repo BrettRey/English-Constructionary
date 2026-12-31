@@ -1,0 +1,63 @@
+id: comfort-adjective-ing-001
+name: Feeling at ease or uneasy with an activity
+pattern: Predicative <i>comfortable</i> or <i>uncomfortable</i> followed directly by a gerund-participial clause naming
+  an activity.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the activity as something the person feels at ease or uneasy about doing.
+    details: In <i>Jo is comfortable speaking in public</i>, Jo is understood as the speaker. The activity can be
+      contemplated without being under way. Compare <i>Jo is comfortable in this chair</i>, which can concern physical
+      comfort. In a sentence about someone sitting and reading, a simultaneous activity may simply give the circumstances
+      of physical comfort. The boundary between complement and adjunct remains open.
+    examples:
+      - form: I'm perfectly [comfortable composing at a keyboard].
+        note: The writer comments on a way of working.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3857.txt
+            relation: attests
+            bears-on: attestation
+      - form: Clinical staff may be [uncomfortable asking some types of questions].
+        note: The activity is a possible source of unease.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Alcohol_Problems/Session2-PDF.txt
+            relation: attests
+            bears-on: attestation
+      - form: Journalists are most [comfortable following public opinion, not leading it].
+        note: Two activities are contrasted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2306.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [comfortable speaking in public].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: depictive-predication-001
+    relationship: related-to
+    notes: In <i>She arrived exhausted</i> the adjective characterizes a participant during an event. Here the activity
+      can remain a possibility.
+  - id: adjective-001
+    relationship: related-to
+    notes: The adjectives describe a state of the person and the following activity identifies its scope.
+kind:
+  provisional: true
+  projection:
+    target: The activity can specify what the person feels at ease doing without requiring that the person be doing
+      it at the moment of speaking.
+    evidence: COBUILD identifies a broader group of feelings associated with activities. The OANC examples support
+      this narrower contrast. They do not decide the attachment of every following clause.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-adj-comfortable
+    locator: ADJ -ing / The 'comfortable' group
+    relation: discusses
+    note: Groups adjectives describing feelings associated with activities. This entry restricts its claim to the
+      comfort pair.
+    bears-on: projection

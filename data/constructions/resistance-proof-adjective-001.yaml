@@ -1,0 +1,48 @@
+id: resistance-proof-adjective-001
+name: Resistance with <i>-proof</i>
+pattern: Adj[noun base + <i>proof</i>], as in <i>rainproof</i>
+type: morphological
+meanings:
+  '1':
+    definition: Presents something as protected against the effects of what the first element names.
+    details: The relevant effect depends on what is protected. Waterproof clothing can keep water out. A weather-proof
+      city, on a figurative reading, can carry on despite severe weather. The description is compatible with the
+      hazard being present.
+    examples:
+      - form: Armed with warm and [rainproof] clothing for the mountain mists
+        note: The clothing is meant to protect the wearer.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMalaysia.txt
+            relation: attests
+            bears-on: attestation
+      - form: how [weather-proof] it mostly is
+        note: The writer is discussing what it would take for snow to shut down New York.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3631.txt
+            relation: attests
+            bears-on: attestation
+      - form: I put my book in a [rainproof] bag.
+        note: Constructed illustration.
+      - form: We had a [rain-free] afternoon.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: absence-free-adjective-001
+    relationship: related-to
+    notes: A rain-free place lacks rain. Rainproof clothing can be useful precisely when rain is falling.
+  - id: adjective-001
+    relationship: related-to
+    notes: The adjective can precede a noun or occur after <i>be</i>.
+kind:
+  provisional: true
+  projection:
+    target: The named hazard can be present without undermining the description, provided its relevant effects are
+      kept out or resisted.
+    evidence: The clothing example and the discussion of New York both concern protection. The rain contrast tests
+      whether protection requires absence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

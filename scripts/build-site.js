@@ -505,12 +505,14 @@ function landingPage(ed) {
 <p class="deck">${esc(L.deck)}</p>
 ${ed === 'curious' ? '<p class="resume" hidden></p>' : ''}
 <p>${L.intro}</p>
+${ed === 'curious' ? `<p><a href="${BASE}about/#what-is-a-construction">What’s a construction?</a></p>` : ''}
 <p class="meta">${sorted.length} construction${sorted.length === 1 ? '' : 's'} in this edition. Other editions: ${ED_ORDER.filter((k) => k !== ed).map((k) => `<a href="${landingUrl(k)}">${ED[k].label}</a>`).join(' · ')}. <a href="${BASE}about/">About the editions</a>.</p>
 <section><h2>Search</h2>
 <form class="search" role="search" action="${landingUrl(ed)}"><label for="q">${ed === 'child' ? 'Find a pattern' : 'Search by name, word or example'}</label>
-<div class="search-row"><input id="q" name="q" type="search" autocomplete="off" placeholder="${ed === 'child' ? 'a word, like room' : 'enough, room, give'}"><button type="submit">Search</button></div>
+<div class="search-row"><input id="q" name="q" type="search" autocomplete="off" placeholder="${ed === 'child' ? 'a word, like room' : 'if anything, let alone, advice'}"><button type="submit">Search</button></div>
 <noscript><p class="meta">Search needs JavaScript; the lists below work without it.</p></noscript></form>
-<p id="search-status" class="meta" role="status"></p><ol id="search-results"></ol></section>
+${ed === 'linguist' ? '<p class="meta">Try <a href="?q=COBUILD">COBUILD</a> or a pattern such as <a href="?q=V+n+by+n">V n by n</a>.</p>' : ''}
+<p id="search-word" hidden></p><p id="search-status" class="meta" role="status"></p><ol id="search-results"></ol><button id="search-more" type="button" hidden>Show more</button></section>
 ${fam ? `<section><h2>Browse by topic</h2>${fam}</section>` : ''}
 <section><h2>All constructions</h2><div class="az">${az}</div>${lists}</section>
 ${drafts}`;
@@ -553,7 +555,7 @@ function wordsPage() {
       }).join('');
       return `<h4>${esc(p.category)}</h4><ul class="plain">${uses}</ul>`;
     }).join('');
-    return `<h3 id="${anchor(word)}"><i>${esc(word)}</i></h3>${compare}${cards}`;
+    return `<h3 id="word-${esc(word)}"><i>${esc(word)}</i></h3>${compare}${cards}`;
   }).join('\n');
   const body = `<p class="eyebrow">Linguist</p>
 <h1>Words</h1>
@@ -569,7 +571,24 @@ function aboutPage(counts) {
 <h1>About the English Constructionary</h1>
 <p class="deck">One dataset of English constructions, written up for four kinds of reader and for machines.</p>
 <section><h2>What it is</h2>
-<p>The English Constructionary describes English constructions: conventional pairings of form and meaning, from word-level patterns to clause types. Each entry records a pattern, what it means, the constraints on it, its relations to other constructions and the sources it rests on. It follows the categories and functions of <cite>The Cambridge Grammar of the English Language</cite> and asks of each construction what recognizing it lets a speaker or analyst predict.</p></section>
+<p>The English Constructionary describes English constructions, from word-level patterns to clause types. Each entry records a pattern, what it means, the constraints on it, its relations to other constructions and the sources it rests on. It follows the categories and functions of <cite>The Cambridge Grammar of the English Language</cite> and asks of each construction what recognizing it lets a speaker or analyst predict.</p></section>
+<section id="what-is-a-construction"><h2>What’s a construction?</h2>
+<p><i>The sooner, the better.</i><br>
+<i>The more I read, the less I understand.</i></p>
+<p>If I start a sentence with <i>The longer we wait…</i>, you can probably guess my next word. You might even have a good idea of what I’m going to say, though I doubt you’d guess I had soup on my mind.</p>
+<p><i>The longer we wait, the colder the soup gets.</i></p>
+<p>That’s the <strong><a href="${entryUrl('comparative-correlative-001', 'curious')}">comparative correlative</a></strong>. Even before you hear <i>the colder the soup gets</i>, the pattern has led you to expect that something will change as the wait gets longer. The construction itself contributes that much to the meaning.</p>
+<p>It’s easy to hear a pattern in <i>the sooner, the better</i>. How about in <i>Did Jo leave?</i></p>
+<p>You might think, “That’s just how you ask a question.” And it is. But how did you know to put <i>did</i> there?</p>
+<p><i>Jo was here.</i> → <i>Was Jo here?</i><br>
+<i>Jo has left.</i> → <i>Has Jo left?</i></p>
+<p>See the pattern? The auxiliary verb and the subject change places. This construction is called <strong><a href="${entryUrl('subject-auxiliary-inversion-001', 'curious')}">subject–auxiliary inversion</a></strong>.</p>
+<p>Now try it with <i>Jo left</i>.</p>
+<p>There’s a snag. We haven’t got an auxiliary verb to put in front of <i>Jo</i>. English has another construction that comes in handy here, called <strong><a href="${entryUrl('finite-do-support-001', 'curious')}">do-support</a></strong>. It supplies the missing auxiliary, giving us <i>Did Jo leave?</i></p>
+<p>So even in an ordinary three-word question, you’re already using two constructions together.</p>
+<p>Try saying the opposite of <i>Jo left</i>. There’s <i>do-support</i> again in <i>Jo didn’t leave</i>, this time without inversion.</p>
+<p>We can think of most constructions as pairings of <strong>form and meaning</strong>. With <i>do-support</i>, it’s much easier to say what job <i>do</i> has in the grammar than to say what it means. That’s where the broader idea of <strong>form and value</strong> comes in. A construction’s value can lie in what it lets us do grammatically, too.</p>
+</section>
 <section><h2>Editions</h2>
 <dl class="facts">
 <dt>Curious reader</dt><dd>Plain-language explanations for anyone interested in how English works (${counts.curious} entries).</dd>
@@ -577,7 +596,7 @@ function aboutPage(counts) {
 <dt>Linguist</dt><dd>The full analysis with patterns, constraints, relations and evidence (${counts.linguist} entries). This is the reference edition.</dd>
 <dt>Child</dt><dd>Questions, examples and games for readers aged about 8 to 11, for the patterns children notice (${counts.child} entries).</dd>
 </dl>
-<p>The curious, teacher and child editions are drafts. They were drafted with Claude from the linguist entries, checked against those entries by a second model family (OpenAI's Codex), corrected where the check found problems, and haven't yet been reviewed by the editor. Examples the drafts add are ordinary sentences written for the page; examples presented as unacceptable come from the linguist entries. Where an edition and its linguist entry disagree, the linguist entry is the reference.</p>
+<p>The curious, teacher and child editions are drafts. The original set was drafted with Claude and checked against the linguist entries with OpenAI’s Codex. Later drafts include work by Codex. Each API record identifies the drafting model and any recorded check. The editor has yet to review these drafts. Examples the drafts add are ordinary sentences written for the page; examples presented as unacceptable come from the linguist entries. Where an edition and its linguist entry disagree, the linguist entry is the reference.</p>
 ${counts.unreviewed ? `<p>${counts.unreviewed} linguist entries were themselves drafted with AI assistance at the editor's request and haven't yet been reviewed by the editor. Each says so at the top, its reader editions say so too, and the lists mark them.</p>` : ''}
 <p>${counts.sketch} entries are early sketches, with one example so far and their evidence not yet written up. Every edition of a sketch says so, and the lists mark them.</p></section>
 <section><h2>For AI systems and other software</h2>
@@ -647,11 +666,11 @@ function entryMarkdown(id) {
 function llmsTxt(counts) {
   return `# English Constructionary
 
-> A dictionary of English constructions (form-meaning pairings, from word-level patterns to clause types), edited by Brett Reynolds. Categories and functions follow The Cambridge Grammar of the English Language (Huddleston and Pullum 2002). Each entry states what recognizing the construction lets you predict and how far the evidence secures that. ${counts.linguist} entries; snapshot ${SNAPSHOT.date} (${commit}).
+> A dictionary of English constructions, from word-level patterns to clause types, edited by Brett Reynolds. Most entries pair form with meaning. Others highlight a grammatical value, as in do-support. Categories and functions follow The Cambridge Grammar of the English Language (Huddleston and Pullum 2002). Each entry states what recognizing the construction lets you predict and how far the evidence secures that. ${counts.linguist} entries; snapshot ${SNAPSHOT.date} (${commit}).
 
 ## How to use this data
 
-- The linguist edition is the reference. The curious-reader, teacher and child editions are drafts derived from it (written with Claude, checked against the entry by Codex, corrected, not yet reviewed by the editor); prefer the linguist entry when they differ. Each record's \`status.editions\` gives the drafting and checking models.
+- The linguist edition is the reference. The curious-reader, teacher and child editions are drafts derived from it and await editorial review. Prefer the linguist entry when they differ. Each record's \`status.editions\` identifies the drafting model and any recorded check.
 - \`status.review: "unreviewed"\` marks a linguist entry that was itself drafted with AI assistance and hasn't been reviewed by the editor. Treat it, and its reader editions, as a working proposal. \`"not recorded"\` means no review state was recorded for the entry.
 - \`kind.provisional: true\` means the analysis is a working proposal. Don't report it as settled grammar.
 - \`status.depth: "sketch"\` marks an early sketch: one example so far and no written-up evidence. Treat its analysis, and every reader edition built on it, as a starting point.
@@ -702,11 +721,25 @@ for (const ed of ED_ORDER) write(`${ED[ed].dir}index.html`, landingPage(ed));
 write('linguist/words/index.html', wordsPage());
 write('about/index.html', aboutPage(counts));
 
+// Attach uses to their actual construction, not to every sense of the lemma.
+const lookup = new Map();
+for (const profile of profiles) for (const use of profile.uses) {
+  for (const link of use.links) {
+    if (link.relationship === 'resists') continue;
+    if (!lookup.has(link.construction)) lookup.set(link.construction, []);
+    lookup.get(link.construction).push([profile.lemma, plain(use.label), plain(use.example)]);
+  }
+}
 const search = [...entries.keys()].map((id) => {
   const e = entries.get(id);
   const ed = editions.get(id);
   const ex = [];
-  for (const m of Object.values(e.meanings || {})) for (const x of m.examples || []) ex.push(plainText(x.form));
+  for (const m of Object.values(e.meanings || {})) {
+    for (const x of m.examples || []) ex.push(plainText(x.form));
+    for (const match of (m.details || '').matchAll(/<i>([^<>]+)<\/i>/g)) {
+      if (/\s/.test(match[1].trim())) ex.push(plainText(match[1]));
+    }
+  }
   if (ed) for (const k of ['curious', 'teacher', 'child']) for (const x of ((ed[k] && ed[k].examples) || [])) ex.push(plainText(x.text));
   const fams = Object.entries(families).filter(([, f]) => (f.members || []).includes(id)).map(([k]) => human(k));
   return stripUndefined({
@@ -714,8 +747,15 @@ const search = [...entries.keys()].map((id) => {
     name: plain(e.name),
     t: { curious: has(id, 'curious') ? plain(ed.curious.title) : undefined, child: has(id, 'child') ? plain(ed.curious.title) : undefined },
     s: has(id, 'curious') ? plain(ed.curious.summary) : undefined,
-    p: e.pattern,
-    x: ex.slice(0, 12).join(' | '),
+    p: plain(e.pattern),
+    x: [...new Set(ex.map(plain))].join(' | '),
+    uses: lookup.get(id),
+    // Keep source notation separate from examples and from our own analyses.
+    cobuild: (e.grounds || []).filter(g => g.source.startsWith('cobuild-'))
+      .map(g => sources[g.source].citation.replace(/^Collins COBUILD Grammar Patterns, /, '')),
+    definitions: Object.values(e.meanings).map(m => plain(m.definition || m.specialization)).join(' | '),
+    childExamples: ed?.child?.examples.map(x => plain(plainText(x.text))),
+    unreviewed: isUnreviewed(id) || undefined,
     f: fams.join(', '),
     u: Object.fromEntries(ED_ORDER.filter((k) => has(id, k)).map((k) => [k, entryUrl(id, k)])),
   });

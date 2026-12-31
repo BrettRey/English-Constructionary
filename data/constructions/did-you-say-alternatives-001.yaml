@@ -1,0 +1,53 @@
+id: did-you-say-alternatives-001
+name: Checking a hearing with <i>Did you say X or Y?</i>
+pattern: prior talk + <i>did you say</i> + X + <i>or</i> + Y
+type: pragmatic
+meanings:
+  '1':
+    definition: Offers alternative versions of an earlier expression and asks the speaker to identify the intended
+      one.
+    details: The alternatives can sound alike or represent contrasting descriptions. One word from a longer
+      contribution can settle the question. The check can come after intervening talk. An utterance with the
+      same syntax can ask about the fact of saying either expression, with a yes or no answer.
+    examples:
+      - form: '[did you say Romania or Armenia] Romania Romania'
+        note: Switchboard t53 (A). B mentions Romania in t50. A checks the place name in t53 and B selects
+          Romania in t54.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2854-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[did you say white or black] white uh Chambers'
+        note: Switchboard t62 (B). B picks up a description of a player in A’s t61. A repeats the selected
+          description in t63.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2374-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “We’ll meet at the gate.” “[Did you say gate or lake?]” “Gate.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: echo-question-001
+    relationship: related-to
+    notes: Both can target a previous utterance. Here the listener explicitly frames alternatives with <i>did
+      you say</i>.
+  - id: closed-interrogative-clause-001
+    relationship: related-to
+    notes: A closed interrogative can present a choice of expressions.
+  - id: you-mean-repair-001
+    relationship: related-to
+    notes: A single suggested interpretation can be confirmed without choosing between proposed alternatives.
+kind:
+  provisional: true
+  projection:
+    target: On the choice reading, selecting one expression normally resolves the question more directly than
+      a bare <i>yes</i>.
+    evidence: Both speakers select an alternative. Whether this use merits a separate entry beyond the general
+      choice question remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

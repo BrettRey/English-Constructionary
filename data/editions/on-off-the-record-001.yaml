@@ -1,0 +1,40 @@
+id: on-off-the-record-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On the record
+  summary: The speaker signals whether they’re offering a remark for public reporting.
+  body: Jo might be happy to see a remark printed with a name attached. A private chat is different. If Jo offers
+    a public comment, does that tell us whether the reporter will print it?
+  examples:
+    - text: Jo spoke [on the record] about the race.
+      from: entry
+    - text: Jo said our chat was [off the record].
+      from: entry
+teacher:
+  summary: The speaker signals whether they’re offering a remark for public reporting.
+  explain: Compare a phrase describing the circumstances of speaking with one applied to the whole chat. Ask what
+    the speaker intended and then whether anything was actually published.
+  examples:
+    - text: Jo spoke [on the record] about the race.
+      from: entry
+  contrasts:
+    - text: Jo said our chat was [off the record].
+      from: entry
+  activity: Give students a fictional interview and two versions of a remark about how it was conducted. Ask what
+    the speaker expected in each case.
+child:
+  hook: Is this for the school paper?
+  explain: Jo is happy for the paper to print a comment about the race with Jo’s name. Other things Jo says may be
+    just for a friend.
+  examples:
+    - text: Jo spoke [on the record] about the race.
+      from: entry
+  play: Invent a comment about a school race that a character is happy to make on the record.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

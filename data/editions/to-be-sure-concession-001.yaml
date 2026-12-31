@@ -1,0 +1,40 @@
+id: to-be-sure-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Short, to be sure, but steep
+  summary: You can agree with one point and still have a reason to hesitate.
+  body: Your friend likes the short route. You agree about the distance. The hill makes you less keen to take
+    that path.
+  examples:
+    - text: The route is short, [to be sure], but steep.
+      from: constructed
+    - text: We checked the map [to be sure].
+      from: constructed
+      note: Checking has an aim.
+teacher:
+  summary: Compare a concession with a purpose.
+  explain: In the route example the speaker grants one advantage before pointing out a problem. In the map example
+    the travellers want to remove doubt. Ask which example could answer <i>Why did you check?</i>
+  examples:
+    - text: The route is short, [to be sure], but steep.
+      from: constructed
+  contrasts:
+    - text: We checked the map [to be sure].
+      from: constructed
+      note: Checking has an aim.
+  activity: Give pairs an advantage and a drawback. Start with <i>To be sure</i> and the advantage. Repeat the
+    argument with <i>That said</i> before the drawback.
+child:
+  hook: Which path should we take?
+  explain: Your friend likes a short path. You agree that it’s short. You also see a big hill to climb.
+  examples:
+    - text: It’s short, [to be sure], but steep.
+      from: constructed
+  play: Choose a snack you like. Give it a compliment and then name a drawback.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

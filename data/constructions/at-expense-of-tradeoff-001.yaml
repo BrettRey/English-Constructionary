@@ -1,0 +1,47 @@
+id: at-expense-of-tradeoff-001
+name: Trade-off with <i>at the expense of</i> or <i>at the cost of</i>
+pattern: <i>At the expense of</i> or <i>at the cost of</i> + NP identifying something sacrificed or impaired.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a gain, choice or emphasis as coming with a loss in another respect.
+    details: In <i>speed at the expense of accuracy</i>, accuracy suffers. The loss may be unintended. The reading
+      differs from naming a payer in <i>travel at the expense of the company</i> or stating a price in <i>at the
+      cost of a dollar</i>. The two wordings are grouped here only for the trade-off reading.
+    examples:
+      - form: Issue advocacy comes [at the expense of realistic characters and a coherent plot].
+        note: The critic identifies two qualities as suffering.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1317.txt
+            relation: attests
+            bears-on: attestation
+      - form: in length there is strength, even [at the cost of accuracy].
+        note: The quality put at risk is accuracy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: We gained speed [at the expense of accuracy].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: as-opposed-to-contrast-001
+    relationship: related-to
+    notes: Simple contrast need imply no harm to either alternative. A trade-off identifies a loss.
+  - id: deprivation-of-001
+    relationship: related-to
+    notes: The deprivation frame can name who suffered the loss as a direct object. A trade-off can contrast two
+      qualities with no affected person named.
+kind:
+  provisional: true
+  projection:
+    target: In the trade-off reading, saying that the named quality remained entirely unaffected would call the
+      original description into question.
+    evidence: Both extracts identify valued qualities that can be impaired. The unaffected-quality test is an
+      interpretation to check.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

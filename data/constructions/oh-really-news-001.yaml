@@ -1,0 +1,55 @@
+id: oh-really-news-001
+name: Reacting to news with <i>Oh, really?</i>
+pattern: personal report or piece of news + standalone response <i>oh really</i>
+type: pragmatic
+meanings:
+  '1':
+    definition: Treats what someone has said as news and gives them an opening to confirm it or tell more.
+    details: The response leaves the earlier words unspoken. The original speaker may confirm the report, explain
+      it or continue the story. Interest, surprise and doubt are possible readings. The transcript alone cannot
+      establish which attitude a particular listener conveys.
+    examples:
+      - form: i just remember Sting was in it [oh really] yeah
+        note: Switchboard t115 (A). B recalls a cast member in t114 and begins t116 with confirmation.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2253-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: it's called Shoeless Joe [oh really] it was so wonderful
+        note: Switchboard t186 (B). A names a book in t185 and evaluates it in t187 after B responds.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2078-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: it doesn't seem like the quality is quite as high as i expected it to be [oh really] because
+          several things
+        note: Switchboard t21 (B). A expresses disappointment in t20 and starts giving reasons in t22.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2071-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “I built a canoe.” “[Oh, really?]” “My aunt helped me cut the wood.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: oh-you-auxiliary-response-001
+    relationship: related-to
+    notes: The auxiliary reply can mark person and tense. <i>Oh, really?</i> needs neither.
+  - id: echo-question-001
+    relationship: related-to
+    notes: An echo can pick up a particular bit of wording. This response can register the news without specifying
+      any wording to check.
+kind:
+  provisional: true
+  projection:
+    target: An account can continue with new information directly after the response, even without an explicit
+      yes or no.
+    evidence: The book and car exchanges illustrate continuations without a separate confirmation. The cast
+      example includes one. Question punctuation in the constructed illustration represents one possible delivery.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: piece-of-item-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two pieces of furniture
+  summary: A piece can be a whole object.
+  body: A chair and a table make two pieces of furniture even when both are brand new. Two pieces of the table might
+    be loose legs. Look at what comes after <i>of</i>.
+  examples:
+    - text: We moved [two pieces of furniture] into the hall.
+      from: entry
+    - text: We moved [two pieces of the table] into the hall.
+      from: entry
+teacher:
+  summary: Counts individual items that can each be complete examples of what the following noun denotes.
+  explain: The plural ending in <i>pieces of furniture</i> goes on <i>pieces</i>. The noun <i>furniture</i> has
+    a non-count use. The phrase can count intact items. In the contrast an identified table supplies a whole with
+    parts.
+  examples:
+    - text: We moved [two pieces of furniture] into the hall.
+      from: entry
+  contrasts:
+    - text: We moved [two pieces of the table] into the hall.
+      from: entry
+  activity: Ask learners to pack a room on paper. Count the pieces of furniture, then take one item apart and label
+    the pieces of that item.
+child:
+  hook: Does a chair have to break to be a piece?
+  explain: A whole chair counts as one piece of furniture. Put a table beside it and you have two pieces of furniture.
+  examples:
+    - text: We moved [two pieces of furniture] into the hall.
+      from: entry
+  play: Look around your room. Count the pieces of furniture and name each one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

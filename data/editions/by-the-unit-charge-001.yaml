@@ -1,0 +1,39 @@
+id: by-the-unit-charge-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: By the hour
+  summary: One hour can be the unit on the bill even when you stay all afternoon.
+  body: The boat owner charges for each hour you use the boat. We still need to ask the price and decide how long
+    to stay.
+  examples:
+    - text: We rented the boat [by the hour].
+      from: constructed
+    - text: We rented the boat [for an hour].
+      from: constructed
+teacher:
+  summary: One hour can be the unit on the bill even when you stay all afternoon.
+  explain: Ask which speaker gives the duration. The first identifies a billing unit and could have kept the boat
+    for several hours. Compare <i>pay by the pound</i> to change the dimension measured.
+  examples:
+    - text: We rented the boat [by the hour].
+      from: constructed
+  contrasts:
+    - text: We rented the boat [for an hour].
+      from: constructed
+  activity: Give pairs a price per hour and a choice of trip lengths. Have one student explain the rate and another
+    say how long the trip lasted.
+child:
+  hook: How long can we keep the boat?
+  explain: We pay for each hour we use it. We count the hours to work out the bill. How much does each hour cost?
+  examples:
+    - text: We rented the boat [by the hour].
+      from: constructed
+  play: Make pretend tickets for an hour on a boat. Give a friend enough tickets for a longer trip.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

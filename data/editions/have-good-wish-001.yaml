@@ -1,0 +1,40 @@
+id: have-good-wish-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Have a great trip!
+  summary: Words that sound like an instruction can send someone off with a wish.
+  body: The traveller can smile, say thanks and walk away. Someone who hears <i>Have a seat</i> might actually sit
+    down. The two speakers are doing different things with the same opening words.
+  examples:
+    - text: '[Have a great trip!]'
+      from: entry
+    - text: '[Have a seat] while you wait.'
+      from: entry
+  try: Choose a wish for a friend heading into a holiday and another for a friend heading home for the evening.
+teacher:
+  summary: Separate imperative form from the action the speaker performs.
+  explain: Both examples begin with plain-form <i>have</i>. The first wishes the addressee well. The second invites
+    the listener to do something. A suitable noun and modifier let the wish fit the occasion.
+  examples:
+    - text: '[Have a great trip!]'
+      from: entry
+  contrasts:
+    - text: '[Have a seat] while you wait.'
+      from: entry
+  activity: Role-play a departure and an arrival. Give one speaker both lines and ask the listener to respond with
+    words or an action as appropriate.
+child:
+  hook: Can you give someone a good day?
+  explain: You can wish a friend a good day by saying <i>Have a nice day!</i> If they’re going away, try <i>Have
+    a great trip!</i>
+  examples:
+    - text: '[Have a great trip!]'
+      from: entry
+  play: Wave goodbye to a toy heading off on a journey. Wish it a lovely time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

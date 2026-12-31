@@ -1,0 +1,52 @@
+id: by-means-of-method-001
+name: Instrument or method with <i>by means of X</i>
+pattern: <i>By means of</i> + expression naming an instrument or procedure, in a phrase specifying how something
+  is done.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a resource or procedure as the means used to achieve a result.
+    details: The sequence <i>by means of</i> allows the following NP to name a tool directly. Compare <i>by lifting the
+      lid</i>, where the following clause names an action. An NP naming a procedure can also follow <i>by means
+      of</i>. With a passive, the phrase can specify the method while leaving the person who acted unexpressed.
+      Whether the sequence forms a single preposition is open.
+    examples:
+      - form: The Furby can even communicate with and "teach" other Furbys tricks and songs [by means of infrared
+          signals similar to the ones in a TV remote control device].
+        note: The writer describes how toys communicate and teach tricks.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_923.txt
+            relation: attests
+            bears-on: attestation
+      - form: Empirical R:S is compared to neutral R:S [by means of a two-sided test of the binomial distribution].
+        note: The test supplies the procedure in a passive clause.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2105-2-1.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bell was rung [by means of a long rope].
+        note: Constructed illustration.
+      - form: The bell was rung [by a visitor].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: means-by-gerund-001
+    relationship: related-to
+    notes: Compare <i>by using a pulley</i> with <i>by means of a pulley</i>. The instrument can follow the longer
+      expression directly.
+  - id: by-no-means-001
+    relationship: related-to
+    notes: The denial in <i>by no means simple</i> contrasts with a specification of method.
+kind:
+  provisional: true
+  projection:
+    target: A passive clause can specify a person in a plain <i>by</i> phrase or an instrument after <i>by means
+      of</i>. The latter alone need identify no agent.
+    evidence: OANC supplies a device-mediated action and a procedure in a passive. The alternative passive with
+      a human agent is a constructed comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

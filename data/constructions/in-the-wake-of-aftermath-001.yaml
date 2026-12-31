@@ -1,0 +1,58 @@
+id: in-the-wake-of-aftermath-001
+name: Aftermath with <i>in the wake of</i>
+pattern: Temporal or circumstantial <i>in the wake of</i> + NP identifying an earlier event or development.
+type: mixed
+meanings:
+  '1':
+    definition: Places a later situation in the aftermath of an event that matters to the account.
+    details: The speaker links the developments by telling them as part of the same story. A causal connection
+      may be suggested. The wording alone gives neither a mechanism nor a precise delay. A literal description
+      of the disturbed water behind a boat is a separate use.
+    examples:
+      - form: '[In the wake of Ralph Reed''s departure], donations are down'
+        note: The departure frames a report of lower donations.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1216.txt
+            relation: attests
+            bears-on: attestation
+      - form: prices will change very fast [in the wake of significant news].
+        note: The wording can be used in a prediction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3881.txt
+            relation: attests
+            bears-on: attestation
+      - form: But controversy is likely to follow [in the wake of any "best" list].
+        note: An anticipated development follows a recurring kind of event.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3145.txt
+            relation: attests
+            bears-on: attestation
+      - form: Candle sales rose [in the wake of the storm].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: now-that-changed-circumstance-001
+    relationship: related-to
+    notes: A <i>now that</i> clause describes a changed circumstance. The aftermath frame locates a development
+      relative to an earlier event named by an NP.
+  - id: in-light-of-assessment-001
+    relationship: related-to
+    notes: A judgment can take account of a forecast before the predicted event happens. An aftermath is viewed
+      from the other side of the event.
+  - id: content-because-adjunct-001
+    relationship: related-to
+    notes: A clause introduced by causal <i>because</i> explicitly offers a reason.
+kind:
+  provisional: true
+  projection:
+    target: A report framed with <i>in the wake of</i> can be followed by an inquiry into whether the earlier
+      event actually caused the later change.
+    evidence: The examples link a reported or predicted development to an earlier one. The proposed distinction
+      between aftermath and demonstrated cause is tested by a continuation asking why.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

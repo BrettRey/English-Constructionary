@@ -1,0 +1,46 @@
+id: might-want-to-advice-001
+name: Advice with <i>you might want to</i>
+pattern: <i>you might want</i> + to-infinitival proposing an action available to the listener.
+type: mixed
+meanings:
+  '1':
+    definition: Offers a suggestion by presenting the action as something the listener might choose.
+    details: The listener can accept the advice without previously having wanted to act. A description of a possible
+      desire is also available. In <i>After the hike you might want to sleep</i>, a speaker could simply anticipate
+      a feeling. A recommendation and a prediction can overlap.
+    examples:
+      - form: '[You might want to try someone else].'
+        note: The writer offers another course of action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_26393.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[You might want to consider volunteering at a homeless shelter].'
+        note: A proposed activity is presented for consideration.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3557.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[You might want to check] the address before you leave.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: why-dont-suggestion-001
+    relationship: related-to
+    notes: <i>Why don’t you try someone else?</i> offers a similar suggestion in question form.
+  - id: directive-had-better-001
+    relationship: related-to
+    notes: <i>You’d better</i> can give the advice greater urgency.
+kind:
+  provisional: true
+  projection:
+    target: In advice contexts the listener can respond by accepting or declining a proposal, with no need to report
+      a current desire.
+    evidence: OANC illustrates two candidate suggestions. The contrast with a prediction depends on context, and the
+      boundary is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

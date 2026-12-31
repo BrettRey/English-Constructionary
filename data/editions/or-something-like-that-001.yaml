@@ -1,0 +1,38 @@
+id: or-something-like-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Or something like that
+  summary: You can give the gist of what someone said when the exact words escape you.
+  body: The coach might have said <i>Keep moving!</i> The speaker remembers the idea but leaves the wording open.
+    In the second example someone wants a similar hat.
+  examples:
+    - text: The coach said “Keep going!” [or something like that].
+      from: entry
+    - text: I’d like a hat [like that].
+      from: constructed
+teacher:
+  summary: Ask what the listener can safely repeat as an exact quotation.
+  explain: The phrase can qualify a complete report. A similar object need not be in view. In the hat example the
+    pointing word can pick out an actual hat. Compare <i>Show me something like that</i>.
+  examples:
+    - text: The coach said “Keep going!” [or something like that].
+      from: entry
+  contrasts:
+    - text: I’d like a hat [like that].
+      from: constructed
+  activity: Whisper a message to a partner. Have them report it once as an exact quotation and once as a rough recollection.
+child:
+  hook: What did the coach say?
+  explain: You remember being told to keep going. You’re less sure about the exact words. You can add <i>or something
+    like that</i> to let a friend know.
+  examples:
+    - text: The coach said “Keep going!” [or something like that].
+      from: entry
+  play: Tell a friend a line from a story. If you can only remember the idea, add <i>or something like that</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

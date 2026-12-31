@@ -1,0 +1,48 @@
+id: stones-throw-from-001
+name: Short distance with <i>a stone’s throw from</i>
+pattern: <i>A stone’s throw from</i> + landmark NP, optionally with a modifier such as <i>only</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the distance from a landmark as very short by the standards of the context.
+    details: The expression works as a rough measure of proximity even where an actual throw would be implausible.
+      One can locate a town relative to a college or a building relative to an apartment. The description gives
+      no fixed distance or direction.
+    examples:
+      - form: Morrison was born in Lorain, Ohio, [a stone's throw from Oberlin College]
+        note: The writer relates a birthplace to a college.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3039.txt
+            relation: attests
+            bears-on: attestation
+      - form: the Islamic Center of San Diego, which was only [a stone's throw from the apartment where they first
+          lived].
+        note: The apartment serves as the landmark.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-7.txt
+            relation: attests
+            bears-on: attestation
+      - form: The park is [a stone’s throw from the library].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: within-distance-of-001
+    relationship: related-to
+    notes: Compare an explicit bound such as <i>within fifty metres of</i>. A stone’s throw supplies no standard
+      unit.
+  - id: next-door-001
+    relationship: related-to
+    notes: Being a stone’s throw from a building allows other buildings in between.
+kind:
+  provisional: true
+  projection:
+    target: The expression can be used when neither speaker nor listener knows an exact distance and an intervening
+      building blocks a direct throw.
+    evidence: The written examples use landmarks of different sizes. The blocked-path test is a proposed way of
+      distinguishing a conventional estimate from a literal throw.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

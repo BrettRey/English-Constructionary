@@ -1,0 +1,46 @@
+id: on-genitive-own-001
+name: Independence with <i>on one’s own</i>
+pattern: PP[<i>on</i> + dependent genitive pronoun + <i>own</i>] with no following overt head noun
+type: mixed
+meanings:
+  '1':
+    definition: Presents a person or group as acting or being without relevant help or company.
+    details: The context determines whether assistance, companionship or both are at issue. A group can do something
+      on its own while its members help each other. Compare <i>on our own land</i>, where <i>land</i> identifies
+      what the genitive concerns.
+    examples:
+      - form: we'll get there all [on our own]. Greenspan won't be giving us a push.
+        note: The continuation explicitly rules out help from another party.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3517.txt
+            relation: attests
+            bears-on: attestation
+      - form: If you're too scared to go [on your own], stay in Midtown.
+        note: Going without company is a possible interpretation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3557.txt
+            relation: attests
+            bears-on: attestation
+      - form: We built the fort [on our own].
+        note: Constructed illustration.
+      - form: We built the fort [on our own land].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: of-genitive-own-001
+    relationship: related-to
+    notes: <i>A room of my own</i> identifies something for independent use. <i>I work on my own</i> describes the
+      circumstances of working.
+kind:
+  provisional: true
+  projection:
+    target: With a plural subject, help among group members can coexist with the absence of outside help. With a
+      singular subject even a crowded room permits the unaided reading.
+    evidence: The first example has a plural pronoun and names an outside source of help. The second leaves the
+      distinction between help and company open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

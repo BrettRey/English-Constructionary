@@ -1,0 +1,42 @@
+id: so-finite-consequence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The room was full, so we left
+  summary: You can give a reason first and then tell someone what followed.
+  body: The room was full. The speaker says the group actually left. Compare a plan to find seats. You can look
+    for seats without finding any.
+  examples:
+    - text: The room was full, [so we left].
+      from: constructed
+    - text: We went outside [so we could find seats].
+      from: constructed
+      note: We know the group went outside. The search may have failed.
+teacher:
+  summary: Ask which event is reported and which outcome is intended.
+  explain: In the first example the departure follows from the lack of space. In the second, finding seats is
+    the goal. A modal by itself cannot decide between the readings. Consider <i>The room was full, so we had to
+    leave</i>.
+  examples:
+    - text: The room was full, [so we left].
+      from: constructed
+  contrasts:
+    - text: We went outside [so we could find seats].
+      from: constructed
+      note: We know the group went outside. The search may have failed.
+  activity: Give students <i>The room was full</i>. Ask for a consequence, then an action taken with a goal. Compare
+    what each speaker claims happened.
+child:
+  hook: Why did we leave?
+  explain: The room was full. We left because of that. You can put the reason first and use <i>so</i> to tell
+    the next part.
+  examples:
+    - text: The room was full, [so we left].
+      from: constructed
+  play: Start with <i>It was raining, so</i> and tell a friend what you did.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,38 @@
+id: at-expense-of-tradeoff-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Speed at the expense of accuracy
+  summary: Getting more of one good thing can mean losing some of another.
+  body: We finished the quiz quickly because we skipped the checking. We made mistakes. <i>At the expense of</i>
+    puts the thing that suffered at the end.
+  examples:
+    - text: We gained speed [at the expense of accuracy].
+      from: constructed
+    - text: We improved both speed and accuracy.
+      from: constructed
+teacher:
+  summary: Getting more of one good thing can mean losing some of another.
+  explain: Ask which result suffered in the first report. Try <i>at the cost of accuracy</i> for the same trade-off.
+    Compare <i>The trip was paid for at the company’s expense</i> to bring out actual payment.
+  examples:
+    - text: We gained speed [at the expense of accuracy].
+      from: constructed
+  contrasts:
+    - text: We improved both speed and accuracy.
+      from: constructed
+  activity: Describe two teams with faster results. Only one team made extra errors. Have learners match each
+    report to a team.
+child:
+  hook: What did we lose by going so fast?
+  explain: We finished quickly. But we made more mistakes, so our answers weren’t as accurate.
+  examples:
+    - text: We gained speed [at the expense of accuracy].
+      from: constructed
+  play: Imagine building a tower very fast. Name something that might go wrong when you hurry.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

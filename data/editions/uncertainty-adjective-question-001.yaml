@@ -1,0 +1,38 @@
+id: uncertainty-adjective-question-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Unsure where to go
+  summary: You can put the question that’s bothering you right after <i>unsure</i>.
+  body: Which path should we take? We haven’t decided. We can tell someone about that choice without asking them to
+    choose for us. We could also be unsure whether a path is open.
+  examples:
+    - text: We’re [unsure which path to take].
+      from: entry
+    - text: We’re [uncertain whether the bridge is open].
+      from: constructed
+teacher:
+  summary: Recover the question that the adjective introduces.
+  explain: The first clause presents an open choice in infinitival form. The second presents a closed question with
+    <i>whether</i>. Compare the order in <i>Is the bridge open?</i> with <i>whether the bridge is open</i>.
+  examples:
+    - text: We’re [unsure which path to take].
+      from: entry
+  contrasts:
+    - text: We’re [uncertain whether the bridge is open].
+      from: constructed
+  activity: Give each pair a map with an uncertain crossing. Have them write a question for the guide and then report
+    their uncertainty to a friend.
+child:
+  hook: Which path should we take?
+  explain: We’re unsure which path to take. We can see the choices, but we haven’t picked one yet.
+  examples:
+    - text: We’re [unsure which path to take].
+      from: entry
+  play: Draw paths to a castle and a lake. Tell a friend what you’re unsure about.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

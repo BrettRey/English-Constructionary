@@ -1,0 +1,47 @@
+id: on-top-of-place-001
+name: Upper position with <i>on top of</i>
+pattern: Spatial <i>on top of</i> + landmark NP, with bare <i>top</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Locates something on an upper surface or at the upper end of a landmark.
+    details: The landmark can be an object, a layer of material or a hill. The upper position can be informative
+      even when <i>on</i> alone would allow another surface. A lamp on a cabinet might be fixed to its side. A
+      lamp on top of it has a more restricted location. The internal grouping of the expression remains open.
+    examples:
+      - form: The pool in the bottom has layers of fresh water lying [on top of salt water].
+        note: The two layers are vertically ordered.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bahamas-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: a historic house [on top of the hill].
+        note: The description places the house at the upper end of the hill.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bermuda-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: There’s a sticker [on top of the box].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-front-of-place-001
+    relationship: related-to
+    notes: The two sequences use different axes of the landmark. A position at its front can be well below the
+      top.
+  - id: side-by-side-001
+    relationship: related-to
+    notes: Things can be placed beside one another or stacked one on top of another.
+kind:
+  provisional: true
+  projection:
+    target: An object attached to a vertical side can fit <i>on the cabinet</i> while failing the more specific
+      description <i>on top of the cabinet</i>.
+    evidence: The two spatial uses are attested. The contrast between surfaces of the same object is a proposed
+      diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: keep-eye-watch-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Keep an eye on it or out for it?
+  summary: A small change tells you which sort of watching to do.
+  body: If you’re standing beside the gate, you can watch to see who comes in. If you’re still looking for the entrance,
+    the driver wants you to call out as soon as you spot it.
+  examples:
+    - text: '[Keep an eye on the gate] while I’m inside.'
+      from: entry
+    - text: '[Keep an eye out for the gate] as we drive along.'
+      from: entry
+  try: Try both wordings with <i>the dog</i>. Which would fit a search for a lost pet?
+teacher:
+  summary: Distinguish monitoring an identified target from watching for its appearance.
+  explain: The <i>on</i> version directs attention to a known target. The <i>out for</i> version makes noticing
+    the target a goal. Compare watching a noticeboard and looking out for a new announcement on it.
+  examples:
+    - text: '[Keep an eye on the gate] while I’m inside.'
+      from: entry
+  contrasts:
+    - text: '[Keep an eye out for the gate] as we drive along.'
+      from: entry
+  activity: Give one pair a gate to guard and another a gate to find. Have each choose an instruction and describe
+    a useful report.
+child:
+  hook: Have you spotted the gate yet?
+  explain: If you can see the gate, keep an eye on it to see who comes in. If you’re looking for it, keep an eye
+    out for it.
+  examples:
+    - text: '[Keep an eye on the gate] while I’m inside.'
+      from: entry
+  play: Hide a toy and ask a friend to keep an eye out for it. Once they find it, ask them to keep an eye on it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

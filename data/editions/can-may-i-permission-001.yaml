@@ -1,0 +1,37 @@
+id: can-may-i-permission-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can I sit here?
+  summary: A question can ask someone to let you do something.
+  body: You know how to sit down. You’re giving someone a chance to say whether it’s okay to take the seat.
+  examples:
+    - text: '[Can I sit here?] I don’t want to take your seat.'
+      from: constructed
+    - text: '[May I sit here?]'
+      from: constructed
+teacher:
+  summary: A question can ask someone to let you do something.
+  explain: Both auxiliaries can introduce a request for permission with a first-person subject and a plain-form verb.
+    A person trying out a low chair after an injury might genuinely wonder about ability with <i>can</i>.
+  examples:
+    - text: '[Can I sit here?] I don’t want to take your seat.'
+      from: constructed
+  contrasts:
+    - text: '[May I sit here?]'
+      from: constructed
+  activity: Give the listener a reserved seat ticket. Ask for a reply that grants permission and another that refuses
+    it politely.
+child:
+  hook: Is this seat free?
+  explain: You know how to sit down. You’re giving someone a chance to say whether it’s okay to take the seat.
+  examples:
+    - text: '[Can I sit here?] I don’t want to take your seat.'
+      from: constructed
+  play: Offer a seat to a toy. Give it a voice and let it ask with <i>Can I</i> or <i>May I</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

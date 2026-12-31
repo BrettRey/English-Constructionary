@@ -1,0 +1,55 @@
+id: regard-object-as-001
+name: Classification with <i>regard</i>, <i>view</i> or <i>see X as Y</i>
+pattern: VP[Head:regard, view or see + Od:NPᵢ + PP[as + predicative expression describing NPᵢ]]
+type: mixed
+meanings:
+  '1':
+    definition: Attributes a classification or assessment of the object referent to the subject referent.
+    details: In <i>They saw the delay as a chance to rest</i>, the subject supplies the perspective and <i>a chance
+      to rest</i> describes the delay. A change of perspective can take place without a change in the object itself.
+      The verb <i>see</i> in this use need involve no visual perception. The construction can also take an adjective,
+      as in <i>regard the risk as small</i>.
+    examples:
+      - form: Yet his parents [regarded his emotional intensity as a sign of inner strength and vigor].
+        note: The parents supply the interpretation.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch7.txt
+            relation: attests
+            bears-on: attestation
+      - form: However, they [view the program as a success].
+        note: The program receives an assessment.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/ffm.txt
+            relation: attests
+            bears-on: attestation
+      - form: Her admirers stopped [seeing her as a politician].
+        note: What stops is a way of classifying her.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1845.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [saw the delay as a chance to rest].
+        note: Constructed illustration.
+      - form: We [saw the bus coming].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-ascriptive-001
+    relationship: related-to
+    notes: Compare <i>considered the program a success</i>, with a direct predicative NP.
+  - id: strike-experiencer-as-001
+    relationship: related-to
+    notes: In <i>The delay struck us as a good thing</i> the subject is the target of the assessment.
+kind:
+  provisional: true
+  projection:
+    target: The assessment can be withdrawn or disputed without implying that the object itself underwent a change.
+    evidence: The three OANC examples give different matrix verbs. The admirers example makes a shift in perspective
+      explicit. Further testing is needed for the range of descriptions with each verb.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

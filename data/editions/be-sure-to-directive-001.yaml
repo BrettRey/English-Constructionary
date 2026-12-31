@@ -1,0 +1,38 @@
+id: be-sure-to-directive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Be sure to look up
+  summary: The speaker wants you to remember to do something.
+  body: A guide points out a painted ceiling. The first line tells us to look. The second tells us what the guide
+    expects us to do when we reach the dome.
+  examples:
+    - text: '[Be sure to look up] when you reach the dome.'
+      from: entry
+    - text: You [are sure to look up] when you reach the dome.
+      from: constructed
+teacher:
+  summary: Compare a reminder with a prediction.
+  explain: Imperative <i>be</i> opens the reminder. In the declarative example the speaker has confidence about the
+    visitor’s behaviour. Ask which sentence a visitor could answer with <i>Thanks for reminding me</i>.
+  examples:
+    - text: '[Be sure to look up] when you reach the dome.'
+      from: entry
+  contrasts:
+    - text: You [are sure to look up] when you reach the dome.
+      from: constructed
+  activity: Ask pairs to write two lines for a museum tour, one reminding visitors to act and one predicting what
+    they’ll notice.
+child:
+  hook: Where should we look?
+  explain: Our guide wants us to remember to look up. There’s something special on the ceiling.
+  examples:
+    - text: '[Be sure to look up] when you reach the dome.'
+      from: entry
+  play: Pretend to guide someone round a museum. Start a reminder with <i>Be sure to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,46 @@
+id: for-that-matter-extension-001
+name: Extending a point with <i>for that matter</i>
+pattern: Parenthetical <i>for that matter</i> associated with an additional expression in a parallel role.
+type: pragmatic
+meanings:
+  '1':
+    definition: Extends a point already made to a further case the speaker considers covered by the same reasoning.
+    details: The added case can broaden a claim from one individual to a whole class. It can also add a single
+      comparable individual. The phrase can precede or follow the added expression. In <i>We have a file for that
+      matter</i>, the PP can instead identify the issue a file concerns.
+    examples:
+      - form: I have no opinion on his tax plan--or, [for that matter], on anybody's tax plan
+        note: The scope of the disclaimer broadens.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4306.txt
+            relation: attests
+            bears-on: attestation
+      - form: Would it be better for the president, and the first lady too, [for that matter], to be able to
+          give their undivided attention to getting America across that bridge into the next millennium than it
+          is to have them distracted by the Monica affair?
+        note: The speaker extends the point to another person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2573.txt
+            relation: attests
+            bears-on: attestation
+      - form: I haven’t told Kim or, [for that matter], anyone else.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: not-to-mention-addition-001
+    relationship: related-to
+    notes: <i>Not to mention</i> can add an independent consideration. Here the speaker applies an existing point
+      to a further case.
+kind:
+  provisional: true
+  projection:
+    target: The listener can reconstruct a parallel claim or question about the added case using material from
+      the first.
+    evidence: The two Slate excerpts illustrate widening and simple extension, with different positions relative
+      to the addition.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

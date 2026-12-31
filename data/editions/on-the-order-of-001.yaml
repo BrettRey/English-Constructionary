@@ -1,0 +1,39 @@
+id: on-the-order-of-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On the order of a thousand
+  summary: A number can give a rough size. An example can give a rough idea.
+  body: The hall might have a few seats more or less than a thousand. The slogan is a different kind of guide. We
+    want something like <i>Let’s go!</i> and might choose different words.
+  examples:
+    - text: The hall holds [on the order of a thousand] people.
+      from: entry
+    - text: We need a slogan [on the order of “Let’s go!”]
+      from: entry
+  try: Try replacing the phrase with <i>roughly</i> before the number and <i>something like</i> before the slogan.
+teacher:
+  summary: Distinguish an estimate from a model for comparison.
+  explain: The quantity reading leaves precision to context. The quotation supplies an example of the desired kind.
+    Neither use here concerns an instruction from someone in authority.
+  examples:
+    - text: The hall holds [on the order of a thousand] people.
+      from: entry
+  contrasts:
+    - text: We need a slogan [on the order of “Let’s go!”]
+      from: entry
+  activity: Ask students for a compatible seating count and a different slogan with a similar effect. Discuss how
+    each answer uses the original example as a guide.
+child:
+  hook: Exactly a thousand seats?
+  explain: The number gives you an idea of the size of the hall. You might find a few more seats or a few fewer.
+  examples:
+    - text: The hall holds [on the order of a thousand] people.
+      from: entry
+  play: Guess how big a crowd would fill your school. Give a rough number using <i>on the order of</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

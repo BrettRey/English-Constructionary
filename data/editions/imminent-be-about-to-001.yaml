@@ -1,0 +1,38 @@
+id: imminent-be-about-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Just about to leave
+  summary: Something is on the point of happening.
+  body: We had our coats on and our hands on the door. The bell rang just then. Did we go out? The story hasn’t told
+    us yet.
+  examples:
+    - text: We [were about to leave] when the bell rang.
+      from: constructed
+    - text: We [left] when the bell rang.
+      from: constructed
+teacher:
+  summary: Something is on the point of happening.
+  explain: The form of <i>be</i> sets the reference time. The infinitival situation lies just ahead of it. A past
+    example can continue with an interruption that prevents the event.
+  examples:
+    - text: We [were about to leave] when the bell rang.
+      from: constructed
+  contrasts:
+    - text: We [left] when the bell rang.
+      from: constructed
+  activity: Pause a story just before a goal. Ask what was about to happen and write endings with different results.
+child:
+  hook: Did we make it out the door?
+  explain: We had our coats on and our hands on the door. The bell rang just then. Did we go out? The story hasn’t
+    told us yet.
+  examples:
+    - text: We [were about to leave] when the bell rang.
+      from: constructed
+  play: Freeze just before you do something. Let a friend guess what you’re about to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

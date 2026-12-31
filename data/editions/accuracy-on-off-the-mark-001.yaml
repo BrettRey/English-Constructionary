@@ -1,0 +1,39 @@
+id: accuracy-on-off-the-mark-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Right on the mark
+  summary: A guess can hit a target or miss it by a long way.
+  body: Your guess was accurate. Mine missed badly. Can you tell whether I guessed too high or too low? The words
+    <i>far off the mark</i> leave that part open.
+  examples:
+    - text: Your guess was [right on the mark].
+      from: entry
+    - text: My guess was [far off the mark].
+      from: entry
+teacher:
+  summary: A guess can hit a target or miss it by a long way.
+  explain: Draw a target for an estimate and place wrong answers on either side. <i>Far</i> concerns the size of
+    the error. In <i>quick off the mark</i> the speaker may be assessing how fast someone started.
+  examples:
+    - text: Your guess was [right on the mark].
+      from: entry
+  contrasts:
+    - text: My guess was [far off the mark].
+      from: entry
+  activity: Ask the class to invent two guesses equally far from a price, one above and one below. Add a correct
+    guess and label all three.
+child:
+  hook: Did you guess the answer?
+  explain: Your guess landed right on the answer. Mine was a long way off. I could have guessed too high or too low.
+  examples:
+    - text: Your guess was [right on the mark].
+      from: entry
+  play: Hide some counters in your hand. Ask a friend to guess the number and tell them whether their guess was on
+    the mark.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

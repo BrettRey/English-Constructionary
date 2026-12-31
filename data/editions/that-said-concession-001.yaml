@@ -1,0 +1,40 @@
+id: that-said-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: That said, I’d go again
+  summary: You can stand by a complaint and still say something in favour of the experience.
+  body: You might expect a slow meal to put someone off a restaurant. The speaker surprises you by saying they’d
+    return. You can still believe them about the wait.
+  examples:
+    - text: Service was slow. [That said], I’d go again.
+      from: constructed
+    - text: We passed a sign [that said] “Open”.
+      from: constructed
+      note: The word <i>Open</i> gives the message on the sign.
+teacher:
+  summary: Trace what <i>that</i> picks up.
+  explain: The opening phrase points back to a prior statement. After <i>a sign</i>, the words introduce the sign’s
+    wording. A possible absolute analysis of the opening phrase is provisional.
+  examples:
+    - text: Service was slow. [That said], I’d go again.
+      from: constructed
+  contrasts:
+    - text: We passed a sign [that said] “Open”.
+      from: constructed
+      note: The word <i>Open</i> gives the message on the sign.
+  activity: Give a positive review followed by a reservation. Reverse the order and ask which point listeners
+    take away each time.
+child:
+  hook: Would you go back?
+  explain: You waited a long time for your pancakes. They tasted so good you’d like to go back anyway.
+  examples:
+    - text: We waited ages. [That said], I’d go again.
+      from: constructed
+  play: Name a game you like but find hard. Start with the hard part and add a good thing after <i>that said</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

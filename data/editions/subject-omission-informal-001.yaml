@@ -1,0 +1,46 @@
+id: subject-omission-informal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Just got home
+  summary: A short message can leave you to work out who did something.
+  body: >-
+    A friend has been texting you from the train. Now you get <i>Just got home</i>. You can fill in <i>I</i>
+    from the exchange. Compare <i>Get home before dark</i>. That sounds like someone telling you what to do.
+  examples:
+    - text: '[Just got home.]'
+      from: entry
+    - text: '[Get home before dark.]'
+      from: entry
+teacher:
+  summary: A short message can leave you to work out who did something.
+  explain: >-
+    In a travel update, the writer may leave the subject out when the reader can recover it. The past form
+    <i>got</i> is useful evidence here. A command uses the plain form <i>get</i>. Ask what earlier messages
+    might change the reader’s guess about the subject.
+  examples:
+    - text: '[Just got home.]'
+      from: entry
+  contrasts:
+    - text: '[Get home before dark.]'
+      from: entry
+  activity: >-
+    Write an exchange ending in <i>Just got home</i>. Have a partner supply a subject and point to the clues
+    that support it.
+child:
+  hook: Who got home?
+  explain: >-
+    Your friend sends you a message on the way home. A little later you read <i>Just got home</i>. You can
+    guess who got there even though the message leaves that part out.
+  examples:
+    - text: '[Just got home.]'
+      from: entry
+  play: >-
+    Write a pretend postcard that starts <i>Saw a whale!</i> Ask a friend to put back a word that says who saw
+    it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

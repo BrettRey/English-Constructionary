@@ -1,0 +1,38 @@
+id: duration-on-end-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For days on end
+  summary: Words at the end of a time span can make you feel how long it went on.
+  body: Imagine waking each morning to the sound of rain. <i>On end</i> makes the run of wet mornings stand out.
+    It could still have been sunny in the afternoons.
+  examples:
+    - text: It rained every morning [for days on end].
+      from: constructed
+    - text: It rained every morning for days.
+      from: constructed
+teacher:
+  summary: Words at the end of a time span can make you feel how long it went on.
+  explain: Use the repeated mornings to distinguish continuity of a routine from continuous rainfall. Both examples
+    describe a run. The first underlines how long the run seemed.
+  examples:
+    - text: It rained every morning [for days on end].
+      from: constructed
+  contrasts:
+    - text: It rained every morning for days.
+      from: constructed
+  activity: Ask learners to draw a weather chart that fits both examples, then choose a reading aloud that conveys
+    impatience.
+child:
+  hook: Did the rain go on and on?
+  explain: Every morning brought more rain. <i>On end</i> makes it sound like a very long run of rainy mornings.
+  examples:
+    - text: It rained every morning [for days on end].
+      from: constructed
+  play: Choose a sound that could wake you each morning. Tell someone it woke you for days on end.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

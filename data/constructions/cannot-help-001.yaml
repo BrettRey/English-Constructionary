@@ -1,0 +1,46 @@
+id: cannot-help-001
+name: Unavoidable reactions with <i>can’t help doing</i> and <i>can’t help but do</i>
+pattern: Negative <i>can</i> or <i>could</i> + plain <i>help</i> + gerund-participial clause or <i>but</i> +
+  plain-form VP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an action or response as something the subject cannot avoid.
+    details: The negative bears on the ability to refrain. In a past report such as <i>I couldn’t help laughing</i>,
+      the speaker conveys that the laughter occurred. The variant with <i>but</i> pairs with the plain form.
+      In <i>I couldn’t help Jo pack</i>, the speaker reports inability to assist Jo and need not have done any
+      packing.
+    examples:
+      - form: I [cannot help lamenting] what I see as distortion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [couldn't help feeling] it. I also [couldn't help but feel] pity for the gal.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4291.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [couldn’t help laughing].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: modal-plain-complement-001
+    relationship: related-to
+    notes: The modal takes plain <i>help</i> in both variants. The variation in verb form comes later.
+  - id: primary-auxiliary-negation-001
+    relationship: related-to
+    notes: The overt negation is associated with the modal even when the speaker conveys that the response occurred.
+kind:
+  provisional: true
+  projection:
+    target: The two variants can describe the same actual response despite negative marking. Substituting the
+      assistance use removes that inference.
+    evidence: One Slate passage puts <i>couldn’t help feeling</i> and <i>couldn’t help but feel</i> side by
+      side. The comparison with assistance is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

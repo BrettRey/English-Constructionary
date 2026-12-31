@@ -1,0 +1,53 @@
+id: inform-person-of-content-001
+name: Notification with <i>inform</i> or <i>notify X of Y</i>
+pattern: VP[inform or notify + Od:NP denoting addressee + PP[of + NP denoting content]]
+type: mixed
+meanings:
+  '1':
+    definition: Reports communication with the addressee as object and the information in an <i>of</i> phrase.
+    details: The person or organization addressed comes before the news. In a corresponding passive, <i>We were
+      notified of the change</i>, the addressee becomes subject and the content retains <i>of</i>. The broader
+      COBUILD grouping also includes persuasion and reassurance, which add different commitments.
+    examples:
+      - form: readers who wrote in to [inform him of his error]
+        note: The error is the topic of the message.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3341.txt
+            relation: attests
+            bears-on: attestation
+      - form: a company had [notified them of a newly identified vulnerability]
+        note: The pronoun names the recipients.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Oct15-2001_d0224.txt
+            relation: attests
+            bears-on: attestation
+      - form: The club [notified the players of a change].
+        note: Constructed illustration.
+      - form: The players were notified of a change.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: deprivation-of-001
+    relationship: related-to
+    notes: In <i>notify us of a delay</i> we receive news. In <i>deprive us of sleep</i> the same order marks
+      a loss.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The notification sense selects <i>of</i> to introduce a nominal expression of content.
+grounds:
+  - source: cobuild-v-inform
+    locator: Verb list and discussion of the inform group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A passive can make the addressee subject while keeping the information in an <i>of</i> phrase.
+    evidence: The COBUILD grouping and the two active OANC examples support the participant mapping. The matched
+      passive is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

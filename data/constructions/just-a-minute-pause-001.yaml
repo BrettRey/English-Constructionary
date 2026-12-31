@@ -1,0 +1,59 @@
+id: just-a-minute-pause-001
+name: Requesting a pause with <i>Just a minute</i> or <i>Just a second</i>
+pattern: <i>just a minute</i> or <i>just a second</i> used independently to suspend an exchange
+type: pragmatic
+meanings:
+  '1':
+    definition: Asks someone to wait briefly while the speaker attends to something else.
+    details: The reason for the delay may follow immediately. A response such as <i>okay</i> can grant the
+      pause. The exchange can resume without anyone checking the elapsed time. The same words can measure duration
+      in <i>It took just a minute</i>.
+    examples:
+      - form: oh [just a minute] i got to see who that is okay
+        note: Switchboard t25 (B). A breaks off in t24. B gives a reason for the pause, A responds in t26 and
+          B returns to fishing in t27.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2473-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: uh yeah [just a second] going to pick them up excuse me for a moment
+        note: Switchboard t68 (A). A later mentions having to talk to a boss in the same turn. B acknowledges
+          the interruption in t69. The addressee may change within t68.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2401-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: sounds like your kids want to get on the conversation [just a minute]
+        note: Switchboard t38 (B). A mentions the children in t37. B addresses someone nearby in t40. The transcript
+          leaves open whom B asks to wait.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/40/sw4086-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Are you ready?” “[Just a minute.] I need my boots.” “OK.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: clause-analogue-001
+    relationship: related-to
+    notes: The listener can act on a request with no overt verb.
+  - id: go-ahead-turn-001
+    relationship: related-to
+    notes: One expression invites talk to continue, the other asks for a pause.
+  - id: wait-a-minute-objection-001
+    relationship: related-to
+    notes: Compare a speaker who continues immediately with an objection.
+kind:
+  provisional: true
+  projection:
+    target: A request to wait can be acknowledged and followed by a return to the earlier topic. A time measurement
+      alone would give no reason to expect that sequence.
+    evidence: The fishing exchange shows acknowledgment and resumption. Other examples involve a possible switch
+      of addressee. Turn order supplies no measure of the pause itself.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

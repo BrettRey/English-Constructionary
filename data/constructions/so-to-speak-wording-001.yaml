@@ -1,0 +1,48 @@
+id: so-to-speak-wording-001
+name: Calling attention to a choice of words with <i>so to speak</i>
+pattern: Parenthetical <i>so to speak</i> associated with an expression the speaker has selected.
+type: pragmatic
+meanings:
+  '1':
+    definition: Invites the listener to notice a loose, figurative or playful use of an expression.
+    details: The comment can concern just one word. It can draw attention to a second reading rather than apologizing
+      for an inaccurate description. The speaker may be entirely confident about the underlying claim.
+    examples:
+      - form: the other torn ([so to speak]) between loyalty to his brother and a tenuous connection to the external
+          world
+        note: The writer is describing conjoined twins. The figurative use of <i>torn</i> has a physical echo.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33507.txt
+            relation: attests
+            bears-on: attestation
+      - form: the stiff upper lip we had imbibed, [so to speak], with our mothers' milk
+        note: The writer draws attention to the image of drinking in an attitude.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: The market is the heart of the town, [so to speak].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-you-will-wording-001
+    relationship: related-to
+    notes: Both comment on wording. <i>So to speak</i> can highlight a play on words where no particular assent
+      is sought.
+  - id: in-other-words-reformulation-001
+    relationship: related-to
+    notes: A reformulation supplies another description. The original wording can stand on its own with <i>so
+      to speak</i>.
+kind:
+  provisional: true
+  projection:
+    target: The listener can look for a nonliteral reading or an additional association close to the parenthetical
+      without treating the factual claim as doubtful.
+    evidence: The movie review and the Verbatim passage provide contexts that make a second reading salient. The
+      distinction from a factual hedge remains provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

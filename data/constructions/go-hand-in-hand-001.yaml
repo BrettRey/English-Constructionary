@@ -1,0 +1,56 @@
+id: go-hand-in-hand-001
+name: Association with <i>go hand in hand</i>
+pattern: Joint subject + <i>go hand in hand</i>, or subject + <i>go hand in hand with</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents two things as closely associated.
+    details: The things can be abstract. A coordination in subject function can name both, or a <i>with</i> phrase
+      can introduce the second. The association by itself leaves causation open. Compare <i>They walked hand in hand</i>,
+      which can describe actual handholding.
+    examples:
+      - form: economic freedom [goes hand in hand with political freedom].
+        note: The second term follows <i>with</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1555.txt
+            relation: attests
+            bears-on: attestation
+      - form: Religion and violence seem to [go hand in hand]. That doesn't mean faith actually causes murder.
+        note: The author explicitly distinguishes association from causation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31364.txt
+            relation: attests
+            bears-on: attestation
+      - form: walking [hand in hand] out of Central Park
+        note: A literal reading is available with people walking.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3066.txt
+            relation: attests
+            bears-on: attestation
+      - form: Practice [goes hand in hand with patience].
+        note: Constructed illustration.
+      - form: Practice and patience [go hand in hand].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: reciprocal-noun-with-001
+    relationship: related-to
+    notes: Compare the way a <i>with</i> phrase supplies a second participant in <i>friends with Jo</i>. The shared
+      feature concerns the participants, without implying the same internal structure.
+  - id: side-by-side-001
+    relationship: related-to
+    notes: Coexistence leaves open whether the two things are closely associated.
+kind:
+  provisional: true
+  projection:
+    target: An account can pair the two terms in the subject or distribute them across subject and <i>with</i> phrase.
+      Denying causation remains possible in either presentation.
+    evidence: OANC attests both presentations with different terms, and one writer explicitly denies a causal inference.
+      Alternating the same pair is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

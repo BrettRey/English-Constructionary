@@ -1,0 +1,37 @@
+id: polarity-at-all-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did it hurt at all?
+  summary: The smallest amount can count.
+  body: Even a tiny sting would be worth mentioning. In the answer <i>It didn’t hurt at all</i>, the speaker
+    rules out even that little sting.
+  examples:
+    - text: Did it hurt [at all]?
+      from: constructed
+    - text: It didn’t hurt [at all].
+      from: constructed
+teacher:
+  summary: The smallest amount can count.
+  explain: The question and the denial both set a low threshold. The word <i>at</i> followed by <i>all</i> in
+    <i>Look at all the maps</i> belongs to a different pattern. Ask what the listener should look at.
+  examples:
+    - text: Did it hurt [at all]?
+      from: constructed
+  contrasts:
+    - text: It didn’t hurt [at all].
+      from: constructed
+  activity: Have a partner report a very slight sting. Decide which of the two examples fits that report.
+child:
+  hook: Would you count a tiny sting?
+  explain: The person asking wants to hear about even the tiniest hurt.
+  examples:
+    - text: Did it hurt [at all]?
+      from: constructed
+  play: Ask whether it rained at all. Imagine that just a few drops fell and answer the question.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

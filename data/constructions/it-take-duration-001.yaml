@@ -1,0 +1,50 @@
+id: it-take-duration-001
+name: Time required with <i>it takes X time to do Y</i>
+pattern: Clause[Subject:dummy it + take + (NP identifying the participant) + duration NP + to-infinitival]
+type: mixed
+meanings:
+  '1':
+    definition: Gives the time needed for a task or change, optionally identifying the participant for whom that
+      duration holds.
+    details: In <i>It took us an hour to get home</i>, <i>us</i> supplies the travellers. Compare <i>It took an
+      hour to get home</i>, where context supplies them. In the completed past example the hour measures the time
+      to arrival. A general estimate such as <i>It takes an hour to get home</i> need imply no actual journey. The
+      analysis leaves the precise object status of the two NPs open.
+    examples:
+      - form: They say that [it takes them a week to make a large tablemat].
+        note: The makers are identified before the duration.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bali-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It takes less than an hour to stroll all the way round the pleasant path surrounding the water].'
+        note: The person taking the walk is left open.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFWI.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It took us an hour to build the kite].'
+        note: Constructed illustration.
+      - form: We [spent an hour building the kite].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Compare <i>Getting home took us an hour</i>. The task can occupy subject position.
+  - id: spend-time-ing-001
+    relationship: related-to
+    notes: Time spent working on a task can fall short of the time it takes to finish.
+kind:
+  provisional: true
+  projection:
+    target: An NP between <i>take</i> and the duration can supply the understood subject of the infinitival. Omitting
+      that NP can preserve the duration while leaving the participant implicit.
+    evidence: OANC gives both sequences. The same-task comparison and the contrast between completed and prospective
+      readings are proposed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

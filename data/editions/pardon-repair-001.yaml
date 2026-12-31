@@ -1,0 +1,38 @@
+id: pardon-repair-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Pardon me?
+  summary: An expression you use to apologize can also ask someone to say something again.
+  body: Listen to what comes next. If the other person repeats the meeting place, they’ve taken your words
+    as a request to hear it again. If they say <i>That’s OK</i>, they may be accepting an apology.
+  examples:
+    - text: “Meet us by the fountain.” “[Pardon me?]” “By the fountain.”
+      from: entry
+    - text: “You stepped on my foot.” “I’m sorry.” “That’s OK.”
+      from: constructed
+teacher:
+  summary: Uses an expression also familiar from apologies to invite another speaker to say something again.
+  explain: Try <i>I’m sorry?</i> in the meeting example too. The next speaker’s response is evidence for how
+    the words were understood. The words alone can leave room for doubt.
+  examples:
+    - text: “Meet us by the fountain.” “[Pardon me?]” “By the fountain.”
+      from: entry
+  contrasts:
+    - text: “You stepped on my foot.” “I’m sorry.” “That’s OK.”
+      from: constructed
+  activity: Read the exchanges aloud with <i>I’m sorry</i> in each. Ask a partner to supply the next line and
+    explain the choice.
+child:
+  hook: Did you catch the meeting place?
+  explain: If you missed the place, say <i>Pardon me?</i> Your friend can say the place again.
+  examples:
+    - text: “Meet us by the fountain.” “[Pardon me?]” “By the fountain.”
+      from: entry
+  play: Pretend a bus goes past as your friend tells you where to meet. Ask to hear the place again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

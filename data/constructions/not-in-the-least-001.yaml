@@ -1,0 +1,45 @@
+id: not-in-the-least-001
+name: Degree denial with <i>not in the least</i>
+pattern: <i>Not in the least</i> before a gradable expression or a verb whose effect admits degrees.
+type: mixed
+meanings:
+  '1':
+    definition: Denies that the property or effect holds to even a slight degree.
+    details: The expression can precede an adjective or intervene between an auxiliary and the following verb.
+      No noun after <i>least</i> is needed to name the scale. The property or effect supplies it. In <i>in the
+      least expensive room</i>, by contrast, the speaker can be locating something.
+    examples:
+      - form: you're [not in the least] surprised when he does.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21711.txt
+            relation: attests
+            bears-on: attestation
+      - form: its height does [not in the least] overwhelm.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToDublin.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m [not in the least] worried.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: specialization-of
+    notes: The limiting value here is a degree of the property or effect.
+  - id: polarity-at-all-001
+    relationship: related-to
+    notes: Compare <i>not worried at all</i>. The two expressions place the emphasis in different positions
+      relative to <i>worried</i>.
+kind:
+  provisional: true
+  projection:
+    target: A concession such as <i>actually a little worried</i> revises the degree denial. A mere denial of
+      extreme worry can accommodate the concession.
+    evidence: The two OANC examples place the sequence before different sorts of predicate. The degrees of worry
+      are constructed to test the interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

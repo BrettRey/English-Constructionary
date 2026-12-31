@@ -1,0 +1,39 @@
+id: at-this-rate-projection-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: At this rate
+  summary: You can look at how things are going and guess what will happen next.
+  body: Look at how much wall we’ve painted already. Keep going like that and we could finish by lunch. If we slow
+    down, we may have to change our guess. In the second sentence the words simply name a speed.
+  examples:
+    - text: '[At this rate], we’ll finish the mural by lunch.'
+      from: entry
+    - text: We can paint at this rate for an hour.
+      from: entry
+teacher:
+  summary: You can look at how things are going and guess what will happen next.
+  explain: Invite students to put the assumption into words with <i>if we keep going like this</i>. Contrast a claim
+    about maintaining a speed with a forecast based on it. A speaker can exaggerate a delay without doing arithmetic.
+  examples:
+    - text: '[At this rate], we’ll finish the mural by lunch.'
+      from: entry
+  contrasts:
+    - text: We can paint at this rate for an hour.
+      from: entry
+  activity: Let teams estimate a finishing time from a partly painted wall. Introduce a smaller brush and ask whether
+    the earlier estimate still holds.
+child:
+  hook: Will the wall be painted by lunch?
+  explain: We’ve made a good start. If we keep painting just as fast, the wall might be ready by lunch.
+  examples:
+    - text: '[At this rate], we’ll finish the mural by lunch.'
+      from: entry
+  play: Build the first part of a toy tower. Start with <i>At this rate</i> and guess when you’ll finish. Try again
+    with a helper.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,41 @@
+id: for-what-its-worth-hedge-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For what it’s worth, I saw a light
+  summary: You can pass along a clue even when you don’t know whether it will help.
+  body: You saw a light in the shop. Will it help a friend decide whether the shop is open? Maybe someone is just
+    cleaning. You can tell your friend what you saw and leave the decision to them.
+  examples:
+    - text: '[For what it’s worth], I saw a light in the shop.'
+      from: constructed
+    - text: Sell the bike [for what it’s worth].
+      from: constructed
+      note: The amount the bike is worth sets the price.
+teacher:
+  summary: Separate uncertainty about usefulness from uncertainty about accuracy.
+  explain: A speaker can be sure of seeing the light. What remains open is how useful that observation will be.
+    In the sale example the same words can give a pricing instruction.
+  examples:
+    - text: '[For what it’s worth], I saw a light in the shop.'
+      from: constructed
+  contrasts:
+    - text: Sell the bike [for what it’s worth].
+      from: constructed
+      note: The amount the bike is worth sets the price.
+  activity: Ask for two responses to the light in the shop. Have one listener question the observation and another
+    accept it but question its relevance.
+child:
+  hook: Will this clue help?
+  explain: Your friend wants to know whether the shop is open. You saw a light inside. You don’t know whether
+    that solves the puzzle, so you let your friend decide.
+  examples:
+    - text: '[For what it’s worth], I saw a light in the shop.'
+      from: constructed
+  play: Hide a toy and give a tiny clue. Let your friend decide how helpful it is.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

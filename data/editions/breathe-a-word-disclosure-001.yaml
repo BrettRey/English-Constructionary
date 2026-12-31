@@ -1,0 +1,40 @@
+id: breathe-a-word-disclosure-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Don’t breathe a word
+  summary: A single word can stand for the smallest hint of a secret.
+  body: A birthday surprise depends on everyone keeping quiet. The same expression can point to a gap in a written
+    story. A newspaper can leave something out without trying to keep it secret.
+  examples:
+    - text: Don’t [breathe a word] about the party.
+      from: constructed
+    - text: The paper didn’t [breathe a word] about the delay.
+      from: constructed
+      note: The speaker notices missing information in a written source.
+teacher:
+  summary: Distinguish a request for secrecy from a report of an omission.
+  explain: A single word serves as a minimal amount of disclosure. A negative subject can also do the work of
+    <i>not</i>, as in <i>None of us breathed a word</i>. The examples leave other environments open.
+  examples:
+    - text: Don’t [breathe a word] about the party.
+      from: constructed
+  contrasts:
+    - text: The paper didn’t [breathe a word] about the delay.
+      from: constructed
+      note: The speaker notices missing information in a written source.
+  activity: Give one group a surprise to plan and another a report with a missing detail. Have each group use
+    the expression and identify who, if anyone, intended secrecy.
+child:
+  hook: Can you keep a birthday surprise?
+  explain: One little hint could spoil the surprise. Your friend wants you to keep the whole plan quiet.
+  examples:
+    - text: Don’t [breathe a word] about the party.
+      from: constructed
+  play: Invent a secret present. Ask a puppet to keep your secret without giving even a tiny hint.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,38 @@
+id: whats-worse-addition-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s worse, it didn’t stop
+  summary: The next bit of bad news tops the last one.
+  body: We had to wait. Then the bus drove past. The speaker thinks the second problem is worse. In the question
+    about a late bus and a crowded bus, you get to choose.
+  examples:
+    - text: The bus was late. [What’s worse], it went straight past us.
+      from: entry
+    - text: What’s worse, a late bus or a crowded one?
+      from: constructed
+teacher:
+  summary: Adds a point that the speaker presents as more troubling than an earlier one.
+  explain: Compare the speaker’s ranking with a request for the listener’s ranking. Replacing the supplement with
+    <i>what’s more</i> retains the addition and leaves the evaluation to context.
+  examples:
+    - text: The bus was late. [What’s worse], it went straight past us.
+      from: entry
+  contrasts:
+    - text: What’s worse, a late bus or a crowded one?
+      from: constructed
+  activity: Give students two setbacks and ask them to order them for a story. Invite a partner to reverse the
+    order and explain the new ranking.
+child:
+  hook: Can our luck get any worse?
+  explain: Waiting was bad enough. Missing the bus after all that waiting was worse.
+  examples:
+    - text: The bus was late. [What’s worse], it went straight past us.
+      from: entry
+  play: Imagine a rainy picnic. Add another problem after <i>What’s worse</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

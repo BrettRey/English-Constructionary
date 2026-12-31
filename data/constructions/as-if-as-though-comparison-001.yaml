@@ -1,0 +1,64 @@
+id: as-if-as-though-comparison-001
+name: Appearance and comparison with <i>as if</i> or <i>as though</i>
+pattern: <i>As if</i> or <i>as though</i> + finite clause in a description of appearance or manner. Related variants
+  have a to-infinitival or PP.
+type: mixed
+meanings:
+  '1':
+    definition: Describes an appearance, impression or manner by invoking a situation that would fit it.
+    details: The speaker may take the situation seriously as an explanation or know it to be imaginary. Compare
+      a complement in <i>It looks as if the tide has turned</i> with an adjunct in <i>He saluted as though he
+      were on parade</i>. The proposed grouping concerns the comparison. The two functions need separate tests.
+      Shorter variants such as <i>as if to smile</i> and <i>as if in a dream</i> need no commitment here to an
+      unexpressed finite clause.
+    examples:
+      - form: I feel [as though I've gotten to know you a little bit].
+        note: The speaker offers a personal impression.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3506.txt
+            relation: attests
+            bears-on: attestation
+      - form: It's almost cocktail hour and I'm going on [as if it were still breakfast].
+        note: The contrast between the two times rules out a literal account.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3561.txt
+            relation: attests
+            bears-on: attestation
+      - form: people could sit and stare at it at night, [as if in attendance at a play].
+        note: The expression after <i>as if</i> is a PP.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3369.txt
+            relation: attests
+            bears-on: attestation
+      - form: It looks [as if the tide has turned].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: Here the scenario provides a comparison. In <i>If the tide has turned, we should leave</i>, it sets
+      a condition.
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: A comparison of appearances can be made without a degree or a measured standard.
+grounds:
+  - source: egt-as-if-and-as-though
+    locator: Opening discussion, shorter variants and examples with feel and look
+    relation: discusses
+    bears-on: projection
+    note: Covers imagined and possible situations, clauses after <i>look</i> and <i>feel</i>, and non-finite and
+      PP variants.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can follow an impression with a check on its truth, or explicitly deny that the imagined
+      situation obtains. The wording alone does not settle which stance is intended.
+    evidence: The OANC examples contrast an impression with a knowingly imaginary comparison and illustrate a
+      PP. Cambridge discusses the broader range. The complement and adjunct boundary remains provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

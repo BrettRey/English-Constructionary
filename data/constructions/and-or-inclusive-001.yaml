@@ -1,0 +1,48 @@
+id: and-or-inclusive-001
+name: Written alternatives with <i>and/or</i>
+pattern: Two expressions X and Y linked in writing by <i>and/or</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Allows X alone, Y alone or their combination on the reading considered here.
+    details: With a permission, each action is available separately and the pair is available together. In a description
+      the writer can leave open which of the possibilities holds. Compare an explicit requirement to do both things.
+      This entry treats the slash as part of the written form and proposes no special pronunciation or category ruling.
+    examples:
+      - form: the mayor may [declare a state of emergency and/or impose a curfew]
+        note: The modal applies to the alternatives.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4107.txt
+            relation: attests
+            bears-on: attestation
+      - form: it can foment [tolerance and/or empowerment].
+        note: The two possibilities name outcomes.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3469.txt
+            relation: attests
+            bears-on: attestation
+      - form: Please bring [pencils and/or markers].
+        note: Constructed illustration.
+      - form: Please bring [both pencils and markers].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: or-both-inclusive-001
+    relationship: related-to
+    notes: An explicit <i>or both</i> can spell out the option left available by the slash.
+  - id: both-and-coordination-001
+    relationship: related-to
+    notes: A requirement with <i>both</i> and <i>and</i> can demand the combination.
+kind:
+  provisional: true
+  projection:
+    target: In a request permitting the inclusive reading, providing only the first item, only the second or both
+      can each satisfy the request.
+    evidence: OANC attests the written form with two actions and with two possible outcomes. The fulfilment test
+      is a proposed reading of the constructed request.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

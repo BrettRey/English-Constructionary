@@ -1,0 +1,51 @@
+id: instead-of-substitution-001
+name: Substitution with <i>instead of</i>
+pattern: <i>Instead of</i> followed by an expression identifying a displaced alternative, including an NP or gerund-participial
+  clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents one option as taking the place of another in the situation at issue.
+    details: The expression following <i>of</i> gives the displaced option. The whole sequence can come first, before
+      the replacement is named. With an action, the verb after <i>of</i> can take the gerund-participial form. The
+      substitution can be proposed or reported as actual. No category is assigned here to the sequence <i>instead
+      of</i> as a whole.
+    examples:
+      - form: building crews used vegetable oil cans [instead of bricks].
+        note: The material after <i>of</i> is the one displaced.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3682.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Instead of applauding the regulation], Wall Street looks ready to fight it.'
+        note: The displaced response comes first.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4214.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Instead of buying a kite], we made one.'
+        note: Constructed illustration.
+      - form: We made a kite [instead of buying one].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: rather-than-alternative-001
+    relationship: related-to
+    notes: Compare <i>We chose to walk rather than drive</i>. With <i>instead of</i> the corresponding action can
+      be expressed as <i>driving</i>.
+  - id: as-well-as-addition-001
+    relationship: related-to
+    notes: An addition such as <i>fruit as well as bread</i> can leave both items in the bag.
+kind:
+  provisional: true
+  projection:
+    target: Moving the expression to the beginning can change the order of mention without reversing which alternative
+      is displaced.
+    evidence: OANC attests two placements with different complements. The position test holding both actions fixed
+      is a constructed comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

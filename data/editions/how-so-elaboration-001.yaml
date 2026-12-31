@@ -1,0 +1,38 @@
+id: how-so-elaboration-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How so?
+  summary: A short follow-up asks someone to explain a point.
+  body: You heard the word <i>safer</i>. Now you want to know how the bag keeps you safe. The bright stripes help
+    explain it. Someone asking <i>Which bag?</i> needs a different detail.
+  examples:
+    - text: “The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”
+      from: entry
+    - text: “The new bag is safer.” “Sorry, which bag?”
+      from: constructed
+teacher:
+  summary: Invites someone to show in what respect a claim holds or what supports it.
+  explain: Ask what information each listener already has. <i>How so?</i> invites elaboration of a claim. A writer
+    can also pose the question and supply the explanation in the next sentence.
+  examples:
+    - text: “The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”
+      from: entry
+  contrasts:
+    - text: “The new bag is safer.” “Sorry, which bag?”
+      from: constructed
+  activity: Have a partner claim that a new design is better. Ask <i>How so?</i> Try a repeat of the claim and
+    then a concrete improvement. Compare which moves the conversation on.
+child:
+  hook: How can a bag be safer?
+  explain: Your friend says a bag is safer. Ask <i>How so?</i> to hear what makes it safer.
+  examples:
+    - text: “The new bag is safer.” “[How so?]” “You can see its bright stripes in the dark.”
+      from: entry
+  play: Name a toy you think is special. Ask a friend to say <i>How so?</i> and show them one special feature.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

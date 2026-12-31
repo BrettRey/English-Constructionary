@@ -1,0 +1,46 @@
+id: hands-on-access-001
+name: Obtaining access with <i>get your hands on</i> or <i>lay your hands on</i>
+pattern: VP[<i>get</i> or <i>lay</i> + subject-linked genitive + <i>hands on</i> + target NP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as coming within a person’s reach for use, possession or control.
+    details: An abstract target such as information can be obtained without any physical contact. With a physical
+      object, the context can favour acquisition or actual contact. The genitive tracks the would-be acquirer. The
+      <i>on</i> phrase identifies the target.
+    examples:
+      - form: the European pundits who hadn't yet managed to [get their hands on the story]
+        note: The target is a news story.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1712.txt
+            relation: attests
+            bears-on: attestation
+      - form: Beijing, keen to [lay its hands on the missiles' technology]
+        note: A place name stands for an institutional actor.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_19645.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [got her hands on the password].
+        note: Constructed illustration.
+      - form: Jo [laid her hands on her head].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: way-motion-001
+    relationship: related-to
+    notes: Both patterns link a genitive to the subject. <i>Hands on</i> identifies a target of access, whereas
+      <i>way</i> with a path phrase describes progress.
+kind:
+  provisional: true
+  projection:
+    target: A new informational target such as a password can occur in this frame without a requirement of physical
+      contact.
+    evidence: The two cited targets are informational or technical. The constructed contrast tests access against
+      literal placement of hands.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,56 @@
+id: on-the-basis-of-criterion-001
+name: Criterion with <i>on the basis of</i>
+pattern: <i>On the basis of</i> + NP or interrogative content clause specifying a criterion or input to a decision.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what a selector, assessor or calculation takes into account.
+    details: With <i>pay on the basis of how long the job takes</i>, a value for the duration helps determine the
+      payment. It need supply only one input. Compare <i>pay on a weekly basis</i>, which can specify when payment
+      occurs. Whether the criterion reading needs a construction beyond the lexical sense of <i>basis</i> remains
+      open.
+    examples:
+      - form: These genomes were chosen [on the basis of three criteria].
+        note: The phrase identifies what guides a choice.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/gb-2001-2-12-research0053.txt
+            relation: attests
+            bears-on: attestation
+      - form: Advertisers pay [on the basis of how many people see their ad].
+        note: An interrogative clause supplies the variable used in calculating payment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1902.txt
+            relation: attests
+            bears-on: attestation
+      - form: We therefore made no selection [on the basis of age or sex].
+        note: The denial concerns the use of particular criteria.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/ar792.txt
+            relation: attests
+            bears-on: attestation
+      - form: We pay [on the basis of distance travelled].
+        note: Constructed illustration.
+      - form: We pay [on a weekly basis].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: on-frequency-basis-001
+    relationship: related-to
+    notes: Payment frequency and the input used to calculate payment can vary independently.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: An embedded question can identify which value is used in the calculation.
+kind:
+  provisional: true
+  projection:
+    target: With payment, the criterion can be changed while the payment schedule stays fixed. An interrogative
+      clause can specify a variable without stating its value.
+    evidence: OANC gives nominal criteria and a variable expressed by an interrogative clause. The comparison with
+      a fixed schedule is constructed. The lexical alternative remains live.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

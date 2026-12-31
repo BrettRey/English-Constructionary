@@ -1,0 +1,57 @@
+id: in-light-of-assessment-001
+name: Grounds for judgment with <i>in light of</i> or <i>in the light of</i>
+pattern: <i>In</i> + optional <i>the</i> + <i>light of</i> + NP naming a consideration.
+type: mixed
+meanings:
+  '1':
+    definition: Presents information or circumstances as relevant to how a judgment is made or a decision reached.
+    details: The consideration can guide interpretation or give a reason for action. It need not be a recent discovery
+      or change anyone’s mind. In <i>read the letter in the light of a candle</i>, a candle may literally supply
+      illumination. The article alone fails to separate the uses.
+    examples:
+      - form: '[In light of this connection], McKinsey is giving Harvard a steep discount.'
+        note: A connection is given as a reason for the discount.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31664.txt
+            relation: attests
+            bears-on: attestation
+      - form: The results of this study must be considered [in the light of two limitations].
+        note: The limitations bear on interpretation.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1472-6963-3-12.txt
+            relation: attests
+            bears-on: attestation
+      - form: Instead, we should consider their study [in the light of all the other evidence available].
+        note: The phrase names a body of evidence.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0020200.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In light of the forecast], we’ll play indoors.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: as-since-reason-001
+    relationship: related-to
+    notes: A background reason can instead be expressed by a finite clause after <i>as</i> or <i>since</i>.
+  - id: in-terms-of-dimension-001
+    relationship: related-to
+    notes: A criterion such as cost tells us which comparison to make. Evidence such as a new price list can inform
+      the verdict.
+  - id: in-the-wake-of-aftermath-001
+    relationship: related-to
+    notes: Taking an event into account and locating a later development in its aftermath are different relations.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can say <i>In light of the evidence, we stand by our decision</i>. Considering the evidence
+      leaves the outcome open.
+    evidence: The two forms occur with grounds for a decision or judgment. The unchanged-decision example tests
+      the proposed absence of a revision requirement.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

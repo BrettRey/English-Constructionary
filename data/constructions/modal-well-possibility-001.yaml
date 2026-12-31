@@ -1,0 +1,54 @@
+id: modal-well-possibility-001
+name: A distinct possibility with <i>may well</i>, <i>might well</i> and <i>could well</i>
+pattern: Possibility modal + optional <i>very</i> + <i>well</i> + plain-form VP in a judgement of likelihood.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a possibility as worth taking seriously.
+    details: The speaker can make a substantial concession while stopping short of commitment. <i>Well</i> can concern
+      likelihood even with an unwelcome outcome. Compare <i>She may well sing</i> with <i>She may sing well</i>, where
+      the latter can assess the quality of the singing. Uses expressing justification, as in <i>You may well ask</i>,
+      are left open.
+    examples:
+      - form: It [may very well be wrong].
+        note: The highlighted possibility is error.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2637.txt
+            relation: attests
+            bears-on: attestation
+      - form: So measured GDP [might well fall very little, or even rise].
+        note: The assessment concerns possible economic outcomes.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1919.txt
+            relation: attests
+            bears-on: attestation
+      - form: Bargaining here [could well be worthwhile].
+        note: The possibility concerns the value of bargaining.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFWI.txt
+            relation: attests
+            bears-on: attestation
+      - form: She [may well sing] tonight.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: modal-as-well-001
+    relationship: related-to
+    notes: Adding <i>as</i> in <i>might as well leave</i> can turn an assessment into a practical suggestion.
+  - id: modal-plain-complement-001
+    relationship: related-to
+    notes: The verb after the modifier has the plain form.
+kind:
+  provisional: true
+  projection:
+    target: A property such as being wrong can follow <i>well</i> without any implication that an action is performed
+      skilfully.
+    evidence: The OANC examples attest three modals and the added modifier <i>very</i>. The position contrast with
+      singing is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

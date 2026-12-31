@@ -1,0 +1,38 @@
+id: standard-the-bar-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Raised the bar
+  summary: A standard can go up or down just like the bar in a jumping contest.
+  body: The judges now expect more. A performance good enough in an early round might fall short in the final. The
+    coach could actually be moving a bar that someone will jump over.
+  examples:
+    - text: The judges [raised the bar] for the final.
+      from: entry
+    - text: The coach lowered the bar for the next jump.
+      from: entry
+teacher:
+  summary: A standard can go up or down just like the bar in a jumping contest.
+  explain: Ask what has to change for the judges’ decision to take effect. The required standard can rise while every
+    competitor performs just as before. Compare <i>set the bar high</i>, which can describe the initial standard.
+  examples:
+    - text: The judges [raised the bar] for the final.
+      from: entry
+  contrasts:
+    - text: The coach lowered the bar for the next jump.
+      from: entry
+  activity: Give a contest an entry rule and change it for the final. Ask which contestants would qualify under each
+    rule without changing their performances.
+child:
+  hook: Will the same trick win again?
+  explain: The judges want something harder in the final. They’ve raised the bar, even if nobody is jumping.
+  examples:
+    - text: The judges [raised the bar] for the final.
+      from: entry
+  play: Make a rule for a drawing contest. Raise the bar by asking for something harder in the next round.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

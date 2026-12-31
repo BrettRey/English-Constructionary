@@ -1,0 +1,54 @@
+id: nominal-medial-adverb-001
+name: Medial Adverb Phrase in a Nominal
+pattern: Nom[Head:Nom containing post-head Mod:AdvP + Comp:PP headed by of]
+type: syntactic
+meanings:
+  '1':
+    definition: >-
+      Places a modifier of an event between the noun naming the event and the phrase identifying a
+      participant.
+    details: >-
+      In <i>the arrival recently of the new year</i>, <i>recently</i> tells when the arrival took place.
+      CGELBank attaches the adverb phrase inside the nominal. Compare <i>the recent arrival of the new
+      year</i>, with a pre-head adjective. The position between the noun and its complement also admits other
+      time expressions. Their position alone does not make them adverbs.
+    examples:
+      - form: '[the arrival recently of the new year]'
+        note: CGELBank gives <i>recently</i> the function of modifier within the nominal.
+        grounds:
+          - source: cgelbank
+            locator: datasets/twitter.cgel, Tree TheArrivalRecentlyOf-0
+            relation: attests
+            bears-on: attestation
+      - form: the Clinton administration's expected [announcement today of a plan]
+        note: >-
+          The temporal expression occupies the same position. This is evidence for the order only. The
+          quotation ends before the description of the plan.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_613.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the recent arrival of the new year]'
+        note: Constructed contrast with a pre-head adjective.
+relatedConstructions:
+  - id: nom-001
+    relationship: related-to
+  - id: deverbal-noun-of-argument-001
+    relationship: related-to
+  - id: nom-adjp-mod-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      If <i>recently</i> is removed, <i>of the new year</i> still identifies what arrived. A pre-head modifier
+      expressing recency takes the form <i>recent</i> in the corresponding phrase.
+    evidence: >-
+      One CGELBank fragment has an explicit AdvP analysis. The OANC parallel has a different time expression.
+      The range of adverbs and event nouns admitting this order remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

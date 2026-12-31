@@ -1,0 +1,52 @@
+id: or-something-like-that-001
+name: Approximate wording with <i>or something like that</i>
+pattern: An expression or statement followed by <i>or something like that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Offers the preceding wording or account as a rough guide while leaving a similar alternative unspecified.
+    details: The expression can qualify the words of a quotation or the substance of a claim. The anchor need not
+      name an object. Compare <i>Show me something like that</i>, where a speaker can be asking for a similar object
+      without revising any prior wording.
+    examples:
+      - form: As they say, there's a cover for every pot, [or something like that].
+        note: The writer distances the account from an exact quotation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3610.txt
+            relation: attests
+            bears-on: attestation
+      - form: As Melfi's son said last season, they're our national epic, [or something like that].
+        note: The phrase follows a report of someone else’s words.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4354.txt
+            relation: attests
+            bears-on: attestation
+      - form: After all, he divorced her on her deathbed--[or something like that].
+        note: The phrase can qualify the account of events.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2214.txt
+            relation: attests
+            bears-on: attestation
+      - form: The coach said “Keep going!” [or something like that].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: or-so-approximative-001
+    relationship: related-to
+    notes: <i>Or so</i> can loosen a numerical estimate. Here the qualification can extend to a quotation.
+  - id: more-or-less-approximation-001
+    relationship: related-to
+    notes: A final <i>more or less</i> can also qualify a whole account.
+kind:
+  provisional: true
+  projection:
+    target: A listener can ask which detail is uncertain even when no concrete object supplies a referent for <i>that</i>.
+    evidence: OANC illustrates reports of wording and events. The degree to which the speaker is uncertain rather
+      than deliberately noncommittal remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,46 @@
+id: fair-enough-concession-001
+name: Acknowledging a point with <i>Fair enough</i>
+pattern: <i>Fair enough</i> as a response to a reason, proposal or claim, optionally followed by a reservation.
+type: pragmatic
+meanings:
+  '1':
+    definition: Acknowledges a point as reasonable while leaving room for disagreement elsewhere.
+    details: The response can grant the preceding point without endorsing a broader conclusion. A continuation
+      with <i>but</i> can mark the limit of the concession. In <i>Is this division fair enough?</i> the phrase
+      can instead assess a degree of fairness.
+    examples:
+      - form: '[Fair enough], but there are differences between Alter and Schoenfeld worth pointing out.'
+        note: The writer makes a concession and then distinguishes the two writers.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_905.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Fair enough], the consortium says.'
+        note: A report represents the consortium as acknowledging a concern about debt.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Law_Schools.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The big tent costs more.” “[Fair enough], but it fits the whole team.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: you-can-say-that-again-001
+    relationship: related-to
+    notes: Strong agreement contrasts with an acknowledgement that can be followed immediately by a reservation.
+  - id: no-wonder-reaction-001
+    relationship: related-to
+    notes: Both respond to prior material. <i>Fair enough</i> can grant a point while <i>no wonder</i> marks an
+      outcome as unsurprising.
+kind:
+  provisional: true
+  projection:
+    target: An immediate argument for a different decision can follow the concession without retracting it.
+    evidence: The passage about two writers illustrates a reservation. The tent exchange tests the distinction
+      between accepting a cost and rejecting a purchase.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

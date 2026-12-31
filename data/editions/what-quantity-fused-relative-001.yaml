@@ -1,0 +1,39 @@
+id: what-quantity-fused-relative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: She shared what food she had
+  summary: Here <i>what</i> can gather up the entire supply.
+  body: She shared all the food she had. You might picture a small lunch. Add <i>little</i> before <i>food</i> and
+    you say outright that there wasn’t much.
+  examples:
+    - text: She shared [what food she had].
+      from: constructed
+    - text: She wondered [what food she had].
+      from: constructed
+teacher:
+  summary: Here <i>what</i> can gather up the entire supply.
+  explain: The fused relative functions as a noun phrase denoting the full amount. The interrogative complement of
+    <i>wondered</i> leaves a question open. With a plural try <i>what few apples she had</i>.
+  examples:
+    - text: She shared [what food she had].
+      from: constructed
+  contrasts:
+    - text: She wondered [what food she had].
+      from: constructed
+  activity: Substitute <i>all the food available to her</i> in both sentences. Ask which one preserves the intended
+    sense.
+child:
+  hook: Did she keep any food back?
+  explain: She shared all the food she had. You might picture a small lunch. Add <i>little</i> before <i>food</i>
+    and you say outright that there wasn’t much.
+  examples:
+    - text: She shared [what food she had].
+      from: constructed
+  play: Pack an imaginary lunch. Say <i>I shared what food I had</i> and show how much goes on the shared plate.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

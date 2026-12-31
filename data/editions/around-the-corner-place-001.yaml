@@ -1,0 +1,38 @@
+id: around-the-corner-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Just around the corner
+  summary: A turn can be the clue that helps you find a nearby place.
+  body: You can’t see the bakery from the bus stop. Walk to the corner and turn. The speaker expects you to find
+    the bakery close by. The bus itself can go around the corner and keep going for miles.
+  examples:
+    - text: The bakery is [just around the corner from the bus stop].
+      from: constructed
+    - text: The bus swung [around the corner].
+      from: constructed
+teacher:
+  summary: A turn can be the clue that helps you find a nearby place.
+  explain: In the first example the phrase locates the bakery relative to a landmark. The second describes a path.
+    Try giving the directions from the bus stop and leaving out <i>from the bus stop</i>.
+  examples:
+    - text: The bakery is [just around the corner from the bus stop].
+      from: constructed
+  contrasts:
+    - text: The bus swung [around the corner].
+      from: constructed
+  activity: Let pairs sketch a street corner. One student locates a building and the other describes a vehicle’s
+    route past it.
+child:
+  hook: Why can’t we see the bakery yet?
+  explain: The bakery is close. We have to turn the corner to find it.
+  examples:
+    - text: The bakery is [just around the corner from the bus stop].
+      from: constructed
+  play: Make a corner with two books. Hide a small toy just around the corner from another toy.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

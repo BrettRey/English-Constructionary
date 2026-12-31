@@ -1,0 +1,60 @@
+id: stressed-bin-001
+name: Remote past with stressed <i>BIN</i>
+pattern: Subject + stressed BIN + predicate, here restricted to verbal examples
+type: mixed
+meanings:
+  '1':
+    definition: Locates an event, or the start of an ongoing activity, a long time before the present.
+    details: In this African American English pattern capitals represent stress. The interpretation depends in
+      part on what follows. With <i>seen</i> the sighting is far in the past. With a progressive the activity
+      can still be going on. A written occurrence of <i>been</i> by itself does not identify this use. The grammatical
+      category of BIN is left open.
+    examples:
+      - form: I [BIN seen it].
+        note: The speaker saw it long ago.
+        grounds:
+          - source: ygdp-stressed-bin-been
+            locator: Example (9)
+            relation: cites
+            bears-on: attestation
+      - form: I [BIN treating ‘em like that].
+        note: The treatment began long ago and continues.
+        grounds:
+          - source: ygdp-stressed-bin-been
+            locator: Example (2), attributed to Rickford (1975, Detroit)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: continuative-perfect-001
+    relationship: related-to
+    notes: Ongoing activity can figure in both patterns. The continuation reading here depends on the following
+      predicate.
+  - id: perfect-have-001
+    relationship: related-to
+    notes: Compare <i>I’ve seen it</i>, which leaves open how long ago.
+grounds:
+  - source: ygdp-stressed-bin-been
+    locator: Examples (1)–(2), Differences from BEEN and Verbs, examples (8)–(9)
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-stressed-bin-been
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Documented in African American English across the United States. The account concerns the remote-past
+      use and does not apply to every emphatic pronunciation of <i>been</i>.
+kind:
+  provisional: true
+  projection:
+    target: A progressive following BIN can describe what is still happening even though the time indicated by
+      BIN is remote.
+    evidence: Yale contrasts a completed event with the remote onset of an ongoing activity and distinguishes
+      stressed perfect <i>been</i> in other varieties.
+    confidence: medium
+  variation:
+    speaker_variation: Documented in African American English across the United States. The account concerns the
+      remote-past use and does not apply to every emphatic pronunciation of <i>been</i>.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: not-to-mention-addition-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not to mention the cost
+  summary: You can add another reason to strengthen your case.
+  body: We already have a reason to stay home. Then the speaker brings up money too. Both time and money count in
+    the decision.
+  examples:
+    - text: The trip takes ages, [not to mention the cost].
+      from: constructed
+    - text: There’s the packing, [not to mention finding a sitter].
+      from: constructed
+teacher:
+  summary: You can add another reason to strengthen your case.
+  explain: The expression adds a consideration. The added item can be a noun phrase or a gerund-participial clause.
+    In <i>She asked me not to mention the cost</i> the request really is to keep quiet.
+  examples:
+    - text: The trip takes ages, [not to mention the cost].
+      from: constructed
+  contrasts:
+    - text: There’s the packing, [not to mention finding a sitter].
+      from: constructed
+  activity: Have students build a case for a class trip with one reason and a bonus reason. Then compare a literal
+    request for silence.
+child:
+  hook: What else makes the trip hard?
+  explain: We already have a reason to stay home. Then the speaker brings up money too. Both time and money count
+    in the decision.
+  examples:
+    - text: The trip takes ages, [not to mention the cost].
+      from: constructed
+  play: Think of two good things about a picnic. Save your favourite for after <i>not to mention</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

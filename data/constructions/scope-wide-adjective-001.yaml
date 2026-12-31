@@ -1,0 +1,49 @@
+id: scope-wide-adjective-001
+name: Scope with <i>-wide</i>
+pattern: Adj[noun naming a domain + <i>wide</i>], as in <i>citywide</i> and <i>government-wide</i>
+type: morphological
+meanings:
+  '1':
+    definition: Marks something as extending across the named domain as a whole.
+    details: The scope can be geographical or organizational. A citywide plan can have the whole city as its remit
+      even when some residents take no part. This entry covers the adjective use. Compare a physical dimension in
+      <i>two metres wide</i>.
+    examples:
+      - form: a [citywide] emergency plan
+        note: The city is the area covered by the plan.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3341.txt
+            relation: attests
+            bears-on: attestation
+      - form: a [government-wide] team of border and transportation officials
+        note: The first element identifies an institutional domain.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-12.txt
+            relation: attests
+            bears-on: attestation
+      - form: The club held a [schoolwide] contest.
+        note: Constructed illustration.
+      - form: The club held a [school] contest for one class.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: measure-adjective-001
+    relationship: related-to
+    notes: A measure before <i>wide</i> can give a physical dimension. A domain before <i>wide</i> can instead tell
+      us how far an initiative reaches.
+  - id: nom-n-mod-001
+    relationship: related-to
+    notes: A city plan might cover a single street. <i>Citywide</i> makes a claim about scope.
+kind:
+  provisional: true
+  projection:
+    target: An institution can replace a geographical area as the first element while the interpretation of overall
+      scope survives.
+    evidence: The plan and team examples support domain scope. The participation contrast illustrates a proposed
+      limit on what follows from that reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

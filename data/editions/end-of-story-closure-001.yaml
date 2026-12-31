@@ -1,0 +1,39 @@
+id: end-of-story-closure-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: End of story.
+  summary: The speaker treats a decision or explanation as final.
+  body: Someone might still want to argue about the gate. End of story signals that the speaker thinks the argument
+    is over.
+  examples:
+    - text: The gate stays shut. End of story.
+      from: constructed
+    - text: We reached the end of the story.
+      from: constructed
+teacher:
+  summary: The speaker treats a decision or explanation as final.
+  explain: Contrast closing down a discussion with reporting how far someone read. Ask which speaker wants the discussion
+    to stop.
+  examples:
+    - text: The gate stays shut. End of story.
+      from: constructed
+  contrasts:
+    - text: We reached the end of the story.
+      from: constructed
+  activity: Ask for a reply that accepts the decision and one that challenges it. Which person wants to keep talking?
+child:
+  hook: Can someone say End of story without telling a story?
+  explain: Someone might still want to argue about the gate. End of story signals that the speaker thinks the argument
+    is over.
+  examples:
+    - text: The gate stays shut. End of story.
+      from: constructed
+  play: Pretend to decide who gets the last cookie. Add End of story. What might your friend say back?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

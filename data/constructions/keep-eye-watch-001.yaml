@@ -1,0 +1,50 @@
+id: keep-eye-watch-001
+name: Monitoring and looking out with <i>keep an eye on</i> or <i>keep an eye out for</i>
+pattern: VP[keep an eye + on + NP] or VP[keep an eye out + for + NP].
+type: mixed
+meanings:
+  '1':
+    definition: Directs or describes attention to a target, with a contrast between monitoring it and watching for
+      its appearance.
+    details: In <i>keep an eye on the gate</i>, the gate is an identified target to monitor. In <i>keep an eye out
+      for the gate</i>, the task is to notice it when it comes into view. The same contrast can apply to developments
+      or announcements. Neither wording specifies use of only one eye.
+    examples:
+      - form: Back on the main road, a little farther west, [keep an eye on the fields on the north side].
+        note: The directions identify which fields deserve attention.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Keep an eye out for our announcement].'
+        note: The letter asks readers to notice a forthcoming announcement.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/509C-L116.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Keep an eye on the gate] while I’m inside.'
+        note: Constructed illustration.
+      - form: '[Keep an eye out for the gate] as we drive along.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: Compare <i>take a look</i>. The noun here names a body part and the wording calls for continued attention
+      or readiness.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The choice of <i>on</i> or <i>out for</i> matters to the interpretation of the target.
+kind:
+  provisional: true
+  projection:
+    target: With the same target, a change from <i>on</i> to <i>out for</i> can change the appropriate response
+      from reporting a development to reporting a first sighting.
+    evidence: OANC contrasts roadside attention with an expected announcement. The paired gate examples hold the
+      target constant.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

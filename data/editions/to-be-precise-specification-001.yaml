@@ -1,0 +1,40 @@
+id: to-be-precise-specification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In May, on the fifth to be precise
+  summary: A speaker can start with a broad answer and then narrow it down.
+  body: If a friend asks when you met, the month might do. Add the day and your friend can circle a single square
+    on the calendar. Both answers fit.
+  examples:
+    - text: We met in May, on the fifth [to be precise].
+      from: constructed
+    - text: We adopted a bird. [To be precise], we adopted a parrot.
+      from: constructed
+      note: The extra detail gives the kind of bird.
+teacher:
+  summary: Find the broader description and the detail that narrows it.
+  explain: The marker can follow a date or introduce a new sentence. Ask what information the second description
+    adds. Compare <i>The clock needs to be precise</i>, which describes a requirement for the clock.
+  examples:
+    - text: We met in May, on the fifth [to be precise].
+      from: constructed
+  contrasts:
+    - text: We adopted a bird. [To be precise], we adopted a parrot.
+      from: constructed
+      note: The extra detail gives the kind of bird.
+  activity: Give students a broad category such as a sport or an animal. Ask them to narrow it down by putting
+    the phrase before the detail and then after it.
+child:
+  hook: Which day in May?
+  explain: Your friend knows the month. Now you can give the exact day so your friend can find it on a calendar.
+  examples:
+    - text: We met in May, on the fifth [to be precise].
+      from: constructed
+  play: Name a colour. Then be more precise and give a shade, such as sky blue.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

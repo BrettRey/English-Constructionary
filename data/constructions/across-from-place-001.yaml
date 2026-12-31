@@ -1,0 +1,45 @@
+id: across-from-place-001
+name: Opposite position with <i>across from</i>
+pattern: Locative <i>across from</i> + landmark NP.
+type: mixed
+meanings:
+  '1':
+    definition: Locates something opposite a landmark on the other side of an intervening space.
+    details: The landmark follows <i>from</i>. The separating space may be a street, a table or a space that the
+      listener can infer. Compare <i>walk across the street</i>, which names the space traversed. The spatial
+      relation in <i>sit across from Jo</i> holds without anyone crossing anything.
+    examples:
+      - form: '[Across from the Gran Hotel] is a small bakery'
+        note: The hotel supplies the landmark.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: Several of these professional women [across from me] were wearing Ally McBeal skirts.
+        note: A person serves as the landmark.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31638.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mina sat [across from me].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: next-to-adjacency-001
+    relationship: related-to
+    notes: The difference between opposite and adjacent positions is especially clear at a table.
+  - id: path-complement-001
+    relationship: related-to
+    notes: <i>Across</i> can also introduce a traversed path, as in <i>ran across the road</i>.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can identify a seat by naming the person opposite while leaving the intervening table unmentioned.
+    evidence: Both examples omit the intervening space. The table example tests the contrast between opposite
+      and neighbouring positions.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

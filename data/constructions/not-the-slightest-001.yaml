@@ -1,0 +1,50 @@
+id: not-the-slightest-001
+name: Emphatic absence with <i>not the slightest</i>
+pattern: <i>Not the slightest</i> followed by a nominal denoting something that admits of degrees, such as <i>doubt</i>
+  or <i>idea</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Denies even a trace of the quality or state named by the nominal.
+    details: The superlative evokes a lower limit. In <i>not the slightest doubt</i>, absence of doubt can communicate
+      certainty. In <i>not the slightest idea</i>, a speaker can instead profess complete ignorance. The difference
+      follows from what is denied.
+    examples:
+      - form: he had [not the slightest idea] of what the speaker had said
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: There is [not the slightest doubt], for example, that such entities have come into existence in
+          our biosphere as autonomous agents have coevolved over the eons.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch4.txt
+            relation: attests
+            bears-on: attestation
+      - form: I have [not the slightest idea] who won.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: specialization-of
+    notes: The superlative supplies an imagined minimum. The noun supplies the scale.
+  - id: not-in-the-least-001
+    relationship: related-to
+    notes: Compare <i>not in the least doubtful</i>. Here the nominal <i>doubt</i> names the state directly.
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: The construction uses superlative morphology without requiring the speaker to identify an actual
+      least item in a set.
+kind:
+  provisional: true
+  projection:
+    target: Changing only the noun can reverse what the listener infers about the speaker’s confidence, while
+      the interpretation of zero remains.
+    evidence: The OANC examples pair the same sequence with <i>idea</i> and <i>doubt</i>. The matched first-person
+      examples make the proposed inference easier to test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

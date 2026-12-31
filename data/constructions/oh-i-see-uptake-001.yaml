@@ -1,0 +1,58 @@
+id: oh-i-see-uptake-001
+name: Signalling understanding with <i>Oh, I see</i>
+pattern: explanation or new information + standalone response <i>oh I see</i>
+type: pragmatic
+meanings:
+  '1':
+    definition: Shows the speaker that the listener now follows a point.
+    details: The listener can register an explanation while the other person still has more to say. The response
+      can make sense on the telephone with nothing visible to the listener. Displaying understanding leaves
+      open whether the listener agrees or has understood correctly.
+    examples:
+      - form: is a part of this project in Texas [oh i see] and so she knew that i had the time
+        note: Switchboard t126 (B). B asks how A got involved in t124. A identifies a connection in t125 and
+          continues the explanation in t127.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2877-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: i haven't done much fishing here in Texas uh because i moved from Ohio [oh i see] uh but uh we
+          did a lot of fishing
+        note: Switchboard t25 (A). A asks about local lakes in t23. After B explains the move in t24, A signals
+          understanding and B continues in t26.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2268-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: at the official level [oh i see] um i'm i'm concerned
+        note: Switchboard t47 (A). B voices a concern in t46 and expands it in t48. A’s reply does not explicitly
+          endorse B’s position.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2040-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Why is the hall dark?” “The show is starting.” “[Oh, I see.]”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: oh-really-news-001
+    relationship: related-to
+    notes: Both can leave room for the other person to go on. <i>Oh, I see</i> displays understanding more
+      explicitly.
+  - id: you-know-parenthetical-001
+    relationship: related-to
+    notes: The parenthetical can occur within an explanation. Here the listener responds in a separate turn.
+kind:
+  provisional: true
+  projection:
+    target: The other speaker can treat a point as understood and proceed with the explanation. A listener
+      can still express a different view.
+    evidence: The next turns develop the account. The evidence supports continuation. It does not reveal whether
+      the listeners privately agreed or fully understood.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

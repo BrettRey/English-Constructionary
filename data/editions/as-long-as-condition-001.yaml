@@ -1,0 +1,40 @@
+id: as-long-as-condition-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: As long as you sign first
+  summary: A speaker can say what will make a plan acceptable.
+  body: Signing your name takes a moment. The trip can take all day. What matters here is meeting the condition
+    for borrowing the bike.
+  examples:
+    - text: You can borrow the bike [as long as you sign first].
+      from: constructed
+    - text: You can borrow the bike [so long as you sign first].
+      from: constructed
+      note: The version beginning with <i>so</i> also sets a condition.
+teacher:
+  summary: Distinguish a requirement from a length of time.
+  explain: Try <i>provided that</i> in the borrowing examples. The speaker is setting a condition. With <i>Stay
+    as long as you like</i>, a question about duration would fit.
+  examples:
+    - text: You can borrow the bike [as long as you sign first].
+      from: constructed
+  contrasts:
+    - text: You can borrow the bike [so long as you sign first].
+      from: constructed
+      note: The version beginning with <i>so</i> also sets a condition.
+  activity: Have one group write rules for borrowing and another ask how long each loan lasts. Separate the details
+    that answer those questions.
+child:
+  hook: Can you borrow the bike?
+  explain: You can take the bike. There’s just one thing you have to do first. You have to sign your name.
+  examples:
+    - text: You can borrow the bike [as long as you sign first].
+      from: constructed
+  play: Offer a friend a turn with a toy. Finish the offer with <i>as long as</i> and a rule.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

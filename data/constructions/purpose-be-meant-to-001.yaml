@@ -1,0 +1,46 @@
+id: purpose-be-meant-to-001
+name: Intended function with <i>be meant to</i>
+pattern: Subject naming an item, measure or action + <i>be meant</i> + to-infinitival specifying a purpose.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what something is intended to do, leaving open whether it succeeds.
+    details: In <i>The latch is meant to keep the gate shut</i>, the purpose belongs to the design. The latch itself
+      need have no intention. Compare <i>I meant to shut the gate</i>, where the speaker reports a personal intention.
+      Whether ordinary passive syntax and the sense of <i>mean</i> suffice to explain the purpose use is open.
+    examples:
+      - form: Clothing [is meant to cover or reveal].
+        note: The infinitival offers alternative functions.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31638.txt
+            relation: attests
+            bears-on: attestation
+      - form: Its analysis [is meant to provoke debate], and will continue to do so.
+        note: The following words separately address the actual effect.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3812.txt
+            relation: attests
+            bears-on: attestation
+      - form: The latch [is meant to keep the gate shut], but it slips.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: be-passive-001
+    relationship: related-to
+    notes: Compare <i>The designer meant the latch to keep the gate shut</i>. The understood designer can be left
+      unexpressed.
+  - id: expectation-be-supposed-to-001
+    relationship: related-to
+    notes: A schedule or rule can also supply an expectation in <i>be supposed to</i>.
+kind:
+  provisional: true
+  projection:
+    target: A statement of function can stand alongside a report of failure, including with an inanimate subject.
+    evidence: OANC attests inanimate subjects and a separate assertion of success. The failure test is constructed.
+      The case for independent entry status rests on the conventional function reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

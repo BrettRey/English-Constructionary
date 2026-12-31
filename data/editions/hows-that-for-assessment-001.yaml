@@ -1,0 +1,36 @@
+id: hows-that-for-assessment-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How’s that for speed?
+  summary: A speaker offers something you’ve just seen as an example to judge.
+  body: The speaker wants you to notice how quickly the job was done. You can almost hear them waiting for a cheer.
+  examples:
+    - text: I fixed it before lunch. [How’s that for speed?]
+      from: constructed
+    - text: The express took all day. [How’s that for speed?]
+      from: constructed
+teacher:
+  summary: A speaker offers something you’ve just seen as an example to judge.
+  explain: The demonstrative picks up a result or event. The label after <i>for</i> can invite admiration or work
+    ironically when the result falls well short of the label.
+  examples:
+    - text: I fixed it before lunch. [How’s that for speed?]
+      from: constructed
+  contrasts:
+    - text: The express took all day. [How’s that for speed?]
+      from: constructed
+  activity: Keep the question fixed and give it two different lead-ins. Ask the class which speaker is complaining.
+child:
+  hook: Was that quick or what?
+  explain: The speaker wants you to notice how quickly the job was done. You can almost hear them waiting for a cheer.
+  examples:
+    - text: I fixed it before lunch. [How’s that for speed?]
+      from: constructed
+  play: Finish a pretend job in a flash. Ask <i>How’s that for speed?</i> Now try it after moving very slowly.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

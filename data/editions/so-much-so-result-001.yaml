@@ -1,0 +1,39 @@
+id: so-much-so-result-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: So much so that…
+  summary: You can go back to something you’ve just said and show how far it goes.
+  body: How quiet was it? The clock gives you a way to judge. The second so points back to quiet, even across the
+    full stop.
+  examples:
+    - text: The room was quiet. So much so that I could hear the clock upstairs.
+      from: constructed
+    - text: The room was so quiet that I could hear the clock upstairs.
+      from: constructed
+teacher:
+  summary: You can go back to something you’ve just said and show how far it goes.
+  explain: The first version lets the description stand on its own before adding the result. The second builds the
+    degree expression around quiet.
+  examples:
+    - text: The room was quiet. So much so that I could hear the clock upstairs.
+      from: constructed
+  contrasts:
+    - text: The room was so quiet that I could hear the clock upstairs.
+      from: constructed
+  activity: Give the class The trail was muddy. Ask for a telling detail after So much so that… Then combine the two
+    using so muddy that.
+child:
+  hook: How quiet is quiet?
+  explain: How quiet was it? The clock gives you a way to judge. The second so points back to quiet, even across the
+    full stop.
+  examples:
+    - text: The room was quiet. So much so that I could hear the clock upstairs.
+      from: constructed
+  play: Start with The house was quiet. Add So much so that I could hear… Pick the tiniest sound you can think of.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

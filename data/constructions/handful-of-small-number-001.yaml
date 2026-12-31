@@ -1,0 +1,53 @@
+id: handful-of-small-number-001
+name: Small number with <i>a handful of</i>
+pattern: NP[<i>a handful of</i> + plural count expression] on a small-number reading
+type: mixed
+meanings:
+  '1':
+    definition: Presents a number as small in relation to a contextual standard.
+    details: The number need have nothing to do with the size of a hand. In <i>a handful of studies</i> the speaker
+      can be judging how much research is available. With seeds, either a literal measure or a small number may
+      be intended. Plural agreement is possible in the small-number use.
+    examples:
+      - form: Only [a handful of studies] have investigated the role of altering nutrient composition on longevity
+          in rodents.
+        note: The subject takes plural <i>have</i>.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0020231.txt
+            relation: attests
+            bears-on: attestation
+      - form: only [a handful of Democrats] are expected to vote for impeachment on the House floor.
+        note: Plural <i>are</i> with a human group.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_10966.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[A handful of houses] stand on the hill.'
+        note: Constructed illustration.
+      - form: Jo scooped up [a handful of seeds].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: measure-pseudopartitive-001
+    relationship: related-to
+    notes: A literal measure can be as much as one hand holds. The figurative quantity can apply to buildings or
+      years.
+  - id: number-transparent-agreement-001
+    relationship: related-to
+    notes: The plural forms in both examples agree with the number of the embedded noun.
+  - id: positive-paucal-a-001
+    relationship: related-to
+    notes: <i>A few</i> gives another way of reporting a small positive number.
+kind:
+  provisional: true
+  projection:
+    target: An entity too large to hold in a hand can occur in the plural after <i>a handful of</i> with a plural
+      verb.
+    evidence: Both attestations combine abstract or human referents with plural agreement. The seed example is constructed
+      to allow a literal measure.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

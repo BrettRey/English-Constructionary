@@ -1,0 +1,59 @@
+id: the-noun-be-that-001
+name: Framing a claim with <i>the problem is that</i> or <i>the hope is that</i>
+pattern: Subject NP headed by an abstract noun with <i>the</i> + finite <i>be</i> + declarative <i>that</i>-clause.
+type: mixed
+meanings:
+  '1':
+    definition: Labels a proposition before spelling it out, for instance as a difficulty or a desired outcome.
+    details: The same proposition can be presented as a concern or a hope by changing the subject noun. The definite
+      description can be understood from what follows. The clause comes after <i>be</i>. Compare <i>the hope that
+      Jo will win</i>, where the content clause occurs inside the NP. The specificational analysis proposed here
+      need not extend to every noun in the wider pattern.
+    examples:
+      - form: '[The problem is that language legislation frequently creates more problems than it solves.]'
+        note: The speaker presents a generalization as a difficulty.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3862.txt
+            relation: attests
+            bears-on: attestation
+      - form: But [the hope is that the aid will avoid losses that are caused only by irrational panic.]
+        note: The speaker names a desired outcome.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3540.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The hope is that the river will rise.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: specificational-copular-001
+    relationship: related-to
+    notes: The following clause supplies content for a prior description.
+  - id: content-clause-in-np-001
+    relationship: related-to
+    notes: In <i>The hope that the river will rise keeps us going</i>, the content clause belongs with the noun
+      inside the subject.
+  - id: the-thing-is-001
+    relationship: related-to
+    notes: The entry for <i>the thing is, …</i> covers the formula without overt <i>that</i> and leaves the integration
+      of the following clause open.
+kind:
+  provisional: true
+  projection:
+    target: Keeping the clause unchanged while changing the subject noun can reverse the assessment of the same
+      eventuality.
+    evidence: Collins distinguishes semantic groups and the OANC examples show two different labels. The matched
+      comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-nouns-the-n-be-that
+    locator: the N be that
+    relation: discusses
+    bears-on: projection
+    note: The inventory groups examples by the contribution of the noun. Its surface pattern does not settle the
+      copular analysis.

@@ -1,0 +1,40 @@
+id: if-modal-request-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If you could just sign here
+  summary: A speaker can ask you to do something and stop right after naming the action.
+  body: Someone hands you a pen and points at a line. You can sign straight away. With a few more words the speaker
+    could also tell you what your signature would make possible.
+  examples:
+    - text: '[If you could just sign here, please.]'
+      from: constructed
+    - text: '[If you could sign here], we could file this today.'
+      from: constructed
+      note: The speaker tells us what signing would allow.
+teacher:
+  summary: Distinguish a complete request from the opening of a conditional.
+  explain: The first speaker can hand over the pen and wait for action. The second supplies a consequence. Both
+    have <i>you</i> before <i>could</i>. The analysis of any unspoken material remains open.
+  examples:
+    - text: '[If you could just sign here, please.]'
+      from: constructed
+  contrasts:
+    - text: '[If you could sign here], we could file this today.'
+      from: constructed
+      note: The speaker tells us what signing would allow.
+  activity: Act out the first exchange with a paper and pen. Then ask for the same action with <i>Could you</i>
+    and compare word order.
+child:
+  hook: Where should you stand?
+  explain: An usher points to a spot. The usher can stop talking here and you can move right to it.
+  examples:
+    - text: '[If you’ll just stand here, please.]'
+      from: constructed
+  play: Pretend to show people to their seats. Ask a friend to follow you with <i>If you’ll just</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

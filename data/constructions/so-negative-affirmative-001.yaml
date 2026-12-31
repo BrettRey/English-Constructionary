@@ -1,0 +1,59 @@
+id: so-negative-affirmative-001
+name: Affirmative <i>so don’t I</i>
+pattern: Affirmative anchor followed by so + auxiliary with n’t + subject
+type: mixed
+meanings:
+  '1':
+    definition: Adds another person or thing for which the preceding positive claim holds.
+    details: In this eastern New England use, <i>so don’t I</i> can mean <i>I do too</i>. The auxiliary and subject
+      can vary. Wood proposes that the speaker can be challenging an implication that the first case is special.
+      That proposal goes beyond the affirmative interpretation.
+    examples:
+      - form: Yeah, [so don't I].
+        note: The previous speaker plays basketball. The respondent does too.
+        grounds:
+          - source: ygdp-so-dont-i
+            locator: Example (1), reply adapted from Wood (2014)
+            relation: cites
+            bears-on: attestation
+      - form: Sure it’s trendy, but [so aren’t most NYC clubs].
+        note: The speaker counts other clubs as trendy too.
+        grounds:
+          - source: ygdp-so-dont-i
+            locator: Excerpt from example (2a), attributed to Wood (2014)
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: so-neither-inversion-001
+    relationship: related-to
+    notes: With <i>so do I</i> the positive auxiliary matches the preceding affirmative. Here <i>n’t</i> is compatible
+      with the same positive claim.
+  - id: subject-auxiliary-inversion-001
+    relationship: related-to
+    notes: The auxiliary precedes the subject even though the speaker is making a statement.
+grounds:
+  - source: ygdp-so-dont-i
+    locator: Examples (1)–(2) and Needs an affirmative sentence, example (5)
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-so-dont-i
+    locator: Who says this?
+    relation: discusses
+    bears-on: attestation
+    note: Associated especially with eastern New England, with reports elsewhere including Illinois. Speakers
+      unfamiliar with this use may miss the positive reading.
+kind:
+  provisional: true
+  projection:
+    target: An affirmative statement can support this reply. A preceding negative statement does not support the
+      same additive use in the variety described.
+    evidence: Yale compares replies to affirmative and negative statements, and records the pattern with auxiliaries
+      other than <i>do</i>.
+    confidence: medium
+  variation:
+    speaker_variation: Associated especially with eastern New England, with reports elsewhere including Illinois.
+      Speakers unfamiliar with this use may miss the positive reading.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

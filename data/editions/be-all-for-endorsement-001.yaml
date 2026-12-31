@@ -1,0 +1,38 @@
+id: be-all-for-endorsement-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’m all for it
+  summary: The speaker backs an idea wholeheartedly.
+  body: Someone has suggested a rest. You think it’s a great idea and you want everyone to know you’re on board.
+  examples:
+    - text: I’m [all for taking a break].
+      from: constructed
+    - text: The snacks [are all for Jo].
+      from: constructed
+teacher:
+  summary: The speaker backs an idea wholeheartedly.
+  explain: The whole expression signals full support for a proposal. Ask whether the second speaker is endorsing a
+    plan. Try replacing the first expression with <i>strongly in favour of</i>.
+  examples:
+    - text: I’m [all for taking a break].
+      from: constructed
+  contrasts:
+    - text: The snacks [are all for Jo].
+      from: constructed
+  activity: Ask for a proposal and a response beginning <i>I’m all for</i>. Try a noun phrase and then an action ending
+    in <i>ing</i>.
+child:
+  hook: Who wants a break?
+  explain: Someone has suggested a rest. You think it’s a great idea and you want everyone to know you’re on board.
+  examples:
+    - text: I’m [all for taking a break].
+      from: constructed
+  play: Suggest a game. Let someone who really likes the idea answer <i>I’m all for it!</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

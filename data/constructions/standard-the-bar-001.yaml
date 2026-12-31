@@ -1,0 +1,54 @@
+id: standard-the-bar-001
+name: Standards with <i>set</i>, <i>raise</i> or <i>lower the bar</i>
+pattern: <i>Set</i>, <i>raise</i> or <i>lower</i> + <i>the bar</i>, optionally with an indication of the standard
+  or its domain.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a standard for success or inclusion as a height that can be fixed or changed.
+    details: Setting the bar establishes a standard. Raising it makes the standard harder to meet and lowering it
+      makes it easier. A <i>for</i> phrase can specify what is being judged. Compare a physical adjustment to the
+      bar in a jumping event.
+    examples:
+      - form: whether we are [setting the bar too low].
+        note: The level is assessed directly.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0020272.txt
+            relation: attests
+            bears-on: attestation
+      - form: it [raises the bar for all of us]
+        note: The people affected are named.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Testimony_Jul15-2002_d02940t.txt
+            relation: attests
+            bears-on: attestation
+      - form: Drudge has single-handedly [lowered the bar for what constitutes "news."]
+        note: The criterion concerns inclusion in a category.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2282.txt
+            relation: attests
+            bears-on: attestation
+      - form: The judges [raised the bar] for the final.
+        note: Constructed illustration.
+      - form: The coach lowered the bar for the next jump.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: accuracy-on-off-the-mark-001
+    relationship: related-to
+    notes: A bar sets a threshold to meet. A mark can supply a target for accuracy, where overshooting can also be
+      a miss.
+kind:
+  provisional: true
+  projection:
+    target: A performance that once qualified can remain exactly the same yet fail to qualify after someone raises
+      the bar.
+    evidence: OANC attests setting, raising and lowering with standards. The two-round qualification test is a constructed
+      illustration.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

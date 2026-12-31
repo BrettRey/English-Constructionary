@@ -1,0 +1,55 @@
+id: spend-resource-on-001
+name: Resource Use with <i>spend</i> or <i>waste X on Y</i>
+pattern: VP[spend, waste or squander + Od:NP denoting resource + PP[on + NP or gerund-participial clause identifying
+  use]]
+type: mixed
+meanings:
+  '1':
+    definition: Specifies what consumes a resource such as time or money.
+    details: The resource is the object. The <i>on</i> phrase identifies the use to which it is put. <i>Waste</i>
+      and <i>squander</i> add an adverse judgment. A calendar expression in <i>spent the money on Friday</i> can
+      simply date the transaction.
+    examples:
+      - form: '[spend money on finding more uses for Iowa corn products]'
+        note: The search is what the money would support.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4177.txt
+            relation: attests
+            bears-on: attestation
+      - form: they [waste time on endless day trading]
+        note: An activity consumes the resource and the writer criticizes that use.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4403.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [spent the afternoon on the boat repairs].
+        note: Constructed illustration.
+      - form: Jo [spent her savings on the boat repairs].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: spend-time-ing-001
+    relationship: related-to
+    notes: In <i>spent an hour repairing the boat</i>, a clause directly follows the time expression. <i>Spent
+      money on the boat</i> leaves the activity open.
+  - id: go-down-drain-loss-001
+    relationship: related-to
+    notes: <i>Money down the drain</i> can convey waste without specifying the use.
+grounds:
+  - source: cobuild-v-spend
+    locator: Verb list and discussion of the spend group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A nominal target can survive a switch from time to money. With <i>spend</i> alone, either use may
+      be judged worthwhile.
+    evidence: The corpus shows two resources with different targets. The constructed pair controls the target
+      while changing the resource. COBUILD also groups verbs with different evaluations.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

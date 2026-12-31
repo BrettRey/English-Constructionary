@@ -1,0 +1,55 @@
+id: in-genitive-time-001
+name: Time ahead with <i>in a week’s time</i>
+pattern: Temporal PP headed by <i>in</i> with a genitive measure followed by <i>time</i>, on the prospective reading.
+type: mixed
+meanings:
+  '1':
+    definition: Locates an event a measured interval ahead of the relevant starting point.
+    details: The measure gives the distance to an event. <i>Time</i> may be left out in the paraphrase <i>in a
+      week</i>, with the measure then in plain form. A task with a natural endpoint can support a second interpretation,
+      the time required to complete it. The presence of <i>time</i> alone cannot choose between these readings.
+    examples:
+      - form: which is to take place in Belgium and Holland [in two years' time].
+        note: The interval locates the championship.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1760.txt
+            relation: attests
+            bears-on: attestation
+      - form: discussions on the Wye agreement would begin [in about 10 days' time]
+        note: An approximate measure locates a beginning.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31860.txt
+            relation: attests
+            bears-on: attestation
+      - form: most of much-smaller Menorca can be seen [in a week’s time].
+        note: Comparison. A reading about the time needed for sightseeing is available.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: The play opens [in a week’s time].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: measure-genitive-001
+    relationship: related-to
+    notes: The genitive measure combines with <i>time</i> here. The surrounding PP provides a temporal location
+      on this reading.
+  - id: in-duration-completion-001
+    relationship: related-to
+    notes: With a task, the same span can give a time to completion. The reading with a starting event is useful
+      for comparison.
+kind:
+  provisional: true
+  projection:
+    target: Pairing the expression with <i>begin</i> allows a delay before onset even when the duration of the
+      activity is unknown.
+    evidence: The discussions example locates a beginning. The sightseeing example illustrates why a completion
+      reading must also be considered.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

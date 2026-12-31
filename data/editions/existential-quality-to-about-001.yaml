@@ -1,0 +1,41 @@
+id: existential-quality-to-about-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s a quiet charm about the station
+  summary: You can describe a place by naming a quality you sense there.
+  body: The old station feels charming. In the second example someone wrote a book about the station. We have
+    learned the topic of the book and still know very little about the station itself.
+  examples:
+    - text: '[There’s a quiet charm about the old station.]'
+      from: entry
+    - text: There’s a book about the old station.
+      from: constructed
+teacher:
+  summary: Introduces a feature as discernible in a person, thing or situation.
+  explain: Try a description beginning <i>The old station is…</i> The first example suggests <i>charming</i>.
+    The second gives only the topic of a book. Compare <i>There’s a logic to this arrangement</i> without assuming
+    that either preposition fits every noun.
+  examples:
+    - text: '[There’s a quiet charm about the old station.]'
+      from: entry
+  contrasts:
+    - text: There’s a book about the old station.
+      from: constructed
+  activity: Give pairs a place and a feeling. Ask them to describe the place first with an adjective and then
+    with <i>There’s a… about</i>. Contrast an object such as a book on the same topic.
+child:
+  hook: How does the old station feel?
+  explain: A place can make you feel calm or curious. You can say <i>There’s a quiet charm about it</i> when you
+    like its gentle feel.
+  examples:
+    - text: '[There’s a quiet charm about the old station.]'
+      from: entry
+  play: Pick a place in a story. Give it a feeling with <i>There’s a mystery about this place</i> or <i>There’s
+    a calm about it</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

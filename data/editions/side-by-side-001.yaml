@@ -1,0 +1,38 @@
+id: side-by-side-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Side by side
+  summary: You can put two pictures next to each other and see both at once.
+  body: Put one picture next to the other and you can look at both together. Now check the album a page at a time.
+    The words either side of <i>by</i> make a big difference.
+  examples:
+    - text: Lay the pictures [side by side].
+      from: entry
+    - text: Check the album [page by page].
+      from: entry
+teacher:
+  summary: You can put two pictures next to each other and see both at once.
+  explain: The first instruction specifies a resulting position. The second breaks an activity into steps. The spatial
+    expression can also describe arrangements that coexist, as in <i>Both systems operate side by side</i>.
+  examples:
+    - text: Lay the pictures [side by side].
+      from: entry
+  contrasts:
+    - text: Check the album [page by page].
+      from: entry
+  activity: Give pairs picture cards and a booklet. Ask them to follow both instructions and identify the one that
+    could be illustrated with a single still picture of the result.
+child:
+  hook: Can you see both pictures at once?
+  explain: Put the pictures next to each other. You can look from one to the other without turning a page.
+  examples:
+    - text: Lay the pictures [side by side].
+      from: entry
+  play: Draw a cat and a dog side by side. Ask a friend to add another animal beside them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

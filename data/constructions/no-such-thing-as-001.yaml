@@ -1,0 +1,46 @@
+id: no-such-thing-as-001
+name: Denying a category with <i>no such thing as</i>
+pattern: Existential <i>there</i> + form of <i>be</i> + <i>no such thing as</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Denies that anything qualifies as a member of the proposed kind or that the named phenomenon
+      exists.
+    details: The expression after <i>as</i> identifies the disputed kind. A modifier can be crucial. Denying
+      an absolutely risk-free strategy leaves room for strategies with risks. A question can put the whole denial
+      up for discussion.
+    examples:
+      - form: But [there is no such thing as an absolutely risk-free investment strategy].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1908.txt
+            relation: attests
+            bears-on: attestation
+      - form: Does that mean [there's no such thing as planned obsolescence]?
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36534.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s no such thing as a perfect map.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: related-to
+    notes: The existential pattern here has a fixed sequence that introduces the description being challenged.
+  - id: such-as-exemplification-001
+    relationship: related-to
+    notes: In <i>pets such as cats</i>, cats supply an example. In <i>no such thing as a perfect pet</i>, the
+      kind itself is at issue.
+kind:
+  provisional: true
+  projection:
+    target: Removing a restrictive modifier from the description can turn a narrow denial into a much broader
+      one. A local report of absence need not call the kind into question.
+    evidence: One OANC example challenges a tightly specified kind. The second embeds the denial in a question.
+      The local contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

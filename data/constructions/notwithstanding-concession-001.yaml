@@ -1,0 +1,54 @@
+id: notwithstanding-concession-001
+name: Concession before or after an NP with <i>notwithstanding</i>
+pattern: Concessive adjunct with <i>notwithstanding</i> + NP or NP + <i>notwithstanding</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a consideration as insufficient to overturn the main point.
+    details: The preposition can follow the nominal expression it goes with. Compare <i>the delay notwithstanding</i>
+      and <i>notwithstanding the delay</i>. The order inside the adjunct is a separate matter from where the whole
+      adjunct occurs. This entry concerns the concessive reading.
+    examples:
+      - form: '[Notwithstanding this], all the old rubbish is repeated.'
+        note: The preposition precedes a pronoun that refers back.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[All that notwithstanding], the interesting thing about the Greenspan resignation rumor was that
+          it raised an obvious question'
+        note: The preposition follows the words that refer back.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3400.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[opponents'' concerns notwithstanding].'
+        note: The postposed version occurs at the end of a sentence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2664.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The delay notwithstanding], we caught the show.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: for-all-concession-001
+    relationship: related-to
+    notes: A counterconsideration can also occur in a phrase beginning with <i>for all</i>.
+  - id: although-concessive-001
+    relationship: related-to
+    notes: An <i>although</i> clause can make the circumstance explicit as a predication.
+kind:
+  provisional: true
+  projection:
+    target: Reversing the relative order of the preposition and a short NP can preserve the concessive reading
+      without moving the whole adjunct.
+    evidence: OANC attests both orders and more than one position for the postposed version. The matched delay
+      examples test whether the meaning survives the change.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

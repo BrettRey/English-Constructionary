@@ -1,0 +1,54 @@
+id: preference-would-as-soon-001
+name: Preference with <i>would just as soon</i>
+pattern: <i>would</i> + optional <i>just</i> + <i>as soon</i> + plain-form VP, with an alternative optionally introduced
+  by <i>as</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an option as at least as welcome as an alternative, sometimes conveying a preference for
+      it.
+    details: The alternatives can be left to context. <i>I’d just as soon wait</i> can favour waiting over going ahead,
+      with no reference to how soon the wait begins. In an overt comparison the two options can be equally acceptable.
+      This entry focuses on the plain-form complement.
+    examples:
+      - form: aspects of our history that most Americans [would just as soon forget].
+        note: The preference concerns what to forget.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3012.txt
+            relation: attests
+            bears-on: attestation
+      - form: most well-mannered people [would just as soon not have to hear about it]
+        note: The preferred option is expressed negatively.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_11053.txt
+            relation: attests
+            bears-on: attestation
+      - form: He [would as soon break an opponent's arm as let him submit].
+        note: The alternative appears in a second <i>as</i> phrase.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3460.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [would just as soon wait].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: preference-would-rather-001
+    relationship: related-to
+    notes: <i>Would rather</i> can favour one option outright.
+  - id: modal-as-well-001
+    relationship: related-to
+    notes: <i>Might as well</i> can propose a practical choice without expressing a preference.
+kind:
+  provisional: true
+  projection:
+    target: A request for the alternative can be relevant even where a question about timing would miss the point.
+    evidence: OANC illustrates both an expressed alternative and a preference left to context. Whether the first option
+      is favoured over the second depends on interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

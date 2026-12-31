@@ -1,0 +1,37 @@
+id: as-soon-as-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: As soon as I arrive
+  summary: One event tells you when to expect the next one.
+  body: Expect my call when I get there, with little delay. In the second example I could call before I even reach
+    the station. Arrival sets a deadline in that version.
+  examples:
+    - text: I’ll call [as soon as I arrive].
+      from: entry
+    - text: I’ll have called [by the time I arrive].
+      from: constructed
+teacher:
+  summary: Compare a trigger with a deadline.
+  explain: The present form <i>arrive</i> can refer to the future in both adjuncts. The first promise links the start
+    of the call to arrival. The second allows an earlier call. Discuss what counts as prompt when a phone has no signal.
+  examples:
+    - text: I’ll call [as soon as I arrive].
+      from: entry
+  contrasts:
+    - text: I’ll have called [by the time I arrive].
+      from: constructed
+  activity: Draw the station on a travel timeline. Ask learners to place a call that would keep each promise.
+child:
+  hook: When will the phone ring?
+  explain: Your friend promises to call as soon as the train arrives. Listen for the ring when the train gets in.
+  examples:
+    - text: I’ll call [as soon as I arrive].
+      from: entry
+  play: Pretend to be a train. Have a friend wave as soon as you reach the station.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

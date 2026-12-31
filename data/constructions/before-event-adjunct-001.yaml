@@ -1,0 +1,62 @@
+id: before-event-adjunct-001
+name: An earlier event with <i>before</i> + clause
+pattern: Temporal adjunct with <i>before</i> followed by a finite clause, preceding or following the main clause.
+type: mixed
+meanings:
+  '1':
+    definition: Locates the main situation earlier than a second event or the point where it could have happened.
+    details: The second event can be part of an actual sequence. In <i>She waved before the train left</i> the
+      departure can be taken for granted. In <i>She stopped the timer before it reached zero</i> the stopping
+      can prevent the second event. A delay can also postpone an event without ruling it out. The choice of predicate
+      and context matter. No special sense of <i>before</i> meaning prevention is assumed.
+    examples:
+      - form: He had lunch with one of his pals from Williams, Johnny Davis, class of '33, who got him a job as
+          a dishwasher at Sigma Chi, days [before he went into the hospital].
+        note: The writer locates a lunch relative to a hospital stay.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_37576.txt
+            relation: attests
+            bears-on: attestation
+      - form: This provision was repealed the next year, [before it could take effect].
+        note: Repeal blocks the provision from coming into force.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1037.txt
+            relation: attests
+            bears-on: attestation
+      - form: But my pager went off [before I could start].
+        note: An interruption leaves open whether the person started later.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2673.txt
+            relation: attests
+            bears-on: attestation
+      - form: She stopped the timer [before it reached zero].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: by-the-time-boundary-001
+    relationship: related-to
+    notes: A reference boundary can locate a state already holding at that time. Here the projected second event
+      need never happen.
+  - id: until-time-boundary-001
+    relationship: related-to
+    notes: <i>Until</i> can describe continuation up to a limit. <i>Before</i> can simply order two events.
+grounds:
+  - source: egt-before
+    locator: Before as a conjunction, including the discussion of events that may fail to happen
+    relation: discusses
+    bears-on: projection
+    note: Illustrates temporal ordering and cases where the event introduced by <i>before</i> may never occur.
+kind:
+  provisional: true
+  projection:
+    target: A listener can follow a report about stopping the timer with <i>So it never reached zero?</i> without
+      challenging the report. A simple account of two completed events supports a different inference.
+    evidence: The OANC passages illustrate an actual sequence, a blocked event and an interruption. Cambridge
+      discusses non-occurrence. The contribution of the predicate is a proposed explanation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

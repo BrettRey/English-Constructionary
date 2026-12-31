@@ -1,0 +1,50 @@
+id: outline-shaped-adjective-001
+name: Shape with <i>-shaped</i>
+pattern: Adj[noun base or letter name + <i>shaped</i>], as in <i>horseshoe-shaped</i> and <i>L-shaped</i>
+type: morphological
+meanings:
+  '1':
+    definition: Uses a familiar object or symbol as a model for the outline or arrangement of something else.
+    details: The first element can evoke a conventional outline, such as the outline of a heart on a card. A description
+      of shape can be true without anyone having deliberately shaped the object. A letter can supply the model even
+      when no lettering appears on the object.
+    examples:
+      - form: fronted by a vast [horseshoe-shaped] courtyard.
+        note: A familiar object supplies the ground plan.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: Put bolt into [L-shaped] part.
+        note: An instruction quoted in Verbatim uses a letter to identify a part.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: We paddled around an [L-shaped] lake.
+        note: Constructed illustration.
+      - form: We paddled around a [horseshoe-shaped] lake.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: resemblance-like-adjective-001
+    relationship: related-to
+    notes: <i>Star-like</i> can describe brightness or prestige. <i>Star-shaped</i> selects shape as the relevant
+      feature.
+  - id: adjectival-passive-001
+    relationship: related-to
+    notes: A description of the resulting shape is compatible with a natural formation. No event or agent need be
+      identified.
+kind:
+  provisional: true
+  projection:
+    target: The description can be evaluated from a drawing of the object’s outline without deciding what the object
+      is made of or how it came about.
+    evidence: The courtyard and the part attest different sources for a shape. The lake example tests whether intentional
+      shaping is required.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

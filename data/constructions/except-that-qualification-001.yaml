@@ -1,0 +1,46 @@
+id: except-that-qualification-001
+name: A qualifying detail with <i>except that</i>
+pattern: An assessment or description followed by <i>except that</i> + finite declarative clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a point on which an otherwise applicable description needs adjusting.
+    details: A comparison can hold in most respects and be qualified in one. The exception can also be the one
+      assertion available after a broad negative claim. Compare <i>I took everything except that bag</i>, where
+      <i>that</i> goes with a noun.
+    examples:
+      - form: virtually all the same information, [except that the Post missed the Gore-pro bono tidbit].
+        note: A detail distinguishes the coverage.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_422.txt
+            relation: attests
+            bears-on: attestation
+      - form: Nothing very significant can be said about taxes in general, [except that hardly anyone likes them].
+        note: A proposition is singled out after a negative generalization.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2350.txt
+            relation: attests
+            bears-on: attestation
+      - form: The coats are alike, [except that mine has bigger buttons].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: unless-exceptive-conditional-001
+    relationship: related-to
+    notes: <i>Unless</i> can make an exception conditional. Here a specific qualification is given as holding.
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: Both qualify a previous point. <i>Except that</i> can say precisely where a comparison fails.
+kind:
+  provisional: true
+  projection:
+    target: In a comparison the listener can retain the shared description while replacing just the feature singled
+      out by the clause.
+    evidence: The OANC examples show qualification of a comparison and an exception to a generalization. Their
+      grouping is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

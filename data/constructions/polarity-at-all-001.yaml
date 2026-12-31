@@ -1,0 +1,51 @@
+id: polarity-at-all-001
+name: Polarity-sensitive <i>at all</i>
+pattern: <i>At all</i> in the scope of a negative or in a question, associated with an amount, degree or occurrence.
+type: mixed
+meanings:
+  '1':
+    definition: Extends consideration down to the smallest relevant amount or to the very occurrence of something.
+    details: In <i>It didn’t hurt at all</i>, even slight pain is denied. In <i>Did it hurt at all?</i> the
+      speaker asks whether there was any pain. The question supplies the environment for the expression without
+      supplying a negative answer. In <i>look at all the maps</i>, <i>all</i> belongs with the maps.
+    examples:
+      - form: I didn't like it [at all].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3577.txt
+            relation: attests
+            bears-on: attestation
+      - form: They wore no makeup [at all].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3104.txt
+            relation: attests
+            bears-on: attestation
+      - form: But why is that number growing [at all]?
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2103.txt
+            relation: attests
+            bears-on: attestation
+      - form: Did it hurt [at all]?
+        note: Constructed illustration.
+relatedConstructions:
+  - id: negative-polarity-ever-001
+    relationship: related-to
+    notes: A question can license either expression. <i>Ever</i> asks about occasions in <i>Has it ever hurt?</i>.
+  - id: if-at-all-001
+    relationship: related-to
+    notes: Supplementary <i>if at all</i> can reopen the question of occurrence after a specification such as
+      <i>slowly</i>.
+kind:
+  provisional: true
+  projection:
+    target: A report of slight pain can answer the question affirmatively but conflicts with the negative statement
+      on the same scale.
+    evidence: The OANC examples include verbal negation, a negative NP and a question about occurrence. The
+      matched pain examples test the degree reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

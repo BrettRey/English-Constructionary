@@ -1,0 +1,48 @@
+id: approximate-adjective-ish-001
+name: Qualified description with adjective + <i>-ish</i>
+pattern: Adj[gradable adjective base + <i>-ish</i>], as in <i>longish</i> and <i>brownish</i>
+type: morphological
+meanings:
+  '1':
+    definition: Presents a property as holding to some extent or as a rough fit for a description.
+    details: With a length adjective, the speaker can offer a qualified assessment relative to a contextual norm.
+      With a colour adjective the shade can approach the colour named. No fixed numerical adjustment applies to
+      both. Other bases, such as nouns or numerals, are outside this entry.
+    examples:
+      - form: drafted a [longish] letter of apology
+        note: Length is assessed against an unstated standard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3561.txt
+            relation: attests
+            bears-on: attestation
+      - form: dry, [brownish], stalky, weedy brush
+        note: The writer gives an approximate colour.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: We went for a [longish] walk.
+        note: Constructed illustration.
+      - form: We went for a [long] walk.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: adjective-001
+    relationship: related-to
+    notes: The output can modify a noun, just as the base adjective can.
+  - id: degree-001
+    relationship: related-to
+    notes: A speaker can qualify a property without supplying a scale measurement.
+kind:
+  provisional: true
+  projection:
+    target: With a suitable new base, the listener can recover a property while the precise extent of the property
+      remains open.
+    evidence: The cited descriptions give a length judgment and a colour judgment. The controlled contrast with
+      the unmodified adjective is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

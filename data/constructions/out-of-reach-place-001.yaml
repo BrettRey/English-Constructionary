@@ -1,0 +1,47 @@
+id: out-of-reach-place-001
+name: Physical access with <i>out of reach</i>
+pattern: <i>Out of reach</i>, optionally followed by <i>of</i> + NP identifying who or what could reach the target.
+type: mixed
+meanings:
+  '1':
+    definition: Places a target beyond the distance someone or something can reach in the circumstances.
+    details: The reference point is a capacity for reaching. What is out of reach of a seated person may be close
+      enough for someone standing beside them. Context may supply the person, as in <i>It was just out of reach</i>.
+      Here the question is one of physical access. The use for an unaffordable purchase is left aside.
+    examples:
+      - form: just [out of reach of kids playing stickball].
+        note: The players are the reference group.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cuba-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: spills a cup of water just [out of reach of a very thirsty Brasco] on the floor of his cell.
+        note: The position is specified relative to the person who wants the water.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_8929.txt
+            relation: attests
+            bears-on: attestation
+      - form: The toy was [out of reach of the cat].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: within-distance-of-001
+    relationship: related-to
+    notes: A stated distance sets a shared limit in <i>within a metre of</i>. Reach can vary from one person to
+      another.
+  - id: next-to-adjacency-001
+    relationship: related-to
+    notes: A target can be beside someone and still out of reach, for instance on a high shelf.
+kind:
+  provisional: true
+  projection:
+    target: Changing who is trying to reach a target can change whether <i>out of reach</i> applies while the
+      target stays in place.
+    evidence: Both uses specify a person or group after <i>of</i>. Changing the person while holding the location
+      fixed is a proposed diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

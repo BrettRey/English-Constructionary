@@ -1,0 +1,39 @@
+id: would-you-mind-request-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Would you mind holding the gate?
+  summary: Two replies that sound like opposites can both mean someone will help.
+  body: <i>No, not at all</i> means the listener has no objection. <i>Sure</i> can mean they’ll hold the gate. Watch
+    what they do next.
+  examples:
+    - text: “[Would you mind holding the gate?]” “No, not at all. Go ahead.”
+      from: entry
+    - text: “Would you mind holding the gate?” “Sure, I’ll hold it.”
+      from: constructed
+teacher:
+  summary: Asks the listener to do something by raising the possibility of an objection.
+  explain: After <i>mind</i>, use a gerund-participial clause for the action requested of the listener. Separate the
+    question about an objection from the practical request. Try a reply that says exactly what you’ll do.
+  examples:
+    - text: “[Would you mind holding the gate?]” “No, not at all. Go ahead.”
+      from: entry
+  contrasts:
+    - text: “Would you mind holding the gate?” “Sure, I’ll hold it.”
+      from: constructed
+  activity: Give pairs a gate to hold or a chair to move. Act out two ways of accepting the same request, once beginning
+    with <i>No</i> and once with <i>Sure</i>.
+child:
+  hook: Will someone hold the gate?
+  explain: <i>No, not at all</i> can mean <i>I don’t mind helping</i>. The listener can hold the gate open for you.
+  examples:
+    - text: “[Would you mind holding the gate?]” “No, not at all. Go ahead.”
+      from: entry
+  play: Ask a friend to pass a pencil with <i>Would you mind passing…?</i> Let them answer with words and an action.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

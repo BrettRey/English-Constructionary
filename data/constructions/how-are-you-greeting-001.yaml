@@ -1,0 +1,47 @@
+id: how-are-you-greeting-001
+name: Opening an exchange with <i>How are you?</i>
+pattern: <i>How are you?</i> or <i>How are you doing?</i> in a greeting sequence.
+type: pragmatic
+meanings:
+  '1':
+    definition: Greets a person by asking how they are getting on.
+    details: The greeting can accompany <i>hi</i> or a term of address. A brief friendly return can suffice, and
+      a fuller answer about well-being is possible. The same form later in a conversation can ask specifically
+      about recovery or progress. The introductory formula <i>How do you do?</i> needs separate treatment.
+    examples:
+      - form: Hi, Cyril. [How are you, love?]
+        note: A greeting in fiction with a name before the question and a term of address inside it.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: Hi, [how are you doing?]
+        note: An interviewee describes the greeting expected before an interviewer’s first task. This greeting
+          is imagined in the account.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/6/Article247_773.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Hi, Jo. [How are you?]” “Fine, thanks. And you?”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: question-001
+    relationship: related-to
+    notes: A question about well-being can also be a social opening. Its position in the exchange matters.
+  - id: vocative-001
+    relationship: related-to
+    notes: A name or a term of address can help identify the person being greeted.
+kind:
+  provisional: true
+  projection:
+    target: A brief reply and return question can complete the opening. Later in the conversation the same wording
+      can invite a detailed update.
+    evidence: The two OANC passages pair a greeting with <i>hi</i>. The brief return and the later recovery inquiry
+      are constructed contrasts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

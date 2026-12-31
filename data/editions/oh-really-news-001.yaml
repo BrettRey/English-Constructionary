@@ -1,0 +1,40 @@
+id: oh-really-news-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Oh, really?
+  summary: Show that you’ve heard some news and leave room for more.
+  body: When you say <i>Oh, really?</i>, the builder might tell you how the canoe came together. If you ask
+    <i>You built a what?</i>, you’ve picked out the part you want to hear again. Your voice can also make <i>Oh,
+    really?</i> sound doubtful.
+  examples:
+    - text: “I built a canoe.” “[Oh, really?]” “My aunt helped me cut the wood.”
+      from: entry
+    - text: “I built a canoe.” “You built a what?” “A canoe.”
+      from: constructed
+teacher:
+  summary: Treats what someone has said as news and gives them an opening to confirm it or tell more.
+  explain: Compare how the story proceeds after each response. A listener who says <i>Oh, really?</i> might
+    be interested or doubtful. Ask what the speaker could hear in the listener’s voice.
+  examples:
+    - text: “I built a canoe.” “[Oh, really?]” “My aunt helped me cut the wood.”
+      from: entry
+  contrasts:
+    - text: “I built a canoe.” “You built a what?” “A canoe.”
+      from: constructed
+  activity: Try the exchange with an eager voice and a doubtful voice. Ask a partner to supply a follow-up
+    that fits each reading.
+child:
+  hook: How did they build a canoe?
+  explain: A friend tells you about building a canoe. You say <i>Oh, really?</i> and your friend tells you
+    who helped.
+  examples:
+    - text: “I built a canoe.” “[Oh, really?]” “My aunt helped me cut the wood.”
+      from: entry
+  play: Share some news. Have a friend say <i>Oh, really?</i> and add a detail to your story.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,52 @@
+id: the-thing-is-001
+name: Introducing a key consideration with <i>the thing is, …</i>
+pattern: The thing is followed by a finite declarative clause without overt that, with or without a written comma.
+type: mixed
+meanings:
+  '1':
+    definition: Directs attention to a consideration the listener needs in order to understand the speaker’s position.
+    details: The speaker may be explaining a difficulty or raising an objection. The listener need have no particular
+      object in mind for <i>the thing</i>. Compare <i>The thing is broken</i> about an identifiable object. Whether
+      the following clause is integrated into a specifying construction or follows a separate discourse formula
+      is left open.
+    examples:
+      - form: '[The thing is, we''ve become closer]'
+        note: The writer has just described a friendship and now introduces a complication. The passage continues
+          with a further coordinated clause.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56449.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the thing is I don''t know how I can pick one or the other as maid of honor].'
+        note: The difficulty follows without a comma after <i>is</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73377.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’d love to come. [The thing is, my train leaves early].
+        note: Constructed illustration.
+      - form: I found the old clock. [The thing is broken].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: specificational-copular-001
+    relationship: related-to
+    notes: A specifying reading would take the clause to supply the content of a general description. The comma
+      alone cannot settle that analysis.
+  - id: there-one-problem-001
+    relationship: related-to
+    notes: Both can prepare for a complication, but <i>the thing is</i> leaves the character of the consideration
+      less explicit.
+kind:
+  provisional: true
+  projection:
+    target: In the discourse use the listener can ask why the following fact matters without needing to identify
+      a prior entity called <i>the thing</i>.
+    evidence: The two OANC letters introduce complications, with different punctuation. They offer no direct evidence
+      of the spoken phrasing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

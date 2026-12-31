@@ -1,0 +1,54 @@
+id: at-genitive-best-001
+name: A personal or local extreme with <i>at one’s best</i> and <i>at one’s worst</i>
+pattern: PP[<i>at</i> + dependent genitive + <i>best</i> or <i>worst</i>], with the genitive identifying the bearer
+  of the property.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone or something in an especially good or bad state relative to their own range.
+    details: The comparison can be among occasions, conditions or manifestations of the same individual or activity.
+      In <i>see the desert at its best</i>, <i>its</i> picks out the desert, the object of <i>see</i>. The genitive
+      need not refer to the subject. Being at one’s best does not guarantee outranking a rival.
+    examples:
+      - form: To see the desert [at its best], go out at dawn and at sunset.
+        note: The desert is what the visitor will see.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIndia.txt
+            relation: attests
+            bears-on: attestation
+      - form: Snorkelling is [at its best] off cliffs and near rocks.
+        note: Location supplies a favourable condition.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/CostaBlanca-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At their best], they strengthen their cities; [at their worst], they exploit them.'
+        note: Two evaluations of the same group.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2368.txt
+            relation: attests
+            bears-on: attestation
+      - form: I saw you [at your best] today.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-genitive-superlative-001
+    relationship: related-to
+    notes: Compare subject-linked <i>tried our hardest</i>. The separate PP pattern can track an object.
+  - id: at-best-at-worst-001
+    relationship: related-to
+    notes: Without a genitive, <i>at best</i> can limit how favourable an assessment the speaker will allow.
+kind:
+  provisional: true
+  projection:
+    target: The bearer identified by the genitive can be the object of a perception verb, and no ranking against other
+      individuals is required.
+    evidence: The desert and snorkelling examples illustrate different links to the genitive. The contrast between
+      a personal peak and victory is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: by-any-chance-question-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is this your scarf by any chance?
+  summary: A small addition lets you offer a guess tentatively.
+  body: You’ve found a scarf and you think you might know who owns it. <i>By any chance</i> lets you try out your
+    guess. The other person can simply name the owner. In <i>We met by chance</i>, you’re describing a meeting that
+    happened by accident.
+  examples:
+    - text: “Is this your scarf [by any chance]?” “No, it’s Jo’s.”
+      from: entry
+    - text: “We met by chance at the pool.”
+      from: constructed
+teacher:
+  summary: Presents a possibility for the listener to check while leaving its truth uncertain.
+  explain: Try <i>Is this by any chance your scarf?</i> as well. Both questions ask about ownership. Compare an accidental
+    meeting, where <i>by chance</i> tells us how the meeting came about.
+  examples:
+    - text: “Is this your scarf [by any chance]?” “No, it’s Jo’s.”
+      from: entry
+  contrasts:
+    - text: “We met by chance at the pool.”
+      from: constructed
+  activity: Put a familiar object on a desk. Guess its owner and ask for confirmation. Move <i>by any chance</i> to
+    another position, then leave it out. Discuss what stays the same.
+child:
+  hook: Whose scarf is this?
+  explain: You have a guess about the owner. Adding <i>by any chance</i> lets you ask when you’re unsure.
+  examples:
+    - text: “Is this your scarf [by any chance]?” “No, it’s Jo’s.”
+      from: entry
+  play: Pretend you found a hat. Try asking a friend if it’s theirs with <i>by any chance</i> at the end.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

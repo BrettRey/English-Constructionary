@@ -1,0 +1,41 @@
+id: posthead-relevance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The person concerned
+  summary: Word order can help distinguish being involved from feeling worried.
+  body: The office sends the letter to the person the matter is about. That person may be perfectly calm. A concerned
+    parent, on the other hand, may be anxious about the delay.
+  examples:
+    - text: The letter goes to the [person concerned].
+      from: entry
+    - text: A [concerned parent] called the office.
+      from: constructed
+teacher:
+  summary: Ask who is involved and who is worried.
+  explain: Post-head <i>concerned</i> can identify the person at issue. The pre-head example suggests anxiety. Compare
+    <i>the time available</i>, where an occasion or a task can give us the context. The account leaves open how far
+    the grouping extends beyond examples with <i>the</i>.
+  examples:
+    - text: The letter goes to the [person concerned].
+      from: entry
+  contrasts:
+    - text: A [concerned parent] called the office.
+      from: constructed
+  activity: Give students a story about a child who wins a prize and a parent who worries about the ceremony. Ask
+    who each description could pick out.
+child:
+  hook: Who gets the letter?
+  explain: A letter about a prize should reach the person who won it. That’s the person concerned. The winner might
+    be very happy.
+  examples:
+    - text: The letter goes to the [person concerned].
+      from: entry
+  play: Invent a note about a lost toy. Decide who the person concerned would be.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

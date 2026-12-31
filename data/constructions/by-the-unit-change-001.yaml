@@ -1,0 +1,52 @@
+id: by-the-unit-change-001
+name: Progressive change with <i>by the minute</i> or <i>by the day</i>
+pattern: Expression of continuing change with <i>by the</i> + singular time unit.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a change as proceeding with each successive interval.
+    details: A comparative expression such as <i>getting darker</i> can give the direction of change. The time
+      unit makes the progression salient. The speaker need not be taking measurements at exact intervals. Compare
+      <i>by two degrees</i>, which measures the amount of change.
+    examples:
+      - form: a country getting grayer [by the minute].
+        note: The change is described on a very short timescale.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_635.txt
+            relation: attests
+            bears-on: attestation
+      - form: looking loonier [by the day]
+        note: A day supplies the interval.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36764.txt
+            relation: attests
+            bears-on: attestation
+      - form: anyone owning land becoming richer [by the minute].
+        note: The phrase accompanies a comparative with <i>becoming</i>.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryJapan.txt
+            relation: attests
+            bears-on: attestation
+      - form: The room was getting colder [by the minute].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: scalar-change-by-measure-001
+    relationship: related-to
+    notes: A differential gives the magnitude of change. This time expression leaves the magnitude open.
+  - id: by-the-unit-charge-001
+    relationship: related-to
+    notes: A charging unit and a progression interval can have exactly the same wording.
+kind:
+  provisional: true
+  projection:
+    target: A person can report a room getting colder <i>by the minute</i> without being able to say by how much.
+    evidence: Comparatives in the examples indicate direction. The proposal that precise interval readings are
+      optional is illustrated by the constructed temperature contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

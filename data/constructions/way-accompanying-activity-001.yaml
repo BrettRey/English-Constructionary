@@ -1,0 +1,61 @@
+id: way-accompanying-activity-001
+name: An accompanying activity in <i>one’s way</i> motion
+pattern: V + direct object NP with a genitive determiner linked to the mover and head <i>way</i> + route or
+  destination PP.
+type: mixed
+meanings:
+  '1':
+    definition: Describes progress along a route by highlighting something the mover does along the way.
+    details: The activity can occupy the journey without helping the mover advance. A streetcar can clang because
+      it is moving. The noise need play no role in propulsion. A verb that describes how a person clears a passage
+      gives a different reading. Whether the accompaniment reading needs a separate entry or a further meaning
+      of the existing motion pattern is open.
+    examples:
+      - form: restored 1920s street-cars [clang their way along Istiklal Caddesi]
+        note: The streetcars move along the street and make a sound.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIstanbul.txt
+            relation: attests
+            bears-on: attestation
+      - form: He wore outrageous clothes and [quipped his way across the States].
+        note: The trip provides a setting for a succession of remarks.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1864.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [hummed our way along the path].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: way-motion-001
+    relationship: related-to
+    notes: The same object and directional complement occur in <i>elbowed her way to the exit</i>, where the
+      action can make progress possible.
+  - id: path-complement-001
+    relationship: related-to
+    notes: In <i>along the path</i> the PP identifies the route. The verb <i>hum</i> on its own need not describe
+      travel.
+grounds:
+  - source: fillmore-lee-goldman-rhomieux-2012
+    locator: §4.11, opening discussion before (67)
+    relation: discusses
+    bears-on: projection
+    note: Distinguishes accompaniment from activities that enable progress and verbs with a support function.
+  - source: lee-goldman-petruck-2018
+    locator: §5, p. 33, (13)
+    relation: discusses
+    bears-on: projection
+    note: Illustrates the motion interpretation with a verb of sound production.
+kind:
+  provisional: true
+  projection:
+    target: The route can remain the same if the traveller falls silent partway through. By contrast, abandoning
+      an action that clears the route can block further progress.
+    evidence: The sources distinguish an accompanying activity from a means. The corpus supplies a sound-producing
+      vehicle and a traveller making remarks. The test involving silence is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

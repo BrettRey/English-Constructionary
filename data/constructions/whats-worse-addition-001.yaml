@@ -1,0 +1,48 @@
+id: whats-worse-addition-001
+name: Adverse addition with <i>what’s worse</i>
+pattern: Supplementary <i>what is worse</i> or <i>what’s worse</i> introducing an additional point.
+type: pragmatic
+meanings:
+  '1':
+    definition: Adds a point that the speaker presents as more troubling than an earlier one.
+    details: The speaker supplies the next point and an assessment of its seriousness. An independent question
+      such as <i>What’s worse, a delay or a cancellation?</i> leaves that ranking open. A supplementary fused
+      relative analysis is plausible by analogy with <i>what’s more</i>. The category of the predicative expression
+      <i>worse</i> requires separate assessment.
+    examples:
+      - form: '[What''s worse], I think I''m falling in love with my neighbor.'
+        note: The writer introduces a further complication.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/52/ArticleIP_46585.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[what is worse]--believing that its shattered hopes cannot be restored'
+        note: The full form introduces a final item in a list of adverse descriptions.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68146.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bus was late. [What’s worse], it went straight past us.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: whats-more-001
+    relationship: related-to
+    notes: Both add a point. <i>What’s worse</i> also ranks it unfavourably.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: The question reading asks the listener to supply a value for <i>what</i>. The supplementary use introduces
+      the speaker’s own assessment.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can continue directly with the further difficulty without waiting for a comparison from
+      the listener.
+    evidence: Both written forms introduce the next difficulty. The proposed analogy with the syntax of <i>what’s
+      more</i> is tentative.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

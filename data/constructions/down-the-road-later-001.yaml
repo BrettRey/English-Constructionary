@@ -1,0 +1,64 @@
+id: down-the-road-later-001
+name: Later developments with <i>down the road</i> or <i>down the line</i>
+pattern: Temporal <i>down the road</i> or <i>down the line</i>, optionally preceded by a distance in time or an expression
+  such as <i>further</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Places something at a later stage relative to the point under discussion.
+    details: The stage may be left vague. A phrase such as <i>six months</i> can specify the interval. In a narrative
+      the reference point can belong to the story. Contrast a physical route in <i>We walked down the road</i> and
+      a string spanning two constituents in <i>struck down the line item veto</i>.
+    examples:
+      - form: a company's hard line will pay off in lower costs [down the road].
+        note: The expected saving is a later consequence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2644.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Six months down the road], you can ask for all the post offices you want.'
+        note: The interval is explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2266.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[somewhere down the line] you''ll want to sell it'
+        note: The future sale is left undated.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2639.txt
+            relation: attests
+            bears-on: attestation
+      - form: there may be computer glitches [further down the line]
+        note: The expression allows a comparative modifier.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68146.txt
+            relation: attests
+            bears-on: attestation
+      - form: We met at school. [Two years down the road], we started a band.
+        note: Constructed illustration.
+      - form: We carried the drums down the road.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: time-measure-from-now-001
+    relationship: related-to
+    notes: Both allow a measured interval. <i>Down the road</i> can occur without a measure and take a point in a
+      story as its starting point.
+  - id: at-this-point-stage-001
+    relationship: related-to
+    notes: A stage can already have been reached or lie further ahead.
+kind:
+  provisional: true
+  projection:
+    target: An event introduced by <i>down the road</i> can be later than the narrative reference point even when
+      both lie before the time of speaking.
+    evidence: OANC attests later consequences with and without an interval. A past reference point is tested with
+      a constructed narrative.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

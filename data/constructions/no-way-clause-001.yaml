@@ -1,0 +1,54 @@
+id: no-way-clause-001
+name: Ruling out a possibility with <i>no way</i>
+pattern: <i>There</i> + form of <i>be</i> + <i>no way</i> + finite clause, or initial <i>no way</i> followed
+  directly by a finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a possibility as out of the question. A speaker talking about a voluntary future action
+      can use the pattern to refuse.
+    details: The clause supplies the possibility at issue. Compare <i>There’s no way to open the lid</i>, which
+      can report a lack of means. The readings can converge when a practical difficulty makes an outcome impossible.
+      A bare reply <i>No way!</i> is outside this entry.
+    examples:
+      - form: As for Dole, [there's no way she'll be the veep].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3445.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There was no way I could make that payment].'
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/A_helping_hand.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[No way I''m showing you mine until you show me yours].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4343.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[No way I’m going on that ride.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: related-to
+    notes: One variant has existential <i>there</i>. The direct opening has no overt <i>there</i> or form of
+      <i>be</i> before <i>no way</i>.
+  - id: content-clause-in-np-001
+    relationship: related-to
+    notes: Compare <i>the claim that she will win</i>, where a clause gives the content of a claim. The function
+      of the clause after <i>no way</i> is left open here.
+kind:
+  provisional: true
+  projection:
+    target: An unwilling speaker can reject an action that remains physically possible. In a prediction about
+      someone else the same form can instead express strong disbelief.
+    evidence: The OANC examples support a prediction, a practical constraint and a condition on the speaker’s
+      willingness. Their grouping is tentative.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,65 @@
+id: existential-point-in-activity-001
+name: Futility with <i>there’s no point in doing X</i>
+pattern: Existential <i>there</i> + finite <i>be</i> + <i>no</i> or <i>little</i> + <i>point</i> or <i>sense</i>
+  + <i>in</i> + gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Assesses an activity as offering little benefit or having little justification.
+    details: The speaker can concede that the action is possible and easy. The question is what would be gained.
+      The negative assessment can discourage the action without forbidding it. <i>Little</i> leaves more room
+      for a benefit than <i>no</i>. Phrases about truth in a report fall outside this assessment of an activity.
+    examples:
+      - form: '[there’s no point in turning up before midnight.]'
+        note: A travel guide evaluates the usefulness of an early arrival.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Paris-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There is little point in funding research on interventions that are unlikely to be implemented.]'
+        note: A report gives a reason for doubting the benefit.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Alcohol_Problems/Session4-PDF.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There is no sense in relying on the U.S.]'
+        note: The speaker questions the wisdom of relying on someone.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1748.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s no point in moving the box.] The floor is wet everywhere.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: related-to
+    notes: The assessment is presented through an existential clause.
+  - id: existential-no-gerund-001
+    relationship: related-to
+    notes: With <i>no moving the box</i>, moving it can be impracticable. With <i>no point in moving the box</i>,
+      the speaker can do it and still see no benefit.
+  - id: have-trouble-ing-001
+    relationship: related-to
+    notes: Difficulty and lack of benefit can come apart. A difficult task can still be worthwhile.
+kind:
+  provisional: true
+  projection:
+    target: The continuation <i>I could do it easily enough</i> is compatible with futility. It calls for a reinterpretation
+      after a claim of inability.
+    evidence: Collins groups assessments of usefulness. The attested examples vary the noun and determiner. The
+      matched box examples test the proposed contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-nouns-there-be-det-n-in-n-ing
+    locator: there be det N in n/-ing
+    relation: discusses
+    bears-on: projection
+    note: The usefulness group includes <i>point</i> and <i>sense</i>. This entry focuses on the low or zero assessment
+      with an activity.

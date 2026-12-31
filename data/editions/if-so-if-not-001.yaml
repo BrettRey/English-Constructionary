@@ -1,0 +1,40 @@
+id: if-so-if-not-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If so, if not
+  summary: A short phrase can pick up a whole idea and let you plan for either answer.
+  body: If the shop is open, go in. If it’s closed, ring the bell. You can give both instructions without saying <i>the
+    shop is open</i> again. With <i>warm if not hot</i>, the speaker goes a step further on a scale of heat.
+  examples:
+    - text: Is the shop open? [If so], go in. [If not], ring the bell.
+      from: constructed
+    - text: The shop is warm [if not hot].
+      from: constructed
+teacher:
+  summary: A short phrase can pick up a whole idea and let you plan for either answer.
+  explain: Have learners supply the proposition after each <i>if</i>. In the contrast <i>hot</i> offers a stronger
+    description. It supplies no alternative instruction. The pairing makes no claim that <i>so</i> and <i>not</i>
+    share a category.
+  examples:
+    - text: Is the shop open? [If so], go in. [If not], ring the bell.
+      from: constructed
+  contrasts:
+    - text: The shop is warm [if not hot].
+      from: constructed
+  activity: Give pairs a yes-or-no question and ask them to write a different instruction for each answer. Swap and
+    expand the short forms.
+child:
+  hook: Should you ring the bell?
+  explain: If the shop is open, go in. If it’s closed, ring the bell. You can give both instructions without saying
+    <i>the shop is open</i> again.
+  examples:
+    - text: Is the shop open? [If so], go in. [If not], ring the bell.
+      from: constructed
+  play: Ask if it’s raining. Make an <i>if so</i> plan and an <i>if not</i> plan.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

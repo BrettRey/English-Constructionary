@@ -1,0 +1,59 @@
+id: subject-auxiliary-inversion-001
+name: Subject–Auxiliary Inversion
+pattern: Finite auxiliary + subject + remainder of predicate, optionally preceded by another constituent.
+type: syntactic
+meanings:
+  '1':
+    definition: Places the finite auxiliary before the subject in several clause patterns, including main clause interrogatives
+      and certain negative constructions.
+    details: In <i>Has Jo been waiting?</i>, only the first auxiliary precedes the subject. In <i>Did Jo leave?</i>,
+      do-support supplies the auxiliary. The order is shared by clauses with different interpretations. A question can
+      also have ordinary subject-first order, as in <i>Jo left?</i>.
+    examples:
+    - form: '[Has he] been spending too much time with David Mamet?'
+      grounds:
+      - source: oanc
+        locator: written_1/journal/slate/51/ArticleIP_33507.txt
+        relation: attests
+        bears-on: attestation
+    - form: '[Did you] get him anything?'
+      grounds:
+      - source: oanc
+        locator: written_1/journal/slate/16/Article247_3997.txt
+        relation: attests
+        bears-on: attestation
+    - form: Nor [did he] want a carefully constructed set of arguments
+      grounds:
+      - source: oanc
+        locator: written_1/journal/slate/31/ArticleIP_1904.txt
+        relation: attests
+        bears-on: attestation
+    - form: Only then [did Jo] leave.
+      note: Constructed illustration.
+relatedConstructions:
+- id: finite-do-support-001
+  relationship: related-to
+  notes: When there is no available auxiliary, <i>do</i> can supply one.
+- id: closed-interrogative-clause-001
+  relationship: related-to
+  notes: A common setting for inversion.
+- id: negative-initial-inversion-001
+  relationship: related-to
+  notes: Preposed negative or restrictive expressions can trigger inversion.
+- id: declarative-question-001
+  relationship: related-to
+  notes: The question can retain subject-first order.
+- id: so-neither-inversion-001
+  relationship: related-to
+  notes: An additive clause can also show this order.
+kind:
+  provisional: true
+  projection:
+    target: In a chain of auxiliaries only the finite one precedes the subject, even where the clause makes an assertion.
+    evidence: The first example shows the split between <i>has</i> and <i>been</i>. The other two show <i>did</i> in
+      a question and an assertion. A longer chain in a negative assertion would test the generalization.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

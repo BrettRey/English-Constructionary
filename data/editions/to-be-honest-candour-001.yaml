@@ -1,0 +1,41 @@
+id: to-be-honest-candour-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: To be honest, I didn’t enjoy it
+  summary: You can signal that you’re about to say what you really think.
+  body: A friend loved the show. You had a different experience and feel awkward saying so. The little opening gives
+    your friend a hint that you’re going to speak frankly.
+  examples:
+    - text: '[To be honest], the show went on too long.'
+      from: constructed
+    - text: I found the music hard to hear and, [to be truthful], wanted to leave.
+      from: constructed
+      note: The speaker marks the second admission as frank.
+teacher:
+  summary: Identify the person claiming to speak frankly.
+  explain: In the first example the show is the subject of <i>went on</i>. The speaker is the person presenting a
+    candid view. Compare <i>Jo wants to be honest</i>, which reports Jo’s aim.
+  examples:
+    - text: '[To be honest], the show went on too long.'
+      from: constructed
+  contrasts:
+    - text: I found the music hard to hear and, [to be truthful], wanted to leave.
+      from: constructed
+      note: The speaker marks the second admission as frank.
+  activity: Ask pairs to review a show. Let one start with <i>To be honest</i> and the other start with <i>To be fair</i>.
+    Discuss whether they are signalling candour or adding a balancing point.
+child:
+  hook: Did you like the show?
+  explain: Your friend loved it. You want to say what you thought, even if it’s a little hard to say.
+  examples:
+    - text: '[To be honest], I liked the music but got sleepy at the end.'
+      from: constructed
+  play: Tell a puppet what you thought of its show. Start with <i>To be honest</i> and try to be kind.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

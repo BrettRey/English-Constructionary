@@ -1,0 +1,39 @@
+id: by-far-superlative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: By far the tallest
+  summary: The winner has a big lead.
+  body: The tallest tower could win by the width of a coin. Add <i>by far</i> and we picture a tower that rises well
+    above its closest rival.
+  examples:
+    - text: The red tower was [by far the tallest].
+      from: entry
+    - text: The red tower was [the tallest] by a centimetre.
+      from: constructed
+teacher:
+  summary: Distinguish rank from margin.
+  explain: A superlative identifies the extreme member of a set. <i>By far</i> highlights a sizeable gap without giving
+    a measurement. Try <i>by far the shortest</i> to reverse the scale.
+  examples:
+    - text: The red tower was [by far the tallest].
+      from: entry
+  contrasts:
+    - text: The red tower was [the tallest] by a centimetre.
+      from: constructed
+  activity: Draw two skylines with the same winner. Make the gap tiny in one and striking in the other. Match a description
+    to each.
+child:
+  hook: How much taller?
+  explain: One extra block could give you the tallest tower. To make it by far the tallest, build it a long way above
+    the rest.
+  examples:
+    - text: The red tower was [by far the tallest].
+      from: entry
+  play: Build a pair of towers. Keep the same winner while you change the size of its lead.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

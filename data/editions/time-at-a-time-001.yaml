@@ -1,0 +1,38 @@
+id: time-at-a-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For an hour at a time
+  summary: The clock starts again for each visit.
+  body: If we make several visits, an hour on each visit soon adds up. The words <i>at a time</i> help you work
+    out which clock to watch.
+  examples:
+    - text: We use the music room [for an hour at a time].
+      from: constructed
+    - text: We used the music room for an hour in total.
+      from: constructed
+teacher:
+  summary: The clock starts again for each visit.
+  explain: The first measure applies per session. The second pools the sessions. Add <i>twice a week</i> to the
+    first example to separate frequency from duration.
+  examples:
+    - text: We use the music room [for an hour at a time].
+      from: constructed
+  contrasts:
+    - text: We used the music room for an hour in total.
+      from: constructed
+  activity: Draw a weekly schedule with several hour-long bookings. Ask for the length of a booking and the combined
+    time.
+child:
+  hook: How long can we play in the music room?
+  explain: We get an hour each visit. If we come back another day, we get a fresh hour.
+  examples:
+    - text: We use the music room [for an hour at a time].
+      from: constructed
+  play: Draw a clock for each visit. Add up your music time for the whole week.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

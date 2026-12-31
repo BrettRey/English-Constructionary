@@ -1,0 +1,47 @@
+id: for-reflexive-independent-001
+name: Independent judgment with <i>see for yourself</i>
+pattern: Verb of perception or judgment + PP[<i>for</i> + reflexive pronoun linked to the subject]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as consulting evidence or forming a judgment independently.
+    details: The reflexive identifies the person who checks or judges. In a directive the addressee can supply the
+      understood subject. Contrast a benefit for that same person in <i>buy a ticket for yourself</i>. A direct
+      object of <i>see</i> can also identify what is seen, as in <i>see yourself in the mirror</i>.
+    examples:
+      - form: You can [see for yourself] how it came out.
+        note: The listener can inspect the outcome directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2167.txt
+            relation: attests
+            bears-on: attestation
+      - form: Readers can [judge for themselves].
+        note: The readers can form their own judgment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2099.txt
+            relation: attests
+            bears-on: attestation
+      - form: The pond is frozen. [See for yourself].
+        note: Constructed illustration.
+      - form: You can [see yourself] in the window.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: np-pron-reflexive-001
+    relationship: related-to
+    notes: Here the reflexive complements <i>for</i>. In <i>see yourself</i> it is the direct object.
+  - id: on-genitive-own-001
+    relationship: related-to
+    notes: Being free to make a judgment yourself leaves open whether anyone is present with you.
+kind:
+  provisional: true
+  projection:
+    target: A person can check for themselves in company and need not be the object they inspect.
+    evidence: Both attestations present evidence or a judgment as available directly to the person named by the
+      subject. The mirror contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

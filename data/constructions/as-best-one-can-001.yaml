@@ -1,0 +1,54 @@
+id: as-best-one-can-001
+name: Working within limits with <i>as best one can</i>
+pattern: <i>as best</i> + subject + <i>can</i> or <i>could</i>, with a following verb where the activity needs spelling
+  out.
+type: mixed
+meanings:
+  '1':
+    definition: Relates an effort or judgement to what someone can manage under the circumstances.
+    details: In <i>I patched it as best I could</i>, the sentence supplies the activity. The result may still be poor.
+      In <i>as best I can tell</i>, the speaker names the act of judging and qualifies a claim by the limits of the
+      available evidence. The sequence has one overt <i>as</i> and the superlative form <i>best</i>.
+    examples:
+      - form: resist temptation [as best they could], only to yield hypocritically a few days later.
+        note: The effort did not settle the outcome.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2282.txt
+            relation: attests
+            bears-on: attestation
+      - form: at least 10 percent of our audience, [as best we can estimate].
+        note: The verb names the judgement being qualified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2240.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[As best I can tell], the Wall Street Journal hasn''t run an article at all'
+        note: The expression introduces a qualified report.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3380.txt
+            relation: attests
+            bears-on: attestation
+      - form: I mended the kite [as best I could].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: limiting-as-far-as-001
+    relationship: related-to
+    notes: <i>As far as I can tell</i> also limits a claim. The effort use in <i>mended it as best I could</i> motivates
+      separate treatment.
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: Compare <i>as well as I could</i>, with two occurrences of <i>as</i>.
+kind:
+  provisional: true
+  projection:
+    target: Where the action is recoverable, the expression can end at the modal. With a verb of judgement it can
+      qualify a whole claim.
+    evidence: OANC attests both shapes. Grouping effort and qualified judgement under one entry remains provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

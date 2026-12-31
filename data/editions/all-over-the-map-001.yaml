@@ -1,0 +1,39 @@
+id: all-over-the-map-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: All over the map
+  summary: People in the same room can give wildly different answers.
+  body: One person guesses there are a few shells in a jar. Another thinks there are hundreds. It’s the guesses
+    that are spread out. With stickers on a map, the spread could be something you see.
+  examples:
+    - text: Our guesses were [all over the map].
+      from: constructed
+    - text: There were stickers [all over the map].
+      from: constructed
+teacher:
+  summary: People in the same room can give wildly different answers.
+  explain: Ask what is distributed in each example. The first speaker can be describing a wide range of estimates.
+    The second can be pointing to a real map. Try <i>all over the place</i> with the estimates.
+  examples:
+    - text: Our guesses were [all over the map].
+      from: constructed
+  contrasts:
+    - text: There were stickers [all over the map].
+      from: constructed
+  activity: Invite estimates of the number of objects in a jar. Plot them on a line and decide whether the phrase
+    fits.
+child:
+  hook: Did we all guess the same thing?
+  explain: We made very different guesses. Some were tiny and some were huge. No one needed a map.
+  examples:
+    - text: Our guesses were [all over the map].
+      from: constructed
+  play: Guess how many beans are in a cup. Compare guesses with friends. Are they close together or all over the
+    place?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

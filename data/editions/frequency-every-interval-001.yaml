@@ -1,0 +1,38 @@
+id: frequency-every-interval-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Once every two weeks
+  summary: A pair of weeks can count as one turn on a schedule.
+  body: The library van comes once in each stretch of two weeks. On a different route it might come twice in a
+    single week. Count visits and weeks separately.
+  examples:
+    - text: The library van comes [once every two weeks].
+      from: constructed
+    - text: The library van comes [twice every week].
+      from: constructed
+teacher:
+  summary: A pair of weeks can count as one turn on a schedule.
+  explain: Underline the count and circle the time unit. In the first example <i>every</i> takes the measured
+    interval as a unit. In the second, <i>twice</i> gives the count for a single week.
+  examples:
+    - text: The library van comes [once every two weeks].
+      from: constructed
+  contrasts:
+    - text: The library van comes [twice every week].
+      from: constructed
+  activity: Use a four-week timetable beginning on a visit day. Give pairs different routes and ask them to fill
+    in regular visits.
+child:
+  hook: How often does the library van come?
+  explain: Put two weeks together. The van comes once in that stretch. Then it’s time to count another two weeks.
+  examples:
+    - text: The library van comes [once every two weeks].
+      from: constructed
+  play: Draw four rows of seven days. Put a book on the first day of each pair of rows.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

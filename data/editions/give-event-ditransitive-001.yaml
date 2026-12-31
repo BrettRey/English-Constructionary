@@ -1,0 +1,41 @@
+id: give-event-ditransitive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Give someone a look
+  summary: The thing you give can be an action aimed at someone.
+  body: Jo looked at me. Putting <i>look</i> after <i>gave me</i> makes room for <i>puzzled</i> right next to it.
+    Jo is the one who looked puzzled, and I’m the one Jo looked at.
+  examples:
+    - text: Jo [gave me a puzzled look].
+      from: entry
+    - text: Jo [looked at me] in puzzlement.
+      from: entry
+  try: Replace <i>a puzzled look</i> with <i>a call</i>. Try describing the action with <i>called</i>.
+teacher:
+  summary: Connect an event noun with its verbal counterpart.
+  explain: The indirect object of <i>give</i> names the target. The direct object names the action. In <i>looked at
+    me</i> the target follows a preposition. In <i>called me</i> it is a direct object. Compare how the two simple
+    verbs express it here.
+  examples:
+    - text: Jo [gave me a puzzled look].
+      from: entry
+  contrasts:
+    - text: Jo [looked at me] in puzzlement.
+      from: entry
+  activity: Compare <i>gave us a look</i> and <i>gave us a call</i>. Ask learners to replace each with a single lexical
+    verb and mark where <i>us</i> goes.
+child:
+  hook: Can you give a look away?
+  explain: When Jo gave me a puzzled look, Jo looked at me as though something was hard to understand.
+  examples:
+    - text: Jo [gave me a puzzled look].
+      from: entry
+  play: Give someone a sleepy look, then a surprised look. Ask them to describe each one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,40 @@
+id: one-thing-another-contrast-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s one thing to watch, quite another to ride
+  summary: You can warn someone that experience with one activity may tell them little about the next.
+  body: From the roadside, cycling might look easy. Ride up the hill yourself and you may change your mind. The second
+    story simply tells us which races we watched and entered.
+  examples:
+    - text: '[It’s one thing to watch a race and quite another to ride in it].'
+      from: entry
+    - text: We watched one race and rode in another.
+      from: entry
+teacher:
+  summary: You can warn someone that experience with one activity may tell them little about the next.
+  explain: In the paired frame the listener supplies a relevant difference, such as effort. A speaker can also contrast
+    what is acceptable. In the shorter report <i>another</i> picks out a different race without asking for a judgment
+    about either activity.
+  examples:
+    - text: '[It’s one thing to watch a race and quite another to ride in it].'
+      from: entry
+  contrasts:
+    - text: We watched one race and rode in another.
+      from: entry
+  activity: Supply a first half about watching a performance. Let pairs complete the contrast with a second activity
+    and explain what makes it different.
+child:
+  hook: Can you ride as fast as the racers you watch?
+  explain: It looks easy from beside the road. Climb on a bike and you might find the hill much harder than you thought.
+  examples:
+    - text: '[It’s one thing to watch a race and quite another to ride in it].'
+      from: entry
+  play: Imagine watching someone juggle and then trying it yourself. Tell a friend about the difference with <i>It’s
+    one thing to watch …</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,41 @@
+id: see-you-farewell-001
+name: Parting with <i>see you</i>
+pattern: Independent <i>see you</i> with an optional expression of time or place.
+type: mixed
+meanings:
+  '1':
+    definition: Closes an exchange by alluding to another meeting.
+    details: The time can be definite, as in <i>tomorrow</i>, or left vague with <i>later</i>. The expression can
+      close a letter. A future appointment need not have been made.
+    examples:
+      - form: '[See you tomorrow.]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4200.txt
+            relation: attests
+            bears-on: attestation
+      - form: And if this is not it, [see you tomorrow!] Very truly yours, Ted
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3830.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[See you around!]'
+        note: Constructed illustration.
+      - form: '[See you later!]'
+        note: Constructed illustration with an indefinite time.
+relatedConstructions:
+  - id: exclamation-001
+    relationship: related-to
+    notes: A parting formula can stand alone without expressing surprise.
+kind:
+  provisional: true
+  projection:
+    target: A reply can simply return the farewell, even where the time of any next encounter is unknown.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

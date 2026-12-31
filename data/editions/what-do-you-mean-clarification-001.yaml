@@ -1,0 +1,39 @@
+id: what-do-you-mean-clarification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What do you mean, off?
+  summary: Repeat the word you want someone to explain.
+  body: You heard <i>off</i> clearly enough to say it back. You still need to know what it means for the game.
+    Saying <i>We can’t play today</i> gives you the missing information.
+  examples:
+    - text: “The game is off.” “[What do you mean, off?]” “We can’t play today.”
+      from: entry
+    - text: “The game is off.” “What?” “The game is off.”
+      from: constructed
+teacher:
+  summary: Asks a speaker to explain what they intended, sometimes singling out particular words.
+  explain: Ask why a listener might quote the very word that caused trouble. A reply can replace it with plainer
+    words. Discuss when the same question might express disbelief.
+  examples:
+    - text: “The game is off.” “[What do you mean, off?]” “We can’t play today.”
+      from: entry
+  contrasts:
+    - text: “The game is off.” “What?” “The game is off.”
+      from: constructed
+  activity: Offer a short announcement. Have a partner ask about a word in it. Explain the announcement without
+    using that word.
+child:
+  hook: Is the game still on?
+  explain: You heard <i>off</i>, but you’re unsure what will happen. Ask about that word and listen for an
+    explanation.
+  examples:
+    - text: “The game is off.” “[What do you mean, off?]” “We can’t play today.”
+      from: entry
+  play: Pick a word from a story. Ask what it means and see if a friend can explain it without saying it again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

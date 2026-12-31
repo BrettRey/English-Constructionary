@@ -1,0 +1,46 @@
+id: says-who-challenge-001
+name: Challenge with <i>Says who?</i>
+pattern: Standalone <i>says who?</i> following an assertion, requirement or assumption.
+type: pragmatic
+meanings:
+  '1':
+    definition: Challenges the authority or grounds for a claim by asking who backs it.
+    details: The verb precedes the interrogative word. Compare <i>Who says we have to leave?</i> The short challenge
+      can prompt a name, a justification or a defence of the claim. A quiz can exploit the same wording to ask
+      for a speaker’s identity. The precise syntactic analysis of the postverbal <i>who</i> is left open.
+    examples:
+      - form: '[Says who?] A political scandal isn''t a Socratic, scientific, or legal investigation.'
+        note: The writer disputes an assumption about what a politician must eventually do.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2699.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Says who?] Say "allies of Mr. Starr" and "lawyers familiar with Mr. Starr''s plans" and so forth.'
+        note: The writer calls attention to sources for a prediction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2245.txt
+            relation: attests
+            bears-on: attestation
+      - form: “You have to sit at the back.” “[Says who?]” “It’s the driver’s rule.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: since-when-001
+    relationship: related-to
+    notes: Both can challenge a rule. <i>Since when?</i> asks about its starting point and <i>Says who?</i> about
+      its authority.
+  - id: question-001
+    relationship: related-to
+    notes: The response can defend an assumption without identifying a particular speaker.
+kind:
+  provisional: true
+  projection:
+    target: A defence of the rule can answer the challenge even when nobody is named.
+    evidence: The two Slate passages offer a reason for disputing an assumption and labels for sources respectively.
+      The extension to an exchange about a rule is illustrated by a constructed example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

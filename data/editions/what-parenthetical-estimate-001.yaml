@@ -1,0 +1,36 @@
+id: what-parenthetical-estimate-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It took, what, an hour?
+  summary: A little interruption can mark a guess.
+  body: The speaker tries out an hour as a guess. A friend might nod or suggest a better answer.
+  examples:
+    - text: The trip took, [what], an hour?
+      from: constructed
+    - text: '[What] did the trip cost?'
+      from: constructed
+teacher:
+  summary: A little interruption can mark a guess.
+  explain: The parenthetical immediately precedes the proposed value. Remove it and the estimate remains. In the direct
+    question the value is still to be supplied.
+  examples:
+    - text: The trip took, [what], an hour?
+      from: constructed
+  contrasts:
+    - text: '[What] did the trip cost?'
+      from: constructed
+  activity: Give a classmate a rough price with <i>what</i> before it. Ask them to correct just the figure.
+child:
+  hook: How long were we on the road?
+  explain: The speaker tries out an hour as a guess. A friend might nod or suggest a better answer.
+  examples:
+    - text: The trip took, [what], an hour?
+      from: constructed
+  play: Guess the length of a song. Slip <i>what</i> in just before your guess.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

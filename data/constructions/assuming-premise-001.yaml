@@ -1,0 +1,49 @@
+id: assuming-premise-001
+name: A premise with <i>assuming (that)</i>
+pattern: Adjunct containing <i>assuming</i> followed by a finite declarative clause, with or without <i>that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Invites the listener to take a proposition as a working assumption when considering the main point.
+    details: The assumption can remain unverified. In <i>Assuming the key fits, the lock should open</i>, the
+      speaker does the supposing. The lock need have no capacity for thought. Compare <i>Pat left, assuming the
+      shop was closed</i>, where Pat can be the one with the belief. The proposed entry concerns the premise-setting
+      use.
+    examples:
+      - form: '[Assuming that the memo is presented in context], it is interesting, to say the least.'
+        note: The assessment depends on the presentation of the memo.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3966.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Assuming the Lander didn''t crash], the radio silence could be due to a misalignment of the antenna
+          or a malfunction that caused the spacecraft to go to sleep.'
+        note: The writer takes one possible cause out of consideration for the sake of exploring another.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4114.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Assuming the key fits], the lock should open.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: given-that-premise-001
+    relationship: related-to
+    notes: <i>Given that</i> can present the starting point as already available. <i>Assuming</i> explicitly invites
+      the listener to adopt it.
+  - id: participial-clause-supplement-001
+    relationship: related-to
+    notes: A participial description of a person’s belief can recover its subject from the main clause.
+kind:
+  provisional: true
+  projection:
+    target: The assumption may be the speaker’s even with an inanimate subject in the main clause. A listener
+      can challenge the premise separately from the reasoning.
+    evidence: Both OANC examples have main clauses whose subjects could hardly hold the relevant beliefs. The
+      precise internal analysis remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

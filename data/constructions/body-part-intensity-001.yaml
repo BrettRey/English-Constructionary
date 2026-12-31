@@ -1,0 +1,50 @@
+id: body-part-intensity-001
+name: Intensity with <i>laugh your head off</i> and <i>work your guts out</i>
+pattern: VP[activity verb + subject-linked genitive + <i>head off</i> or <i>guts out</i>] on an intensive reading
+type: mixed
+meanings:
+  '1':
+    definition: Presents an activity as carried out to an extreme degree, with the precise dimension supplied by
+      the activity.
+    details: The extent can involve force, duration or effort. In <i>laugh your head off</i> no injury need occur.
+      The pairing of the body term with the following particle matters. The cited examples support particular combinations,
+      leaving the range of possible verbs open.
+    examples:
+      - form: the audience [laughs its head off].
+        note: The collective subject is picked up by <i>its</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1850.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[shrieking my guts out]'
+        note: An intense vocal activity with the second pairing.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_17803.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [laughed our heads off] at the joke.
+        note: Constructed illustration.
+      - form: We [took our hats off] at the door.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-genitive-superlative-001
+    relationship: related-to
+    notes: Compare <i>worked our hardest</i>. Both can intensify effort with a subject-linked genitive.
+  - id: intensifying-taboo-out-of-001
+    relationship: related-to
+    notes: In <i>scared the hell out of Jo</i> the affected target follows <i>of</i>. The body expression here tracks
+      the person performing the activity.
+kind:
+  provisional: true
+  projection:
+    target: Changing the subject of a familiar intensive combination can change the genitive while leaving the body
+      term and particle in place. No literal loss of a body part follows.
+    evidence: The corpus examples supply two combinations with different genitives. The transfer to a new subject
+      is illustrated with the laughter example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

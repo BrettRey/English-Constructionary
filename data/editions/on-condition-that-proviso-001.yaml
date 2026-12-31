@@ -1,0 +1,41 @@
+id: on-condition-that-proviso-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: On condition that you bring it back
+  summary: A speaker can spell out a rule that goes with an agreement.
+  body: The borrower has to return the book. We don’t know whether that will happen. Learning the rule doesn’t tell
+    us how the story ended.
+  examples:
+    - text: I lent him my book [on condition that he bring it back].
+      from: constructed
+    - text: I lent him my book [on the condition that he would bring it back].
+      from: constructed
+      note: Here the speaker uses both the article and <i>would</i>.
+teacher:
+  summary: Find the term of an arrangement and ask whether it was honoured.
+  explain: The expression allows <i>condition</i> with or without <i>the</i>. The examples show a plain verb and a
+    modal version. The example of the bequest in the linguist entry pairs <i>would</i> with the version without <i>the</i>.
+  examples:
+    - text: I lent him my book [on condition that he bring it back].
+      from: constructed
+  contrasts:
+    - text: I lent him my book [on the condition that he would bring it back].
+      from: constructed
+      note: Here the speaker uses both the article and <i>would</i>.
+  activity: Exchange imaginary loans with attached conditions. Write a second sentence reporting that one borrower
+    broke the agreement.
+child:
+  hook: What must the borrower do?
+  explain: You lent a friend a book. The deal included bringing it back. Now you’re waiting to see what happens.
+  examples:
+    - text: I lent him my book [on condition that he would bring it back].
+      from: constructed
+  play: Lend someone an imaginary treasure. Name a rule that goes with the loan.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

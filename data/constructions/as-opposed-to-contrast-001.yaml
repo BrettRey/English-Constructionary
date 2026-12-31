@@ -1,0 +1,48 @@
+id: as-opposed-to-contrast-001
+name: Clarifying a contrast with <i>as opposed to</i>
+pattern: An expression X followed by <i>as opposed to</i> and an expression Y identifying the contrast.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies the alternative against which a description is to be understood.
+    details: The second term can narrow down which distinction matters. In <i>singles as opposed to doubles</i>,
+      the issue is the form of the game. The speaker need have no objection to doubles. Compare <i>We are opposed
+      to doubles</i>, which can express an objection. The first term can also be something already accepted or observed,
+      without a decision to replace anything.
+    examples:
+      - form: play [singles tennis as opposed to doubles].
+        note: The contrast specifies a format.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2665.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[soft and loose soil (as opposed to rocky soil)] amplifies a quake''s effects'
+        note: The alternative identifies a contrasting material.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3513.txt
+            relation: attests
+            bears-on: attestation
+      - form: We’re discussing [singles as opposed to doubles].
+        note: Constructed illustration.
+      - form: We’re opposed to doubles.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: instead-of-substitution-001
+    relationship: related-to
+    notes: A substitution asks what takes the place of what. An explicit contrast can instead distinguish two descriptions.
+  - id: rather-than-alternative-001
+    relationship: related-to
+    notes: Both can identify the relevant alternative. <i>As opposed to</i> need not introduce a choice of action.
+kind:
+  provisional: true
+  projection:
+    target: A person who draws the contrast can consistently say they approve of both options.
+    evidence: OANC provides a distinction between sports formats and another between materials. The claim about approval
+      is a constructed test of the contrast reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

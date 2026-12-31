@@ -1,0 +1,41 @@
+id: boundary-blend-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How motor and hotel meet in motel
+  summary: Parts of two words can share the same letters in a new word.
+  body: Write <i>mot</i> from <i>motor</i>. Start <i>otel</i> from <i>hotel</i> on the same <i>ot</i> and you
+    get <i>motel</i>. You can use the finished word without ever thinking about its history.
+  examples:
+    - text: We stopped at a [motel].
+      from: constructed
+    - text: We stopped at a [hotel].
+      from: constructed
+teacher:
+  summary: Parts of two words can share the same letters in a new word.
+  explain: Show the overlap on paper. Compare <i>stagflation</i>, which draws on the start of <i>stagnation</i>
+    and the end of <i>inflation</i>. These accounts of word formation do not establish what a speaker currently
+    recognizes inside a word. Check speech and spelling separately.
+  examples:
+    - text: We stopped at a [motel].
+      from: constructed
+  contrasts:
+    - text: We stopped at a [hotel].
+      from: constructed
+  activity: Use two colours to mark <i>mot</i> and <i>otel</i> within <i>motel</i>. Ask what the colours establish
+    about spelling and what still needs historical evidence.
+child:
+  hook: Can two words share letters?
+  explain: Look for <i>mot</i> from <i>motor</i> and <i>otel</i> from <i>hotel</i>. The letters <i>ot</i> help
+    both parts fit into <i>motel</i>.
+  examples:
+    - text: We stayed at a [motel].
+      from: constructed
+  play: Write <i>motel</i> in big letters. Underline the first part and circle the second. Which letters get both
+    marks?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

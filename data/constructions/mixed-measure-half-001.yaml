@@ -1,0 +1,79 @@
+id: mixed-measure-half-001
+name: <i>An hour and a half</i> and <i>one and a half hours</i>
+pattern: a(n) / one + singular measure noun + and a half, or one and a half + plural measure noun
+type: mixed
+meanings:
+  '1':
+    definition: Gives a measure of one whole unit plus half of the same unit.
+    details: The arithmetic leaves the wording open. Compare <i>half an hour</i>. In both expressions for the longer
+      interval the fractional part takes the form <i>and a half</i>. What changes around it is how we name the whole
+      unit. In <i>an hour and a half</i> the unit is named first and supplies the interpretation of <i>a half</i>.
+      In <i>one and a half hours</i> a combined quantity precedes the unit. The same alternatives recur with <i>mile</i>.
+      The question for a constructional analysis is how much of this pairing of alternatives extends to new measures
+      beyond what ordinary addition and coordination already predict. The grouping is provisional. Explicit <i>one</i>
+      before the singular unit is also attested.
+    examples:
+      - form: including Havana, [an hour and a half] away.
+        note: The unit precedes the half.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cuba-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: though only [one and a half hours] on return.
+        note: The combined quantity precedes the unit.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMalaysia.txt
+            relation: attests
+            bears-on: attestation
+      - form: for [one hour and a half]
+        note: The chair allots this much time to each of two representatives. Both allotments use the same wording.
+        grounds:
+          - source: us-congress-1919-11-03
+            locator: p. 7892, the Chair’s reply about the time for Mr. Platt and Mr. King
+            relation: attests
+            bears-on: attestation
+      - form: after [a year and a half] of work
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-2.txt
+            relation: attests
+            bears-on: attestation
+      - form: We waited [one and a half days].
+        note: Constructed illustration.
+      - form: after about [a mile and a half]
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/PuertoRico-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Over [one and a half miles]
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/608CXL264.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: numerative-fractional-001
+    relationship: related-to
+    notes: The fractional noun supplies the added quantity.
+  - id: numerative-addition-coordination-001
+    relationship: related-to
+    notes: Compare addition in whole numbers. The placement of the unit is a further choice here.
+  - id: indefinite-article-realization-001
+    relationship: related-to
+    notes: Choosing between <i>an</i> and <i>one</i> differs from choosing the form of the article in <i>an hour</i>
+      and <i>a year</i>.
+kind:
+  provisional: true
+  projection:
+    target: For another divisible measure such as a day, expect both <i>a day and a half</i> and <i>one and a half
+      days</i> for the same amount. In each order <i>and a half</i> stays together.
+    evidence: Both orders are attested with hours and miles. The day pair is a constructed extension. How much is
+      specific to this pattern remains open.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

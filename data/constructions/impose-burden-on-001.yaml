@@ -1,0 +1,54 @@
+id: impose-burden-on-001
+name: Burdens with <i>impose</i> or <i>inflict X on Y</i>
+pattern: VP[impose or inflict + Od:NP denoting constraint, cost or harm + PP[on + NP denoting affected party]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a burden or adverse effect and the party made to bear it.
+    details: A rule or cost can be imposed on a group. A loss can be inflicted on it. The verbs differ in what
+      they suggest about harm. A new rule can be welcomed by those subject to it. The party after <i>on</i> can
+      be affected without being responsible for the outcome.
+    examples:
+      - form: smokers [impose a net cost on society]
+        note: Society bears the cost in the claim under discussion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3706.txt
+            relation: attests
+            bears-on: attestation
+      - form: Germany [inflicted losses on the Allies]
+        note: The Allies sustain the losses.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2250.txt
+            relation: attests
+            bears-on: attestation
+      - form: The new rule [imposed an extra cost on the shop].
+        note: Constructed illustration.
+      - form: The council blamed the extra cost on the shop.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: blame-alternation-001
+    relationship: related-to
+    notes: In <i>blame the cost on Jo</i>, Jo is assigned responsibility. In <i>impose the cost on Jo</i>, Jo
+      must bear it.
+  - id: deprivation-of-001
+    relationship: related-to
+    notes: An affected party follows <i>on</i> here. In <i>deprive Jo of a right</i> that party is the direct
+      object.
+grounds:
+  - source: cobuild-v-impose
+    locator: Verb list and discussion of the impose group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: An affected party can be expressly absolved of responsibility for the burden without contradiction.
+    evidence: COBUILD groups several adverse effects. The corpus passages support the reading with costs and losses.
+      The narrower contrast with responsibility is illustrated by a constructed pair.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

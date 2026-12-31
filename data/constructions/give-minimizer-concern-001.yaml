@@ -1,0 +1,56 @@
+id: give-minimizer-concern-001
+name: Concern with <i>give a damn</i> or <i>give a hoot</i>
+pattern: VP[give + a damn or a hoot + optional expression naming the issue], especially under negation.
+type: mixed
+meanings:
+  '1':
+    definition: Uses a minimal measure of concern to convey whether someone cares about an issue.
+    details: With negation the speaker can emphatically deny any concern. An <i>about</i> phrase or an interrogative
+      clause can identify the issue. Context can also supply it. An affirmative appeal such as <i>We need someone
+      who gives a damn</i> challenges a strict negative-only analysis. Some word choices in the frame can give offence.
+    examples:
+      - form: she [doesn't give a damn about the national stage].
+        note: An <i>about</i> phrase identifies the topic.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4103.txt
+            relation: attests
+            bears-on: attestation
+      - form: He [couldn't give a hoot].
+        note: No topic is expressed within the clause.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/39/ArticleIP_2896.txt
+            relation: attests
+            bears-on: attestation
+      - form: you [don't give a damn what actually happened].
+        note: The issue follows directly as a clause.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_57371.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [don’t give a hoot about the score].
+        note: Constructed illustration.
+      - form: We need a coach who [gives a damn about the team].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: related-to
+    notes: The noun provides a minimal unit in a negative context. The extent of licensing outside such contexts
+      is open.
+  - id: what-do-i-care-001
+    relationship: related-to
+    notes: A dismissal can also take the form of a question.
+kind:
+  provisional: true
+  projection:
+    target: Under negation the minimal expression supports an emphatic lack of concern. The topic can be supplied
+      by context or named overtly.
+    evidence: OANC attests the negative uses with two nouns. The positive use is a constructed boundary case requiring
+      further checking.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

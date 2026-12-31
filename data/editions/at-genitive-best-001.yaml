@@ -1,0 +1,38 @@
+id: at-genitive-best-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: At your best
+  summary: You can play your finest game and still come second.
+  body: The coach is thinking about your good days and your bad days. On this occasion you played as well as you can.
+    The other player might have played even better.
+  examples:
+    - text: I saw you [at your best] today.
+      from: entry
+    - text: You were [the best player on the court].
+      from: constructed
+teacher:
+  summary: Ask whose performances are being compared.
+  explain: In the first sentence <i>your</i> refers to the object of <i>saw</i>. We compare that player with the same
+    player on other occasions. In the second, other players enter the ranking.
+  examples:
+    - text: I saw you [at your best] today.
+      from: entry
+  contrasts:
+    - text: You were [the best player on the court].
+      from: constructed
+  activity: Have learners describe a team at its best and at its worst. Ask whether either description tells them
+    the score.
+child:
+  hook: Can you be at your best and still lose?
+  explain: Yes. You might play better than you’ve ever played before. Someone else can still win the match.
+  examples:
+    - text: I saw you [at your best] today.
+      from: entry
+  play: Make up a story where a player loses the game and the coach is delighted.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

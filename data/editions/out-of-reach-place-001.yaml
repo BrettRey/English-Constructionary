@@ -1,0 +1,39 @@
+id: out-of-reach-place-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Just out of reach
+  summary: Something nearby can still be too far away to touch.
+  body: The cat can see the toy under the sofa. Her paw falls just short. A person with a longer arm could get it
+    without moving the sofa at all.
+  examples:
+    - text: The toy was [out of reach of the cat].
+      from: constructed
+    - text: The toy was [within my reach].
+      from: constructed
+teacher:
+  summary: Something nearby can still be too far away to touch.
+  explain: The final <i>of</i> phrase identifies the one whose reach matters. Have learners try <i>The toy was out
+    of reach</i> after a sentence about the cat. Ask whose reach they understand.
+  examples:
+    - text: The toy was [out of reach of the cat].
+      from: constructed
+  contrasts:
+    - text: The toy was [within my reach].
+      from: constructed
+  activity: Draw a shelf high enough for one person to reach and too high for another. Describe the same book from
+    each person’s position.
+child:
+  hook: Can the cat touch the toy?
+  explain: She stretches her paw as far as it goes. She still can’t touch it. It’s just out of reach.
+  examples:
+    - text: The toy was [out of reach of the cat].
+      from: constructed
+  play: Draw a toy just beyond a cat’s paw. Draw a longer paw that can reach it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

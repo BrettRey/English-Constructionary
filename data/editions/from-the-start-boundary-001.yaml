@@ -1,0 +1,38 @@
+id: from-the-start-boundary-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: From the outset
+  summary: You can tell someone how early a feeling was there without saying how long it lasted.
+  body: Jo already had doubts when things began. We learn about the change of mind separately. In the second example
+    we also learn what was beginning.
+  examples:
+    - text: Jo had doubts [from the outset] but came round later.
+      from: entry
+    - text: Jo had doubts [from the start of the trip].
+      from: entry
+teacher:
+  summary: You can tell someone how early a feeling was there without saying how long it lasted.
+  explain: The initial boundary belongs to the situation in question. Compare <i>from the second day on</i>, which
+    can select a later boundary. The first example explicitly supplies a change of mind.
+  examples:
+    - text: Jo had doubts [from the outset] but came round later.
+      from: entry
+  contrasts:
+    - text: Jo had doubts [from the start of the trip].
+      from: entry
+  activity: Draw a trip on a timeline. Have one traveller worry from the outset and the other begin to worry halfway
+    through. Give each a different ending.
+child:
+  hook: Was Jo worried right away?
+  explain: Jo had doubts as soon as the trip began. A good day on the trip might have helped Jo feel better later.
+  examples:
+    - text: Jo had doubts [from the outset] but came round later.
+      from: entry
+  play: Tell a story about a picnic. Say what you knew from the start and what you found out later.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

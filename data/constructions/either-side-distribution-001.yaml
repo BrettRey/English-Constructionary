@@ -1,0 +1,47 @@
+id: either-side-distribution-001
+name: Paired locations with <i>on either side of</i>
+pattern: <i>On either side of</i> + landmark NP, with entities or features distributed across the two sides.
+type: mixed
+meanings:
+  '1':
+    definition: Locates something on each of two sides of a landmark.
+    details: In <i>a lamp on either side of the gate</i>, singular <i>side</i> and even singular <i>a lamp</i>
+      can go with two lamps, one per side. A different reading is available in a choice of location such as <i>You
+      can put the lamp on either side of the gate</i>. Permission to choose leaves open which side gets the lamp.
+    examples:
+      - form: When you straddle a horse, you've got one leg [on either side of the animal].
+        note: The two legs are distributed one per side.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[On either side of the rock] are two lovely half-moon coves, framed by cliffs.'
+        note: The paired locations are introduced before the coves.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Algarve-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: There’s a lamp [on either side of the gate].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: side-by-side-001
+    relationship: related-to
+    notes: Objects side by side are adjacent. Here a landmark separates the two positions.
+  - id: either-or-coordination-001
+    relationship: related-to
+    notes: The alternative reading can be paraphrased as a choice between one side and the other. The paired reading
+      distributes across both.
+kind:
+  provisional: true
+  projection:
+    target: A singular description such as <i>one leg</i> can be interpreted separately for each side. A free
+      choice of position need not put anything on both sides.
+    evidence: The straddling example supports the one-per-side reading. The contrast with permission to choose
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

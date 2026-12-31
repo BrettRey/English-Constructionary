@@ -1,0 +1,55 @@
+id: to-be-fair-concession-001
+name: Balancing a judgment with <i>to be fair</i>
+pattern: Supplementary <i>to be fair</i> with optional <i>to</i> + NP identifying a party whose position is being
+  considered.
+type: pragmatic
+meanings:
+  '1':
+    definition: Introduces a consideration the speaker treats as necessary for a balanced assessment.
+    details: The qualification can complicate criticism without withdrawing it. In <i>To be fair to Jo, the timetable
+      had changed</i>, the assessment is the speaker’s. The timetable has no obligation to be fair. Compare the
+      purpose adjunct in <i>The judges drew lots to be fair to both teams</i>.
+    examples:
+      - form: '[To be fair], Wright is talking about sleeping with a newborn infant, before the age when weaning would
+          naturally become an issue.'
+        note: The writer distinguishes a particular case from a broader comparison.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3860.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To be fair to Jeeves], though, we''re not sure anyone has a good answer to that question.'
+        note: The following PP identifies the party being assessed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56291.txt
+            relation: attests
+            bears-on: attestation
+      - form: the opening weekend--which, [to be fair], has always been disproportionately important
+        note: Here the qualification occurs inside a relative clause.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4247.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo was late. [To be fair to Jo], the timetable had changed.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: mind-you-qualification-001
+    relationship: related-to
+    notes: Both can introduce a qualification. <i>To be fair</i> invokes a standard for assessing someone or something.
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: <i>That said</i> can add a counterweight without invoking fairness.
+kind:
+  provisional: true
+  projection:
+    target: The fairness can concern how the speaker evaluates events even when the grammatical subject of the
+      adjacent clause cannot make such an evaluation.
+    evidence: OANC attests the optional party and two positions. The timetable and judges examples are constructed
+      to distinguish the target of the fairness assessment.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

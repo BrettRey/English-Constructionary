@@ -1,0 +1,37 @@
+id: whats-with-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s with all the hats?
+  summary: Something stands out and the speaker wants an explanation.
+  body: Everyone in the room has a tall hat on. You wonder why. A costume party would explain the sight.
+  examples:
+    - text: '[What’s with all the hats?] Is there a party?'
+      from: constructed
+    - text: '[What’s up with all the hats?]'
+      from: constructed
+teacher:
+  summary: Something stands out and the speaker wants an explanation.
+  explain: The pattern with optional <i>up</i> asks what accounts for a salient feature. Compare <i>What’s the matter
+    with the hats?</i>, which points more directly to a problem.
+  examples:
+    - text: '[What’s with all the hats?] Is there a party?'
+      from: constructed
+  contrasts:
+    - text: '[What’s up with all the hats?]'
+      from: constructed
+  activity: Show a picture with an odd detail. Ask half the group for a harmless explanation and half for a problem
+    the detail might signal.
+child:
+  hook: Why is everyone wearing a hat?
+  explain: Everyone in the room has a tall hat on. You wonder why. A costume party would explain the sight.
+  examples:
+    - text: '[What’s with all the hats?] Is there a party?'
+      from: constructed
+  play: Draw a room with something unexpected in it. Let a friend ask <i>What’s with</i> that thing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

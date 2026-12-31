@@ -1,0 +1,39 @@
+id: landmark-extent-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Knee-high and waist-deep
+  summary: A body part can serve as a mark on a measuring stick.
+  body: Jo and her little brother are standing side by side. The surface of the pool reaches different parts of
+    their bodies. Neither has to know the depth in centimetres.
+  examples:
+    - text: The water was [knee-deep] for Jo.
+      from: constructed
+    - text: It was [waist-deep] for her little brother.
+      from: constructed
+teacher:
+  summary: A body part can serve as a mark on a measuring stick.
+  explain: Ask whose knee or waist counts. Compare <i>ankle-deep water</i> with <i>deep water</i>. A depth up
+    to someone’s ankles may be quite shallow.
+  examples:
+    - text: The water was [knee-deep] for Jo.
+      from: constructed
+  contrasts:
+    - text: It was [waist-deep] for her little brother.
+      from: constructed
+  activity: Draw a short and a tall person standing on the same step in a pool. Draw the waterline and ask each
+    person to describe the depth.
+child:
+  hook: Can the same water reach your knees and my waist?
+  explain: It can if you’re taller than I am. Stand us side by side and the water reaches a different mark on
+    each of us.
+  examples:
+    - text: The water was [knee-deep] for Jo.
+      from: constructed
+  play: Draw a giant and a mouse beside a knee-high wall. Whose knees did you use?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

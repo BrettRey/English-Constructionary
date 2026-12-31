@@ -1,0 +1,58 @@
+id: interrogative-all-001
+name: Asking for the full list with <i>what all</i>, <i>who all</i> and <i>where all</i>
+pattern: Interrogative word (what, who or where) + adjacent all in an open question
+type: mixed
+meanings:
+  '1':
+    definition: Can signal that the speaker expects several answers and wants the complete list.
+    details: In the US uses considered here, <i>where all</i> can ask for every stop on a trip. Some emphatic
+      uses allow a single answer. A subject such as <i>who all</i> can take singular agreement even when several
+      people are expected. The internal function of <i>all</i> is left open. This dictionary treats <i>what</i>
+      as a determinative.
+    examples:
+      - form: '[Where all] did he go?'
+        note: The speaker can invite a list of places.
+        grounds:
+          - source: ygdp-what-all
+            locator: Example (1a), attributed to Kayne (2005, p. 83)
+            relation: cites
+            bears-on: attestation
+      - form: '[Who all] was there?'
+        note: The singular verb is compatible with a list of people.
+        grounds:
+          - source: ygdp-what-all
+            locator: Example (8a), from the Dictionary of American Regional English as reported by Yale
+            relation: cites
+            bears-on: attestation
+relatedConstructions:
+  - id: interrogative-word-001
+    relationship: related-to
+    notes: The interrogative word sets the kind of answer. The addition of <i>all</i> can ask for full coverage.
+  - id: what-with-circumstantial-001
+    relationship: related-to
+    notes: In <i>what all with</i> the speaker can introduce circumstances without asking a question.
+grounds:
+  - source: ygdp-what-all
+    locator: Semantic properties and Agreement, examples (1), (3)–(4) and (8)–(9)
+    relation: discusses
+    bears-on: projection
+  - source: ygdp-what-all
+    locator: Who all says this?
+    relation: discusses
+    bears-on: attestation
+    note: Widespread in the US, especially in the South and South Midland. Agreement and the choice of interrogative
+      word vary. The separated forms reported for West Ulster English are outside this entry.
+kind:
+  provisional: true
+  projection:
+    target: A question with singular <i>was</i> and subject <i>who all</i> can invite several names.
+    evidence: Yale documents both the list interpretation and singular agreement, as well as some variation in
+      both.
+    confidence: medium
+  variation:
+    speaker_variation: Widespread in the US, especially in the South and South Midland. Agreement and the choice
+      of interrogative word vary. The separated forms reported for West Ulster English are outside this entry.
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

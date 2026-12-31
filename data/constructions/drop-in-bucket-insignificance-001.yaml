@@ -1,0 +1,45 @@
+id: drop-in-bucket-insignificance-001
+name: Relative insignificance with <i>a drop in the bucket</i> or <i>a drop in the ocean</i>
+pattern: NP[a drop + in the bucket or in the ocean] as an assessment of an amount or contribution.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an amount as very small beside some larger total, need or standard.
+    details: The amount can be large in absolute terms. The scale can come from the preceding discussion or an explicit
+      comparison. A speaker can value a contribution while judging it inadequate to a larger task. The proposed
+      pattern covers these two conventional images and leaves substitution of other containers open.
+    examples:
+      - form: This is [a drop in the bucket].
+        note: A number of lives just mentioned is set against the scale of a larger problem.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2672.txt
+            relation: attests
+            bears-on: attestation
+      - form: American aid to Orissa was "but [a drop in the ocean]" compared to the "astronomical" amounts it sent
+          to Turkey
+        note: The comparison supplies an explicit scale.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/52/ArticleIP_46381.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our donation was [a drop in the bucket] beside the cost of the new roof.
+        note: Constructed illustration.
+      - form: Our donation was [a drop in the ocean] beside the cost of the new roof.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: handful-of-small-number-001
+    relationship: related-to
+    notes: Both mark smallness relative to context. The comparison here can concern money or effort without a following
+      plural expression.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can keep the amount constant and withdraw the assessment when the relevant total changes.
+    evidence: The OANC comparisons motivate a relative scale. The fixed-amount test is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

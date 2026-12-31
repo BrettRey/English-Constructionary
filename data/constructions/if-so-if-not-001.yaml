@@ -1,0 +1,42 @@
+id: if-so-if-not-001
+name: Picking up a proposition with <i>if so</i> or <i>if not</i>
+pattern: <i>If so</i> or <i>if not</i> as a conditional adjunct with a contextually supplied proposition.
+type: mixed
+meanings:
+  '1':
+    definition: Sets a condition by taking up a proposition as true with <i>so</i> or reversing its polarity with
+      <i>not</i>.
+    details: A question can make the proposition available without asserting it. The negative variant can also introduce
+      the alternative to a preceding condition. This pairing leaves the internal analysis of each form open.
+    examples:
+      - form: I wonder whether the gods read Slate. [If so], they know what to do.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1912.txt
+            relation: attests
+            bears-on: attestation
+      - form: If the numbers are good, then the refrain will be, "See, this stuff works, give us more stuff." And
+          [if not], it'll be, "This stuff didn't work as well as we'd like, we need better stuff."
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3619.txt
+            relation: attests
+            bears-on: attestation
+      - form: Is the shop open? [If so], go in. [If not], ring the bell.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-not-escalation-001
+    relationship: related-to
+    notes: Compare <i>warm if not hot</i>, where the next expression gives a stronger description.
+kind:
+  provisional: true
+  projection:
+    target: With a positive antecedent the two expressions can introduce complementary courses of action without repeating
+      the predicate.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

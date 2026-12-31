@@ -1,0 +1,46 @@
+id: on-condition-that-proviso-001
+name: An explicit term with <i>on (the) condition that</i>
+pattern: <i>On condition that</i> or <i>on the condition that</i> + finite declarative clause as an adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a stated requirement as a term of an arrangement.
+    details: The noun can appear without an article in the fixed wording <i>on condition that</i>. The requirement
+      may concern what someone undertakes to do or how something is to be handled. Stating the term does not establish
+      that it was met. The attested clauses include both <i>would</i> and plain <i>be</i>.
+    examples:
+      - form: Louisa bequeathed the house and its contents to the city of Amsterdam [on condition that it would
+          be opened as a museum].
+        note: A use of the property is specified in the bequest.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Amsterdam-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: he agreed to plead guilty [on the condition that his identity be kept secret].
+        note: This example with the article has the plain form <i>be</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2288.txt
+            relation: attests
+            bears-on: attestation
+      - form: I lent him my book [on condition that he bring it back].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: sufficiency-provided-that-001
+    relationship: related-to
+    notes: Both can state a proviso. Here the noun <i>condition</i> names its role in the arrangement.
+  - id: as-long-as-condition-001
+    relationship: related-to
+    notes: An informal offer can present the requirement with <i>as long as</i>.
+kind:
+  provisional: true
+  projection:
+    target: In a report of an agreement the term can still be identified even if a later sentence reports a breach.
+    evidence: The attested agreement and bequest support the reading as a term. A later breach is a proposed continuation
+      test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

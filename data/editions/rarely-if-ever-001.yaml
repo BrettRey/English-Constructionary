@@ -1,0 +1,38 @@
+id: rarely-if-ever-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Rarely, if ever
+  summary: A speaker can leave room for <i>never</i>.
+  body: You might think we’ve seen a fox once or twice. The words <i>if ever</i> let us say that even this much is
+    uncertain. A report of a fox last spring rules out <i>never</i>.
+  examples:
+    - text: We [rarely, if ever,] see foxes here.
+      from: constructed
+    - text: We saw a fox here last spring.
+      from: constructed
+teacher:
+  summary: A speaker can leave room for <i>never</i>.
+  explain: The hedge qualifies an expression of low frequency. Compare <i>few if any foxes</i>, where the uncertainty
+    concerns the number of animals. The proposed extension to <i>seldom</i> remains tentative.
+  examples:
+    - text: We [rarely, if ever,] see foxes here.
+      from: constructed
+  contrasts:
+    - text: We saw a fox here last spring.
+      from: constructed
+  activity: Ask which sentence commits the speaker to a sighting. Rewrite the first to count foxes instead of sightings.
+child:
+  hook: Has anyone seen a fox here?
+  explain: You might think we’ve seen a fox once or twice. The words <i>if ever</i> let us say that even this much
+    is uncertain.
+  examples:
+    - text: We [rarely, if ever,] see foxes here.
+      from: constructed
+  play: Think of something you hardly ever see. Can you be sure you’ve seen it even once?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

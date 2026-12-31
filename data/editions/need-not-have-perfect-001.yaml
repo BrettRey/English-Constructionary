@@ -1,0 +1,39 @@
+id: need-not-have-perfect-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You needn’t have brought chairs
+  summary: Something you’ve done can turn out to have been unnecessary.
+  body: You arrive carrying chairs. Our host already has plenty. The host can point out that you could have saved
+    yourself the trouble. Saying <i>We didn’t need to bring chairs</i> also fits a story where we left them at home.
+  examples:
+    - text: You [needn’t have brought chairs]. We have plenty.
+      from: entry
+    - text: We [didn’t need to bring chairs], so we left them at home.
+      from: constructed
+teacher:
+  summary: Ask which speaker sees the chairs at the door.
+  explain: In the first scene the host acknowledges an action and denies the need for it. In the second, the visitors
+    avoided the action. The examples show possible contexts. They do not establish that the contracted form alone
+    guarantees occurrence.
+  examples:
+    - text: You [needn’t have brought chairs]. We have plenty.
+      from: entry
+  contrasts:
+    - text: We [didn’t need to bring chairs], so we left them at home.
+      from: constructed
+  activity: Offer <i>It need not have turned out this way</i> after a story. Have the class suggest a different ending.
+child:
+  hook: Did we carry those chairs for nothing?
+  explain: The host sees chairs in your hands. She already has enough, so she says you needn’t have brought any.
+  examples:
+    - text: You [needn’t have brought chairs]. We have plenty.
+      from: entry
+  play: Pretend a friend arrives with something you already have. Thank your friend before saying <i>You needn’t have</i>
+    brought it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

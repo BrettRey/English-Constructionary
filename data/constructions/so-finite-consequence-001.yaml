@@ -1,0 +1,65 @@
+id: so-finite-consequence-001
+name: Consequence with <i>so</i> or <i>so that</i>
+pattern: First clause + <i>so</i> or <i>so that</i> + finite clause presenting a consequence.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a situation, decision or conclusion as following from an earlier circumstance.
+    details: The grounds come first. In a report about the past the speaker can commit to an actual outcome. In
+      a prediction the speaker can instead commit to an inference. A modal need not indicate purpose. Compare
+      the necessity in <i>so I had to explain the rules</i>. The grouping of consequences with inferences and
+      the internal analysis of <i>so that</i> remain provisional.
+    examples:
+      - form: Deb had never even played poker, [so I had to explain the rules].
+        note: Lack of experience creates a need for an explanation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_29921.txt
+            relation: attests
+            bears-on: attestation
+      - form: when jobs dry up, renters move out, [so that only homeowners remain].
+        note: The remaining population is described as a consequence of people moving out.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2044.txt
+            relation: attests
+            bears-on: attestation
+      - form: It's summer there now, [so I expect you'll enjoy it].
+        note: The season provides grounds for a prediction.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: The room was full, [so we left].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: so-finite-purpose-001
+    relationship: related-to
+    notes: An aim can be stated without reporting success. The consequence use can report what actually happened.
+  - id: so-degree-result-001
+    relationship: related-to
+    notes: Compare <i>so loud that we left</i>. No degree expression is required in <i>It was loud, so we left</i>.
+grounds:
+  - source: egt-conjunctions-causes-reasons-results-and-purpose
+    locator: 'Conjunctions: causes, reasons and results'
+    relation: discusses
+    bears-on: projection
+    note: Describes the order of the clauses when <i>so</i> introduces a result.
+  - source: egt-so-that
+    locator: Final contrast with in order that
+    relation: discusses
+    bears-on: projection
+    note: Illustrates a result reading of <i>so that</i>.
+kind:
+  provisional: true
+  projection:
+    target: For a past report such as <i>The room was full, so we left</i>, an immediate denial of departure conflicts
+      with the report. A mere statement of a goal allows failure.
+    evidence: OANC illustrates an obligation, a population change and an inference. Cambridge documents the ordering
+      and the result use with <i>that</i>. The denial test uses constructed examples.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

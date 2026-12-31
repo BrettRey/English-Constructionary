@@ -1,0 +1,48 @@
+id: play-the-card-strategy-001
+name: Tactical appeal with <i>play the X card</i>
+pattern: VP[play + NP[the + pre-head modifier + card]] on a strategic reading.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as invoking an issue, identity or consideration for tactical advantage.
+    details: The modifier identifies the resource the person is said to be using. The description can carry a suggestion
+      of opportunism, but the speaker’s attribution of a tactic need be neither fair nor accurate. A literal card
+      identified by its colour or design is a separate possibility.
+    examples:
+      - form: Instead, he [played the tribal card].
+        note: The modifier invokes affiliation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32152.txt
+            relation: attests
+            bears-on: attestation
+      - form: The letter writer asked you whether you thought [playing the race card] was appropriate.
+        note: The writer raises a question about the appropriateness of a tactic.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3565.txt
+            relation: attests
+            bears-on: attestation
+      - form: When we chose teams, Jo [played the friendship card].
+        note: Constructed illustration.
+      - form: In the game, Jo [played the red card].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: monotransitive-vp-001
+    relationship: related-to
+    notes: The card NP functions as object even when there is no playing card to handle.
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: A speaker can characterize an action as strategic. This frame leaves the judge implicit.
+kind:
+  provisional: true
+  projection:
+    target: A novel modifier can indicate which consideration someone invokes. A listener may accept that the issue
+      was raised while disputing the attribution of tactical intent.
+    evidence: OANC gives an adjective and a noun before <i>card</i>. Extending the frame to other motives and testing
+      resistance to the tactical interpretation are editorial proposals.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

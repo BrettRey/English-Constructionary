@@ -1,0 +1,69 @@
+id: existential-quality-to-about-001
+name: Attributing a quality with <i>there’s a charm about X</i> or <i>there’s a logic to X</i>
+pattern: Existential <i>there</i> + finite <i>be</i> + NP naming a quality or feature + <i>to</i> or <i>about</i>
+  + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Introduces a feature as discernible in a person, thing or situation.
+    details: In <i>There’s a strange calm about this place</i>, the place is characterized as calm. In <i>There’s
+      a story about this place</i>, the place supplies the topic of a story. The distinction depends partly on
+      the noun. Some expressions of quality take an adjective that helps identify the impression. The two prepositions
+      need not be freely interchangeable. The grouping and attachment of the PP remain provisional.
+    examples:
+      - form: '[There is a certain logic to this arrangement]'
+        note: The speaker finds the arrangement intelligible in a particular respect.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2642.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[there is a surreal quality to this biography]'
+        note: The adjective describes an impression made by a book.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3741.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There''s an egalitarianism about the original 12 step programs]'
+        note: The writer attributes a quality to the programmes.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_977.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s a quiet charm about the old station.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: related-to
+    notes: The pivot NP names the quality. The final NP supplies its bearer.
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: Compare <i>The old station is charming</i>, with the bearer as subject and the property expressed by
+      an adjective.
+kind:
+  provisional: true
+  projection:
+    target: A paraphrase that makes the final NP the subject of a property description can retain the assessment.
+      A topic reading of <i>about</i> need not allow that inference.
+    evidence: Collins treats the two prepositions separately. The corpus examples support a shared interpretation
+      in selected cases. They do not demonstrate free alternation or a unique attachment.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-nouns-there-be-det-n-to-n-ing
+    locator: there be det N to n/-ing
+    relation: discusses
+    bears-on: projection
+    note: The feature reading is relevant here. Skill with an activity and the use with <i>purpose</i> need separate
+      treatment.
+  - source: cobuild-nouns-there-be-det-n-about-n
+    locator: there be det N about n
+    relation: discusses
+    bears-on: projection
+    note: The inventory identifies quality descriptions after existential <i>there</i>. The analysis here groups
+      them provisionally with the feature use of <i>to</i>.

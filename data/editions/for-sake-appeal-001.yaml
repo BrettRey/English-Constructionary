@@ -1,0 +1,40 @@
+id: for-sake-appeal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For Pete’s sake!
+  summary: You can say <i>For Pete’s sake!</i> without having any particular Pete in mind.
+  body: Someone has asked for the window to be shut and is losing patience. In the second example a person called
+    Pete is cold. Closing the window will help him.
+  examples:
+    - text: '[For Pete’s sake], close the window!'
+      from: entry
+    - text: Close the window for Pete’s sake. He’s shivering.
+      from: constructed
+teacher:
+  summary: Presses a point or urges action with a show of impatience or urgency.
+  explain: The genitive in <i>for Pete’s sake</i> can identify a beneficiary in a literal use. The emphatic use can
+    press a demand or convey exasperation in a question. Ask what evidence there is for a particular person.
+  examples:
+    - text: '[For Pete’s sake], close the window!'
+      from: entry
+  contrasts:
+    - text: Close the window for Pete’s sake. He’s shivering.
+      from: constructed
+  activity: Have one speaker point to a shivering classmate named Pete. Have another repeat an ignored request in
+    an empty hallway. Compare the role of Pete in each scene.
+child:
+  hook: Who’s Pete?
+  explain: You can say <i>For Pete’s sake!</i> when you’re tired of asking. You don’t have to know a Pete.
+  examples:
+    - text: '[For Pete’s sake], close the window!'
+      from: entry
+  play: Pretend a toy called Pete is cold. Ask someone to shut the window to help him. Now try the same words when
+    you’ve lost patience.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

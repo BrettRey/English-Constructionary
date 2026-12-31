@@ -1,0 +1,41 @@
+id: by-the-way-aside-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: By the way, I found your keys
+  summary: A speaker can slip in a second piece of news while talking about something else.
+  body: Imagine a conversation about painting the kitchen. You suddenly remember the keys. Even though finding
+    them matters, you can present this news as a little detour.
+  examples:
+    - text: I like that blue. [By the way], I found your keys.
+      from: constructed
+    - text: I knew it was Jo [by the way she walked].
+      from: constructed
+      note: The way Jo walks is the clue.
+teacher:
+  summary: Identify when <i>by the way</i> signals a detour.
+  explain: Removing the marker leaves the news intact. In the recognition example, removing the whole phrase loses
+    the clue to identification. Ask what job <i>way</i> does there.
+  examples:
+    - text: I like that blue. [By the way], I found your keys.
+      from: constructed
+  contrasts:
+    - text: I knew it was Jo [by the way she walked].
+      from: constructed
+      note: The way Jo walks is the clue.
+  activity: Give each pair a topic and an unrelated message. Ask one speaker to slip in the message and the other
+    to return to the topic.
+child:
+  hook: What did you just remember?
+  explain: You’re talking about paint. You remember something your friend needs to hear. A few words can help
+    you switch tracks.
+  examples:
+    - text: That blue is nice. [By the way], I found your keys.
+      from: constructed
+  play: Start talking about lunch. Add a bit of news about a pet and then get back to lunch.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

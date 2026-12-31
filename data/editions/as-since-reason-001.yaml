@@ -1,0 +1,42 @@
+id: as-since-reason-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Since the road was closed…
+  summary: A reason can set the scene for a question.
+  body: The first speaker takes the road closure for granted. A friend might answer that they stayed home. In
+    the second question, a friend who did walk could explain that they just wanted some exercise.
+  examples:
+    - text: '[Since the road was closed], did you walk?'
+      from: constructed
+    - text: Did you walk [because the road was closed]?
+      from: constructed
+      note: The question can concern the reason for walking.
+teacher:
+  summary: Decide what the listener is being asked to confirm.
+  explain: In the first question the closure supplies background. In the second the speaker can put forward a
+    reason for the listener to accept or replace. This contrast is a tendency, so give each question a context.
+    Compare <i>As the road was closed, we walked</i>.
+  examples:
+    - text: '[Since the road was closed], did you walk?'
+      from: constructed
+  contrasts:
+    - text: Did you walk [because the road was closed]?
+      from: constructed
+      note: The question can concern the reason for walking.
+  activity: Offer two answers, <i>No, I stayed home</i> and <i>No, I walked for exercise</i>. Have students explain
+    which part of each question an answer could challenge.
+child:
+  hook: Why did we walk?
+  explain: The road was closed. That explains why we left the car at home. We can put the reason at the start
+    of the story.
+  examples:
+    - text: '[As the road was closed], we walked.'
+      from: constructed
+  play: Start with <i>Since it’s raining</i> and suggest something to do indoors.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

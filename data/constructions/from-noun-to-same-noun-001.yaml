@@ -1,0 +1,57 @@
+id: from-noun-to-same-noun-001
+name: Across a series with <i>from N to N</i>
+pattern: <i>From</i> + bare singular noun + <i>to</i> + a second occurrence of the same noun.
+type: mixed
+meanings:
+  '1':
+    definition: Takes distinct instances of one kind as the stages of a route or the cases across which something
+      is assessed.
+    details: Movement can take a visitor from one member of a series to the next. With a description such as <i>vary</i>
+      or <i>remain stable</i>, the repeated noun supplies the domain of comparison. The pattern itself leaves open
+      whether there is a difference. Fixed <i>from time to time</i> has a separate frequency reading.
+    examples:
+      - form: as you stroll [from room to room].
+        note: Movement through a series of rooms.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2198.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our linguistic use and preference vary slightly [from person to person]
+        note: People supply the comparison cases.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3851.txt
+            relation: attests
+            bears-on: attestation
+      - form: the demand for them is stable [from year to year].
+        note: The comparison can yield stability.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2069.txt
+            relation: attests
+            bears-on: attestation
+      - form: The guide walked [from room to room].
+        note: Constructed illustration.
+      - form: The temperature stayed the same [from room to room].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: matched-bare-endpoints-001
+    relationship: related-to
+    notes: With <i>from teacher to pupil</i> the two positions name different roles. Repeating one noun can introduce
+      a series of instances.
+  - id: repeated-noun-preposition-001
+    relationship: related-to
+    notes: <i>Room by room</i> can specify the steps of an inspection without describing a route.
+kind:
+  provisional: true
+  projection:
+    target: With comparison predicates, either sameness or difference can hold across instances. A motion predicate
+      can direct a traveller through instances of the same kind.
+    evidence: The OANC evidence includes motion, variation and stability. Treating the comparison reading as a use
+      of the same pattern is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

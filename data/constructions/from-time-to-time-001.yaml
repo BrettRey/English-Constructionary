@@ -1,0 +1,49 @@
+id: from-time-to-time-001
+name: Occasional recurrence with <i>from time to time</i>
+pattern: Fixed <i>from time to time</i> as a frequency adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Says that something happens on scattered occasions.
+    details: The expression can supply a rough frequency even in the absence of any route or comparison. It gives
+      neither a fixed interval nor an exact count. Compare <i>from year to year</i> with <i>vary</i>, where the years
+      are the cases being compared.
+    examples:
+      - form: '[From time to time], a great man arises among us'
+        note: The expression frames the statement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32544.txt
+            relation: attests
+            bears-on: attestation
+      - form: the old fellow could enjoy a good joke [from time to time].
+        note: The expression follows the object.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73671.txt
+            relation: attests
+            bears-on: attestation
+      - form: We visit the old mill [from time to time].
+        note: Constructed illustration.
+      - form: The price of flour varies [from year to year].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: from-noun-to-same-noun-001
+    relationship: related-to
+    notes: The repeated word <i>time</i> has a conventional frequency reading here. Substituting <i>year</i> in <i>prices
+      vary from year to year</i> gives a comparison across years.
+  - id: over-and-over-recurrence-001
+    relationship: related-to
+    notes: <i>Over and over</i> emphasizes repetition. <i>From time to time</i> presents the occasions as scattered.
+kind:
+  provisional: true
+  projection:
+    target: The phrase can answer a question about frequency even where a specific unit of time would invite a comparison
+      between periods.
+    evidence: The two OANC placements support an occasional reading. The contrast with varying prices is a constructed
+      substitution test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: out-of-supply-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Are we out of paper?
+  summary: A small change can tell you whether there may still be some left.
+  body: If we’re running out, you might get one last drawing done. If we’re out, you’ll have to find another supply.
+    You can run out of ideas in much the same way.
+  examples:
+    - text: We’re running [out of paper].
+      from: constructed
+    - text: We’re [out of paper].
+      from: constructed
+teacher:
+  summary: A small change can tell you whether there may still be some left.
+  explain: Compare the progressive with the state described by <i>be</i>. Ask which one fits a cupboard with just
+    a few sheets left. Then try <i>ran out of the room</i> and ask whether anything was used up.
+  examples:
+    - text: We’re running [out of paper].
+      from: constructed
+  contrasts:
+    - text: We’re [out of paper].
+      from: constructed
+  activity: Draw a full shelf, a nearly empty shelf and an empty shelf. Place each sentence where it would make
+    sense.
+child:
+  hook: Can I still draw a picture?
+  explain: We might have a sheet left if we’re running out. If we’re out of paper, we need some more.
+  examples:
+    - text: We’re running [out of paper].
+      from: constructed
+  play: Use a few counters as sheets of paper. Give them away and say when you’re running out and when you’re
+    out.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

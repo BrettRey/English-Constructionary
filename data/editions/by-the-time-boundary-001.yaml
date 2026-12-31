@@ -1,0 +1,38 @@
+id: by-the-time-boundary-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: By the time we arrived
+  summary: One event sets a point for checking what has already happened or holds true.
+  body: Picture us walking through the door. Look at the plate at that moment. Someone has already eaten the cake,
+    though we don’t know exactly when.
+  examples:
+    - text: '[By the time we arrived], the cake was gone.'
+      from: constructed
+    - text: '[By the time we arrive], the cake will be gone.'
+      from: constructed
+teacher:
+  summary: One event sets a point for checking what has already happened or holds true.
+  explain: The finite clause after <i>by the time</i> supplies a boundary. A state can hold at the boundary or a process
+    can have finished by then. The present form <i>arrive</i> can locate a future boundary.
+  examples:
+    - text: '[By the time we arrived], the cake was gone.'
+      from: constructed
+  contrasts:
+    - text: '[By the time we arrive], the cake will be gone.'
+      from: constructed
+  activity: Draw a door on a timeline and mark possible times for eating the cake. Change the story to a prediction.
+child:
+  hook: Did we get any cake?
+  explain: Picture us walking through the door. Look at the plate at that moment. Someone has already eaten the cake,
+    though we don’t know exactly when.
+  examples:
+    - text: '[By the time we arrived], the cake was gone.'
+      from: constructed
+  play: Tell a story starting with <i>By the time we got home</i>. Let a friend guess what happened earlier.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

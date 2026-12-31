@@ -1,0 +1,45 @@
+id: duration-on-end-001
+name: A long run with <i>for days on end</i>
+pattern: Temporal adjunct <i>for</i> + plural expression of duration + <i>on end</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes that a situation continues through a stretch treated as long.
+    details: What counts as an unbroken run depends on the activity. Dishes can stay put for days. A daily routine
+      can last for years even though each day’s work stops at night. The speaker’s assessment of length can matter
+      as much as the count.
+    examples:
+      - form: dishes that have been there [for days on end].
+        note: A state persists.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22709.txt
+            relation: attests
+            bears-on: attestation
+      - form: is a daunting task to carry out [for years on end].
+        note: The surrounding text describes work on a schedule.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2080.txt
+            relation: attests
+            bears-on: attestation
+      - form: It rained every morning [for days on end].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: The duration remains if <i>on end</i> is dropped. The emphasis on the sustained run can weaken.
+  - id: time-at-a-time-001
+    relationship: related-to
+    notes: One prolonged run can be described without saying how long each separate occasion lasts.
+kind:
+  provisional: true
+  projection:
+    target: A daily practice can continue <i>for years on end</i> while taking only a short time each day.
+    evidence: The scheduled task provides a case where a run can be understood at the level of a routine. The
+      proposed contrast in emphasis is interpretive.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

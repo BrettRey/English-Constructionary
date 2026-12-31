@@ -1,0 +1,48 @@
+id: all-the-way-to-place-001
+name: Full extent with <i>all the way to</i>
+pattern: <i>All the way to</i> + NP identifying a spatial endpoint.
+type: mixed
+meanings:
+  '1':
+    definition: Highlights the full distance to an endpoint reached by motion, extension or sight.
+    details: In <i>We walked all the way to the lake</i>, the speaker can give special weight to the fact that
+      the walk covered the whole distance. The pattern can also describe a static extent or a line of sight. The
+      starting point may be understood. No claim about how long a journey took follows.
+    examples:
+      - form: The plaster cast for my broken right wrist reached [all the way to my shoulder].
+        note: The extent of an object is at issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4464.txt
+            relation: attests
+            bears-on: attestation
+      - form: On a clear day you can see [all the way to Ibiza], 100 km (62 miles) away.
+        note: The limit of vision is at issue.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/CstaBlanca-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The path runs [all the way to the lake].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: A motion example can specify a goal, but the cast example has no traveller.
+  - id: extent-measure-np-001
+    relationship: related-to
+    notes: A measure such as <i>five miles</i> gives a distance. The landmark here identifies the endpoint instead.
+  - id: within-distance-of-001
+    relationship: related-to
+    notes: Contrast getting <i>within a mile of the lake</i>, which can leave the traveller short of the lake.
+kind:
+  provisional: true
+  projection:
+    target: The landmark can be the limit of a visible or physical extent even when no one moves along a route.
+    evidence: Both written examples identify endpoints without asserting travel. The walking example illustrates
+      the proposed emphasis on covering the full distance.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

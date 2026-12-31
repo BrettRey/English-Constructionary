@@ -1,0 +1,40 @@
+id: in-conjunction-with-joint-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In conjunction with a map
+  summary: Two things can work together on the same job.
+  body: Use the compass to turn the map the right way round. You’re putting the two tools to work together. A
+    list of what to bring could mention both without telling you to do that.
+  examples:
+    - text: Use the compass [in conjunction with the map].
+      from: constructed
+    - text: Bring the compass [in addition to the map].
+      from: constructed
+teacher:
+  summary: Two things can work together on the same job.
+  explain: Ask whether the instructions require combined use or just the presence of both objects. Hold the verb
+    fixed with <i>We used the compass in addition to the map</i>. Separate uses are now easier to imagine.
+  examples:
+    - text: Use the compass [in conjunction with the map].
+      from: constructed
+  contrasts:
+    - text: Bring the compass [in addition to the map].
+      from: constructed
+  activity: Ask pairs to devise one task using a map and a compass together, then separate tasks for each. Match
+    a description to each plan.
+child:
+  hook: How do the tools help each other?
+  explain: The compass tells you where north is. Use it to turn the map so that north on the map points the right
+    way.
+  examples:
+    - text: Use the compass [in conjunction with the map].
+      from: constructed
+  play: Draw a map with an arrow for north. Ask a friend to pretend to be a compass and point north. Turn your
+    map to match.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

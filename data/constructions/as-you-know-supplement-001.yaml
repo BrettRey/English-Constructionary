@@ -1,0 +1,52 @@
+id: as-you-know-supplement-001
+name: Shared information with <i>as you know</i>
+pattern: Supplementary <i>as you know</i> before, within or after a statement.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the accompanying information as already familiar to the addressee.
+    details: The speaker can use a familiar fact to prepare for the next point. Whether the listener really knows
+      it is a separate question. Contrast <i>as far as I know</i>, where the speaker limits a claim by reference to
+      their own knowledge. The range of substitutions for <i>you</i> and <i>know</i> is left open.
+    examples:
+      - form: '[As you know], this is an extraordinary year for council fund raising.'
+        note: The writer introduces a premise for a letter.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/105CWL065.txt
+            relation: attests
+            bears-on: attestation
+      - form: And these, [as you know], are not big bookshelves.
+        note: The expression interrupts the statement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3946.txt
+            relation: attests
+            bears-on: attestation
+      - form: But then I'm not a lock-step conservative, [as you know].
+        note: The writer adds the appeal to shared knowledge at the end.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_988.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[As you know], practice starts early.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: you-know-parenthetical-001
+    relationship: related-to
+    notes: Parenthetical <i>you know</i> can also help a speaker pause or seek recognition.
+  - id: limiting-as-far-as-001
+    relationship: related-to
+    notes: In <i>as far as I know</i> the speaker’s own information limits the claim.
+kind:
+  provisional: true
+  projection:
+    target: A reply such as <i>Actually, I didn’t know that</i> can challenge the assumption of familiarity while
+      accepting the fact itself.
+    evidence: OANC attests all three positions. The proposed reply tests the assumption attributed to the speaker.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

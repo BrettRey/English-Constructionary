@@ -1,0 +1,50 @@
+id: need-not-have-perfect-001
+name: Retrospective <i>need not have</i>
+pattern: Modal <i>need</i> + <i>not</i> + perfect <i>have</i> + past-participial complement, also with contracted
+  <i>needn’t</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Looks back at an event or outcome and denies that it was necessary.
+    details: With a deliberate action, the speaker can take its occurrence for granted and point out that it was unnecessary.
+      With an outcome, the speaker can point out that things could have gone differently. Compare <i>We didn’t need
+      to book</i>, which readily leaves open whether we booked. This entry does not make actual occurrence an entailment
+      of the form.
+    examples:
+      - form: The Chinese [need not have worried].
+        note: The writer dismisses grounds for concern in retrospect.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2318.txt
+            relation: attests
+            bears-on: attestation
+      - form: Although it [need not have turned out this way], in the present analysis these measures all gave substantively
+          consistent empirical results.
+        note: A result is reported as contingent.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1475-9276-1-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: You [needn’t have brought chairs]. We have plenty.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: epistemic-perfect-modal-001
+    relationship: related-to
+    notes: Both patterns assess an earlier situation. Here the assessment can concern whether a completed action was
+      called for.
+  - id: perfect-have-001
+    relationship: related-to
+    notes: The verb after <i>have</i> has past-participial form.
+kind:
+  provisional: true
+  projection:
+    target: The pattern can reject necessity while remaining compatible with an explicit report that the event took
+      place.
+    evidence: OANC supports the uncontracted wording and includes an explicitly reported result. The contraction and
+      the comparison with lexical <i>need</i> are constructed here.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

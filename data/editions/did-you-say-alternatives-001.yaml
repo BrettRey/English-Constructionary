@@ -1,0 +1,40 @@
+id: did-you-say-alternatives-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did you say gate or lake?
+  summary: Offer the sounds you think you heard and let the speaker pick.
+  body: If you ask about <i>gate</i> alone, <i>yes</i> tells you where to go. If you ask the speaker to choose between
+    <i>gate</i> and <i>lake</i>, a simple <i>yes</i> might still leave you wondering.
+  examples:
+    - text: “We’ll meet at the gate.” “[Did you say gate or lake?]” “Gate.”
+      from: entry
+    - text: “We’ll meet at the gate.” “Did you say gate?” “Yes.”
+      from: constructed
+teacher:
+  summary: Offers alternative versions of an earlier expression and asks the speaker to identify the intended one.
+  explain: Keep the earlier announcement constant and compare the replies. The choice question is about the earlier
+    words. Try answering with just <i>yes</i>. Which alternative did the original speaker mean?
+  examples:
+    - text: “We’ll meet at the gate.” “[Did you say gate or lake?]” “Gate.”
+      from: entry
+  contrasts:
+    - text: “We’ll meet at the gate.” “Did you say gate?” “Yes.”
+      from: constructed
+  activity: Have a partner announce a meeting place. Offer a choice of similar names. Try answering with <i>yes</i>
+    and then with the place name.
+child:
+  hook: Are we going to the lake?
+  explain: You heard something like <i>gate</i> or <i>lake</i>. Ask your friend to pick the word so you know where
+    to go.
+  examples:
+    - text: “We’ll meet at the gate.” “[Did you say gate or lake?]” “Gate.”
+      from: entry
+  play: Try the game with <i>boat</i> and <i>coat</i>. Say what you heard and ask your friend to choose.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

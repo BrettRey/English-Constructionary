@@ -1,0 +1,68 @@
+id: focus-reduplication-001
+name: Contrastive focus reduplication with <i>SALAD-salad</i>
+pattern: An expression repeated immediately with contrastive prominence on the first copy. The copied material
+  can include more than one word.
+type: mixed
+meanings:
+  '1':
+    definition: Narrows the intended interpretation to a specially relevant reading, such as the kind the speaker
+      takes to be the real or typical one.
+    details: The comparison set matters. At a picnic, <i>SALAD-salad</i> may pick out a green salad among dishes
+      including tuna salad. For a place name the issue may instead be which place counts as the obvious bearer
+      of the name. A verb and an object pronoun can be copied together. Capitals indicate prominence here. The
+      written hyphen is a way of displaying the pattern. Neither a word-only analysis nor unrestricted repetition
+      of phrases is assumed.
+    examples:
+      - form: I’ll make the tuna salad, and you make the [SALAD–salad].
+        note: The authors identify the intended dish as a green salad.
+        grounds:
+          - source: ghomeshi-et-al-2004
+            locator: p. 308 (1a), corpus example
+            relation: attests
+            bears-on: attestation
+      - form: That’s not [AUCKLAND–Auckland], is it?
+        note: The speaker singles out the New Zealand city among bearers of the name.
+        grounds:
+          - source: ghomeshi-et-al-2004
+            locator: p. 308 (1e), corpus example
+            relation: attests
+            bears-on: attestation
+      - form: Do you [LIKE-HIM-like him]?
+        note: The authors’ illustration includes the object in the copy. Capital letters stand in for the marked
+          copy.
+        grounds:
+          - source: ghomeshi-et-al-2004
+            locator: p. 307, abstract
+            relation: attests
+            bears-on: attestation
+      - form: I have the audiobook. Do you have a [BOOK-book]?
+        note: Constructed illustration.
+relatedConstructions:
+  - id: coordinate-degree-reduplication-001
+    relationship: related-to
+    notes: In <i>colder and colder</i> the comparatives track a change in degree. <i>SALAD-salad</i> can distinguish
+      kinds at a single point.
+  - id: proper-name-001
+    relationship: related-to
+    notes: A repeated name can single out one bearer from several sharing a name.
+  - id: nominal-tautology-001
+    relationship: related-to
+    notes: <i>Rules are rules</i> has separate nominal expressions linked by <i>be</i>. Here the doubled material
+      can occupy one position in a larger expression.
+grounds:
+  - source: ghomeshi-et-al-2004
+    locator: pp. 307–308, §2 and discussion following (74)
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A reply can accept an ordinary description while rejecting the doubled version without contradiction,
+      provided the context supports a narrower reading.
+    evidence: The salad and place-name examples illustrate different sources of narrowing. Ghomeshi and colleagues
+      also document larger copies. No universal size limit follows from these examples.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

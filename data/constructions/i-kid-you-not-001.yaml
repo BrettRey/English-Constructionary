@@ -1,0 +1,48 @@
+id: i-kid-you-not-001
+name: Assurance with <i>I kid you not</i>
+pattern: Fixed <i>I kid you not</i> set off from the claim it reinforces.
+type: pragmatic
+meanings:
+  '1':
+    definition: Asks the listener to take a surprising claim seriously.
+    details: The speaker anticipates that the claim might sound like a joke. The expression can interrupt a clause
+      or follow the surprising detail. In this fixed sequence <i>not</i> follows the object <i>you</i> without
+      auxiliary <i>do</i>. This gives no general licence to negate lexical verbs in that order. The speaker’s
+      assurance supplies no independent proof.
+    examples:
+      - form: His particular obsession is that Hillary Clinton is, [I kid you not], a Red.
+        note: The assurance interrupts a report of someone else’s position.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2254.txt
+            relation: attests
+            bears-on: attestation
+      - form: nurse's foot on my chest ([I kid you not])
+        note: The writer emphasizes an unexpected detail of a dental visit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_971.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our goalkeeper was, [I kid you not], a dog.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: finite-do-support-001
+    relationship: related-to
+    notes: In <i>I don’t kid you</i> auxiliary <i>do</i> carries tense. The fixed assurance retains the sequence
+      <i>kid you not</i>.
+  - id: have-you-know-emphasis-001
+    relationship: related-to
+    notes: Both reinforce a claim. Here the speaker specifically anticipates that someone might take it as a joke.
+kind:
+  provisional: true
+  projection:
+    target: The assurance can interrupt the host before the surprising expression. Removing it leaves the reported
+      event or claim intact.
+    evidence: The two written examples differ in where the assurance occurs. The contrast with ordinary negation
+      is a proposed diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

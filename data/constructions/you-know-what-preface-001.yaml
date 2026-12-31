@@ -1,0 +1,47 @@
+id: you-know-what-preface-001
+name: Prefacing news with <i>You know what?</i> or <i>You know something?</i>
+pattern: <i>You know what?</i> or <i>You know something?</i> as a preface to an announcement, opinion or decision.
+type: pragmatic
+meanings:
+  '1':
+    definition: Draws attention to a point the speaker is about to make.
+    details: The speaker can continue directly or leave space for a prompt such as <i>What?</i> The point comes
+      from the speaker. Compare <i>You know what I mean?</i>, which can check whether the listener has understood
+      an earlier point. Only the prospective use is covered here.
+    examples:
+      - form: '[You know what?] I am not gonna answer that question ... but I''m amused.'
+        note: A reporter’s quoted decision follows the preface.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3385.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[You know something?] I kinda like you!'
+        note: A personal assessment follows in reported dialogue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: “[You know what?]” “What?” “I found the missing page!”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: you-know-parenthetical-001
+    relationship: related-to
+    notes: The shorter parenthetical can help the speaker find words inside a turn. The longer preface points
+      ahead to the next message.
+  - id: what-repair-001
+    relationship: related-to
+    notes: A listener’s <i>What?</i> after the preface can invite the next part without signalling trouble hearing
+      the first.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can make the announcement in the same turn. An intervening <i>What?</i> can also prompt
+      them to continue.
+    evidence: Both published examples have immediate continuations. The exchange with a separate prompt is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

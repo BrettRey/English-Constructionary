@@ -1,0 +1,40 @@
+id: assuming-premise-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Assuming the key fits
+  summary: We can try out an idea without deciding that it’s true.
+  body: You have a key but haven’t tried it yet. For a moment you take it for granted that it fits. That lets
+    you say what you expect the lock to do.
+  examples:
+    - text: '[Assuming the key fits], the lock should open.'
+      from: constructed
+    - text: '[Assuming that the map is right], the path should lead to the beach.'
+      from: constructed
+      note: A full clause follows <i>that</i> here.
+teacher:
+  summary: Separate a premise for the discussion from a person’s reported belief.
+  explain: Ask who is doing the assuming. A lock or path cannot entertain an idea. In <i>Pat left, assuming the
+    shop was closed</i>, Pat may have the belief. The premise can be introduced with or without <i>that</i>.
+  examples:
+    - text: '[Assuming the key fits], the lock should open.'
+      from: constructed
+  contrasts:
+    - text: '[Assuming that the map is right], the path should lead to the beach.'
+      from: constructed
+      note: A full clause follows <i>that</i> here.
+  activity: Invite a student to challenge the map. Ask which part of the sentence they are questioning and what
+    can still be said about the route.
+child:
+  hook: Will this key work?
+  explain: We haven’t tried the key. Imagine it fits. What should happen when we turn it?
+  examples:
+    - text: '[Assuming the key fits], the lock should open.'
+      from: constructed
+  play: Imagine your map is right. Say where you’ll find the treasure.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: no-way-clause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s no way I’m doing that
+  summary: You can rule something out by refusing it or by predicting it won’t happen.
+  body: You might be tall enough for the ride and still refuse to get on. In a prediction about the weather,
+    the speaker can be just as firm without having any say in the outcome.
+  examples:
+    - text: '[No way I’m going on that ride.]'
+      from: constructed
+    - text: '[There’s no way it will snow today.]'
+      from: constructed
+teacher:
+  summary: You can rule something out by refusing it or by predicting it won’t happen.
+  explain: The direct opening is followed by a subject and verb. The version with <i>there</i> also works for
+    refusals. Compare <i>There’s no way to reach the switch</i>, which can raise a question about methods.
+  examples:
+    - text: '[No way I’m going on that ride.]'
+      from: constructed
+  contrasts:
+    - text: '[There’s no way it will snow today.]'
+      from: constructed
+  activity: Give a speaker a free ticket and then a weather forecast. Ask which outcome the speaker can control
+    and how that affects the reading.
+child:
+  hook: Will you go on the big ride?
+  explain: You could get on, but you’ve made up your mind to stay on the ground.
+  examples:
+    - text: '[No way I’m going on that ride.]'
+      from: constructed
+  play: Pick a ride you’d love and one you’d refuse. Start your refusal with <i>No way</i> and say what you
+    won’t do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

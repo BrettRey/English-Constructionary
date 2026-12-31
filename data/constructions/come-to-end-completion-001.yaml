@@ -1,0 +1,56 @@
+id: come-to-end-completion-001
+name: Completion with <i>come to an end</i> or <i>come to a close</i>
+pattern: VP[come + to an end or to a close] with a subject denoting a bounded or continuing situation.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an event, activity or period as reaching its endpoint.
+    details: The subject denotes what ends. The expression need identify no person bringing it to an end. A simple
+      past report can present the endpoint as reached. The progressive can place us near the boundary without guaranteeing
+      completion. Compare <i>come to a head</i>, which can mark a crisis requiring action while leaving the outcome
+      unresolved.
+    examples:
+      - form: When the movie [came to an end], there seemed nothing left to say.
+        note: The movie has finished at the reference point.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_914.txt
+            relation: attests
+            bears-on: attestation
+      - form: as soon as summer [comes to a close].
+        note: The season supplies a time boundary.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3183.txt
+            relation: attests
+            bears-on: attestation
+      - form: Tripp's testimony is proof that Starr's inquiry [is coming to a close], say others.
+        note: The enquiry is presented as nearing its conclusion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1692.txt
+            relation: attests
+            bears-on: attestation
+      - form: The concert [came to an end] at sunset.
+        note: Constructed illustration.
+      - form: The concert [was coming to a close] when we arrived.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The same preposition can introduce a physical destination. Here the endpoint is temporal.
+  - id: by-the-time-boundary-001
+    relationship: related-to
+    notes: An ending can serve as the boundary against which another event is located.
+kind:
+  provisional: true
+  projection:
+    target: The progressive can allow a further stage before completion. In a completed past report, adding a further
+      stage of the same uninterrupted event can call for repair.
+    evidence: OANC supplies simple and progressive examples with different subjects. The paired report of a concert
+      tests the temporal contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

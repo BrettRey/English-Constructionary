@@ -1,0 +1,42 @@
+id: to-be-fair-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: To be fair, nobody warned her
+  summary: You can point out a difficulty before someone gets the blame.
+  body: Jo arrived late. The timetable had changed, and nobody told her. You can still say she was late while
+    asking people to go easy on her.
+  examples:
+    - text: Jo was late. [To be fair to Jo], the timetable had changed.
+      from: constructed
+    - text: The judges drew lots [to be fair to both teams].
+      from: constructed
+      note: The judges have a purpose for drawing lots.
+teacher:
+  summary: Ask who is trying to be fair.
+  explain: In the comment about Jo, the speaker weighs a consideration in Jo’s favour. In the other example, the
+    judges’ aim explains why they drew lots. The optional phrase after <i>fair</i> can name the person or group
+    concerned.
+  examples:
+    - text: Jo was late. [To be fair to Jo], the timetable had changed.
+      from: constructed
+  contrasts:
+    - text: The judges drew lots [to be fair to both teams].
+      from: constructed
+      note: The judges have a purpose for drawing lots.
+  activity: Take away <i>to Jo</i>. Ask how listeners can still tell whom the extra information helps. Invent
+    a context that makes the name useful again.
+child:
+  hook: Was it Jo’s fault?
+  explain: Jo was late for the bus. Someone changed the time. You want the others to remember that before they
+    blame her.
+  examples:
+    - text: '[To be fair], nobody told Jo about the new time.'
+      from: constructed
+  play: Think of a mistake a pet made. Give the pet a fair hearing with <i>to be fair</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,60 @@
+id: contest-it-out-001
+name: Competition with <i>fight it out</i>, <i>duke it out</i> and <i>slug it out</i>
+pattern: A contest verb such as <i>fight</i>, <i>duke</i> or <i>slug</i> followed by <i>it out</i>, optionally with
+  a rival or stake expressed separately.
+type: mixed
+meanings:
+  '1':
+    definition: Presents rivals as engaging directly in a contest over an outcome.
+    details: The opponents can be named together or one can follow <i>with</i>. A <i>for</i> or <i>over</i> phrase
+      can identify what is at stake. The construction can describe a debate or competition without physical combat.
+      No particular winner is entailed. In this reading <i>it</i> need not pick out an earlier object. Its precise
+      status remains open.
+    examples:
+      - form: Bradley and Gore [Slug It Out] Over Poverty
+        note: Headline naming both opponents and the issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3866.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sun's marketers and top management [fought it out] with the engineers for control of the language,
+          and won.
+        note: The text specifies the outcome separately.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2969.txt
+            relation: attests
+            bears-on: attestation
+      - form: the two to [duke it out] in a "Dialogue."
+        note: The proposed encounter is a discussion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22384.txt
+            relation: attests
+            bears-on: attestation
+      - form: The two clubs [fought it out] for the cup.
+        note: Constructed illustration.
+      - form: Our club [fought it out] with theirs for the cup.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: verb-particle-object-001
+    relationship: related-to
+    notes: Compare <i>Take the chair out</i> and <i>Take it out</i>. In the contest pattern no such earlier object
+      need be identified.
+  - id: pants-off-intensification-001
+    relationship: related-to
+    notes: <i>Beat the pants off a rival</i> identifies a clear winner. <i>Fight it out with a rival</i> can leave
+      the outcome open.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can name both opponents and the prize while leaving the winner unidentified and no specific
+      object for <i>it</i> to recover.
+    evidence: The OANC headline and dialogue examples support a nonliteral contest. The corporate example states
+      the result separately. The analysis of <i>it</i> is tentative.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

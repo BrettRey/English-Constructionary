@@ -1,0 +1,38 @@
+id: of-genitive-choice-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A book of your choice
+  summary: You get to pick the book.
+  body: The library can lend you a book you choose. It still belongs to the library. Someone could also give you
+    a book of your own without asking which book you wanted.
+  examples:
+    - text: Borrow a book [of your choice].
+      from: entry
+    - text: Here’s a book [of your own].
+      from: entry
+teacher:
+  summary: Identifies who selects or is entitled to select the item described.
+  explain: The genitive identifies the chooser in the first example. In the second, the book is for the listener
+    to have. Ask whether the person who chose it and the person who keeps it have to be the same.
+  examples:
+    - text: Borrow a book [of your choice].
+      from: entry
+  contrasts:
+    - text: Here’s a book [of your own].
+      from: entry
+  activity: Ask partners to offer each other a song of their choice. Repeat with a third person selecting the song
+    and change the pronoun.
+child:
+  hook: Who picks the book?
+  explain: You do. You can choose the book and still have to take it back to the library.
+  examples:
+    - text: Borrow a book [of your choice].
+      from: entry
+  play: Offer a friend a game of their choice. Let them explain who gets to decide what to play.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

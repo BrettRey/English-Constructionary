@@ -1,0 +1,55 @@
+id: after-all-discourse-001
+name: Giving a reason or revising an expectation with <i>after all</i>
+pattern: Fixed <i>after all</i> associated with a clause. The first use is illustrated in initial position, the
+  second in final position.
+type: pragmatic
+meanings:
+  '1':
+    definition: Presents a consideration as a reason the listener can appreciate.
+    details: The point to be supported can precede the reason. A speaker who says <i>After all, the tickets are
+      free</i> can be inviting the listener to reconsider an objection to going.
+    examples:
+      - form: But I guess I can live with that. [After all], I've been called worse online.
+        note: Past experience supports the preceding concession.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3483.txt
+            relation: attests
+            bears-on: attestation
+      - form: Let’s go. [After all], the tickets are free.
+        note: Constructed illustration.
+  '2':
+    definition: Presents an outcome as contrary to an expectation in play.
+    details: In <i>We went after all</i>, the listener has grounds for expecting a different outcome. The speaker
+      may even be returning to an earlier plan. The two uses are grouped here provisionally. Neither requires
+      a time interval following the completion of a set, as in <i>after all the speeches</i>.
+    examples:
+      - form: he announced that he had decided not to publish the offer [after all].
+        note: The decision runs counter to the prospect of publication.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3391.txt
+            relation: attests
+            bears-on: attestation
+      - form: We found a lift and went [after all].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: evidential-because-001
+    relationship: related-to
+    notes: A supplementary <i>because</i> phrase can also supply grounds for an earlier claim.
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: The second use marks an expectation upset by events. <i>That said</i> introduces a counterweight in
+      an argument.
+kind:
+  provisional: true
+  projection:
+    target: In a reason-giving context the listener can ask which earlier position the clause supports. In a change-of-expectation
+      context the listener can ask which outcome had been expected.
+    evidence: The two Slate passages illustrate different discourse relations. How far position predicts the choice
+      remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

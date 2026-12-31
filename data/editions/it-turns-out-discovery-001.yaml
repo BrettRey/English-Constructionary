@@ -1,0 +1,42 @@
+id: it-turns-out-discovery-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It turned out the key was in my bag
+  summary: You can tell a listener what you found out without saying how.
+  body: Perhaps we searched every drawer before I opened my bag. <i>It turned out</i> gives you the finding. In the
+    second example the cake is what we’re judging, and <i>well</i> tells you how the baking went.
+  examples:
+    - text: '[It turned out that the spare key was in my bag].'
+      from: entry
+    - text: The cake [turned out well].
+      from: entry
+  try: Leave out <i>that</i> in the key example. What did we discover?
+teacher:
+  summary: Contrast a reported discovery with a description of how something came out.
+  explain: In the discovery frame <i>it</i> has no referent and a declarative content clause supplies the information.
+    The subordinator <i>that</i> can be absent. In the second example <i>the cake</i> identifies the item being assessed.
+  examples:
+    - text: '[It turned out that the spare key was in my bag].'
+      from: entry
+  contrasts:
+    - text: The cake [turned out well].
+      from: entry
+  activity: Write a mistaken guess about a lost object. Ask a partner to give the discovery with <i>it turned out</i>
+    and then add how they learned it.
+child:
+  hook: Where was that spare key?
+  explain: We looked for the key and found it in my bag. The words <i>it turned out</i> tell you that we found something
+    out.
+  examples:
+    - text: '[It turned out that the spare key was in my bag].'
+      from: entry
+  play: Hide a toy and let a friend guess. When you show them, ask them to tell the story starting with <i>It turned
+    out</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

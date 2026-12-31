@@ -1,0 +1,53 @@
+id: as-soon-as-time-001
+name: Timing with <i>as soon as</i>
+pattern: Temporal adjunct beginning with <i>as soon as</i> followed by a finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Locates an event at the first relevant opportunity once another event occurs or a condition is met.
+    details: In <i>I’ll call as soon as I arrive</i>, arrival supplies the point from which a prompt call is expected.
+      How much delay counts as prompt depends on the circumstances. A present form can locate a future event in the
+      time adjunct. Compare <i>as soon as possible</i>, where no finite clause supplies a triggering event.
+    examples:
+      - form: '[As soon as we receive your dues], we''ll ship out your FREE CLOCK.'
+        note: The present form <i>receive</i> refers to a future receipt.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/302CZL188.txt
+            relation: attests
+            bears-on: attestation
+      - form: Fluorescence fades [as soon as the lenticule is fully removed].
+        note: The writer describes a sequence that holds under the stated conditions.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2415-3-4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[As soon as the foreigners had left town], the signs went up again.'
+        note: The sequence is narrated in the past.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Berlin-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’ll call [as soon as I arrive].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: immediate-following-no-sooner-001
+    relationship: related-to
+    notes: <i>No sooner had I arrived than the phone rang</i> can also convey a very short interval.
+  - id: by-the-time-boundary-001
+    relationship: related-to
+    notes: <i>By the time I arrive</i> can set a deadline for something already completed on arrival.
+kind:
+  provisional: true
+  projection:
+    target: A future commitment can pair with present tense inside the adjunct. A deliberately long avoidable delay
+      is difficult to reconcile with the intended timing.
+    evidence: OANC attests future, general and past settings. The interpretation of a delay as avoidable depends on
+      context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

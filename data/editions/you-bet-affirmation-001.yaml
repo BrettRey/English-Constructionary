@@ -1,0 +1,38 @@
+id: you-bet-affirmation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You bet!
+  summary: A speaker can say yes with enthusiasm.
+  body: Handing over the pencil shows what <i>You bet!</i> means here. Someone talking about a horse and a coin
+    could be describing a real bet.
+  examples:
+    - text: “Can I borrow your pencil?” “[You bet!] Here it is.”
+      from: entry
+    - text: You bet your last coin on a horse.
+      from: constructed
+teacher:
+  summary: Gives an emphatic affirmative response to a question or proposal.
+  explain: Separate the affirmative response from the job it does. It can grant permission or confirm a description,
+    as in <i>Was it noisy? You bet!</i> The phrase supplies a complete reply.
+  examples:
+    - text: “Can I borrow your pencil?” “[You bet!] Here it is.”
+      from: entry
+  contrasts:
+    - text: You bet your last coin on a horse.
+      from: constructed
+  activity: Have learners respond to a request for permission and then a question about a noisy event. Ask what
+    the speaker has agreed to in each exchange.
+child:
+  hook: May I borrow that pencil?
+  explain: Your friend says <i>You bet!</i> and gives you the pencil. That’s a cheerful yes.
+  examples:
+    - text: “Can I borrow your pencil?” “[You bet!] Here it is.”
+      from: entry
+  play: Ask a friend to lend you something. Have them reply <i>You bet!</i> and show what they mean.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

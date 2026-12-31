@@ -1,0 +1,46 @@
+id: frequency-every-interval-001
+name: Frequency with <i>once every two weeks</i>
+pattern: Frequency expression such as <i>once</i> or <i>twice</i> + <i>every</i> + measured time interval.
+type: mixed
+meanings:
+  '1':
+    definition: Gives the number of occurrences per recurring interval.
+    details: In <i>once every two weeks</i>, the two weeks together supply the unit for counting. <i>Twice every
+      week</i> changes both the count and the unit. A rate can be approximate and the wording alone need not identify
+      dates on a calendar.
+    examples:
+      - form: This trifecta occurs only [once every eleven years].
+        note: An infrequent recurrence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_490.txt
+            relation: attests
+            bears-on: attestation
+      - form: A new issue was unveiled to a hungry readership about [once every six months].
+        note: The writer qualifies the rate with <i>about</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: The library van comes [once every two weeks].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: <i>For two weeks</i> can bound the whole run. In <i>once every two weeks</i> the two weeks give the
+      unit of recurrence.
+  - id: time-at-a-time-001
+    relationship: related-to
+    notes: How often a visit recurs and how long each visit lasts are independent.
+kind:
+  provisional: true
+  projection:
+    target: An event occurring once every two weeks can last just a minute. Changing the frequency word can change
+      the count while leaving the interval fixed.
+    evidence: Both attestations have <i>once</i> and a plural time unit. The comparison with <i>twice</i> is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

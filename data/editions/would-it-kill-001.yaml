@@ -1,0 +1,31 @@
+id: would-it-kill-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Would it kill you to help?
+  summary: A sharp question can tell someone they ought to make an effort.
+  body: Someone has both hands full. They think holding the door would be easy for you and they’re annoyed you haven’t
+    done it.
+  examples:
+    - text: '[Would it kill you to hold the door?]'
+      from: constructed
+    - text: '[Would you hold the door?]'
+      from: constructed
+teacher:
+  summary: A sharp question can tell someone they ought to make an effort.
+  explain: The first question combines pressure to act with reproach. Dummy <i>it</i> precedes <i>kill</i> and the
+    to-infinitival names the action. The contrast can make the same request without that accusation.
+  examples:
+    - text: '[Would it kill you to hold the door?]'
+      from: constructed
+  contrasts:
+    - text: '[Would you hold the door?]'
+      from: constructed
+  activity: Ask students to rewrite the complaint for a stranger who may have missed the cue. Discuss the change in
+    tone.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,57 @@
+id: thanks-a-lot-response-001
+name: Responding with <i>Thanks a lot</i> or <i>Thanks a bunch</i>
+pattern: <i>thanks</i> + <i>a lot</i> or <i>a bunch</i> as a response or part of a closing exchange
+type: pragmatic
+meanings:
+  '1':
+    definition: Uses an expression of quantity to give added weight to a word of thanks.
+    details: The speaker can thank someone just before saying goodbye. A complaint after the same wording can
+      suggest teasing or reproach. The exchange matters for that inference. The examples do not establish that
+      any quantity expression will fit, or that both variants have the same range of ironic uses.
+    examples:
+      - form: nice talking to you [thanks a lot] bye okay good-bye
+        note: Switchboard t92 (B). A signals a need to leave in t91. B returns the appreciation and thanks
+          A. A says goodbye in t93.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2365-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: okay okay well i enjoyed talking with you okay well [thanks a bunch] we'll talk to you later
+          bye
+        note: Switchboard t112 (B). A expresses enjoyment in t111. B thanks A in a closing turn. A adds a remark
+          in t113.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2110-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: it was heading north [thanks a lot] could couldn't you send us some nice weather
+        note: Switchboard t16 (B). A suggests rain is on its way in t15. B’s follow-up makes a teasing complaint
+          plausible. A discusses the weather in t17. Tone is uncertain.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/25/sw2579-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Here’s the map you needed.” “[Thanks a bunch!] See you later.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: see-you-farewell-001
+    relationship: related-to
+    notes: Thanks and a farewell can occur next to each other within a turn.
+  - id: you-too-reciprocal-001
+    relationship: related-to
+    notes: A recipient can thank someone without returning the same wish.
+kind:
+  provisional: true
+  projection:
+    target: When these expressions occur with an appreciation and a farewell, a closing response is a natural
+      continuation. A follow-up complaint can instead invite an ironic reading.
+    evidence: The two leave-takings support the closing use. Only the weather example suggests irony, and the
+      transcript cannot settle it.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

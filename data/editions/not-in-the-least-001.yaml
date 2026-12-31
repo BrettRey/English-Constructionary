@@ -1,0 +1,39 @@
+id: not-in-the-least-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not in the least worried
+  summary: Even a little worry is too much for this description.
+  body: The speaker rules out even a tiny worry. A speaker who says <i>I’m not very worried</i> might still
+    have a few butterflies.
+  examples:
+    - text: I’m [not in the least] worried.
+      from: constructed
+    - text: I’m [not very] worried.
+      from: constructed
+teacher:
+  summary: Even a little worry is too much for this description.
+  explain: Keep the adjective constant. In the first example the speaker denies the smallest degree of worry.
+    The second denial leaves lesser degrees available. Compare <i>I’m not worried at all</i>.
+  examples:
+    - text: I’m [not in the least] worried.
+      from: constructed
+  contrasts:
+    - text: I’m [not very] worried.
+      from: constructed
+  activity: Draw a scale from calm to terrified. Have learners place each speaker on it and explain where more
+    than one answer is possible.
+child:
+  hook: Do I have even a tiny worry?
+  explain: I feel calm. I’m saying I don’t have even a tiny worry.
+  examples:
+    - text: I’m [not in the least] worried.
+      from: constructed
+  play: Imagine you’re about to sing on stage. Act out a little worry and then say the line like someone who
+    feels completely calm.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

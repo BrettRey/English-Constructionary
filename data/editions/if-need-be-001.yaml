@@ -1,0 +1,40 @@
+id: if-need-be-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: If need be
+  summary: A speaker can keep a plan in reserve.
+  body: Maybe the bus will come. Walking is our spare plan in case we need it. Compare <i>We need to walk home</i>.
+    Which speaker still has a choice?
+  examples:
+    - text: We can walk home [if need be].
+      from: constructed
+    - text: We need to walk home.
+      from: constructed
+teacher:
+  summary: A speaker can keep a plan in reserve.
+  explain: Teach <i>need be</i> as a fixed sequence here. Compare <i>if necessary</i>. Try the prediction that <i>be</i>
+    stays plain in a past story, as in <i>We knew we could walk home if need be</i>. Ask which version keeps the walk
+    as a backup.
+  examples:
+    - text: We can walk home [if need be].
+      from: constructed
+  contrasts:
+    - text: We need to walk home.
+      from: constructed
+  activity: Give each group a travel problem. Ask for a plan and a backup introduced by <i>if need be</i>.
+child:
+  hook: What if we miss the bus?
+  explain: Maybe the bus will come. Walking is our spare plan in case we need it.
+  examples:
+    - text: We can walk home [if need be].
+      from: constructed
+  play: Make a picnic plan. Save an indoor idea for the end with <i>if need be</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again. Minor wording suggestions
+    addressed after the final check.

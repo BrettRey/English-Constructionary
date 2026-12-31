@@ -1,0 +1,42 @@
+id: when-time-adjunct-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’ll call when the parcel arrives
+  summary: You can name an event instead of giving a time on the clock.
+  body: The call is in the future. So is the parcel’s arrival, even though you say <i>arrives</i>. If someone
+    asks what time you’ll call, the arrival is your answer.
+  examples:
+    - text: I’ll call [when the parcel arrives].
+      from: constructed
+    - text: I wonder [when the parcel will arrive].
+      from: constructed
+      note: The speaker wonders about the delivery time.
+teacher:
+  summary: Ask whether the speaker is supplying a time or asking about one.
+  explain: The first clause beginning with <i>when</i> tells us when the call will happen. The present form can
+    refer to a future event. In the embedded question after <i>wonder</i>, the time is unknown and <i>will</i>
+    fits.
+  examples:
+    - text: I’ll call [when the parcel arrives].
+      from: constructed
+  contrasts:
+    - text: I wonder [when the parcel will arrive].
+      from: constructed
+      note: The speaker wonders about the delivery time.
+  activity: Put <i>when the parcel arrives</i> before the promise. Ask learners to give a new promise timed by
+    an event whose date nobody has set.
+child:
+  hook: When will the phone ring?
+  explain: You don’t need to know the exact hour. You can name another event that tells you when to expect the
+    call.
+  examples:
+    - text: I’ll call [when the parcel arrives].
+      from: constructed
+  play: Promise to do something when the rain stops. Try saying the part with <i>when</i> first.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

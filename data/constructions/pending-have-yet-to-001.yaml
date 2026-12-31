@@ -1,0 +1,54 @@
+id: pending-have-yet-to-001
+name: Pending action with <i>have yet to</i>
+pattern: <i>have</i> + <i>yet</i> + to-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Reports that a situation has not come about by the time in question, with its later occurrence still
+      an issue.
+    details: In <i>We have yet to agree</i> agreement remains outstanding. There is no overt negative. The speaker
+      need not be confident that agreement will ever occur. Compare <i>We have to agree</i>, which can impose a requirement.
+      A passive infinitival can describe something still to be done to the subject.
+    examples:
+      - form: Weicker [has yet to declare his intentions].
+        note: The announcement is outstanding.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3448.txt
+            relation: attests
+            bears-on: attestation
+      - form: The inner workings of King's organization [have yet to be fully revealed].
+        note: The infinitival is passive.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3072.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [have yet to find a great cartoonist with bad or nonexistent ideas].
+        note: The speaker can be sceptical of finding such a case.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3825.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [have yet to agree] on a name.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: still-yet-aspectual-001
+    relationship: related-to
+    notes: Compare <i>We haven’t agreed yet</i>, with explicit negation.
+  - id: necessity-have-to-001
+    relationship: related-to
+    notes: Removing <i>yet</i> can change a report of non-occurrence into a requirement.
+kind:
+  provisional: true
+  projection:
+    target: An affirmative form can paraphrase a negative perfect with <i>yet</i>, without imposing an obligation
+      to bring about the event.
+    evidence: OANC illustrates active and passive infinitivals. The requirement contrast and the negative perfect
+      paraphrase are editorial tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

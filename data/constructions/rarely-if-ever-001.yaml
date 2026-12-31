@@ -1,0 +1,41 @@
+id: rarely-if-ever-001
+name: Frequency hedge <i>rarely if ever</i>
+pattern: Low-frequency adverb <i>rarely</i> or <i>seldom</i> followed by <i>if ever</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Leaves open whether there is even one occasion on which the description holds.
+    details: In <i>rarely if ever fly</i> the uncertainty concerns occasions of flying. Compare <i>if you ever fly</i>,
+      where the whole clause sets a condition. The extension to <i>seldom</i> is provisional.
+    examples:
+      - form: most of us [rarely if ever] fly in private airplanes.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/9/Article247_3275.txt
+            relation: attests
+            bears-on: attestation
+      - form: today Nanook is [rarely, if ever,] seen by a nonspecialist audience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3145.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [seldom, if ever,] eat outside in January.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-any-hedge-001
+    relationship: related-to
+    notes: The two hedges share a possible zero. The host here is a frequency adverb, outside the determinative pattern
+      of <i>few if any</i>.
+kind:
+  provisional: true
+  projection:
+    target: A clarification with <i>perhaps never</i> fits the frequency reading even with no overt noun denoting
+      occasions.
+    evidence: The OANC material attests the wording in context. The proposed interpretation and contrast are editorial
+      hypotheses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

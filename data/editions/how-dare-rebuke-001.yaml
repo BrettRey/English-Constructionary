@@ -1,0 +1,38 @@
+id: how-dare-rebuke-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How dare you!
+  summary: A speaker can use a question form to tell someone they’ve gone too far.
+  body: The speaker is angry that someone read a private diary. An answer about how they opened the book would miss
+    the point.
+  examples:
+    - text: '[How dare you read my diary!]'
+      from: constructed
+    - text: '[How dare they read your diary!]'
+      from: constructed
+teacher:
+  summary: A speaker can use a question form to tell someone they’ve gone too far.
+  explain: The auxiliary <i>dare</i> precedes the subject and takes a plain-form complement. A third-person subject
+    lets the speaker express outrage at someone outside the conversation.
+  examples:
+    - text: '[How dare you read my diary!]'
+      from: constructed
+  contrasts:
+    - text: '[How dare they read your diary!]'
+      from: constructed
+  activity: Retell the incident to a friend. Change the person after <i>dare</i> and ask whose conduct is being criticized.
+child:
+  hook: Who opened the diary?
+  explain: The speaker is angry that someone read a private diary. An answer about how they opened the book would
+    miss the point.
+  examples:
+    - text: '[How dare you read my diary!]'
+      from: constructed
+  play: Give a story character a reason to be cross. Let the character tell a friend <i>How dare they</i> do that.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

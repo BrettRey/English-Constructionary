@@ -1,0 +1,33 @@
+id: what-the-heck-decision-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What the heck, let’s stay
+  summary: A speaker can wave away a doubt and go ahead.
+  body: We were going to leave. Now dessert sounds too good to miss. In the question about the plate, the speaker
+    is still trying to find out what’s there.
+  examples:
+    - text: We planned to go straight home. [What the heck], let’s stay for dessert.
+      from: entry
+    - text: What the heck is on that plate?
+      from: constructed
+teacher:
+  summary: Brushes aside a reservation and signals readiness to proceed.
+  explain: A proposal after the expression can settle an earlier doubt. In the plate question <i>what</i> asks for
+    an identity. Compare a startled reaction. Does the speaker decide to go ahead with anything? The stronger alternative
+    with <i>hell</i> may offend.
+  examples:
+    - text: We planned to go straight home. [What the heck], let’s stay for dessert.
+      from: entry
+  contrasts:
+    - text: What the heck is on that plate?
+      from: constructed
+  activity: Offer a reason to leave a café. Then choose to stay. Contrast that exchange with asking the waiter to
+    identify a dish.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

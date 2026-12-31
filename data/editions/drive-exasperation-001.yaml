@@ -1,0 +1,40 @@
+id: drive-exasperation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: That noise drives me crazy
+  summary: You can say how much something bothers you.
+  body: The fan clicks all night and the speaker has had enough. As soon as the fan stops, the speaker might be
+    fine. A friend can complain about the same noise using <i>nuts</i>.
+  examples:
+    - text: That clicking fan [drives me crazy].
+      from: entry
+    - text: That clicking fan [drives Jo nuts].
+      from: entry
+teacher:
+  summary: Presents a stimulus as extremely irritating to the person identified by the object.
+  explain: Ask what causes the irritation and who feels it. The object names the person affected. The words after
+    it intensify the complaint. A listener can understand the sentence without assuming that anyone has undergone
+    a lasting change.
+  examples:
+    - text: That clicking fan [drives me crazy].
+      from: entry
+  contrasts:
+    - text: That clicking fan [drives Jo nuts].
+      from: entry
+  activity: Give learners a list of small irritations. Have them report their own and a partner’s reaction, then
+    offer a milder paraphrase.
+child:
+  hook: Is that clicking getting on your nerves?
+  explain: A fan that clicks over and over might really bother you. You can use <i>drives me crazy</i> to complain
+    about the sound.
+  examples:
+    - text: That clicking fan [drives me crazy].
+      from: entry
+  play: Make a very short pretend noise. Let a puppet complain about it and another puppet stop it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

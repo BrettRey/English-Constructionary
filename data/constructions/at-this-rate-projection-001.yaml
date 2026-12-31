@@ -1,0 +1,57 @@
+id: at-this-rate-projection-001
+name: Forecasts with <i>at this rate</i>
+pattern: Adjunct <i>at this rate</i> associated with a prediction or estimate.
+type: mixed
+meanings:
+  '1':
+    definition: Projects an outcome on the assumption that a current pace or tendency continues.
+    details: A recent run of events can supply the tendency even when no numerical rate has been stated. The projection
+      can be a playful exaggeration. Compare <i>The machine can run at this rate</i>, which can simply identify a
+      speed. The continued trend is an assumption in the forecast, not an additional promise.
+    examples:
+      - form: '[At this rate], lawmakers will end up talking about the end of the day 544 times before the current
+          session ends in Dec. 2000.'
+        note: A count is projected to the end of a session.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4258.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[at this rate] we''ll be lucky to eat before Christmas!'
+        note: The speaker dramatizes a delay.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Even [at this rate] it would take him 14 years
+        note: The forecast can concern elapsed time.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1775.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At this rate], we’ll finish the mural by lunch.'
+        note: Constructed illustration.
+      - form: We can paint at this rate for an hour.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: at-this-point-stage-001
+    relationship: related-to
+    notes: <i>At this point</i> places a judgment at a stage already reached. <i>At this rate</i> invites a projection
+      from a trend.
+  - id: indefinite-rate-001
+    relationship: related-to
+    notes: A rate such as <i>six an hour</i> can supply the basis of a prediction, but a figure need not be stated.
+kind:
+  provisional: true
+  projection:
+    target: A change of pace can undercut the prediction without showing that the original description of progress
+      was mistaken.
+    evidence: The OANC passages support both projections with explicit quantities and an emphatic complaint. The
+      change-of-pace test concerns the interpretation of a constructed forecast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

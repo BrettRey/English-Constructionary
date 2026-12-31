@@ -1,0 +1,40 @@
+id: way-accompanying-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Humming all the way home
+  summary: A little song can go along with a journey without helping anyone move.
+  body: We could stop humming and carry on walking. Elbows are a different matter in a packed crowd. Using them to
+    clear a space might be what gets us through.
+  examples:
+    - text: We [hummed our way along the path].
+      from: entry
+    - text: We [elbowed our way through the crowd].
+      from: constructed
+teacher:
+  summary: A little song can go along with a journey without helping anyone move.
+  explain: The genitive <i>our</i> picks out the travellers in both sentences. The first verb supplies a sound that
+    accompanies travel. The second can supply a means of advancing. Ask whether the activity helped anyone move.
+  examples:
+    - text: We [hummed our way along the path].
+      from: entry
+  contrasts:
+    - text: We [elbowed our way through the crowd].
+      from: constructed
+  activity: Ask students to stop the humming and then stop the pushing. In which scene might the travellers get stuck?
+    Try telling the first story with a bus rattling down a street.
+child:
+  hook: Can you walk and hum at the same time?
+  explain: We walk along a path with a tune in our mouths. We can keep walking when the song ends.
+  examples:
+    - text: We [hummed our way along the path].
+      from: entry
+  play: Walk across the room humming. Stop humming halfway and keep walking. Tell someone which part of the trip had
+    music.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

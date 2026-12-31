@@ -1,0 +1,45 @@
+id: postposed-nonverbal-complement-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A hint in the letter that Jo might come home
+  summary: You can say where you found a hint before you tell us what it suggested.
+  body: >-
+    Read as far as <i>a hint in the letter</i>. You know where the hint was, but you still have to wait to
+    hear what it suggested. The words <i>that Jo might come home</i> give you the answer. They go with
+    <i>hint</i> across the words in between.
+  examples:
+    - text: We found [a hint in the letter that Jo might come home].
+      from: entry
+    - text: We found [a hint that Jo might come home].
+      from: entry
+teacher:
+  summary: You can say where you found a hint before you tell us what it suggested.
+  explain: >-
+    Ask students to underline the content of the hint. Remove <i>in the letter</i> and ask what information
+    was lost. For a parallel with an adjective, compare <i>intent for years upon winning the cup</i>. The
+    phrase starting with <i>upon</i> names the aim.
+  examples:
+    - text: We found [a hint in the letter that Jo might come home].
+      from: entry
+  contrasts:
+    - text: We found [a hint that Jo might come home].
+      from: entry
+  activity: >-
+    Rewrite a sentence about a hint using two questions as prompts. Where was the hint? What did it suggest?
+    Have a partner mark the answer to each question.
+child:
+  hook: What was the hint?
+  explain: >-
+    A letter has a clue about Jo. The words <i>in the letter</i> tell you where the clue was hiding. Read to
+    the end to find out what it tells you about Jo.
+  examples:
+    - text: We found [a hint in the letter that Jo might come home].
+      from: entry
+  play: Swap <i>in the letter</i> for <i>in the postcard</i>. Now make up a different ending about Jo.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

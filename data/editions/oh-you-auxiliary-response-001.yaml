@@ -1,0 +1,41 @@
+id: oh-you-auxiliary-response-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Oh, you do?
+  summary: A little reply picks up what someone just told you and gives them room to say more.
+  body: You can use <i>do</i> to pick up <i>make my own kites</i>. When your friend says <i>I’m in the kite
+    club</i>, you can pick up <i>I’m</i> with <i>you are</i>. Now your friend has a chance to tell you about
+    the club.
+  examples:
+    - text: “I make my own kites.” “[Oh, you do?]” “Yes, I use old maps.”
+      from: entry
+    - text: “I’m in the kite club.” “Oh, you are?” “Yes, we meet on Saturdays.”
+      from: constructed
+teacher:
+  summary: Registers a personal report and gives the speaker an opening to confirm it or say more.
+  explain: Track who says <i>I</i> and who says <i>you</i>. A listener can respond to news with a subject and
+    auxiliary after <i>oh</i>. The person who supplied the news can then confirm it.
+  examples:
+    - text: “I make my own kites.” “[Oh, you do?]” “Yes, I use old maps.”
+      from: entry
+  contrasts:
+    - text: “I’m in the kite club.” “Oh, you are?” “Yes, we meet on Saturdays.”
+      from: constructed
+  activity: Prepare reports starting with <i>I make</i> and <i>I’m</i>. Pause after a partner says <i>Oh, you…</i>
+    and ask the class to finish the turn.
+child:
+  hook: Who makes kites?
+  explain: Your friend tells you about making kites. You say <i>Oh, you do?</i> and your friend tells you what
+    the kites are made of.
+  examples:
+    - text: “I make my own kites.” “[Oh, you do?]” “Yes, I use old maps.”
+      from: entry
+  play: Start with <i>I’m on a team</i>. Ask a friend to try <i>Oh, you are?</i> Then tell them about your
+    team.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

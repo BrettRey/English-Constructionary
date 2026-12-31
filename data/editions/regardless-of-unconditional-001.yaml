@@ -1,0 +1,36 @@
+id: regardless-of-unconditional-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Regardless of the weather
+  summary: The plan holds across different possibilities.
+  body: Sunshine? We race. Rain? We race. Changing the weather won’t change the plan.
+  examples:
+    - text: The race will go ahead [regardless of the weather].
+      from: constructed
+    - text: The race will go ahead [regardless of whether it rains].
+      from: constructed
+teacher:
+  summary: The plan holds across different possibilities.
+  explain: A noun phrase can name the factor. An interrogative content clause can spell out alternatives. Ask learners
+    to supply an outcome for each alternative and check that it stays constant.
+  examples:
+    - text: The race will go ahead [regardless of the weather].
+      from: constructed
+  contrasts:
+    - text: The race will go ahead [regardless of whether it rains].
+      from: constructed
+  activity: Make a table for rain and sunshine. Change the race plan to depend on the weather and rewrite the announcement.
+child:
+  hook: What if it rains on race day?
+  explain: Sunshine? We race. Rain? We race. Changing the weather won’t change the plan.
+  examples:
+    - text: The race will go ahead [regardless of the weather].
+      from: constructed
+  play: Pick something you’ll do in any weather. Let a friend name kinds of weather and repeat your plan.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

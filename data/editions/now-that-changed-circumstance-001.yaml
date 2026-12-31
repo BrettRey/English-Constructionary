@@ -1,0 +1,37 @@
+id: now-that-changed-circumstance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Now that it’s light
+  summary: A change can give us a reason to act.
+  body: A little while ago it was too dark. The light has changed what we can do. We can start walking again.
+  examples:
+    - text: '[Now that it’s light], we can see the path.'
+      from: constructed
+    - text: '[Now that it was light], we could see the path.'
+      from: constructed
+teacher:
+  summary: A change can give us a reason to act.
+  explain: The new circumstance supplies a time or a reason. In a past narrative <i>now</i> can belong to the characters’
+    moment in the story.
+  examples:
+    - text: '[Now that it’s light], we can see the path.'
+      from: constructed
+  contrasts:
+    - text: '[Now that it was light], we could see the path.'
+      from: constructed
+  activity: Ask what changed and what became possible. Have students switch from a live description to a past account.
+child:
+  hook: Can we see the path yet?
+  explain: A little while ago it was too dark. The light has changed what we can do. We can start walking again.
+  examples:
+    - text: '[Now that it’s light], we can see the path.'
+      from: constructed
+  play: Choose something you can do after the snow melts. Start with <i>Now that</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,52 @@
+id: postnominal-whatsoever-001
+name: Emphatic <i>whatsoever</i> after a nominal
+pattern: Negative or <i>any</i>-expression with postposed <i>whatsoever</i>, including <i>nothing whatsoever</i>
+  and <i>any</i> + nominal + <i>whatsoever</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Stresses that the claim or choice allows no relevant exception, however small or unusual.
+    details: With <i>no</i> the speaker emphatically denies even a minimal instance. With free-choice <i>any</i>,
+      the speaker can allow an unrestricted choice. The shared contribution is insistence on the full range.
+      Negation comes from elsewhere in the negative examples.
+    examples:
+      - form: it made [no sense whatsoever].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: replace the $5 million with [any other amount whatsoever] and the argument still holds.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3892.txt
+            relation: attests
+            bears-on: attestation
+      - form: without [any emotions whatsoever].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3489.txt
+            relation: attests
+            bears-on: attestation
+      - form: Pick [any colour whatsoever].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: no-determiner-001
+    relationship: related-to
+    notes: In <i>no sense whatsoever</i> the determinative <i>no</i> supplies the negative quantification.
+  - id: polarity-at-all-001
+    relationship: related-to
+    notes: Both strengthen <i>no sense</i>. The free-choice example with <i>any</i> is important for assessing
+      the range of <i>whatsoever</i>.
+kind:
+  provisional: true
+  projection:
+    target: With an instruction to choose, an exceptional candidate can still be allowed. With <i>no</i>, accepting
+      even that candidate would retract the denial.
+    evidence: The OANC examples attest the contrast between exclusion and unrestricted choice. The account of
+      their shared contribution is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

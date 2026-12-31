@@ -1,0 +1,40 @@
+id: matter-of-time-before-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Only a matter of time
+  summary: You can feel sure something will happen without knowing when.
+  body: How long will it take the tree to reach the roof? The speaker thinks it will get there. Saying the tree is
+    <i>about to</i> reach the roof would put it very close already.
+  examples:
+    - text: '[It’s only a matter of time before the tree reaches the roof].'
+      from: constructed
+    - text: The tree is about to reach the roof.
+      from: constructed
+teacher:
+  summary: You can feel sure something will happen without knowing when.
+  explain: Ask separately about certainty and closeness. The expression presents timing as the issue left to settle.
+    Would it still work if the wait were long? The second speaker expects very little delay.
+  examples:
+    - text: '[It’s only a matter of time before the tree reaches the roof].'
+      from: constructed
+  contrasts:
+    - text: The tree is about to reach the roof.
+      from: constructed
+  activity: Ask which speaker could add <i>It may take years</i>. Have pairs explain what each knows about the tree.
+child:
+  hook: Will the tree reach the roof?
+  explain: The speaker thinks it will. Can you tell when?
+  examples:
+    - text: '[It’s only a matter of time before the tree reaches the roof].'
+      from: constructed
+  play: Choose something you expect to happen one day. Say <i>It’s only a matter of time before</i> and let a friend
+    guess when.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again. Minor wording suggestions
+    addressed after the final check.

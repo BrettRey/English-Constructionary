@@ -1,0 +1,42 @@
+id: all-cleft-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: All I did was open the gate
+  summary: A speaker can name one action and draw a line around their part in the story.
+  body: Opening the gate was the whole of my part, I claim. Perhaps someone thinks I let the dog out on purpose.
+    With <i>what I did</i> I can simply identify my action. With <i>all I did</i> I explicitly rule out doing anything
+    further that matters here.
+  examples:
+    - text: '[All I did was open the gate].'
+      from: entry
+    - text: '[What I did was open the gate].'
+      from: entry
+  try: Try a reply beginning <i>But you also</i>. What other action would challenge the first speaker’s story?
+teacher:
+  summary: Compare naming an action with explicitly limiting the account to it.
+  explain: After <i>all I did was</i>, the plain form <i>open</i> gives the action. The past time is already marked
+    in <i>did</i> and <i>was</i>. In <i>All I wanted was a day off</i>, the value is a noun phrase and the restriction
+    applies to wishes.
+  examples:
+    - text: '[All I did was open the gate].'
+      from: entry
+  contrasts:
+    - text: '[What I did was open the gate].'
+      from: entry
+  activity: Give pairs a list of actions that led to a dog escaping. Have one speaker minimize their part and the
+    other point out a second relevant action.
+child:
+  hook: Who let the dog out?
+  explain: I say I opened the gate and that was my whole part in the story. That little word <i>all</i> helps me
+    say I did nothing else that mattered.
+  examples:
+    - text: '[All I did was open the gate].'
+      from: entry
+  play: Imagine helping to bake a cake. Tell a friend the one small job you did, starting with <i>All I did was</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

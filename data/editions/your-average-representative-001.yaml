@@ -1,0 +1,40 @@
+id: your-average-representative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Your average penguin
+  summary: The word <i>your</i> can ask someone to picture an ordinary example.
+  body: You can hear about <i>your average penguin</i> without having a penguin of your own. At a swimming lesson,
+    <i>your average speed</i> can be a calculation made from your own swims.
+  examples:
+    - text: '[Your average penguin] spends time at sea.'
+      from: entry
+    - text: We worked out [your average speed] across the pool.
+      from: entry
+teacher:
+  summary: Invites the listener to picture a familiar example of a class as a basis for generalization.
+  explain: In the representative reading, <i>your</i> is a genitive pronoun and the speaker draws on a shared idea
+    of a class. The contrast picks out a value that belongs to the listener’s performance. Ask whether counting
+    or measuring is needed.
+  examples:
+    - text: '[Your average penguin] spends time at sea.'
+      from: entry
+  contrasts:
+    - text: We worked out [your average speed] across the pool.
+      from: entry
+  activity: Give a class a wildlife guide and a swim chart. Ask what a reader would need to know to explain each
+    use of <i>your average</i>.
+child:
+  hook: Do you have a penguin?
+  explain: When I say <i>your average penguin</i>, I want you to picture an ordinary penguin. You can do that even
+    if you’ve never met one.
+  examples:
+    - text: '[Your average penguin] spends time at sea.'
+      from: entry
+  play: Choose an animal and draw what you think <i>your typical</i> one looks like. Compare drawings.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,56 @@
+id: bear-keep-in-mind-001
+name: A consideration with <i>bear</i> or <i>keep in mind</i>
+pattern: <i>Bear</i> or <i>keep</i> + NP + <i>in mind</i>, or <i>bear</i> or <i>keep in mind</i> + declarative content
+  clause.
+type: mixed
+meanings:
+  '1':
+    definition: Calls for retaining information as relevant to a judgment or action, or describes doing so.
+    details: A short pronoun can come between the verb and <i>in mind</i>. A clause giving the information can follow
+      <i>in mind</i>. In <i>Which route do you have in mind?</i> the question can instead ask which route the listener
+      intends. In <i>That puts me in mind of home</i> a stimulus evokes a memory.
+    examples:
+      - form: '[bear that in mind] when choosing your island.'
+        note: The pronoun refers back to a consideration.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToGreek.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Bear in mind that some couples thrive on volatility and friction].'
+        note: The consideration is expressed in full.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3563.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Keep in mind that in America, you get what you pay for].'
+        note: The same placement with <i>keep</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2227.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Bear in mind that the gate closes at dusk].'
+        note: Constructed illustration.
+      - form: The gate closes at dusk. [Keep that in mind].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: motion-to-mind-001
+    relationship: related-to
+    notes: A thought can come to mind and then be kept in mind for a later decision.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The content clause states the consideration explicitly.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can state the consideration after <i>in mind</i> or refer back to it with a pronoun before
+      <i>in mind</i>.
+    evidence: OANC has both orders with <i>bear</i> and a following content clause with <i>keep</i>. Extending the
+      pronoun example to <i>keep</i> is a proposed comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

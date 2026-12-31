@@ -1,0 +1,51 @@
+id: your-average-representative-001
+name: Representative <i>your average</i> or <i>your typical</i>
+pattern: NP[<i>your</i> + <i>average</i> or <i>typical</i> + nominal]
+type: mixed
+meanings:
+  '1':
+    definition: Invites the listener to picture a familiar example of a class as a basis for generalization.
+    details: The dependent genitive pronoun <i>your</i> can appeal to a shared picture without implying a personal
+      connection to the addressee. An ordinary addressee-specific reading remains possible, as when a shopkeeper
+      is asked about the customers of their own shop. A numerical average is a further possibility in <i>your average
+      speed</i>.
+    examples:
+      - form: But for [your average jogger], they're pointless.
+        note: A general assessment of the likely benefit of bars and drinks.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3888.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[your typical episode of Scooby Doo]'
+        note: A familiar kind of television episode provides a benchmark.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4412.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Your average penguin] spends time at sea.'
+        note: Constructed illustration.
+      - form: We worked out [your average speed] across the pool.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: np-def-001
+    relationship: related-to
+    notes: A dependent genitive can occupy the determiner position. Here the representative reading need not identify
+      an individual.
+  - id: personal-determiner-001
+    relationship: related-to
+    notes: <i>You runners</i> addresses or picks out a group including the listener. <i>Your average runner</i>
+      can be used to someone who never runs.
+kind:
+  provisional: true
+  projection:
+    target: A listener with no special connection to the class can understand the expression by supplying a stereotype
+      or representative case.
+    evidence: The jogging and television examples both use a familiar class for a general assessment. The listener’s
+      connection to that class is a contextual inference.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

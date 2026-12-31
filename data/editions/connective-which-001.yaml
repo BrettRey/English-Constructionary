@@ -1,0 +1,42 @@
+id: connective-which-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which, that surprised me
+  summary: A speaker can use <i>which</i> to tack on a whole new comment.
+  body: Try taking away <i>which</i>. You still have <i>That surprised me</i>. The little word <i>that</i> points
+    back to what the dog did. Now take <i>which</i> out of <i>which surprised me</i>. Who or what surprised you? In
+    that version <i>which</i> itself fills the subject position.
+  examples:
+    - text: The dog climbed the ladder. [Which, that surprised me.]
+      from: constructed
+    - text: The dog climbed the ladder, [which surprised me].
+      from: constructed
+teacher:
+  summary: A speaker can use <i>which</i> to tack on a whole new comment.
+  explain: In the relative, <i>which</i> is the subject of <i>surprised</i>. In the first example <i>that</i> already
+    does that job. On this provisional account the determinative <i>which</i> marks a supplement. Punctuation alone
+    cannot tell the uses apart.
+  examples:
+    - text: The dog climbed the ladder. [Which, that surprised me.]
+      from: constructed
+  contrasts:
+    - text: The dog climbed the ladder, [which surprised me].
+      from: constructed
+  activity: Cover <i>which</i> in each example. Ask who or what surprised the speaker and which word fills the subject
+    position.
+child:
+  hook: Can a dog climb a ladder?
+  explain: Try taking away <i>which</i>. You still have <i>That surprised me</i>. The little word <i>that</i> points
+    back to what the dog did.
+  examples:
+    - text: The dog climbed the ladder. [Which, that surprised me.]
+      from: constructed
+  play: Make up a surprising feat for a pet. Add a comment starting with <i>Which, that</i>. Then say the comment
+    by itself.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

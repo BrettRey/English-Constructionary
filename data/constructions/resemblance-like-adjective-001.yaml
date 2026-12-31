@@ -1,0 +1,48 @@
+id: resemblance-like-adjective-001
+name: Resemblance with <i>-like</i>
+pattern: Adj[noun base + <i>like</i>], as in <i>cat-like</i>
+type: morphological
+meanings:
+  '1':
+    definition: Attributes a salient resemblance to the kind of thing named by the base.
+    details: The shared feature can be appearance, movement or another property supplied by context. A cat-like
+      walk could belong to a person. The description need establish neither identity nor membership in the named
+      class.
+    examples:
+      - form: mannequins (fashion models) can be considered [cat-like] when they promenade
+        note: The surrounding discussion draws attention to movement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: its [fortress-like] architecture and windowless façade
+        note: A building is criticized for its appearance.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToHongKong.txt
+            relation: attests
+            bears-on: attestation
+      - form: The dancer practised a [cat-like] walk.
+        note: Constructed illustration.
+      - form: The dancer wore a [cat-like] mask.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: adjective-001
+    relationship: related-to
+    notes: The resemblance word can precede a noun or serve as a predicative complement.
+  - id: nom-n-mod-001
+    relationship: related-to
+    notes: A cat door can be intended for cats. A cat-like door would call for some feature that suggests a cat.
+kind:
+  provisional: true
+  projection:
+    target: The same base can support different comparisons when the modified noun changes. A resemblance in one
+      feature need imply no resemblance in others.
+    evidence: The fashion and architecture examples point to different features. The constructed pair keeps <i>cat</i>
+      fixed while varying the noun.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

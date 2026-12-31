@@ -1,0 +1,53 @@
+id: to-be-precise-specification-001
+name: A closer specification with <i>to be precise</i>
+pattern: Parenthetical <i>to be precise</i> before or after a more specific formulation.
+type: pragmatic
+meanings:
+  '1':
+    definition: Identifies a formulation as giving a more exact account than a broader description in play.
+    details: The speaker can supply a figure, a name or a more particular description. The earlier wording can
+      remain true. In <i>We met in May, on the fifth to be precise</i>, the date narrows the month. Compare <i>The
+      clock needs to be precise</i>, where precision is a property required of the clock.
+    examples:
+      - form: the bulk of government spending--82.2 percent, [to be precise].
+        note: A figure specifies the share.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1909.txt
+            relation: attests
+            bears-on: attestation
+      - form: an English lord--Lord Greystoke, [to be precise]
+        note: A name identifies the particular person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31081.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To be precise], the Nixon of Watergate was Richard III, the self-pitying monster.'
+        note: The writer narrows an earlier comparison with a Shakespearean character.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_11281.txt
+            relation: attests
+            bears-on: attestation
+      - form: We met in May, on the fifth [to be precise].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-other-words-reformulation-001
+    relationship: related-to
+    notes: Restating a claim need not add precision.
+  - id: to-be-honest-candour-001
+    relationship: related-to
+    notes: The speaker can signal accuracy of formulation separately from willingness to speak candidly.
+kind:
+  provisional: true
+  projection:
+    target: The listener can ask what narrower value or identity the speaker supplies. Both the original and the
+      narrower descriptions may apply at once.
+    evidence: The Slate passages illustrate numerical and descriptive specifications. The clock example tests
+      whether the phrase belongs to the claim being made about an object.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

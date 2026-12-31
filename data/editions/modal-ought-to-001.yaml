@@ -1,0 +1,39 @@
+id: modal-ought-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: You ought to be there by noon
+  summary: The same words can give advice or make a prediction.
+  body: Look at how fast you’re going. Noon is a good guess for when you’ll get there. A coach could also say what
+    you ought to do to be ready.
+  examples:
+    - text: At this speed, you [ought to arrive] by noon.
+      from: constructed
+    - text: You [ought to pack] a lunch.
+      from: constructed
+teacher:
+  summary: The same words can give advice or make a prediction.
+  explain: The modal auxiliary <i>ought</i> takes a to-infinitival. A travel calculation supports an expectation.
+    A suggestion about lunch supports advice. Neither use guarantees compliance or arrival.
+  examples:
+    - text: At this speed, you [ought to arrive] by noon.
+      from: constructed
+  contrasts:
+    - text: You [ought to pack] a lunch.
+      from: constructed
+  activity: Say <i>You ought to be there by noon</i> as a coach giving advice and as a driver estimating travel time.
+    Add a clue to each.
+child:
+  hook: When will you get there?
+  explain: Look at how fast you’re going. Noon is a good guess for when you’ll get there. A coach could also say what
+    you ought to do to be ready.
+  examples:
+    - text: At this speed, you [ought to arrive] by noon.
+      from: constructed
+  play: Plan a trip. Give one piece of advice about packing and guess when you ought to arrive.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

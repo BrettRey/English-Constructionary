@@ -1,0 +1,41 @@
+id: if-anything-correction-001
+name: Corrective <i>if anything</i>
+pattern: Supplementary <i>if anything</i> introducing or following an assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Concedes at most a difference in the direction the speaker specifies.
+    details: A prior suggestion can supply the opposite direction. In answer to <i>Is it cheaper?</i>, the reply <i>If
+      anything, it costs more</i> allows for no appreciable change. A prior claim in the opposite direction is optional.
+    examples:
+      - form: I was terrible at math when I was young ([if anything], I'm worse now)
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2961.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[If anything], they veer in the opposite direction'
+        note: The writer has just agreed that the artists avoid appearing theoretically highbrow.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36005.txt
+            relation: attests
+            bears-on: attestation
+      - form: The room felt warmer, [if anything].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: In <i>if anything moves</i>, <i>anything</i> supplies the subject of <i>moves</i>.
+kind:
+  provisional: true
+  projection:
+    target: A comparison can survive removal of the supplement, with a loss of the qualification about whether any
+      difference exists.
+    evidence: The second example explicitly names an opposite direction. The first strengthens an existing assessment.
+      The degree of commitment remains a question for comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

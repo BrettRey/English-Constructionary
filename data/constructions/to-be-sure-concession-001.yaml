@@ -1,0 +1,48 @@
+id: to-be-sure-concession-001
+name: Granting a point with <i>to be sure</i>
+pattern: Supplementary <i>to be sure</i> accompanying a point granted in an argument.
+type: pragmatic
+meanings:
+  '1':
+    definition: Marks a consideration the speaker accepts while making room for a counterpoint.
+    details: The concession can precede a contrast marked by <i>but</i>. In <i>The route is short, to be sure,
+      but steep</i>, the speaker grants the short distance without taking it as decisive. Compare <i>We checked
+      the map to be sure</i>, where the aim is to remove doubt. The entry covers the concessive use.
+    examples:
+      - form: '[To be sure], Gore was demagogic, gimmicky, and condescending at times--he can''t help it. But
+          he was also lethal throughout.'
+        note: The writer grants faults in a performance before acknowledging its effectiveness.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4335.txt
+            relation: attests
+            bears-on: attestation
+      - form: SLATE has gotten enormous hype--some of it, [to be sure], self-induced, but much of it not.
+        note: The writer accepts responsibility for part of the publicity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2162.txt
+            relation: attests
+            bears-on: attestation
+      - form: The route is short, [to be sure], but steep.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: <i>That said</i> can introduce the counterpoint itself. <i>To be sure</i> can mark the point being
+      granted.
+  - id: be-sure-to-directive-001
+    relationship: related-to
+    notes: The opening directive in <i>Be sure to check</i> asks the listener to take care over an action.
+kind:
+  provisional: true
+  projection:
+    target: In a sequence with <i>but</i>, the listener can identify the point being granted separately from the
+      one the speaker wants to emphasize in reply.
+    evidence: The two Slate examples put the concession before an explicit contrast. They do not establish that
+      a following <i>but</i> is obligatory.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

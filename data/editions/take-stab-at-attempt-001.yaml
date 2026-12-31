@@ -1,0 +1,41 @@
+id: take-stab-at-attempt-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Take a stab at the puzzle
+  summary: An attempt leaves the result open.
+  body: The speaker tried the puzzle in both stories. Only the second story tells us the puzzle was solved. Even a
+    pencil and paper puzzle can invite someone to take a stab at it.
+  examples:
+    - text: I [took a stab at the puzzle] but got stuck.
+      from: entry
+    - text: I [had a go at solving the puzzle] and finished it.
+      from: entry
+  try: Try <i>take a crack at</i> followed by the name of a task. Give the effort a happy ending and then a disappointing
+    one.
+teacher:
+  summary: Teach the verb and noun in pairs and keep <i>at</i> before the task.
+  explain: The task can be a noun phrase such as <i>the puzzle</i> or a gerund-participial clause such as <i>solving
+    the puzzle</i>. In <i>I had a go at solving the puzzle</i>, the speaker makes the attempt. The first example reports
+    difficulty and the second success.
+  examples:
+    - text: I [took a stab at the puzzle] but got stuck.
+      from: entry
+  contrasts:
+    - text: I [had a go at solving the puzzle] and finished it.
+      from: entry
+  activity: Swap the endings. Ask whether the verb and noun combination predicted which person would finish.
+child:
+  hook: Can you have a go and still get stuck?
+  explain: You can try a puzzle without solving it. Having a go tells us you tried.
+  examples:
+    - text: I [took a stab at the puzzle] but got stuck.
+      from: entry
+  play: Invite a friend to have a go at a riddle. Let them tell you how it went.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

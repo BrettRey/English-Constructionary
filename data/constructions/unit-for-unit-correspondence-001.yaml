@@ -1,0 +1,57 @@
+id: unit-for-unit-correspondence-001
+name: Exact matching with <i>word for word</i> and <i>dollar for dollar</i>
+pattern: Repeated bare singular unit noun linked by <i>for</i>, modifying an expression of reproduction, following
+  or matching.
+type: mixed
+meanings:
+  '1':
+    definition: Pairs units of one sequence or amount with corresponding units of another.
+    details: In copying, the units can be matched in order, with the original supplying the standard. In matching
+      gifts, the relevant correspondence is equality of amount. A modifier such as <i>virtually</i> can relax the
+      demand for an exact match. Compare <i>word by word</i>, which specifies how the work proceeds even if the result
+      contains errors.
+    examples:
+      - form: repeated his nutty performance from the last New Hampshire debate virtually [word for word].
+        note: The qualification allows small differences.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4108.txt
+            relation: attests
+            bears-on: attestation
+      - form: when I followed them [character for character] I often got no results at all.
+        note: The instructions supply the standard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: a graduate of our .program has offered to match all new gifts ([dollar for dollar])
+        note: The stray full stop is in the corpus.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/513C-L159.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo copied the note [word for word].
+        note: Constructed illustration.
+      - form: Jo read the note [word by word].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: repeated-noun-preposition-001
+    relationship: related-to
+    notes: The sequence in <i>word by word</i> need have no corresponding original.
+  - id: unit-for-unit-comparison-001
+    relationship: related-to
+    notes: A comparison can use the same amount as a basis and still find a difference.
+kind:
+  provisional: true
+  projection:
+    target: In a report of exact copying, a change to one unit can defeat the claim even where the copying proceeded
+      one unit at a time.
+    evidence: The OANC examples attest three unit nouns. The contrast with stepwise copying is a constructed diagnostic.
+      Grouping matching contributions with faithful copying is provisional.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,41 @@
+id: for-that-matter-extension-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Or, for that matter, anyone else
+  summary: What you’ve just said about one case can apply to another as well.
+  body: You say you haven’t told Kim. Then you widen the circle to include everyone else. You need only name the
+    extra people because the listener knows what you’re saying about them.
+  examples:
+    - text: I haven’t told Kim or, [for that matter], anyone else.
+      from: constructed
+    - text: I haven’t told Kim or Jo, [for that matter].
+      from: constructed
+      note: The speaker adds just one more person.
+teacher:
+  summary: Recover the claim shared by the first case and the addition.
+  explain: The added expression can be broader than the first or simply name a peer. In the second version the
+    phrase follows the addition. Compare a literal assignment of a file to an issue in <i>We have a file for that
+    matter</i>.
+  examples:
+    - text: I haven’t told Kim or, [for that matter], anyone else.
+      from: constructed
+  contrasts:
+    - text: I haven’t told Kim or Jo, [for that matter].
+      from: constructed
+      note: The speaker adds just one more person.
+  activity: Have learners expand each example into two full sentences. Underline what must be repeated.
+child:
+  hook: Who else knows the secret?
+  explain: You start with Kim. Then you add that the same thing goes for Jo. You’ve kept the secret from both
+    of them.
+  examples:
+    - text: I haven’t told Kim or Jo, [for that matter].
+      from: constructed
+  play: Name a food you haven’t tried. Add a second food and finish with <i>for that matter</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

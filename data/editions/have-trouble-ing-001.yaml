@@ -1,0 +1,41 @@
+id: have-trouble-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Having trouble opening a jar
+  summary: Something hard to do can still get done.
+  body: Both speakers tell us that opening the jar was hard for Lee. The end of each sentence tells us how things
+    turned out. Stop after <i>jar</i> and we’re left guessing.
+  examples:
+    - text: Lee [had trouble opening the jar] but finally managed it.
+      from: entry
+    - text: Lee [had difficulty opening the jar] and finally gave up.
+      from: entry
+  try: Change <i>opening the jar</i> to <i>with the jar</i>. Could the hard part now be washing it?
+teacher:
+  summary: Keep the difficulty and the outcome separate.
+  explain: The person who has trouble is the understood subject of the gerund-participial. A phrase such as <i>with
+    the jar</i> identifies the troublesome item and can leave the task unspecified. Both nouns allow either outcome
+    here.
+  examples:
+    - text: Lee [had trouble opening the jar] but finally managed it.
+      from: entry
+  contrasts:
+    - text: Lee [had difficulty opening the jar] and finally gave up.
+      from: entry
+  activity: Swap the endings of the examples. Ask what you can predict about the outcome from the choice of noun
+    alone.
+child:
+  hook: Did the lid come off?
+  explain: Lee found it hard to open the jar. We have to hear the end of the story to know whether the lid came
+    off.
+  examples:
+    - text: Lee [had trouble opening the jar] but finally managed it.
+      from: entry
+  play: Tell a story about having trouble with a knot. Give it two different endings.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

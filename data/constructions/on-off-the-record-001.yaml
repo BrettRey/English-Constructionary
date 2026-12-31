@@ -1,0 +1,55 @@
+id: on-off-the-record-001
+name: Status of remarks with <i>on the record</i> and <i>off the record</i>
+pattern: PP headed by <i>on</i> or <i>off</i> with fixed <i>the record</i>, characterizing a statement or an act
+  of speaking.
+type: mixed
+meanings:
+  '1':
+    definition: Indicates whether the speaker offers the remarks for public reporting in their name or treats them
+      as private.
+    details: The PP can modify <i>speak</i> or describe a conversation after <i>be</i>. <i>Go on the record</i> can
+      signal a move to public comment. The expressions alone do not settle what the participants agreed could be
+      done with information given privately. A separate formula, <i>for the record</i>, can introduce a clarification.
+    examples:
+      - form: diGenova spoke to the Dallas Morning News [on the record]
+        note: The speaker is identified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2304.txt
+            relation: attests
+            bears-on: attestation
+      - form: Toensing spoke [off the record]
+        note: The same article contrasts the status of two statements.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2304.txt
+            relation: attests
+            bears-on: attestation
+      - form: a Gore spokesperson said the conversation was [off the record] anyway (which reporters who were there
+          deny).
+        note: The participants can disagree about the status.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_479.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo spoke [on the record] about the race.
+        note: Constructed illustration.
+      - form: Jo said our chat was [off the record].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: option-on-off-the-table-001
+    relationship: related-to
+    notes: The same preposition pair can mark whether an option is being considered. Here the issue concerns reporting
+      remarks.
+kind:
+  provisional: true
+  projection:
+    target: The PP can describe the conditions of speaking even if the remarks never appear in print.
+    evidence: OANC contrasts two acts of speaking and reports a dispute about a conversation. The distinction between
+      intended status and eventual publication is a proposed inference.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

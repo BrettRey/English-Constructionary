@@ -1,0 +1,52 @@
+id: age-estimate-ish-001
+name: Age estimate with numeral + <i>-ish</i>
+pattern: Numeral + <i>ish</i> or <i>-ish</i> as a modifier describing the age of a person
+type: morphological
+meanings:
+  '1':
+    definition: Gives an approximate age in years for the person or people described.
+    details: In <i>a 40-ish mom</i> the numeral gives an age even without the words <i>years old</i>. With a plural
+      noun the numeral can still estimate age for each individual. An age a little below the named value is provisionally
+      included. No particular margin is proposed.
+    examples:
+      - form: a hopeful [40-ish] mom
+        note: The age estimate modifies a singular noun.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_57371.txt
+            relation: attests
+            bears-on: attestation
+      - form: Why do these [50ish] writers obsess like this about lost Dylan recordings?
+        note: The plural head allows a contrast between age and number.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_4282.txt
+            relation: attests
+            bears-on: attestation
+      - form: Three [50ish] writers shared a table.
+        note: Constructed illustration.
+      - form: '[Fifty-odd] writers filled the room.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: approximate-adjective-ish-001
+    relationship: related-to
+    notes: The numeral gives a point on an age scale. A base such as <i>young</i> supplies a relative description
+      instead.
+  - id: approximate-odd-001
+    relationship: related-to
+    notes: With <i>fifty-odd writers</i> the default count is somewhat above fifty.
+  - id: measure-adjective-001
+    relationship: related-to
+    notes: Compare <i>a forty-year-old writer</i>, with the unit of time expressed.
+kind:
+  provisional: true
+  projection:
+    target: An explicit count can precede the age expression. Three writers can all be described as <i>50ish</i>
+      without tension between the numbers.
+    evidence: The singular example rules out a count of mothers. The plural example permits an age interpretation.
+      An explicit independent count and the direction of approximation remain tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

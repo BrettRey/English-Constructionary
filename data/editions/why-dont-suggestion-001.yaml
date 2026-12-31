@@ -1,0 +1,39 @@
+id: why-dont-suggestion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why don’t we take the ferry?
+  summary: A question with <i>don’t</i> can be a way to suggest doing something.
+  body: At the ticket office you might be choosing between the bus and the ferry. A friend who says <i>Great!</i>
+    has heard a plan. A newcomer asking about your usual route might really want a reason.
+  examples:
+    - text: “[Why don’t we take the ferry?]” “Great, I’ll get tickets.”
+      from: entry
+    - text: “Why don’t we take the ferry?” “Because it stopped running last year.”
+      from: constructed
+teacher:
+  summary: Offers a course of action for the group or for the addressee to consider.
+  explain: The response about tickets treats the question as a proposal. The response about a closed route gives
+    a reason. Change <i>we</i> to <i>you</i> to direct the suggestion to the listener.
+  examples:
+    - text: “[Why don’t we take the ferry?]” “Great, I’ll get tickets.”
+      from: entry
+  contrasts:
+    - text: “Why don’t we take the ferry?” “Because it stopped running last year.”
+      from: constructed
+  activity: Read the same question twice. Have a trip planner accept an idea and a guide explain a route. Ask
+    what each took the question to mean.
+child:
+  hook: Bus or boat?
+  explain: Your friend says <i>Why don’t we take the ferry?</i> They might like to go by boat with you. You can
+    say yes and get the tickets.
+  examples:
+    - text: “[Why don’t we take the ferry?]” “Great, I’ll get tickets.”
+      from: entry
+  play: Suggest a game with <i>Why don’t we</i>. Have a friend show they agree by getting the game ready.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

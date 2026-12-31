@@ -1,0 +1,45 @@
+id: time-at-a-time-001
+name: Duration per occasion with <i>for hours at a time</i>
+pattern: <i>For</i> + duration expression + <i>at a time</i> as a temporal adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Measures a stretch of activity or a state on an individual occasion.
+    details: A person who practises for two hours at a time may practise for far longer in total. A separate frequency
+      adjunct can say how often the occasion recurs. This use with a duration leaves aside simultaneous group
+      size in <i>admit two people at a time</i>.
+    examples:
+      - form: she retreated [for hours at a time] every day.
+        note: The daily frequency is stated separately.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2926.txt
+            relation: attests
+            bears-on: attestation
+      - form: few researchers stay in Antarctica [for more than one or two years at a time].
+        note: The comparison concerns a single stay.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3860.txt
+            relation: attests
+            bears-on: attestation
+      - form: We use the music room [for an hour at a time].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: The addition of <i>at a time</i> picks out a single spell as the unit for measuring duration.
+  - id: duration-on-end-001
+    relationship: related-to
+    notes: <i>On end</i> emphasizes an extended run. <i>At a time</i> can also measure short spells.
+kind:
+  provisional: true
+  projection:
+    target: Several stays of an hour at a time can add up to a total of more than an hour.
+    evidence: The example with <i>every day</i> separates the length of a spell from its recurrence. The cumulative
+      total is an inference to test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

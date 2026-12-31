@@ -1,0 +1,39 @@
+id: not-the-slightest-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Not the slightest idea
+  summary: The noun tells you what the speaker has none of.
+  body: The first speaker can’t name the winner. The second sounds sure of the answer. Both rule out even a
+    trace of something, but a trace of doubt is quite different from a trace of knowledge.
+  examples:
+    - text: I have [not the slightest idea] who won.
+      from: constructed
+    - text: I have [not the slightest doubt] about who won.
+      from: constructed
+teacher:
+  summary: The noun tells you what the speaker has none of.
+  explain: The form <i>slightest</i> sets a low endpoint in both noun phrases. Contrast the resulting judgments
+    about what the speakers know. Invite a paraphrase with <i>no idea at all</i> or <i>no doubt at all</i>.
+  examples:
+    - text: I have [not the slightest idea] who won.
+      from: constructed
+  contrasts:
+    - text: I have [not the slightest doubt] about who won.
+      from: constructed
+  activity: Let one learner see a race result and keep another outside. Have them choose a line each and justify
+    the choice.
+child:
+  hook: Do you know who won?
+  explain: I don’t have even a tiny clue. Somebody else will have to tell me the winner’s name.
+  examples:
+    - text: I have [not the slightest idea] who won.
+      from: constructed
+  play: Have a friend hide a toy. Say <i>I have not the slightest idea where it is.</i> Then get a clue and
+    try the line again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

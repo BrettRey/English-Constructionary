@@ -1,0 +1,46 @@
+id: you-bet-affirmation-001
+name: Affirmative response <i>You bet!</i>
+pattern: <i>You bet</i> as an independent affirmative response, optionally followed by a term of address.
+type: pragmatic
+meanings:
+  '1':
+    definition: Gives an emphatic affirmative response to a question or proposal.
+    details: The action performed depends on the prior turn. The speaker can grant permission or affirm a description.
+      The formula also occurs in a writer’s own question-and-answer sequence. A clause about a wager has a separate
+      literal reading.
+    examples:
+      - form: '"May I look into this bag, please?" I reply happily, "[You bet], sir! Let me open it for you!"'
+        note: The reply grants permission and offers help.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2058.txt
+            relation: attests
+            bears-on: attestation
+      - form: Militaristic? [You bet!] But the good kind of militaristic.
+        note: The writer accepts a description while qualifying its evaluation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32956.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Can I borrow your pencil?” “[You bet!] Here it is.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: emphatic-polarity-response-001
+    relationship: related-to
+    notes: The formula can emphatically affirm without an overt <i>yes</i> or <i>yeah</i>.
+  - id: can-may-i-permission-001
+    relationship: related-to
+    notes: An affirmative response to a request for permission can grant it.
+kind:
+  provisional: true
+  projection:
+    target: After a request for permission, an action facilitating the request fits as the speaker’s next move.
+      After a proposed description, the speaker can go on to qualify that description.
+    evidence: The bag inspection and the writer’s self-answer illustrate both continuations. These are written
+      representations of responses.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

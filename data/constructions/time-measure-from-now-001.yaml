@@ -1,0 +1,48 @@
+id: time-measure-from-now-001
+name: Future distance with <i>two days from now</i>
+pattern: Time measure + <i>from now</i> as a temporal adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Locates a situation at a point or period a measured distance ahead of the current viewpoint.
+    details: Compare <i>a year from now</i>, which counts forward by a year, with <i>next year</i>, which can
+      identify the following calendar year as a whole. The measure may be approximate. With a continuing state,
+      the specified time can be a point at which the state still holds.
+    examples:
+      - form: she'll still be in the running [100 years from now].
+        note: The prediction concerns a later point in a continuing state.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68064.txt
+            relation: attests
+            bears-on: attestation
+      - form: a television sitcom will go off the air...[several months from now].
+        note: The measure is indefinite.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_486.txt
+            relation: attests
+            bears-on: attestation
+      - form: We’ll meet [a year from now].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: time-measure-ago-001
+    relationship: related-to
+    notes: <i>Two days ago</i> locates a time on the other side of the current viewpoint.
+  - id: next-period-001
+    relationship: related-to
+    notes: A following calendar period and a measured distance can pick out different times.
+  - id: from-time-on-001
+    relationship: related-to
+    notes: <i>From now on</i> opens an interval. A preceding measure in <i>a week from now</i> gives a distance.
+kind:
+  provisional: true
+  projection:
+    target: An event early in the next calendar year may be only days away, even when an event a year from now
+      is still months away.
+    evidence: The examples locate situations at measured distances. The calendar-year contrast is a proposed diagnostic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

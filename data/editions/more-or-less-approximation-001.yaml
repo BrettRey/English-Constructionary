@@ -1,0 +1,39 @@
+id: more-or-less-approximation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: More or less finished
+  summary: You can accept a description while allowing for a few loose ends.
+  body: The work is close enough to finished for our purposes. Perhaps a label still needs fixing. In the question
+    about rice, someone really is offering you two choices.
+  examples:
+    - text: The project is [more or less] finished.
+      from: entry
+    - text: Would you like [more or less] rice?
+      from: constructed
+teacher:
+  summary: Ask whether a rough description or a choice is intended.
+  explain: Try replacing the phrase with <i>roughly</i>. The project example allows a small qualification. The rice
+    question can invite an answer such as <i>Less, please</i>. Compare a final qualification in <i>We’ve finished,
+    more or less</i>.
+  examples:
+    - text: The project is [more or less] finished.
+      from: entry
+  contrasts:
+    - text: Would you like [more or less] rice?
+      from: constructed
+  activity: Ask students to report on a group project. Have partners ask what remains after hearing <i>more or less
+    finished</i>.
+child:
+  hook: Is the job all done?
+  explain: A picture can be more or less finished even if you still want to add a little star in the corner.
+  examples:
+    - text: The project is [more or less] finished.
+      from: entry
+  play: Draw a picture and stop just before the last detail. Tell a friend what you still plan to add.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

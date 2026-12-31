@@ -1,0 +1,54 @@
+id: manner-like-simile-001
+name: Comparing ways of acting with <i>like a …</i>
+pattern: VP with a manner adjunct headed by <i>like</i> and an NP evoking a model for the action.
+type: mixed
+meanings:
+  '1':
+    definition: Uses a comparison to suggest how an action is carried out, including how vigorously or thoroughly.
+    details: The verb helps select the relevant dimension. In <i>eat like a horse</i> the amount can matter, while
+      in <i>work like a horse</i> the point can be effort. A model need not literally perform the action, as in <i>sleep
+      like a log</i>. Compare <i>She likes a horse</i>, where <i>likes</i> is itself the verb. This provisional entry
+      groups familiar comparisons without treating every pairing as a grammatical pattern of its own.
+    examples:
+      - form: he [wails like a baby].
+        note: The comparison evokes the manner of crying.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3460.txt
+            relation: attests
+            bears-on: attestation
+      - form: it [bays like a dog] when threatened by predators
+        note: The source describes the sound of a barking deer.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/JungleMalaysia.txt
+            relation: attests
+            bears-on: attestation
+      - form: the carvings were intended to be [read like a book]
+        note: A familiar activity supplies a way of interpreting carvings.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIndia.txt
+            relation: attests
+            bears-on: attestation
+      - form: After the hike Jo [ate like a horse].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: intensifying-as-simile-001
+    relationship: related-to
+    notes: An adjective in <i>strong as a horse</i> states a quality that a verb-based comparison can leave implicit.
+  - id: resemblance-like-adjective-001
+    relationship: related-to
+    notes: Compare the adjective <i>horse-like</i> with the separate phrase <i>like a horse</i>.
+kind:
+  provisional: true
+  projection:
+    target: Changing the verb can change the inferred quality even if the same comparison phrase remains. The comparison
+      need not imply likeness in every respect.
+    evidence: OANC attests comparisons involving sound and interpretation. The examples keeping <i>horse</i> fixed
+      are constructed tests of the proposed grouping.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

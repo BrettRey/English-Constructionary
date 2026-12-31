@@ -1,0 +1,40 @@
+id: strike-experiencer-as-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: That strikes me as odd
+  summary: The person after <i>strikes</i> is the one who gets an impression.
+  body: It’s the price that seems high. Jo thinks so. Move Jo to the front and choose <i>regarded</i> to tell much
+    the same story. You can report Jo’s view and still think the price is fair.
+  examples:
+    - text: The price [struck Jo as high].
+      from: entry
+    - text: Jo [regarded the price as high].
+      from: entry
+  try: Put a friend’s name in place of Jo. What stays high, and in whose eyes?
+teacher:
+  summary: Locate the judge and the thing being judged.
+  explain: With <i>strike</i>, the subject is the target of the assessment and the object is the experiencer. The
+    adjective after <i>as</i> describes the price. With <i>regard</i> the participants change grammatical functions.
+  examples:
+    - text: The price [struck Jo as high].
+      from: entry
+  contrasts:
+    - text: Jo [regarded the price as high].
+      from: entry
+  activity: Label the expressions for judge and target in both examples. Substitute <i>a bargain</i> for <i>high</i>
+    and check the labels.
+child:
+  hook: Who thinks the price is high?
+  explain: The price seems high to Jo. A friend might look at the very same price and think it’s fair.
+  examples:
+    - text: The price [struck Jo as high].
+      from: entry
+  play: Pretend to sell a toy. Ask two friends to say how the price strikes them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

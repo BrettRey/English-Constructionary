@@ -1,0 +1,42 @@
+id: on-the-part-of-attribution-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who criticized whom?
+  summary: A few extra words can turn the target of criticism into its source.
+  body: The judges made the critical remarks in the first example. In the shorter version someone may have complained
+    about the judges. <i>On the part of</i> helps you keep track of who did the criticizing.
+  examples:
+    - text: There was criticism [on the part of the judges].
+      from: entry
+    - text: There was criticism [of the judges].
+      from: entry
+  try: Replace <i>criticism</i> with <i>impatience</i> in the first version. Who felt impatient?
+teacher:
+  summary: Ask whether the participant expresses the attitude or receives the criticism.
+  explain: With <i>on the part of</i>, the judges are responsible for the criticism. A short <i>of</i> phrase can
+    identify its target. In <i>desperation on the part of the judges</i>, the same wording identifies the people
+    experiencing a feeling.
+  examples:
+    - text: There was criticism [on the part of the judges].
+      from: entry
+  contrasts:
+    - text: There was criticism [of the judges].
+      from: entry
+  activity: Recast both examples with the verb <i>criticize</i>. Use <i>someone</i> for the unnamed participant
+    and compare the positions of <i>the judges</i>.
+child:
+  hook: Who made the remarks?
+  explain: The judges made them. We know because the words <i>on the part of</i> point to the people who did the
+    criticizing.
+  examples:
+    - text: There was criticism [on the part of the judges].
+      from: entry
+  play: Imagine cheering on the part of the crowd. Who made the noise? Change the last word to name a different
+    group.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

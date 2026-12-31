@@ -1,0 +1,39 @@
+id: nominal-tautology-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Rules are rules
+  summary: Repeating a word can leave the listener to work out the point.
+  body: The speaker thinks the rule has to stand, even if a friend misses the game. We get that idea from the story
+    around the repeated word.
+  examples:
+    - text: I wish you could play too, but [rules are rules].
+      from: constructed
+    - text: '[A promise is a promise.]'
+      from: constructed
+teacher:
+  summary: Repeating a word can leave the listener to work out the point.
+  explain: A repeated nominal can invoke a norm or dismiss a distinction. In <i>Money is money</i> the speaker might
+    accept a small payment. The inference varies with the situation.
+  examples:
+    - text: I wish you could play too, but [rules are rules].
+      from: constructed
+  contrasts:
+    - text: '[A promise is a promise.]'
+      from: constructed
+  activity: Give groups the same line, <i>A game is a game</i>. Let one group defend a rule and another play down
+    a loss. Compare what each context adds.
+child:
+  hook: Why say the same word twice?
+  explain: The speaker thinks the rule has to stand, even if a friend misses the game. We get that idea from the story
+    around the repeated word.
+  examples:
+    - text: I wish you could play too, but [rules are rules].
+      from: constructed
+  play: Make up a story where someone is tempted to break a promise. End it with <i>A promise is a promise</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

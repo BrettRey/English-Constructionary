@@ -1,0 +1,39 @@
+id: resistance-proof-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Rainproof on a rainy day
+  summary: The ending <i>proof</i> tells you what something can resist.
+  body: The outside of a rainproof bag might be dripping. What matters is whether your book stays dry inside. Change
+    the ending to <i>free</i> and the rain itself disappears from the scene.
+  examples:
+    - text: I put my book in a [rainproof] bag.
+      from: entry
+    - text: We had a [rain-free] afternoon.
+      from: entry
+teacher:
+  summary: Presents something as protected against the effects of what the first element names.
+  explain: Use the same first element in both words. In the first case the rain can be present and the bag resists
+    its effects. In the second the speaker reports an absence of rain. A city described as <i>weather-proof</i>
+    extends the idea of resistance to disruption.
+  examples:
+    - text: I put my book in a [rainproof] bag.
+      from: entry
+  contrasts:
+    - text: We had a [rain-free] afternoon.
+      from: entry
+  activity: Give pairs a weather report and a packing list. Ask them to describe the day with <i>free</i> and the
+    equipment with <i>proof</i>.
+child:
+  hook: Can a rainproof bag get wet?
+  explain: Rain can land on the bag. The bag keeps it from getting to the book inside.
+  examples:
+    - text: I put my book in a [rainproof] bag.
+      from: entry
+  play: Draw a rainproof tent in the rain. Show where the drops go and where the dry blankets are.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

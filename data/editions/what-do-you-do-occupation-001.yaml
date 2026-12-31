@@ -1,0 +1,39 @@
+id: what-do-you-do-occupation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What do you do?
+  summary: The conversation helps you tell when someone is asking about your job.
+  body: If you’ve just said you work at a museum, <i>I’m a guide</i> makes sense as an answer. If you’ve been
+    talking about exercise, describe how you keep active. The question can sound exactly the same.
+  examples:
+    - text: “Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”
+      from: entry
+    - text: “Do you exercise?” “Yes.” “What do you do?” “I ride my bike.”
+      from: constructed
+teacher:
+  summary: Invites the listener to identify their line of work.
+  explain: Compare the question before each <i>Yes</i>. It supplies the topic. In the follow-up the first <i>do</i>
+    helps form the question and the second stands for the activity being asked about.
+  examples:
+    - text: “Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”
+      from: entry
+  contrasts:
+    - text: “Do you exercise?” “Yes.” “What do you do?” “I ride my bike.”
+      from: constructed
+  activity: Give pairs a workplace and a sports club. Have each pair write an exchange ending in the same question
+    and a different answer. Swap the answers and discuss the effect.
+child:
+  hook: What does a guide do?
+  explain: When you hear <i>What do you do?</i> after talk about jobs, you can give the name of a job. After
+    talk about exercise, you can name a sport.
+  examples:
+    - text: “Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”
+      from: entry
+  play: Pretend you work at a zoo. Ask a friend to find out your job with <i>What do you do?</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

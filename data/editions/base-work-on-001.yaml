@@ -1,0 +1,40 @@
+id: base-work-on-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Base a story on a dream
+  summary: The words after <i>on</i> tell us where the ideas came from.
+  body: Which came first, Jo’s dream or the story? Both sentences point back to the dream. How closely do you think
+    the story follows the dream?
+  examples:
+    - text: Jo [based the story on a dream].
+      from: constructed
+    - text: The story was based on a dream.
+      from: constructed
+teacher:
+  summary: The words after <i>on</i> tell us where the ideas came from.
+  explain: Ask learners to name the source and the finished work. In this passive example, the writer disappears from
+    view and the source stays after <i>on</i>.
+  examples:
+    - text: Jo [based the story on a dream].
+      from: constructed
+  contrasts:
+    - text: The story was based on a dream.
+      from: constructed
+  activity: Choose a photograph and invent a story based on it. Have partners point out details that came from the
+    photograph and details they added.
+child:
+  hook: Did the bear really talk?
+  explain: Maybe it talked in Jo’s dream. Or maybe Jo added that bit while writing. The dream gave Jo ideas.
+  examples:
+    - text: Jo [based the story on a dream].
+      from: constructed
+  play: Draw an imaginary island and tell a story based on your drawing. Add a surprise that nobody can see in the
+    picture.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

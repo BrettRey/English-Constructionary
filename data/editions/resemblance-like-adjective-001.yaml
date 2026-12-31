@@ -1,0 +1,39 @@
+id: resemblance-like-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A cat-like walk
+  summary: One feature can remind you of something else.
+  body: A dancer might walk as quietly as a cat. A mask might have pointed ears. In each case <i>cat-like</i> gives
+    you a clue, and the rest of the phrase tells you what to look for.
+  examples:
+    - text: The dancer practised a [cat-like] walk.
+      from: entry
+    - text: The dancer wore a [cat-like] mask.
+      from: entry
+teacher:
+  summary: Attributes a salient resemblance to the kind of thing named by the base.
+  explain: Keep the first element fixed. A walk can suggest movement and a mask can suggest appearance. Ask which
+    details the speaker supplies and which the listener infers. A dancer can have a cat-like walk without looking
+    like a cat.
+  examples:
+    - text: The dancer practised a [cat-like] walk.
+      from: entry
+  contrasts:
+    - text: The dancer wore a [cat-like] mask.
+      from: entry
+  activity: Ask pairs to mime a robot-like walk and draw a robot-like face. Compare the properties they used to
+    show the resemblance.
+child:
+  hook: Does the dancer need whiskers?
+  explain: A dancer can creep across the floor as quietly as a cat. That could give the dancer a cat-like walk.
+  examples:
+    - text: The dancer practised a [cat-like] walk.
+      from: entry
+  play: Move like an animal. Ask a friend to describe your walk with the animal’s name and <i>like</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

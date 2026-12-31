@@ -1,0 +1,37 @@
+id: purpose-be-meant-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s it meant to do?
+  summary: You can explain a design even when it doesn’t work.
+  body: Keeping the gate shut is the latch’s job. If the gate swings open in the wind, we still know what the latch
+    was designed to do. In the second example a person had a plan.
+  examples:
+    - text: The latch [is meant to keep the gate shut], but it slips.
+      from: entry
+    - text: I [meant to shut the gate], but I forgot.
+      from: constructed
+teacher:
+  summary: Separate purpose from actual result.
+  explain: In the passive example an inanimate subject has an intended function. In the active comparison the subject
+    has an intention. Whether the passive deserves its own construction entry remains open.
+  examples:
+    - text: The latch [is meant to keep the gate shut], but it slips.
+      from: entry
+  contrasts:
+    - text: I [meant to shut the gate], but I forgot.
+      from: constructed
+  activity: Ask students to describe a faulty gadget. A partner identifies its intended function and the actual result.
+child:
+  hook: Why does the gate keep swinging open?
+  explain: The latch is meant to hold the gate shut. It can slip even though we know what its job is.
+  examples:
+    - text: The latch [is meant to keep the gate shut], but it slips.
+      from: entry
+  play: Invent a machine that goes wrong. Say what it’s meant to do and what happens instead.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

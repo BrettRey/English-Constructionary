@@ -1,0 +1,56 @@
+id: around-the-clock-continuity-001
+name: Continuous coverage with <i>around the clock</i> or <i>round the clock</i>
+pattern: Temporal adjunct <i>around the clock</i> or <i>round the clock</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an activity or service as continuing through day and night over the period in question.
+    details: The coverage can be continuous even when different people take turns. The expression can also describe
+      machinery running. It gives no exact total for the number of days covered. A claim about availability can hold
+      even when nobody makes use of the service at some hours.
+    examples:
+      - form: air pumps running [around the clock]
+        note: The equipment keeps operating.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2421.txt
+            relation: attests
+            bears-on: attestation
+      - form: take turns watching the baby [around the clock]
+        note: The watchers change.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/39/ArticleIP_2727.txt
+            relation: attests
+            bears-on: attestation
+      - form: to guard it [round the clock].
+        note: The shorter variant also describes continuous coverage.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3116.txt
+            relation: attests
+            bears-on: attestation
+      - form: For a week the team answered calls [around the clock].
+        note: Constructed illustration.
+      - form: The helpline was open [round the clock].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: duration-on-end-001
+    relationship: related-to
+    notes: An activity repeated for days on end may stop each night. Round-the-clock coverage specifically includes
+      the night.
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: A separate phrase can supply the length of the entire period.
+kind:
+  provisional: true
+  projection:
+    target: In a report of work in shifts, continuity can hold of the service without holding of any one person’s
+      shift.
+    evidence: The OANC example about taking turns supports the distinction directly. The separate availability reading
+      is illustrated by a constructed example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

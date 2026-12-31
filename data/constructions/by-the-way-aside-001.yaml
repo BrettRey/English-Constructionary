@@ -1,0 +1,44 @@
+id: by-the-way-aside-001
+name: Aside with <i>by the way</i>
+pattern: Supplementary <i>by the way</i> at the start of a contribution or within it.
+type: pragmatic
+meanings:
+  '1':
+    definition: Introduces information as incidental to the line of talk the speaker has been following.
+    details: The aside can be the start of a fresh topic. It can also fit inside a sentence on the current topic.
+      Treating a point as incidental need say little about its actual importance. Compare <i>I recognized her
+      by the way she walked</i>, where her manner of walking provides the means of recognition.
+    examples:
+      - form: Al Gore is a sure loser. [By the way], I disobeyed you.
+        note: A personal aside follows an electoral prediction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3633.txt
+            relation: attests
+            bears-on: attestation
+      - form: Credit--or blame--for the name "SLATE," [by the way], goes to David Weld
+        note: The aside marker comes between the subject and the verb.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2162.txt
+            relation: attests
+            bears-on: attestation
+      - form: I like that blue. [By the way], I found your keys.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: speaking-of-topic-001
+    relationship: related-to
+    notes: <i>Speaking of X</i> can name the topic providing the link. <i>By the way</i> leaves any such link
+      implicit.
+kind:
+  provisional: true
+  projection:
+    target: A listener can set the new point aside and return to the prior line of talk without treating the aside
+      as a reason for it.
+    evidence: The Slate examples attest the two positions. The proposed distinction between an aside and an explanation
+      is interpretive.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

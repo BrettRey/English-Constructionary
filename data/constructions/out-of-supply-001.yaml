@@ -1,0 +1,53 @@
+id: out-of-supply-001
+name: Depletion with <i>out of fuel</i> and <i>out of ideas</i>
+pattern: Predicative <i>out of</i> + expression naming a resource, with <i>be</i> or <i>run</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a resource as exhausted or the point of exhaustion as being reached.
+    details: With <i>be</i> the subject lacks a usable supply. With <i>run</i> the focus shifts to the transition.
+      In <i>We’re running out of paper</i> some paper may remain. Both material supplies and resources such as
+      ideas are possible. A source in <i>ran out of the house</i> has a different role.
+    examples:
+      - form: the fact that it was [out of fuel].
+        note: The aircraft lacks fuel.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_57067.txt
+            relation: attests
+            bears-on: attestation
+      - form: his balloon ran [out of fuel] over Russia.
+        note: A supply is exhausted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1847.txt
+            relation: attests
+            bears-on: attestation
+      - form: the show has slacked off lately and is running [out of ideas].
+        note: The declining resource is a source of new material.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1221.txt
+            relation: attests
+            bears-on: attestation
+      - form: We’re running [out of paper].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: With a source of motion the subject leaves a place. Running out of ideas requires no movement.
+  - id: for-lack-of-cause-001
+    relationship: related-to
+    notes: The shortage can supply a reason for something else. The predicate here reports the shortage itself.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can say <i>We’re running out of ink</i> while still printing. With <i>We’re out of ink</i>
+      a usable supply would be unexpected.
+    evidence: The written examples show state, transition and ongoing change with different resources. The remaining-ink
+      contrast is a proposed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

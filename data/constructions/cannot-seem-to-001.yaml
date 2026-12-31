@@ -1,0 +1,45 @@
+id: cannot-seem-to-001
+name: Difficulty with <i>can’t seem to</i>
+pattern: <i>can’t</i> or <i>cannot</i> + <i>seem</i> + to-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Reports apparent difficulty in achieving the result named by the infinitival.
+    details: In <i>I can’t seem to find my keys</i>, finding the keys is what proves difficult. A possible paraphrase
+      is <i>I seem unable to find my keys</i>. Compare a literal ability to create an impression in <i>On stage I
+      can seem confident even when I’m nervous</i>. The perceived difficulty need not be a permanent inability.
+    examples:
+      - form: he [can't seem to control it and do it more selectively].
+        note: The difficulty concerns control.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31510.txt
+            relation: attests
+            bears-on: attestation
+      - form: the "just say no" party [can't seem to get traction on that slippery slope].
+        note: The writer describes a lack of progress rather than a failure to create an impression.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2406.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [can’t seem to find my keys].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-raising-infinitival-001
+    relationship: related-to
+    notes: Compare <i>She seems to have lost the key</i>, where <i>seem</i> introduces an assessment.
+  - id: ability-be-able-to-001
+    relationship: related-to
+    notes: <i>She seems unable to open it</i> makes the locus of difficulty explicit.
+kind:
+  provisional: true
+  projection:
+    target: The modal precedes <i>seem</i>, yet the practical difficulty can concern the action following <i>to</i>.
+    evidence: The OANC contexts support a difficulty reading. The paraphrase is a proposed guide to interpretation
+      and leaves syntactic scope open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

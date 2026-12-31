@@ -1,0 +1,53 @@
+id: oh-you-auxiliary-response-001
+name: Taking up news with <i>Oh, you do?</i> or <i>Oh, you are?</i>
+pattern: first-person report + <i>oh you</i> + finite auxiliary recovering the earlier predication
+type: pragmatic
+meanings:
+  '1':
+    definition: Registers a personal report and gives the speaker an opening to confirm it or say more.
+    details: The original speaker’s <i>I</i> corresponds to the listener’s <i>you</i>. A report with <i>I am</i>
+      supplies the basis for <i>you are</i>. A present-tense lexical verb such as <i>like</i> can be picked
+      up with <i>do</i>. The following turns support a confirmation reading. The transcripts do not establish
+      a particular pitch contour or degree of surprise.
+    examples:
+      - form: i like to kind of make my own barbecue sauce [oh you do] yeah
+        note: Switchboard t14 (B). A describes a preference in t13, confirms it and gives details in t15. B
+          picks up <i>like</i> with <i>do</i>.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2165-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: okay i'm in Garland [oh you are] yeah
+        note: Switchboard t66 (B). A states a location in t65. B switches person and the form of <i>be</i>.
+          A confirms in t67.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2078-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “I make my own kites.” “[Oh, you do?]” “Yes, I use old maps.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: auxiliary-vp-ellipsis-001
+    relationship: related-to
+    notes: The short reply leaves the predicate recoverable from the other speaker’s turn.
+  - id: polarity-short-answer-001
+    relationship: related-to
+    notes: A short answer can supply confirmation. Here the auxiliary turn receives it.
+  - id: declarative-question-001
+    relationship: related-to
+    notes: The order of subject and auxiliary is consistent with a declarative question. The punctuation in
+      the illustration is editorial.
+kind:
+  provisional: true
+  projection:
+    target: The earlier report guides the choice of auxiliary in the listener’s turn. A confirming response
+      can follow even though the report itself asked no question.
+    evidence: Both exchanges have a confirming <i>yeah</i>. The contrast between <i>do</i> and <i>are</i> is
+      illustrated, but the independent contribution of <i>oh</i> needs further testing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

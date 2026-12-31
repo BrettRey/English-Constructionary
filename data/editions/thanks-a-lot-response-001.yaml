@@ -1,0 +1,39 @@
+id: thanks-a-lot-response-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Thanks a lot!
+  summary: A word of thanks can sound warm or pointed depending on what just happened.
+  body: Getting the map you asked for gives you a reason to be grateful. Getting a soggy map gives you a reason
+    to complain. Try saying <i>Thanks a lot</i> in both scenes. What happens to your voice?
+  examples:
+    - text: “Here’s the map you needed.” “[Thanks a bunch!] See you later.”
+      from: entry
+    - text: “I left your map out in the rain.” “Thanks a lot. Now I can’t read it.”
+      from: constructed
+teacher:
+  summary: Uses an expression of quantity to give added weight to a word of thanks.
+  explain: Keep <i>Thanks a lot</i> constant and vary the preceding event. Point out that <i>a bunch</i> can
+    add emphasis in a friendly exchange too. A transcript alone may leave the speaker’s attitude uncertain.
+  examples:
+    - text: “Here’s the map you needed.” “[Thanks a bunch!] See you later.”
+      from: entry
+  contrasts:
+    - text: “I left your map out in the rain.” “Thanks a lot. Now I can’t read it.”
+      from: constructed
+  activity: Read the map exchanges aloud. Swap the endings and discuss which clues help listeners recognize
+    a complaint.
+child:
+  hook: Did your friend help?
+  explain: Your friend brings you the map you need. You can say <i>Thanks a bunch!</i> before you head off.
+  examples:
+    - text: “Here’s the map you needed.” “[Thanks a bunch!] See you later.”
+      from: entry
+  play: Pretend to lend each other things for a trip. Try thanking your friend with <i>Thanks a lot!</i> and
+    <i>Thanks a bunch!</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

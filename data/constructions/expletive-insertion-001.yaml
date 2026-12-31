@@ -1,0 +1,54 @@
+id: expletive-insertion-001
+name: Expressive insertion in <i>abso-blooming-lutely</i>
+pattern: An expressive word interrupts a host word, with material of the host on both sides of the insertion.
+type: morphological
+meanings:
+  '1':
+    definition: Adds intensity or signals the speaker’s emphatic attitude while preserving a recognizable host.
+    details: The break tends to fall before a stressed syllable. In <i>abso-blooming-lutely</i>, the insertion
+      comes before the stressed syllable of <i>absolutely</i>. A standalone affirmative reply can express emphatic
+      agreement. Some insertions draw on strong taboo vocabulary. Zingler argues for a discontinuous compound
+      and discusses the rival infix analysis. The term <i>insertion</i> here describes placement and leaves that
+      choice open.
+    examples:
+      - form: '[abso-blooming-lutely]'
+        note: An illustration cited in the discussion of infixation.
+        grounds:
+          - source: zingler-2024
+            locator: §1 (2), citing Brinton and Brinton (2010, p. 85)
+            relation: attests
+            bears-on: attestation
+      - form: Want a ride? – [Abso-fucking-lutely!]
+        note: An emphatic affirmative response. Strong language.
+        grounds:
+          - source: zingler-2024
+            locator: §2.3 (9), example from COCA as quoted by Zingler
+            relation: attests
+            bears-on: attestation
+      - form: “Are you coming?” “[Abso-blooming-lutely!]”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: intensifying-taboo-out-of-001
+    relationship: related-to
+    notes: In <i>scared the hell out of me</i>, the emphasis comes from words outside <i>scared</i>. Here the
+      host itself is interrupted.
+  - id: word-part-coordination-001
+    relationship: related-to
+    notes: Both make material smaller than a whole word salient. Insertion need involve no choice between alternatives.
+grounds:
+  - source: zingler-2024
+    locator: §1 (1)–(7), §§2.2–2.3 and §§4.1–4.2
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Removing the inserted material and rejoining the two parts can recover an ordinary affirmative answer,
+      with weaker expressive force.
+    evidence: The source illustrates several insertions, reports a stress preference and discusses responses.
+      Placement alone does not settle the morphological status of the inserted item.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,44 @@
+id: interrogative-all-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who all was there?
+  summary: In parts of the US, <i>all</i> can let someone know you’d like the whole list.
+  body: Imagine a friend has been travelling. You want to hear about every stop. Asking <i>Where all did he go?</i>
+    can bring out the full itinerary. The use is especially familiar in the South and South Midland. A single
+    answer is possible in some emphatic uses.
+  examples:
+    - text: '[Where all] did he go?'
+      from: entry
+    - text: '[Where] did he go?'
+      from: constructed
+teacher:
+  summary: In parts of the US, <i>all</i> can let someone know you’d like the whole list.
+  explain: The addition of <i>all</i> to <i>what</i>, <i>who</i> or <i>where</i> can signal a request for full
+    coverage. In <i>Who all was there?</i> the singular verb is compatible with an answer naming several people.
+    Agreement varies across speakers.
+  examples:
+    - text: '[Where all] did he go?'
+      from: entry
+    - text: '[Who all] was there?'
+      from: entry
+  contrasts:
+    - text: '[Where] did he go?'
+      from: constructed
+      note: The question leaves less explicit guidance about how complete an answer to give.
+  activity: Hand out a map showing a trip with several stops. Have one listener supply just the destination and
+    another list the route. Discuss which answer fits the first example better.
+child:
+  hook: Where did your friend stop on the way?
+  explain: In parts of the US, someone asking <i>Where all did he go?</i> may want to hear every place a friend
+    visited.
+  examples:
+    - text: '[Where all] did he go?'
+      from: entry
+  play: Draw a map of a trip with several stops. Let someone point to each stop as they answer.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,37 @@
+id: what-do-i-care-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What do I care?
+  summary: A speaker can use a question to brush an issue aside.
+  body: The speaker is happy to wear a red sock and a green one. Matching them hardly matters. In the question about
+    priorities, the speaker might genuinely want an answer.
+  examples:
+    - text: '[What do I care] if the socks match?'
+      from: constructed
+    - text: '[What do I care about] most?'
+      from: constructed
+teacher:
+  summary: A speaker can use a question to brush an issue aside.
+  explain: The dismissive question suggests an answer close to <i>It doesn’t concern me</i>. A genuine question about
+    personal priorities can begin with the same words.
+  examples:
+    - text: '[What do I care] if the socks match?'
+      from: constructed
+  contrasts:
+    - text: '[What do I care about] most?'
+      from: constructed
+  activity: Ask partners to answer the second question seriously. Then have them paraphrase the first as a statement.
+child:
+  hook: Do your socks have to match?
+  explain: The speaker is happy to wear a red sock and a green one. Matching them hardly matters.
+  examples:
+    - text: '[What do I care] if the socks match?'
+      from: constructed
+  play: Pick a rule for dressing that you can ignore for a day. Say how little it matters.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

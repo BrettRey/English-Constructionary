@@ -1,0 +1,40 @@
+id: whether-or-not-question-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whether or not the pool was open
+  summary: You can put the <i>or not</i> in two places and ask about the same thing.
+  body: Either way the answer might be yes or no. Even <i>We asked whether the pool was open</i> leaves both answers
+    available. The extra words bring the negative answer out into the open.
+  examples:
+    - text: We asked [whether or not the pool was open].
+      from: entry
+    - text: We asked [whether the pool was open or not].
+      from: entry
+teacher:
+  summary: You can put the <i>or not</i> in two places and ask about the same thing.
+  explain: Have students identify the question embedded after <i>asked</i>. The two versions differ in where they
+    explicitly introduce the negative alternative. Compare <i>We debated whether or not to swim</i>, where the issue
+    is an action.
+  examples:
+    - text: We asked [whether or not the pool was open].
+      from: entry
+  contrasts:
+    - text: We asked [whether the pool was open or not].
+      from: entry
+  activity: Give partners a yes-or-no question. Ask them to report it with <i>We asked whether</i>, first putting
+    <i>or not</i> early and then saving it for the end.
+child:
+  hook: Is the pool open?
+  explain: We could get a yes or a no. We can put <i>or not</i> just after <i>whether</i> or save it for the end
+    of our question report.
+  examples:
+    - text: We asked [whether or not the pool was open].
+      from: entry
+  play: Ask a friend about the pool. Tell someone else what you asked, moving <i>or not</i> to a new spot.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

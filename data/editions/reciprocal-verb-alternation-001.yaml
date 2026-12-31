@@ -1,0 +1,41 @@
+id: reciprocal-verb-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two carts collided
+  summary: You can put both carts together at the start or follow one cart into the crash.
+  body: Both sentences can describe the same bump. The second starts with the red cart. That alone doesn’t tell
+    us who caused the crash. Compare two carts bumping into separate walls. The carts might have stayed apart.
+  examples:
+    - text: '[The red cart and the blue cart collided].'
+      from: entry
+    - text: '[The red cart collided with the blue cart].'
+      from: entry
+teacher:
+  summary: You can put both carts together at the start or follow one cart into the crash.
+  explain: The first subject names both participants. In the second the preposition <i>with</i> introduces the
+    other participant. Check whether <i>with each other</i> fits before turning a plural subject into two separate
+    descriptions.
+  examples:
+    - text: '[The red cart and the blue cart collided].'
+      from: entry
+  contrasts:
+    - text: '[The red cart collided with the blue cart].'
+      from: entry
+  activity: Draw one collision between carts and two collisions with separate walls. Have learners describe
+    each picture and decide where both versions of the cart sentence work.
+child:
+  hook: Which two carts bumped?
+  explain: A red cart and a blue cart bumped into each other. You can start your story with both carts or just
+    the red one.
+  examples:
+    - text: '[The red cart and the blue cart collided].'
+      from: entry
+  play: Roll two toy cars together. Tell the story starting with one car and add <i>with</i> to bring in the
+    other.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

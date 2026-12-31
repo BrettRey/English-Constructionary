@@ -1,0 +1,59 @@
+id: what-do-you-do-occupation-001
+name: Asking about work with <i>What do you do?</i>
+pattern: bare <i>what do you do?</i> in an exchange about someone’s occupation
+type: pragmatic
+meanings:
+  '1':
+    definition: Invites the listener to identify their line of work.
+    details: An occupation can answer the question even though the speaker names no job or workplace. Another
+      activity made salient by the preceding talk can supply a different domain. The analysis leaves open how
+      much of the work reading comes from conversational expectations alone.
+    examples:
+      - form: uh do you work yes i do [what do you do] uh i'm a data manager
+        note: Switchboard t5 (A). A asks about employment in t3. After B’s affirmative t4, A asks the follow-up
+          and B supplies a job title in t6.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/29/sw2911-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What do you do?] Where, where are you working now? Now I''m starting my whole lifeguard thing
+          this summer.'
+        note: Charlotte t84 (KM). The follow-up asks explicitly about work. SA describes a summer job in t85.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/AverittShannon.txt
+            relation: attests
+            bears-on: attestation
+      - form: do you regularly exercise regularly yeah i sure do [what do you do] uh i ride a bicycle
+        note: Switchboard t4 (B). Contrast. B asks about exercise in t2. A confirms in t3 and answers B’s follow-up
+          by naming an activity in t5.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2893-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Do you work here?” “Yes.” “[What do you do?]” “I’m a guide.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: The open question leaves the activity to be specified.
+  - id: finite-do-support-001
+    relationship: related-to
+    notes: The first <i>do</i> is an auxiliary before the subject. The second is the lexical verb.
+  - id: what-do-you-say-proposal-001
+    relationship: related-to
+    notes: Changing the last verb can lead to a different conversational task, such as inviting a decision.
+kind:
+  provisional: true
+  projection:
+    target: In an exchange about employment a job title can resolve the question. The same wording after a
+      question about exercise can elicit an activity instead.
+    evidence: The two Switchboard sequences vary the prior question. The Charlotte interviewer adds an explicit
+      question about work. None establishes an occupational default out of context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,47 @@
+id: within-distance-of-001
+name: Distance limit with <i>within X of</i>
+pattern: <i>Within</i> + measure of distance + <i>of</i> + landmark NP.
+type: mixed
+meanings:
+  '1':
+    definition: Locates a place or a point reached no farther from a landmark than the stated distance.
+    details: The measure supplies a limit. A house one block from a school can be <i>within two blocks of the
+      school</i>. In <i>walked to within two blocks of the school</i>, the phrase locates the end of a walk. The
+      distance walked may be much greater. The relevant route or distance metric depends on context.
+    examples:
+      - form: a new facility [within one mile of the main campus].
+        note: The campus supplies the landmark.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/502C-L079.txt
+            relation: attests
+            bears-on: attestation
+      - form: the cable car will take you to [within two blocks of the church].
+        note: The place reached is described by its distance from the church.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/California-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The shop is [within two blocks of the school].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: extent-measure-np-001
+    relationship: related-to
+    notes: A measure after <i>walk</i> can specify the distance covered. Here the measure limits the remaining
+      separation.
+  - id: goal-complement-001
+    relationship: related-to
+    notes: A place within the limit can serve as a goal, as in the cable car example.
+kind:
+  provisional: true
+  projection:
+    target: Someone can travel ten blocks to within two blocks of a landmark. The two measures answer different
+      questions.
+    evidence: The location and destination uses are attested. The constructed walk tests the distinction between
+      distance traversed and separation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
