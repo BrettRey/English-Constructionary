@@ -17,12 +17,7 @@ const dataDir = path.join(root, 'data');
 const webDir = path.join(root, 'web');
 
 const loadYaml = (filePath) => {
-  try {
-    return yaml.load(fs.readFileSync(filePath, 'utf8'));
-  } catch (err) {
-    console.error(`Skipping unparsable YAML: ${path.relative(root, filePath)} (${err.message})`);
-    return null;
-  }
+  return yaml.load(fs.readFileSync(filePath, 'utf8'));
 };
 
 const listYamlFiles = (dir) => {
@@ -116,8 +111,7 @@ constructionFiles.forEach((file) => {
   if (!data || typeof data !== 'object') return;
   const id = data.id || path.basename(file, path.extname(file));
   if (seenConstructionIds.has(id)) {
-    console.error(`Duplicate construction id "${id}" (from ${file}); keeping first occurrence.`);
-    return;
+    throw Error(`Duplicate construction id "${id}" (from ${file})`);
   }
   seenConstructionIds.add(id);
   constructionDocs.push({ file, id, data });
@@ -256,6 +250,17 @@ overrideRecords.forEach((record) => {
   addGroundEdges(lexId, record);
 });
 
+for (const [id, links] of require('./connections')) {
+  if (!seenConstructionIds.has(id)) throw Error('Unknown construction ' + id);
+  for (const {target, kind, label, url, reviewed, relation} of links) {
+    addNode(target, kind, target.startsWith('CG-') ? target : label, { url, reviewed });
+    addEdge(id, target, relation, kind === 'commentary' ? { label, suggested: true } : {});
+  }
+}
+if (danglingCount || edges.some(e => !nodes.has(e.from) || !nodes.has(e.to))) {
+  throw Error('Graph has unresolved references');
+}
+
 // --- Sort for deterministic output ------------------------------------------
 
 const sortedNodes = Array.from(nodes.values()).sort((a, b) => a.id.localeCompare(b.id));
@@ -268,30 +273,33 @@ const sortedEdges = edges.slice().sort((a, b) => {
 
 const graph = { nodes: sortedNodes, edges: sortedEdges };
 
-if (!fs.existsSync(webDir)) fs.mkdirSync(webDir, { recursive: true });
-fs.writeFileSync(path.join(webDir, 'graph.json'), JSON.stringify(graph, null, 2));
+module.exports = graph;
+if (require.main === module) {
+  if (!fs.existsSync(webDir)) fs.mkdirSync(webDir, { recursive: true });
+  fs.writeFileSync(path.join(webDir, 'graph.json'), JSON.stringify(graph, null, 2));
 
-// --- Summary ------------------------------------------------------------
+  // --- Summary ------------------------------------------------------------
 
-const countBy = (items, keyFn) => {
-  const counts = {};
-  items.forEach((item) => {
-    const key = keyFn(item);
-    counts[key] = (counts[key] || 0) + 1;
-  });
-  return counts;
-};
+  const countBy = (items, keyFn) => {
+    const counts = {};
+    items.forEach((item) => {
+      const key = keyFn(item);
+      counts[key] = (counts[key] || 0) + 1;
+    });
+    return counts;
+  };
 
-const formatCounts = (counts) => Object.keys(counts)
-  .sort()
-  .map((key) => `${key}=${counts[key]}`)
-  .join(', ');
+  const formatCounts = (counts) => Object.keys(counts)
+    .sort()
+    .map((key) => `${key}=${counts[key]}`)
+    .join(', ');
 
-const nodeCounts = countBy(sortedNodes, (n) => n.kind);
-const edgeCounts = countBy(sortedEdges, (e) => e.type);
+  const nodeCounts = countBy(sortedNodes, (n) => n.kind);
+  const edgeCounts = countBy(sortedEdges, (e) => e.type);
 
-console.log(
-  `Wrote web/graph.json — nodes: ${formatCounts(nodeCounts)} (${sortedNodes.length} total); `
-  + `edges: ${formatCounts(edgeCounts)} (${sortedEdges.length} total); `
-  + `dangling references: ${danglingCount}`
-);
+  console.log(
+    `Wrote web/graph.json — nodes: ${formatCounts(nodeCounts)} (${sortedNodes.length} total); `
+    + `edges: ${formatCounts(edgeCounts)} (${sortedEdges.length} total); `
+    + `dangling references: ${danglingCount}`
+  );
+}

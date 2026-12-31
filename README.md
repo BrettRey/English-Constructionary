@@ -55,3 +55,11 @@ If you use this resource in your research, please cite:
 For questions or suggestions, please:
 1. Open an issue in this repository
 2. Contact the project maintainers through GitHub discussions
+
+## Connections
+
+[Browse by section, commentary claim or source](https://brettreynolds.ca/constructionary/linguist/connections/). The [connection index](https://brettreynolds.ca/constructionary/api/connections.json) uses construction IDs. A book citation records a link in the chapter. Commentary matches are editorial suggestions. The review flag belongs to the claim.
+
+Both website builds generate the relationship graph from the current data. To refresh the book links after chapter edits, run `python3 scripts/book-links.py WEBSITE_ROOT --write` and inspect the diff. Omit `--write` to check for changes. Check the published claim and its review status before editing `data/connections/commentary.json`.
+
+After a site build, run `node scripts/check-connections.js WEBSITE_ROOT/constructionary WEBSITE_ROOT` to verify the graph, chapter anchors and claim statuses. Omit the second argument to check a standalone build. The private research indexes are separate from the published data.

@@ -5,7 +5,7 @@
   "scripts": {
     "validate": "node scripts/validate.js && node scripts/lint.js && node scripts/validate-editions.js",
     "lint": "node scripts/lint.js",
-    "build:web": "node scripts/build-web-manifest.js",
+    "build:web": "npm run graph && node scripts/build-web-manifest.js",
     "web": "node scripts/serve-web.js",
     "grounding": "node scripts/grounding-report.js",
     "graph": "node scripts/export-graph.js",

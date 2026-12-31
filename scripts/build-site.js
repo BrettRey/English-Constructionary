@@ -50,6 +50,12 @@ for (const f of listYaml('data/constructions')) {
   entries.set(e.id, e);
   fileOf.set(e.id, f);
 }
+const graph = require('./export-graph');
+const connections = require('./connections');
+const constructionNodes = graph.nodes.filter(n => n.kind === 'construction');
+if (constructionNodes.length !== entries.size || constructionNodes.some(n => !entries.has(n.id))) {
+  throw Error('Graph and construction inventory differ');
+}
 const editions = new Map();
 for (const f of listYaml('data/editions')) {
   const ed = load(`data/editions/${f}`);
@@ -276,6 +282,48 @@ function write(rel, content) {
 
 const DRAFT_NOTE = (id) => `<p class="draft">Draft. This edition was written with AI assistance from the <a href="${entryUrl(id, 'linguist')}">linguist entry</a> and hasn't been reviewed yet. If something here disagrees with that entry, the entry is the reference.${isUnreviewed(id) ? ' The linguist entry was itself drafted with AI assistance and hasn’t been reviewed by the editor yet either.' : ''}</p>`;
 
+function connectionLabel(link) {
+  return link.kind === 'book-section' ? 'English in Detail · ' + link.label :
+    'Suggested connection · ' + link.target + ' · ' + link.label +
+    (link.reviewed ? ' (claim reviewed)' : ' (claim unreviewed)');
+}
+
+function connectedReading(id, ed) {
+  const links = (connections.get(id) || []).filter(l => ed !== 'curious' || l.kind === 'book-section');
+  if (!links.length) return '';
+  const items = links.map(l => `<li><a href="${escRaw(l.url)}">${escRaw(connectionLabel(l))}</a></li>`);
+  return `<section><h2>Further reading</h2><ul class="plain">${items.join('')}</ul></section>`;
+}
+
+function connectionsPage() {
+  const byTarget = new Map();
+  for (const edge of graph.edges) {
+    if (!entries.has(edge.from)) continue;
+    if (!byTarget.has(edge.to)) byTarget.set(edge.to, new Set());
+    byTarget.get(edge.to).add(edge.from);
+  }
+  const list = kind => graph.nodes.filter(n => n.kind === kind && byTarget.has(n.id))
+    .sort((a, b) => a.label.localeCompare(b.label, 'en', { numeric: true }))
+    .map(n => {
+      const ids = [...byTarget.get(n.id)];
+      const url = n.kind === 'source' ? sourceLink(n.id).url : n.url;
+      const label = n.kind === 'commentary' ? n.id + ' · ' + connections.get(ids[0]).find(l => l.target === n.id).label : n.label;
+      const status = n.kind === 'commentary' ? (n.reviewed ? ' · reviewed claim' : ' · unreviewed claim') : '';
+      const target = url ? `<a href="${escRaw(url)}">${esc(label)}</a>` : esc(label);
+      const links = ids.map(id => `<li><a href="${entryUrl(id, 'linguist')}">${esc(entries.get(id).name)}</a>${isUnreviewed(id) ? ' <span class="tag">unreviewed</span>' : ''}</li>`);
+      return `<details class="family"><summary>${esc(label)}${status} (${ids.length})</summary><p>${target}</p><ul>${links.join('')}</ul></details>`;
+    }).join('\n');
+  const body = `<h1>Connections</h1>
+<p class="deck">Start with a book section, a commentary entry or a source and find the constructions connected to it.</p>
+<p><a href="#book">English in Detail</a> · <a href="#claims">CGEL commentary</a> · <a href="#sources">Evidence sources</a></p>
+<h2 id="book">English in Detail</h2><p>Each section links to the constructions it cites.</p>${list('book-section')}
+<h2 id="claims">CGEL commentary</h2><p>These are suggested connections. Review labels here describe the commentary claims. A link does not imply agreement.</p>${list('commentary')}
+<h2 id="sources">Evidence sources</h2><p>These entries cite the source for an example, an analysis or a point of disagreement. The individual entries explain the relationship.</p>${list('source')}`;
+  return page({ed: 'linguist', kind: 'connections', title: 'Connections · English Constructionary',
+    description: 'Find constructions by book section, commentary claim or evidence source.',
+    canonical: `${BASE}linguist/connections/`, crumbs: [`<a href="${landingUrl('linguist')}">Linguist</a>`, 'Connections'], body});
+}
+
 function relatedList(id, ed, { limit = Infinity, notes = false } = {}) {
   const rels = (relations.get(id) || []).filter((r) => ed === 'linguist' || has(r.id, ed));
   if (!rels.length) return '';
@@ -324,6 +372,7 @@ ${paras(c.body)}
 <h2>Examples</h2>
 ${exampleList(c.examples, { mode: 'curious' })}
 ${c.try ? `<h2>Try it</h2>\n${paras(c.try)}` : ''}
+${connectedReading(id, 'curious')}
 ${relatedList(id, 'curious', { limit: 8 })}
 ${DRAFT_NOTE(id)}
 <p class="meta">Technical name: ${esc(entries.get(id).name)}. <a href="${entryUrl(id, 'linguist')}">Read the full analysis</a>.</p>`;
@@ -345,6 +394,7 @@ ${exampleList(t.examples, { mode: 'teacher' })}
 ${t.contrasts && t.contrasts.length ? `<h2>Contrasts to teach</h2>\n${exampleList(t.contrasts, { mode: 'teacher' })}` : ''}
 ${t.watch_for && t.watch_for.length ? `<h2>Watch for</h2>\n<ul class="bullets">${t.watch_for.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
 ${t.activity ? `<h2>In class</h2>\n${paras(t.activity)}` : ''}
+${connectedReading(id, 'teacher')}
 ${relatedList(id, 'teacher', { limit: 8 })}
 <p class="meta">For the grammar terms used here, see the glossary in the <a href="/language-landscapes/companion/">Language Landscapes companion</a>.</p>
 ${DRAFT_NOTE(id)}`;
@@ -439,6 +489,7 @@ ${sketchNote(id, 'linguist')}
 <section><h2>Meaning</h2>${meaningHtml}</section>
 ${constraints}
 ${dims}
+${connectedReading(id, 'linguist')}
 ${relatedList(id, 'linguist', { notes: true })}
 ${refsHtml}
 ${grounds}
@@ -509,6 +560,7 @@ ${ed === 'curious' ? '<p class="resume" hidden></p>' : ''}
 <p>${L.intro}</p>
 ${ed === 'curious' ? `<p><a href="${BASE}about/#what-is-a-construction">What’s a construction?</a></p>` : ''}
 <p class="meta">${sorted.length} construction${sorted.length === 1 ? '' : 's'} in this edition. Other editions: ${ED_ORDER.filter((k) => k !== ed).map((k) => `<a href="${landingUrl(k)}">${ED[k].label}</a>`).join(' · ')}. <a href="${BASE}about/">About the editions</a>.</p>
+${ed === 'child' ? '' : `<p><a href="${BASE}linguist/connections/">Browse by book section, commentary claim or source</a></p>`}
 <section><h2>Search</h2>
 <form class="search" role="search" action="${landingUrl(ed)}"><label for="q">${ed === 'child' ? 'Find a pattern' : 'Search by name, word or example'}</label>
 <div class="search-row"><input id="q" name="q" type="search" autocomplete="off" placeholder="${ed === 'child' ? 'a word, like room' : 'if anything, let alone, advice'}"><button type="submit">Search</button></div>
@@ -604,7 +656,9 @@ function wordsPage() {
       }).join('');
       return `<h4>${esc(p.category)}</h4><ul class="plain">${uses}</ul>`;
     }).join('');
-    return `<h3 id="word-${esc(word)}"><i>${esc(word)}</i></h3>${compare}${cards}`;
+    const head = encodeURIComponent(word.replaceAll(' ', '_'));
+    const dictionaries = `<p class="meta">Look up the headword on <a href="https://en.wiktionary.org/wiki/${head}#English">English Wiktionary</a>${glosses.has(word.toLowerCase()) ? ` · <a href="https://simple.wiktionary.org/wiki/${head}">Simple English Wiktionary</a>` : ''}</p>`;
+    return `<h3 id="word-${esc(word)}"><i>${esc(word)}</i></h3>${dictionaries}${compare}${cards}`;
   }).join('\n');
   const body = `<p class="eyebrow">Linguist</p>
 <h1>Words</h1>
@@ -671,6 +725,7 @@ function entryRecord(id) {
     pattern: e.pattern,
     urls,
     entry: e,
+    connections: connections.get(id) || [],
     editions: ed ? { curious: ed.curious, teacher: ed.teacher, child: ed.child } : undefined,
     status: {
       entry: e.kind && e.kind.provisional ? 'provisional analysis' : 'analysis',
@@ -696,6 +751,7 @@ function entryMarkdown(id) {
     lines.push('');
   }
   if ((e.constraints || []).length) { lines.push('## Constraints', '', ...e.constraints.map((c) => `- ${c.type ? `(${c.type}) ` : ''}${c.description}`), ''); }
+  if (r.connections.length) lines.push('## Further reading', '', ...r.connections.map(l => `- [${connectionLabel(l)}](${l.url})`), '');
   const rels = relations.get(id) || [];
   if (rels.length) { lines.push('## Related constructions', '', ...rels.map((x) => `- ${x.label}: ${entries.get(x.id).name} (\`${x.id}\`)${x.notes ? `: ${x.notes}` : ''}`), ''); }
   if ((e.grounds || []).length) { lines.push('## Sources', '', ...e.grounds.map((g) => `- ${sourceLink(g.source).text}${g.locator ? `, ${g.locator}` : ''} (${g.relation}${g['bears-on'] ? `; bears on ${g['bears-on']}` : ''})${g.note ? `: ${g.note}` : ''}`), ''); }
@@ -735,6 +791,7 @@ function llmsTxt(counts) {
 - [All entries](${ORIGIN}${BASE}api/constructions.jsonl): one JSON object per line (entry, reader editions, status, citation).
 - Per entry: \`${ORIGIN}${BASE}api/<id>.json\` and \`${ORIGIN}${BASE}api/<id>.md\`, for example [numerical-label-001](${ORIGIN}${BASE}api/numerical-label-001.json).
 - [Construction schema](${ORIGIN}${BASE}api/schema/construction.json) and [edition schema](${ORIGIN}${BASE}api/schema/edition.json).
+- [Book and commentary links](${ORIGIN}${BASE}api/connections.json) keyed by construction ID. Commentary links are suggestions.
 - [Relation graph](${ORIGIN}${BASE}api/graph.json): constructions, sources, lexemes and their typed links.
 - [Sources](${ORIGIN}${BASE}api/sources.json) and [families](${ORIGIN}${BASE}api/families.json).
 - [Snapshot](${ORIGIN}${BASE}api/snapshot.json): date, commit and counts.
@@ -767,6 +824,7 @@ for (const id of entries.keys()) {
   if (has(id, 'child')) { write(`child/${id}/index.html`, childPage(id)); counts.child += 1; }
 }
 for (const ed of ED_ORDER) write(`${ED[ed].dir}index.html`, landingPage(ed));
+write('linguist/connections/index.html', connectionsPage());
 write('linguist/words/index.html', wordsPage());
 write('linguist/patterns/index.html', patternsPage());
 write('about/index.html', aboutPage(counts));
@@ -827,11 +885,12 @@ write('api/index.json', JSON.stringify({
   counts,
   entries: records.map((r) => ({ id: r.id, name: r.name, pattern: r.pattern, urls: r.urls, json: `${ORIGIN}${BASE}api/${r.id}.json`, markdown: `${ORIGIN}${BASE}api/${r.id}.md` })),
 }, null, 2));
-write('api/index.html', page({ ed: 'linguist', kind: 'data', title: 'Data · English Constructionary', description: 'Machine-readable files for the English Constructionary.', canonical: `${BASE}api/`, crumbs: ['Data'], body: `<p class="eyebrow">Data</p><h1>Machine-readable files</h1><p class="deck">Every entry as JSON and Markdown, the whole dataset as JSONL, and the schemas.</p><ul class="bullets"><li><a href="${BASE}llms.txt">llms.txt</a>: how to use the data</li><li><a href="${BASE}api/index.json">index.json</a>: every entry with its URLs</li><li><a href="${BASE}api/constructions.jsonl">constructions.jsonl</a>: all entries, one per line</li><li><a href="${BASE}api/schema/construction.json">Construction schema</a> and <a href="${BASE}api/schema/edition.json">edition schema</a></li><li><a href="${BASE}api/graph.json">graph.json</a>, <a href="${BASE}api/sources.json">sources.json</a>, <a href="${BASE}api/families.json">families.json</a>, <a href="${BASE}api/snapshot.json">snapshot.json</a></li></ul>` }));
+write('api/index.html', page({ ed: 'linguist', kind: 'data', title: 'Data · English Constructionary', description: 'Machine-readable files for the English Constructionary.', canonical: `${BASE}api/`, crumbs: ['Data'], body: `<p class="eyebrow">Data</p><h1>Machine-readable files</h1><p class="deck">Every entry as JSON and Markdown, the whole dataset as JSONL, and the schemas.</p><ul class="bullets"><li><a href="${BASE}llms.txt">llms.txt</a>: how to use the data</li><li><a href="${BASE}api/index.json">index.json</a>: every entry with its URLs</li><li><a href="${BASE}api/constructions.jsonl">constructions.jsonl</a>: all entries, one per line</li><li><a href="${BASE}api/schema/construction.json">Construction schema</a> and <a href="${BASE}api/schema/edition.json">edition schema</a></li><li><a href="${BASE}api/graph.json">graph.json</a>, <a href="${BASE}api/connections.json">connections.json</a>, <a href="${BASE}api/sources.json">sources.json</a>, <a href="${BASE}api/families.json">families.json</a>, <a href="${BASE}api/snapshot.json">snapshot.json</a></li></ul>` }));
 fs.mkdirSync(path.join(OUT, 'api/schema'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'data/schemas/construction.json'), path.join(OUT, 'api/schema/construction.json'));
 fs.copyFileSync(path.join(ROOT, 'data/schemas/edition.json'), path.join(OUT, 'api/schema/edition.json'));
-if (fs.existsSync(path.join(ROOT, 'web/graph.json'))) fs.copyFileSync(path.join(ROOT, 'web/graph.json'), path.join(OUT, 'api/graph.json'));
+write('api/graph.json', JSON.stringify(graph, null, 2));
+write('api/connections.json', JSON.stringify(Object.fromEntries(connections), null, 2));
 write('api/sources.json', JSON.stringify(sources, null, 2));
 write('api/families.json', JSON.stringify(families, null, 2));
 write('api/snapshot.json', JSON.stringify({ ...SNAPSHOT, counts }, null, 2));

@@ -176,3 +176,8 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
 - **What’s a construction?** Brett preferred a clarification through named examples. The comparative correlative, subject–auxiliary inversion and do-support illustrate how form can carry a grammatical value as well as a meaning. No single diagnostic is proposed as necessary for category membership.
 - **Coverage and lookup.** The expansion from 499 to 1,308 entries includes 809 provisional, unreviewed additions. Wiktionary families and COBUILD headings supplied leads. A shared frame can support several entries, and an editorial grouping need not warrant one. The COBUILD index lists only entries that cite the resource. A separate Codex check of each new reader set checks agreement with the analysis and leaves editorial review open.
 - **Example search.** An internal ellipsis or asterisk can stand for missing words in one example. Literal titles remain searchable. Topic selection uses the existing families and the reader’s edition. The lexical profile for *something* now follows the gold determinatives list while retaining the source POS key.
+
+## 2026-12-31 · Connections
+
+- **Public links.** Record citations from English in Detail as section links. Mark selected commentary connections as suggestions independently of the review status of the commentary claim. A shared page or section alone supplies a lead. Check against the published commentary for withdrawals and replacements.
+- **Graph builds.** Both site builds now generate the graph directly from current data. The previous website build copied an older graph with 498 constructions. Validate graph membership against the complete record set.

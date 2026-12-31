@@ -16,3 +16,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate
+      - run: node scripts/build-site.js --out "$RUNNER_TEMP/constructionary"
+      - run: node scripts/check-connections.js "$RUNNER_TEMP/constructionary"
+      - run: node scripts/check-search.js "$RUNNER_TEMP/constructionary"
