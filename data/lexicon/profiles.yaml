@@ -88,6 +88,17 @@ records:
           - source: goldberg-2011-preemption
             locator: "Comparison of tell and explain, Table 4"
             relation: discusses
+      - id: tell-addressee-that
+        label: Reporting a Message with tell or inform X that…
+        example: Lee told Jo that the key was missing.
+        note: Reporting what someone said leaves room to disagree.
+        links:
+          - construction: tell-addressee-that-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/BorelRaymondHydeIII.txt
+            relation: cites
   - lemma: explain
     source-pos: verb
     category: verb
@@ -530,6 +541,17 @@ records:
           - source: oanc
             locator: spoken/telephone/switchboard/29/sw2911-ms98-a-trans.txt
             relation: cites
+      - id: evaluative-what-about-cleft
+        label: Identifying a feature with what’s unusual about X is Y
+        example: What’s unusual about the clock is its single hand.
+        note: You can tell people what to look for before you reveal the answer.
+        links:
+          - construction: evaluative-what-about-cleft-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18810.txt
+            relation: cites
   - lemma: so
     source-pos: adv
     category: adverb
@@ -699,6 +721,17 @@ records:
           - source: ygdp-so-dont-i
             locator: Example (1), reply adapted from Wood (2014)
             relation: cites
+      - id: so-adjective-as-to
+        label: A consequence with so dark as to be impassable
+        example: The print was so small as to be unreadable.
+        note: What happened as a result can tell you how small something was.
+        links:
+          - construction: so-adjective-as-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-9.txt
+            relation: cites
   - lemma: so
     source-pos: prep
     category: preposition
@@ -865,6 +898,28 @@ records:
         grounds:
           - source: oanc
             locator: written_1/fiction/eggan/TheStory.txt
+            relation: cites
+      - id: evaluative-it-how
+        label: Evaluating a degree with it’s amazing how
+        example: It’s remarkable how quickly the ice melted.
+        note: A speaker can use how to show surprise at the speed of something.
+        links:
+          - construction: evaluative-it-how-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2378.txt
+            relation: cites
+      - id: show-person-how-to
+        label: Teaching a Procedure with show or teach X how to…
+        example: Lee showed Jo how to fold the map.
+        note: Learning the steps and being asked to carry them out can happen separately.
+        links:
+          - construction: show-person-how-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4465.txt
             relation: cites
   - lemma: which
     source-pos: det
@@ -1351,6 +1406,17 @@ records:
           - source: oanc
             locator: written_2/technical/911report/chapter-13.5.txt
             relation: cites
+      - id: existential-wrong-with
+        label: Locating a fault with there’s something wrong with X
+        example: There’s something wrong with the clock.
+        note: You can spot a problem before you can name it.
+        links:
+          - construction: existential-wrong-with-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22554.txt
+            relation: cites
   - lemma: let
     source-pos: verb
     category: verb
@@ -1600,6 +1666,61 @@ records:
           - source: oanc
             locator: written_1/journal/slate/12/Article247_3506.txt
             relation: cites
+      - id: famous-as-role
+        label: Reputation with famous as and notorious as
+        example: Jo is famous as a singer.
+        note: A single extra as can turn a description into a comparison.
+        links:
+          - construction: famous-as-role-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToDublin.txt
+            relation: cites
+      - id: appointment-as-role
+        label: Taking office with appointment as or election as
+        example: We announced Jo’s appointment as chair.
+        note: The words after as tell us which job someone gets.
+        links:
+          - construction: appointment-as-role-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3875.txt
+            relation: cites
+      - id: function-as-role
+        label: Doing a job with act, function or serve as
+        example: Our suitcase served as a table.
+        note: Something can do a job beyond its original purpose.
+        links:
+          - construction: function-as-role-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Budapest-WhereoGo.txt
+            relation: cites
+      - id: masquerade-as-identity
+        label: A presented identity with pose or masquerade as
+        example: The visitor posed as a guide, but nobody believed her.
+        note: Claiming a role and doing the job can come apart.
+        links:
+          - construction: masquerade-as-identity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3480.txt
+            relation: cites
+      - id: pass-as-for
+        label: Being taken for something with pass as and pass for
+        example: This painted box could pass as a cupboard.
+        note: A label can be convincing even when the speaker knows the difference.
+        links:
+          - construction: pass-as-for-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3853.txt
+            relation: cites
   - lemma: one
     source-pos: det
     category: determinative
@@ -1642,6 +1763,17 @@ records:
           - source: collins-one
             locator: Emphatic use in place of the indefinite article
             relation: discusses
+      - id: one-of-superlative
+        label: Membership in a top group with one of the best
+        example: Jo is one of our fastest swimmers.
+        note: You can put someone near the top without saying who won.
+        links:
+          - construction: one-of-superlative-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Barcelona-WhatToDo.txt
+            relation: cites
   - lemma: one
     source-pos: pron
     category: 'noun (subclass: pronoun)'
@@ -1909,6 +2041,28 @@ records:
         grounds:
           - source: ygdp-what-all
             locator: Example (1a), attributed to Kayne (2005, p. 83)
+            relation: cites
+      - id: ask-person-question-clause
+        label: Asking Someone a Question with ask X where…
+        example: Jo asked Lee where the key was.
+        note: We can name the person we asked and give the question without quoting it.
+        links:
+          - construction: ask-person-question-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3838.txt
+            relation: cites
+      - id: decide-interrogative-alternation
+        label: Deciding what to do or what someone will do
+        example: Jo decided where to sit.
+        note: A decision about seats can be for yourself or for someone else.
+        links:
+          - construction: decide-interrogative-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2432-ms98-a-trans.txt
             relation: cites
   - lemma: when
     source-pos: prep
@@ -3044,6 +3198,50 @@ records:
           - source: oanc
             locator: written_1/journal/slate/8/Article247_923.txt
             relation: cites
+      - id: afraid-for-welfare
+        label: Concern for someone with afraid for or concerned for
+        example: I’m afraid for the dog.
+        note: A little word can put the dog on a different side of the danger.
+        links:
+          - construction: afraid-for-welfare-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/35/sw3566-ms98-a-trans.txt
+            relation: cites
+      - id: ask-addressee-for
+        label: Requesting Something with ask X for Y
+        example: Lee asked Jo for a key.
+        note: Look after ask for the person approached and after for for the request.
+        links:
+          - construction: ask-addressee-for-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3359.txt
+            relation: cites
+      - id: substitute-for-alternation
+        label: Which item replaces which with substitute for?
+        example: You can substitute oats for breadcrumbs.
+        note: The words after for tell you what to leave out.
+        links:
+          - construction: substitute-for-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1662.txt
+            relation: cites
+      - id: vote-for-against
+        label: Taking sides with vote for, vote in favour of and vote against
+        example: Jo voted for the new playground.
+        note: Changing a few words can put the same voter on the opposite side.
+        links:
+          - construction: vote-for-against-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1776.txt
+            relation: cites
   - lemma: for
     source-pos: conj
     category: to adjudicate
@@ -3305,6 +3503,39 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/38/ArticleIP_2642.txt
+            relation: cites
+      - id: accustomed-to-familiarity
+        label: Familiarity with be used to and be accustomed to
+        example: We are used to walking to school.
+        note: A small change tells us whether the speaker is talking about familiarity or an old routine.
+        links:
+          - construction: accustomed-to-familiarity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_82.txt
+            relation: cites
+      - id: objection-to-activity
+        label: An attitude towards doing something with objection to or aversion to
+        example: Lee raised an objection to paying the fee.
+        note: What comes after to depends on the noun before it.
+        links:
+          - construction: objection-to-activity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Letter_WalkerJan30-2001.txt
+            relation: cites
+      - id: to-genitive-reaction
+        label: Reaction with to my surprise or to their delight
+        example: To Jo’s delight, Sam won the race.
+        note: A sentence about a winner can tell you how someone else felt.
+        links:
+          - construction: to-genitive-reaction-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22662.txt
             relation: cites
   - lemma: to
     source-pos: particle
@@ -3829,6 +4060,50 @@ records:
           - source: oanc
             locator: written_2/travel_guides/berlitz1/WhereToMalaysia.txt
             relation: cites
+      - id: fine-by-acceptability
+        label: Acceptance with fine by me
+        example: Friday is fine by me, though I’d prefer Saturday.
+        note: You can agree to a plan without picking it as your favourite.
+        links:
+          - construction: fine-by-acceptability-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4045.txt
+            relation: cites
+      - id: event-noun-by-agent
+        label: The actor in the destruction of X by Y
+        example: We need an inspection of the bridge by Jo.
+        note: After a noun naming an action, by can tell you who did it.
+        links:
+          - construction: event-noun-by-agent-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1913.txt
+            relation: cites
+      - id: work-by-creator
+        label: Attributing a work with a poem by X
+        example: We saw a portrait of Jo by Lee.
+        note: A picture can show one person and be the work of another.
+        links:
+          - construction: work-by-creator-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2162.txt
+            relation: cites
+      - id: by-transport-mode
+        label: Mode of travel with by train or by air
+        example: We travelled by train and changed twice.
+        note: You can name the way you travel without counting vehicles.
+        links:
+          - construction: by-transport-mode-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: cites
   - lemma: much
     source-pos: det
     category: determinative
@@ -4292,6 +4567,17 @@ records:
           - source: egt-enough
             locator: After adjectives and adverbs
             relation: discusses
+      - id: enough-that-result
+        label: A result after adjective + enough that
+        example: The bell was loud enough that everyone heard it.
+        note: The bell reached the level of loudness needed for everyone to hear it.
+        links:
+          - construction: enough-that-result-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22845.txt
+            relation: cites
   - lemma: such
     source-pos: adj
     category: adjective
@@ -4534,6 +4820,17 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/18/Article247_4163.txt
+            relation: cites
+      - id: superlative-since
+        label: A record over a period with the biggest … since
+        example: This is the biggest crowd since the hall opened.
+        note: A record can have a starting point.
+        links:
+          - construction: superlative-since-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3963.txt
             relation: cites
   - lemma: can
     source-pos: verb
@@ -4860,6 +5157,17 @@ records:
         grounds:
           - source: cgel-2002
             locator: Ch. 4, §§1.1, 5, pp. 217, 251–53
+            relation: cites
+      - id: make-it-adjective-infinitival
+        label: Changing what someone can do with make it easier for X to
+        example: The ramp made it easier for us to reach the door.
+        note: You can name what helps, who gets the help and what they can do.
+        links:
+          - construction: make-it-adjective-infinitival-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35569.txt
             relation: cites
   - lemma: get
     source-pos: verb
@@ -5229,6 +5537,17 @@ records:
           - source: oanc
             locator: written_1/journal/slate/21/Article247_4417.txt
             relation: cites
+      - id: go-and-motion
+        label: Movement and an activity with go and or come and
+        example: Come and see the garden on Sunday.
+        note: One invitation can cover a visit and its purpose.
+        links:
+          - construction: go-and-motion-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35352.txt
+            relation: cites
   - lemma: ought
     source-pos: verb
     category: verb
@@ -5313,6 +5632,17 @@ records:
         grounds:
           - source: oanc
             locator: written_2/travel_guides/berlitz2/Crete-WhereToGo.txt
+            relation: cites
+      - id: knowledge-amount-about
+        label: How much someone knows or learns about a topic
+        example: I know about the plan.
+        note: The topic can stay the same while the amount you know changes.
+        links:
+          - construction: knowledge-amount-about-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2370.txt
             relation: cites
   - lemma: speak
     source-pos: verb
@@ -5425,6 +5755,39 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/38/ArticleIP_2642.txt
+            relation: cites
+      - id: evaluative-what-about-cleft
+        label: Identifying a feature with what’s unusual about X is Y
+        example: What’s unusual about the clock is its single hand.
+        note: You can tell people what to look for before you reveal the answer.
+        links:
+          - construction: evaluative-what-about-cleft-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18810.txt
+            relation: cites
+      - id: inform-topic-content
+        label: Naming the topic or reporting the message with inform
+        example: The club informed us about the race.
+        note: You can name the topic of a message or say what the message was.
+        links:
+          - construction: inform-topic-content-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToMalaysia.txt
+            relation: cites
+      - id: knowledge-amount-about
+        label: How much someone knows or learns about a topic
+        example: I know about the plan.
+        note: The topic can stay the same while the amount you know changes.
+        links:
+          - construction: knowledge-amount-about-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2370.txt
             relation: cites
   - lemma: mother
     source-pos: noun
@@ -5791,6 +6154,28 @@ records:
           - source: oanc
             locator: written_1/journal/slate/40/ArticleIP_2955.txt
             relation: cites
+      - id: good-at-skill
+        label: Skill with good at and bad at
+        example: Jo is good at teaching chess.
+        note: What follows at tells us which skill to judge.
+        links:
+          - construction: good-at-skill-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1756.txt
+            relation: cites
+      - id: at-request-instigation
+        label: Prompting action with at someone’s request
+        example: Jo opened the hall at Sam’s request.
+        note: One person can ask and another can act.
+        links:
+          - construction: at-request-instigation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.4.txt
+            relation: cites
   - lemma: from
     source-pos: prep
     category: preposition
@@ -5860,6 +6245,50 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/54/ArticleIP_68064.txt
+            relation: cites
+      - id: apparent-from-evidence
+        label: Evidence with apparent from and evident from
+        example: It was apparent from the wet footprints that someone had come in.
+        note: The words after from can tell you what gave the game away.
+        links:
+          - construction: apparent-from-evidence-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/June30-2000_gg00135r.txt
+            relation: cites
+      - id: respite-from-burden
+        label: An interruption or relief with a break from or respite from
+        example: Jo took a break from writing reports.
+        note: What follows from tells you what lets up for a while.
+        links:
+          - construction: respite-from-burden-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: cites
+      - id: conceal-information-from
+        label: Keeping News from Someone with hide or withhold X from Y
+        example: Jo hid the result from Lee.
+        note: The words after from identify the person left out.
+        links:
+          - construction: conceal-information-from-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3402.txt
+            relation: cites
+      - id: protect-object-from
+        label: Protection with protect or shield X from Y
+        example: The fence protects the plants from the rabbits.
+        note: What comes after from is what someone wants to keep at bay.
+        links:
+          - construction: protect-object-from-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/China-WhereToGo.txt
             relation: cites
   - lemma: way
     source-pos: noun
@@ -6087,6 +6516,17 @@ records:
           - source: oanc
             locator: written_1/journal/slate/10/Article247_3363.txt
             relation: cites
+      - id: go-and-motion
+        label: Movement and an activity with go and or come and
+        example: Come and see the garden on Sunday.
+        note: One invitation can cover a visit and its purpose.
+        links:
+          - construction: go-and-motion-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35352.txt
+            relation: cites
   - lemma: in
     source-pos: prep
     category: preposition
@@ -6134,6 +6574,39 @@ records:
         grounds:
           - source: oanc
             locator: written_2/travel_guides/berlitz2/Paris-WhatToDo.txt
+            relation: cites
+      - id: deficient-in-shortfall
+        label: Missing features with lacking in and deficient in
+        example: The report is lacking in detail.
+        note: You can describe the same gap from either end.
+        links:
+          - construction: deficient-in-shortfall-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21502.txt
+            relation: cites
+      - id: in-colour-clothing
+        label: Clothing identified by colour with in black
+        example: The woman in blue waved.
+        note: A colour can tell you what someone is wearing without naming the clothes.
+        links:
+          - construction: in-colour-clothing-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: cites
+      - id: in-dimension-measure
+        label: Naming a dimension with in length or in diameter
+        example: The pool is two metres in depth.
+        note: A number and a unit still leave a question. Which way did you measure?
+        links:
+          - construction: in-dimension-measure-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34172.txt
             relation: cites
   - lemma: mind
     source-pos: verb
@@ -6346,6 +6819,17 @@ records:
           - source: oanc
             locator: spoken/face-to-face/charlotte/GubbinsPat.txt
             relation: cites
+      - id: it-take-resource
+        label: Naming a quality a task calls for with it takes courage to
+        example: It took courage to admit the foul.
+        note: Say what a task demands and you can give someone credit for it.
+        links:
+          - construction: it-take-resource-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_4013.txt
+            relation: cites
   - lemma: spend
     source-pos: verb
     category: verb
@@ -6520,6 +7004,28 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/13/Article247_3620.txt
+            relation: cites
+      - id: one-of-superlative
+        label: Membership in a top group with one of the best
+        example: Jo is one of our fastest swimmers.
+        note: You can put someone near the top without saying who won.
+        links:
+          - construction: one-of-superlative-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Barcelona-WhatToDo.txt
+            relation: cites
+      - id: of-abstract-property
+        label: Attributing a quality with of interest or of use
+        example: The map is of little use to me.
+        note: How much help something gives can depend on who needs it.
+        links:
+          - construction: of-abstract-property-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2105-3-12.txt
             relation: cites
   - lemma: blame
     source-pos: verb
@@ -6793,6 +7299,28 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/18/Article247_4177.txt
+            relation: cites
+      - id: heavy-on-content
+        label: Relative amounts with heavy on, light on and short on
+        example: The book is heavy on pictures and light on words.
+        note: You can describe what fills a book without weighing it.
+        links:
+          - construction: heavy-on-content-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1290.txt
+            relation: cites
+      - id: on-request-availability
+        label: Conditional supply with on request
+        example: Large-print copies are available on request.
+        note: A notice can tell you how to get something without saying anyone has asked yet.
+        links:
+          - construction: on-request-availability-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2202-3-5.txt
             relation: cites
   - lemma: verge
     source-pos: noun
@@ -7198,6 +7726,28 @@ records:
           - source: oanc
             locator: written_1/journal/verbatim/VOL23_1.txt
             relation: cites
+      - id: change-into-result
+        label: Becoming something with turn, grow or develop into
+        example: The ice turned into water.
+        note: What did the ice become? Where did the duck go? Both sentences end in into water.
+        links:
+          - construction: change-into-result-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4108.txt
+            relation: cites
+      - id: transformation-into-alternation
+        label: Changing and causing a change with into
+        example: The coach turned into a pumpkin.
+        note: You can name the cause of a transformation without changing what ends up as a pumpkin.
+        links:
+          - construction: transformation-into-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3563.txt
+            relation: cites
   - lemma: "thing"
     source-pos: noun
     category: noun
@@ -7260,6 +7810,17 @@ records:
         grounds:
           - source: oanc
             locator: spoken/telephone/switchboard/36/sw3623-ms98-a-trans.txt
+            relation: cites
+      - id: go-come-bare-verb
+        label: Motion with go see and come look
+        example: Can you go get a towel?
+        note: Two verbs sit side by side in one errand.
+        links:
+          - construction: go-come-bare-verb-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4023.txt
             relation: cites
   - lemma: "here"
     source-pos: prep
@@ -7557,6 +8118,28 @@ records:
           - source: oanc
             locator: written_1/journal/slate/44/ArticleIP_3460.txt
             relation: cites
+      - id: sensory-like-clause
+        label: An impression with looks like or sounds like + clause
+        example: It sounds like Jo missed the bus.
+        note: What someone tells you can give you an idea of what happened.
+        links:
+          - construction: sensory-like-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1745.txt
+            relation: cites
+      - id: sensory-like-resemblance
+        label: Sensory resemblance with look, sound, smell, taste or feel like
+        example: The alarm sounds like a bell.
+        note: You can describe a sound by naming something else that makes it.
+        links:
+          - construction: sensory-like-resemblance-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3604.txt
+            relation: cites
   - lemma: "extent"
     source-pos: noun
     category: noun
@@ -7799,6 +8382,17 @@ records:
           - source: oanc
             locator: spoken/telephone/switchboard/28/sw2877-ms98-a-trans.txt
             relation: cites
+      - id: object-it-duty-to
+        label: Taking responsibility with think it my duty to or see it as my job to
+        example: The coach sees it as my job to lock up.
+        note: You can report someone’s view of whose job it is without agreeing with them.
+        links:
+          - construction: object-it-duty-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22064.txt
+            relation: cites
   - lemma: "name"
     source-pos: verb
     category: verb
@@ -8022,6 +8616,17 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/13/Article247_3610.txt
+            relation: cites
+      - id: indefinite-posthead-adjective
+        label: A description after something, anyone or nothing
+        example: Let’s try something new.
+        note: The description can come after the word that points to a thing or person.
+        links:
+          - construction: indefinite-posthead-adjective-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1522.txt
             relation: cites
   - lemma: "credit"
     source-pos: noun
@@ -8300,6 +8905,17 @@ records:
           - source: oanc
             locator: written_1/journal/slate/51/ArticleIP_32152.txt
             relation: cites
+      - id: play-the-instrument
+        label: Musical skill with play the piano
+        example: Both sisters play the violin. Each has her own.
+        note: You can name a musical skill without pointing to a particular instrument.
+        links:
+          - construction: play-the-instrument-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_441.txt
+            relation: cites
   - lemma: "card"
     source-pos: noun
     category: noun
@@ -8450,6 +9066,17 @@ records:
           - source: oanc
             locator: written_1/journal/slate/10/Article247_3341.txt
             relation: cites
+      - id: inform-topic-content
+        label: Naming the topic or reporting the message with inform
+        example: The club informed us about the race.
+        note: You can name the topic of a message or say what the message was.
+        links:
+          - construction: inform-topic-content-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToMalaysia.txt
+            relation: cites
   - lemma: "convict"
     source-pos: verb
     category: verb
@@ -8539,6 +9166,50 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/48/ArticleIP_8700.txt
+            relation: cites
+      - id: difference-between-comparands
+        label: What is compared in a difference between X and Y
+        example: What’s the difference between walking to school and riding a bike?
+        note: You can name what you are comparing together or spell out each choice.
+        links:
+          - construction: difference-between-comparands-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_81.txt
+            relation: cites
+      - id: choose-between-from
+        label: Alternatives and selection pools with choose between and choose from
+        example: We can choose between two menus.
+        note: You might be picking a menu or picking a dish.
+        links:
+          - construction: choose-between-from-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HandRIsrael.txt
+            relation: cites
+      - id: distinguish-between-options
+        label: Telling things apart with distinguish between
+        example: I can distinguish between the twins by their voices.
+        note: Telling two people apart leaves you free to give them the same marks.
+        links:
+          - construction: distinguish-between-options-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: cites
+      - id: range-between-from-to
+        label: Two ways of bounding a scale with range and vary
+        example: Ticket prices range between five and ten dollars.
+        note: Two prices can mark the ends of a scale even when nothing has gone up or down.
+        links:
+          - construction: range-between-from-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhatToDo.txt
             relation: cites
   - lemma: "impose"
     source-pos: verb
@@ -9367,4 +10038,1392 @@ records:
         grounds:
           - source: oanc
             locator: written_1/journal/slate/30/ArticleIP_1802.txt
+            relation: cites
+  - lemma: "used"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: accustomed-to-familiarity
+        label: Familiarity with be used to and be accustomed to
+        example: We are used to walking to school.
+        note: A small change tells us whether the speaker is talking about familiarity or an old routine.
+        links:
+          - construction: accustomed-to-familiarity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_82.txt
+            relation: cites
+  - lemma: "afraid"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: afraid-for-welfare
+        label: Concern for someone with afraid for or concerned for
+        example: I’m afraid for the dog.
+        note: A little word can put the dog on a different side of the danger.
+        links:
+          - construction: afraid-for-welfare-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/35/sw3566-ms98-a-trans.txt
+            relation: cites
+  - lemma: "apparent"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: apparent-from-evidence
+        label: Evidence with apparent from and evident from
+        example: It was apparent from the wet footprints that someone had come in.
+        note: The words after from can tell you what gave the game away.
+        links:
+          - construction: apparent-from-evidence-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/June30-2000_gg00135r.txt
+            relation: cites
+  - lemma: "lacking"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: deficient-in-shortfall
+        label: Missing features with lacking in and deficient in
+        example: The report is lacking in detail.
+        note: You can describe the same gap from either end.
+        links:
+          - construction: deficient-in-shortfall-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21502.txt
+            relation: cites
+  - lemma: "famous"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: famous-as-role
+        label: Reputation with famous as and notorious as
+        example: Jo is famous as a singer.
+        note: A single extra as can turn a description into a comparison.
+        links:
+          - construction: famous-as-role-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToDublin.txt
+            relation: cites
+  - lemma: "fine"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: fine-by-acceptability
+        label: Acceptance with fine by me
+        example: Friday is fine by me, though I’d prefer Saturday.
+        note: You can agree to a plan without picking it as your favourite.
+        links:
+          - construction: fine-by-acceptability-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4045.txt
+            relation: cites
+  - lemma: "good"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: good-at-skill
+        label: Skill with good at and bad at
+        example: Jo is good at teaching chess.
+        note: What follows at tells us which skill to judge.
+        links:
+          - construction: good-at-skill-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1756.txt
+            relation: cites
+      - id: performance-adjective-noun
+        label: Assessing a skill with a good cook or a good listener
+        example: Jo is a good cook but a terrible listener.
+        note: A compliment can be about one thing a person does well.
+        links:
+          - construction: performance-adjective-noun-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31993.txt
+            relation: cites
+  - lemma: "heavy"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: heavy-on-content
+        label: Relative amounts with heavy on, light on and short on
+        example: The book is heavy on pictures and light on words.
+        note: You can describe what fills a book without weighing it.
+        links:
+          - construction: heavy-on-content-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1290.txt
+            relation: cites
+  - lemma: "light"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: heavy-on-content
+        label: Relative amounts with heavy on, light on and short on
+        example: The book is heavy on pictures and light on words.
+        note: You can describe what fills a book without weighing it.
+        links:
+          - construction: heavy-on-content-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1290.txt
+            relation: cites
+  - lemma: "appointment"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: appointment-as-role
+        label: Taking office with appointment as or election as
+        example: We announced Jo’s appointment as chair.
+        note: The words after as tell us which job someone gets.
+        links:
+          - construction: appointment-as-role-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3875.txt
+            relation: cites
+  - lemma: "difference"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: difference-between-comparands
+        label: What is compared in a difference between X and Y
+        example: What’s the difference between walking to school and riding a bike?
+        note: You can name what you are comparing together or spell out each choice.
+        links:
+          - construction: difference-between-comparands-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_81.txt
+            relation: cites
+  - lemma: "inspection"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: event-noun-by-agent
+        label: The actor in the destruction of X by Y
+        example: We need an inspection of the bridge by Jo.
+        note: After a noun naming an action, by can tell you who did it.
+        links:
+          - construction: event-noun-by-agent-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1913.txt
+            relation: cites
+  - lemma: "inquiry"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: inquiry-into-topic
+        label: The subject of an inquiry into X
+        example: They opened an inquiry into the delay.
+        note: The words after into tell you what someone wants to find out about.
+        links:
+          - construction: inquiry-into-topic-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3494.txt
+            relation: cites
+  - lemma: "into"
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: inquiry-into-topic
+        label: The subject of an inquiry into X
+        example: They opened an inquiry into the delay.
+        note: The words after into tell you what someone wants to find out about.
+        links:
+          - construction: inquiry-into-topic-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3494.txt
+            relation: cites
+      - id: change-into-result
+        label: Becoming something with turn, grow or develop into
+        example: The ice turned into water.
+        note: What did the ice become? Where did the duck go? Both sentences end in into water.
+        links:
+          - construction: change-into-result-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4108.txt
+            relation: cites
+      - id: transformation-into-alternation
+        label: Changing and causing a change with into
+        example: The coach turned into a pumpkin.
+        note: You can name the cause of a transformation without changing what ends up as a pumpkin.
+        links:
+          - construction: transformation-into-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3563.txt
+            relation: cites
+  - lemma: "objection"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: objection-to-activity
+        label: An attitude towards doing something with objection to or aversion to
+        example: Lee raised an objection to paying the fee.
+        note: What comes after to depends on the noun before it.
+        links:
+          - construction: objection-to-activity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Letter_WalkerJan30-2001.txt
+            relation: cites
+  - lemma: "precaution"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: precaution-against-risk
+        label: Naming a risk with a precaution against
+        example: We added a bright tag as a precaution against losing the key.
+        note: The words after against name the trouble you hope to avoid.
+        links:
+          - construction: precaution-against-risk-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/4/Article247_558.txt
+            relation: cites
+  - lemma: "against"
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: precaution-against-risk
+        label: Naming a risk with a precaution against
+        example: We added a bright tag as a precaution against losing the key.
+        note: The words after against name the trouble you hope to avoid.
+        links:
+          - construction: precaution-against-risk-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/4/Article247_558.txt
+            relation: cites
+      - id: warning-addressee-alternation
+        label: Naming the listener with warn and caution against
+        example: Jo warned the swimmers against diving.
+        note: Word order can tell you who should listen and what to avoid.
+        links:
+          - construction: warning-addressee-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3852.txt
+            relation: cites
+      - id: weigh-object-against
+        label: Deliberation with weigh or balance X against Y
+        example: We weighed the time saved against the extra fare.
+        note: A speaker can put two things in the balance without saying which wins.
+        links:
+          - construction: weigh-object-against-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3144.txt
+            relation: cites
+  - lemma: "break"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: respite-from-burden
+        label: An interruption or relief with a break from or respite from
+        example: Jo took a break from writing reports.
+        note: What follows from tells you what lets up for a while.
+        links:
+          - construction: respite-from-burden-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: cites
+  - lemma: "portrait"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: work-by-creator
+        label: Attributing a work with a poem by X
+        example: We saw a portrait of Jo by Lee.
+        note: A picture can show one person and be the work of another.
+        links:
+          - construction: work-by-creator-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2162.txt
+            relation: cites
+  - lemma: "the"
+    source-pos: det
+    category: determinative
+    uses:
+      - id: comparative-of-two
+        label: Choosing with the larger of the two
+        example: Take the larger of the two boxes.
+        note: You can point out one thing by comparing it with its partner.
+        links:
+          - construction: comparative-of-two-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13690.txt
+            relation: cites
+      - id: definite-currency
+        label: A currency in the dollar
+        example: The dollar rose against the yen.
+        note: When the dollar rises, a currency has gained value.
+        links:
+          - construction: definite-currency-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3713.txt
+            relation: cites
+      - id: play-the-instrument
+        label: Musical skill with play the piano
+        example: Both sisters play the violin. Each has her own.
+        note: You can name a musical skill without pointing to a particular instrument.
+        links:
+          - construction: play-the-instrument-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_441.txt
+            relation: cites
+  - lemma: "junior"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: years-genitive-junior
+        label: Age gap with years her junior or years his senior
+        example: Lee is five years my junior.
+        note: One little word tells you who was born first.
+        links:
+          - construction: years-genitive-junior-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_898.txt
+            relation: cites
+  - lemma: "remarkable"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: evaluative-it-how
+        label: Evaluating a degree with it’s amazing how
+        example: It’s remarkable how quickly the ice melted.
+        note: A speaker can use how to show surprise at the speed of something.
+        links:
+          - construction: evaluative-it-how-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2378.txt
+            relation: cites
+  - lemma: "exciting"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: evaluative-it-ing
+        label: Judging an activity with it was nice chatting
+        example: It’s exciting flying a kite.
+        note: You can say what an activity feels like and name the activity at the end.
+        links:
+          - construction: evaluative-it-ing-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2152-ms98-a-trans.txt
+            relation: cites
+  - lemma: "nice"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: evaluative-it-when-if
+        label: Evaluating a situation with it’s nice when and it would be nice if
+        example: It would be nice if the neighbours called.
+        note: You can say what you’d welcome before saying whether it will happen.
+        links:
+          - construction: evaluative-it-when-if-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_14128.txt
+            relation: cites
+  - lemma: "wrong"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: existential-wrong-with
+        label: Locating a fault with there’s something wrong with X
+        example: There’s something wrong with the clock.
+        note: You can spot a problem before you can name it.
+        links:
+          - construction: existential-wrong-with-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22554.txt
+            relation: cites
+  - lemma: "find"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: find-it-adjective-infinitival
+        label: Judgement with find it hard to
+        example: I find it hard to read the timetable.
+        note: The speaker names a task after saying how difficult it feels.
+        links:
+          - construction: find-it-adjective-infinitival-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3377.txt
+            relation: cites
+  - lemma: "mistake"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: it-mistake-to
+        label: Challenging an inference with it’s a mistake to think
+        example: It would be a mistake to assume the show has sold out.
+        note: A warning can come before anyone has gone wrong.
+        links:
+          - construction: it-mistake-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3836.txt
+            relation: cites
+  - lemma: "shame"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: it-pity-that
+        label: Regret with it’s a pity that or it’s a shame that
+        example: It’s a shame that the ferry has left.
+        note: You can wish something had gone differently without blaming anyone.
+        links:
+          - construction: it-pity-that-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_64699.txt
+            relation: cites
+  - lemma: "fun"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: it-pleasure-doing
+        label: Evaluating an experience with it was a pleasure working or it’s fun being
+        example: It was great fun steering the boat.
+        note: Listen past the verdict to find the experience.
+        links:
+          - construction: it-pleasure-doing-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4092.txt
+            relation: cites
+  - lemma: "job"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: object-it-duty-to
+        label: Taking responsibility with think it my duty to or see it as my job to
+        example: The coach sees it as my job to lock up.
+        note: You can report someone’s view of whose job it is without agreeing with them.
+        links:
+          - construction: object-it-duty-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22064.txt
+            relation: cites
+      - id: duty-noun-be-to
+        label: Assigning responsibility with our job is to and it’s our duty to
+        example: Our job is to check the doors.
+        note: One little word can tell us who has to do the work.
+        links:
+          - construction: duty-noun-be-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56265.txt
+            relation: cites
+      - id: noun-be-activity
+        label: Naming an activity with the hard part is finding or her job was writing
+        example: Her job was writing letters.
+        note: The same ending can tell you about a job or about what someone was doing at a particular moment.
+        links:
+          - construction: noun-be-activity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2228.txt
+            relation: cites
+  - lemma: "guess"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: attributed-noun-be-that
+        label: Attributing a view with my guess is that or it’s my view that
+        example: Her guess is that I took the key.
+        note: You can say whose idea it is before you tell us the idea.
+        links:
+          - construction: attributed-noun-be-that-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1928.txt
+            relation: cites
+  - lemma: "glass"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: contents-container-modifier
+        label: Naming a container by its contents in milk bottle and wine glass
+        example: She poured water into a wine glass.
+        note: A container can keep its name even when you change the drink inside.
+        links:
+          - construction: contents-container-modifier-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1837.txt
+            relation: cites
+  - lemma: "read"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: evaluative-read-buy
+        label: Assessing an item as a good read or a good buy
+        example: The novel is a good read, but at that price it’s a poor buy.
+        note: A book can be fun to read and still cost far too much.
+        links:
+          - construction: evaluative-read-buy-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2292.txt
+            relation: cites
+  - lemma: "buy"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: evaluative-read-buy
+        label: Assessing an item as a good read or a good buy
+        example: The novel is a good read, but at that price it’s a poor buy.
+        note: A book can be fun to read and still cost far too much.
+        links:
+          - construction: evaluative-read-buy-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2292.txt
+            relation: cites
+  - lemma: "pair"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: pair-of-plural-item
+        label: One item in a pair of scissors
+        example: We packed two pairs of shorts.
+        note: A pair can mean one tool or one piece of clothing.
+        links:
+          - construction: pair-of-plural-item-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1623.txt
+            relation: cites
+  - lemma: "honour"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: genitive-honorific
+        label: Formal address and reference with Your Honour and Her Majesty
+        example: Thank you, Your Honour.
+        note: A formal title can take the place of someone’s name.
+        links:
+          - construction: genitive-honorific-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: cites
+  - lemma: "request"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: at-request-instigation
+        label: Prompting action with at someone’s request
+        example: Jo opened the hall at Sam’s request.
+        note: One person can ask and another can act.
+        links:
+          - construction: at-request-instigation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.4.txt
+            relation: cites
+      - id: on-request-availability
+        label: Conditional supply with on request
+        example: Large-print copies are available on request.
+        note: A notice can tell you how to get something without saying anyone has asked yet.
+        links:
+          - construction: on-request-availability-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2202-3-5.txt
+            relation: cites
+  - lemma: "depth"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: in-dimension-measure
+        label: Naming a dimension with in length or in diameter
+        example: The pool is two metres in depth.
+        note: A number and a unit still leave a question. Which way did you measure?
+        links:
+          - construction: in-dimension-measure-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34172.txt
+            relation: cites
+  - lemma: "curiosity"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: out-of-motive
+        label: Motive with out of curiosity or out of fear
+        example: Sam asked out of curiosity.
+        note: A few words can explain what made someone act.
+        links:
+          - construction: out-of-motive-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_55898.txt
+            relation: cites
+  - lemma: "delight"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: to-genitive-reaction
+        label: Reaction with to my surprise or to their delight
+        example: To Jo’s delight, Sam won the race.
+        note: A sentence about a winner can tell you how someone else felt.
+        links:
+          - construction: to-genitive-reaction-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22662.txt
+            relation: cites
+  - lemma: "under"
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: under-process
+        label: Work in progress with under construction and under development
+        example: The bridge is under construction.
+        note: A sign can tell you what’s happening to a building without naming the builders.
+        links:
+          - construction: under-process-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhereToGo.txt
+            relation: cites
+  - lemma: "surprised"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: emotion-adjective-infinitival
+        label: A discovery after surprised to or puzzled to
+        example: Jo was surprised to find the gate open.
+        note: An action can tell you how someone got a surprise.
+        links:
+          - construction: emotion-adjective-infinitival-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3917.txt
+            relation: cites
+  - lemma: "hope"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: hope-complement-alternation
+        label: Hoping for something, hoping that something happens and hoping to act
+        example: I hope to visit.
+        note: The person doing the hoping can also be the visitor, but the wording matters.
+        links:
+          - construction: hope-complement-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020419.txt
+            relation: cites
+  - lemma: "qualify"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: qualify-infinitival-alternation
+        label: Qualifying and qualifying someone to do something
+        example: Jo qualified to enter the final.
+        note: A score can earn Jo a place. Jo still gets to decide whether to take it.
+        links:
+          - construction: qualify-infinitival-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3665.txt
+            relation: cites
+  - lemma: "show"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: show-person-how-to
+        label: Teaching a Procedure with show or teach X how to…
+        example: Lee showed Jo how to fold the map.
+        note: Learning the steps and being asked to carry them out can happen separately.
+        links:
+          - construction: show-person-how-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4465.txt
+            relation: cites
+  - lemma: "stop"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: stop-activity-ing
+        label: Ending an activity with stop doing
+        example: Jo stopped singing.
+        note: The song can be what ends or the reason for a pause.
+        links:
+          - construction: stop-activity-ing-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1085.txt
+            relation: cites
+  - lemma: "want"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: want-infinitival-alternation
+        label: Wanting to go or wanting someone to go
+        example: I want to go home.
+        note: A little word after want can change who makes the trip.
+        links:
+          - construction: want-infinitival-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ChapmanDebbie.txt
+            relation: cites
+  - lemma: "ask"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: ask-person-question-clause
+        label: Asking Someone a Question with ask X where…
+        example: Jo asked Lee where the key was.
+        note: We can name the person we asked and give the question without quoting it.
+        links:
+          - construction: ask-person-question-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3838.txt
+            relation: cites
+      - id: ask-addressee-for
+        label: Requesting Something with ask X for Y
+        example: Lee asked Jo for a key.
+        note: Look after ask for the person approached and after for for the request.
+        links:
+          - construction: ask-addressee-for-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3359.txt
+            relation: cites
+  - lemma: "glad"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: emotion-adjective-that
+        label: A welcome fact after glad or pleased
+        example: I’m glad you called.
+        note: You can say how you feel about something someone else did.
+        links:
+          - construction: emotion-adjective-that-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2485.txt
+            relation: cites
+  - lemma: "buy"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: buy-benefactive-alternation
+        label: Buying someone a present or buying a present for someone
+        example: Sam bought Jo a scarf.
+        note: The person the gift is meant for can come before or after the name of the gift.
+        links:
+          - construction: buy-benefactive-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2277-ms98-a-trans.txt
+            relation: cites
+  - lemma: "revolve"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: centre-around-focus
+        label: Focus with centre or revolve around
+        example: Our discussion revolved around the school garden.
+        note: What sits at the centre of a conversation?
+        links:
+          - construction: centre-around-focus-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020263.txt
+            relation: cites
+  - lemma: "around"
+    source-pos: prep
+    category: preposition
+    uses:
+      - id: centre-around-focus
+        label: Focus with centre or revolve around
+        example: Our discussion revolved around the school garden.
+        note: What sits at the centre of a conversation?
+        links:
+          - construction: centre-around-focus-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020263.txt
+            relation: cites
+  - lemma: "cheat"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: cheat-person-out-of
+        label: Fraudulent Loss with cheat X out of Y
+        example: They cheated Jo out of a prize.
+        note: Look after out of for what someone unfairly loses.
+        links:
+          - construction: cheat-person-out-of-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1191.txt
+            relation: cites
+  - lemma: "choose"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: choose-between-from
+        label: Alternatives and selection pools with choose between and choose from
+        example: We can choose between two menus.
+        note: You might be picking a menu or picking a dish.
+        links:
+          - construction: choose-between-from-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HandRIsrael.txt
+            relation: cites
+  - lemma: "slam"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: closure-result-alternation
+        label: Doors slamming shut and people slamming doors shut
+        example: The door slammed shut.
+        note: The door ends up shut whether or not you say what moved it.
+        links:
+          - construction: closure-result-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2058.txt
+            relation: cites
+  - lemma: "shut"
+    source-pos: adj
+    category: adjective
+    uses:
+      - id: closure-result-alternation
+        label: Doors slamming shut and people slamming doors shut
+        example: The door slammed shut.
+        note: The door ends up shut whether or not you say what moved it.
+        links:
+          - construction: closure-result-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2058.txt
+            relation: cites
+  - lemma: "compare"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: compare-joint-object
+        label: Both sides in one object with compare
+        example: Compare the two maps.
+        note: One group of words can name both sides of a comparison.
+        links:
+          - construction: compare-joint-object-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3698.txt
+            relation: cites
+  - lemma: "hide"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: conceal-information-from
+        label: Keeping News from Someone with hide or withhold X from Y
+        example: Jo hid the result from Lee.
+        note: The words after from identify the person left out.
+        links:
+          - construction: conceal-information-from-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3402.txt
+            relation: cites
+  - lemma: "decide"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: decide-interrogative-alternation
+        label: Deciding what to do or what someone will do
+        example: Jo decided where to sit.
+        note: A decision about seats can be for yourself or for someone else.
+        links:
+          - construction: decide-interrogative-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2432-ms98-a-trans.txt
+            relation: cites
+  - lemma: "distinguish"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: distinguish-between-options
+        label: Telling things apart with distinguish between
+        example: I can distinguish between the twins by their voices.
+        note: Telling two people apart leaves you free to give them the same marks.
+        links:
+          - construction: distinguish-between-options-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: cites
+  - lemma: "elect"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: elect-as-role-alternation
+        label: Electing someone captain or as captain
+        example: The team elected Jo captain.
+        note: Put the job title straight after the name or add as between them.
+        links:
+          - construction: elect-as-role-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3715.txt
+            relation: cites
+  - lemma: "enjoy"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: enjoy-reflexive
+        label: Having a good time with enjoy oneself
+        example: We enjoyed ourselves at the concert.
+        note: You can say you had a good time without saying exactly what you liked.
+        links:
+          - construction: enjoy-reflexive-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/IntroEdinburgh.txt
+            relation: cites
+  - lemma: "forget"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: forget-fact-action
+        label: Forgetting that something happened or forgetting to do it
+        example: Jo forgot that she had posted the letter.
+        note: The words after forgot can tell you whether the job got done.
+        links:
+          - construction: forget-fact-action-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Post_Rate_Comm/Gleiman_EMASpeech.txt
+            relation: cites
+  - lemma: "serve"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: function-as-role
+        label: Doing a job with act, function or serve as
+        example: Our suitcase served as a table.
+        note: Something can do a job beyond its original purpose.
+        links:
+          - construction: function-as-role-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Budapest-WhereoGo.txt
+            relation: cites
+  - lemma: "favour"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: in-favour-of-support
+        label: Expressing support or deciding a case with in favour of
+        example: A neighbour spoke in favour of the tenant.
+        note: The person you speak up for can still lose the case.
+        links:
+          - construction: in-favour-of-support-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_403.txt
+            relation: cites
+  - lemma: "label"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: label-as-alternation
+        label: Giving something a label with or without as
+        example: The judges labelled the trick a success.
+        note: You can give the same description with or without as after label.
+        links:
+          - construction: label-as-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Fletcher/ch5.txt
+            relation: cites
+  - lemma: "pose"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: masquerade-as-identity
+        label: A presented identity with pose or masquerade as
+        example: The visitor posed as a guide, but nobody believed her.
+        note: Claiming a role and doing the job can come apart.
+        links:
+          - construction: masquerade-as-identity-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3480.txt
+            relation: cites
+  - lemma: "pass"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: pass-as-for
+        label: Being taken for something with pass as and pass for
+        example: This painted box could pass as a cupboard.
+        note: A label can be convincing even when the speaker knows the difference.
+        links:
+          - construction: pass-as-for-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3853.txt
+            relation: cites
+  - lemma: "protect"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: protect-object-from
+        label: Protection with protect or shield X from Y
+        example: The fence protects the plants from the rabbits.
+        note: What comes after from is what someone wants to keep at bay.
+        links:
+          - construction: protect-object-from-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/China-WhereToGo.txt
+            relation: cites
+  - lemma: "range"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: range-between-from-to
+        label: Two ways of bounding a scale with range and vary
+        example: Ticket prices range between five and ten dollars.
+        note: Two prices can mark the ends of a scale even when nothing has gone up or down.
+        links:
+          - construction: range-between-from-to-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhatToDo.txt
+            relation: cites
+  - lemma: "rank"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: rank-ordinal-alternation
+        label: Holding or assigning a place with rank
+        example: Our team ranked second among the finalists.
+        note: The team can hold a place and a panel can assign it.
+        links:
+          - construction: rank-ordinal-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1890.txt
+            relation: cites
+  - lemma: "agreement"
+    source-pos: noun
+    category: noun
+    uses:
+      - id: reciprocal-agreement-alternation
+        label: Joint and separate parties with reach an agreement
+        example: The club and the school reached an agreement on fees.
+        note: The same deal can put both sides first or give one of them the lead.
+        links:
+          - construction: reciprocal-agreement-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1738.txt
+            relation: cites
+  - lemma: "reach"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: reciprocal-agreement-alternation
+        label: Joint and separate parties with reach an agreement
+        example: The club and the school reached an agreement on fees.
+        note: The same deal can put both sides first or give one of them the lead.
+        links:
+          - construction: reciprocal-agreement-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1738.txt
+            relation: cites
+  - lemma: "hug"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: reciprocal-contact-alternation
+        label: Contact with a joint subject or a direct object
+        example: Jo and Kim hugged at the station.
+        note: Changing where the names go can change what we learn about a hug.
+        links:
+          - construction: reciprocal-contact-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_863.txt
+            relation: cites
+  - lemma: "merge"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: reciprocal-mixture-alternation
+        label: Merging things and things merging
+        example: The two clubs merged.
+        note: You can name the groups that joined together and the person who brought them together.
+        links:
+          - construction: reciprocal-mixture-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33255.txt
+            relation: cites
+  - lemma: "sound"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: sensory-like-clause
+        label: An impression with looks like or sounds like + clause
+        example: It sounds like Jo missed the bus.
+        note: What someone tells you can give you an idea of what happened.
+        links:
+          - construction: sensory-like-clause-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1745.txt
+            relation: cites
+      - id: sensory-like-resemblance
+        label: Sensory resemblance with look, sound, smell, taste or feel like
+        example: The alarm sounds like a bell.
+        note: You can describe a sound by naming something else that makes it.
+        links:
+          - construction: sensory-like-resemblance-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3604.txt
+            relation: cites
+  - lemma: "substitute"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: substitute-for-alternation
+        label: Which item replaces which with substitute for?
+        example: You can substitute oats for breadcrumbs.
+        note: The words after for tell you what to leave out.
+        links:
+          - construction: substitute-for-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1662.txt
+            relation: cites
+  - lemma: "resume"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: talks-resumption-alternation
+        label: Talks resume and the two sides resume talks
+        example: Talks resumed on Friday.
+        note: You can say when people started talking again before you know who was there.
+        links:
+          - construction: talks-resumption-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23059.txt
+            relation: cites
+  - lemma: "teach"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: teach-fact-action
+        label: Teaching someone that something holds or to do something
+        example: Lee taught Jo that bees dance.
+        note: Look just past the learner’s name to find out what the lesson involves.
+        links:
+          - construction: teach-fact-action-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33417.txt
+            relation: cites
+  - lemma: "disagree"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: verb-as-to-question
+        label: Agreement or dispute with as to whether or as to how
+        example: The judges disagreed as to whether the ball was out.
+        note: You can name a question people disagree about without giving their answers.
+        links:
+          - construction: verb-as-to-question-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3735.txt
+            relation: cites
+  - lemma: "vote"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: vote-for-against
+        label: Taking sides with vote for, vote in favour of and vote against
+        example: Jo voted for the new playground.
+        note: Changing a few words can put the same voter on the opposite side.
+        links:
+          - construction: vote-for-against-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1776.txt
+            relation: cites
+  - lemma: "warn"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: warning-addressee-alternation
+        label: Naming the listener with warn and caution against
+        example: Jo warned the swimmers against diving.
+        note: Word order can tell you who should listen and what to avoid.
+        links:
+          - construction: warning-addressee-alternation-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3852.txt
+            relation: cites
+  - lemma: "weigh"
+    source-pos: verb
+    category: verb
+    uses:
+      - id: weigh-measure-value
+        label: Reporting weight with weigh + measure
+        example: The parcel weighs two kilos.
+        note: A parcel can weigh something even when nobody is weighing it.
+        links:
+          - construction: weigh-measure-value-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_19310.txt
+            relation: cites
+      - id: weigh-object-against
+        label: Deliberation with weigh or balance X against Y
+        example: We weighed the time saved against the extra fare.
+        note: A speaker can put two things in the balance without saying which wins.
+        links:
+          - construction: weigh-object-against-001
+            relationship: occurs-in
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3144.txt
             relation: cites

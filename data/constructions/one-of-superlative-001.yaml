@@ -1,0 +1,61 @@
+id: one-of-superlative-001
+name: Membership in a top group with <i>one of the best</i>
+pattern: <i>one of</i> + NP with definite or genitive determination and a superlative, with a plural noun or a contextually
+  supplied comparison class.
+type: mixed
+meanings:
+  '1':
+    definition: Places an individual among the members near an extreme of a scale without giving an exact rank.
+    details: In <i>one of our fastest swimmers</i>, <i>one</i> selects a member and <i>our fastest swimmers</i> supplies
+      a group. The claim can hold even if another member is faster. The extreme can also be unfavourable, as in <i>one
+      of our worst delays</i>. The size of the group is left open.
+    examples:
+      - form: Skiing is [one of the most popular sports in Catalonia].
+        note: The noun names the class being ranked.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Barcelona-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Paz was [one of his biggest fans].
+        note: The genitive helps delimit the group.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3063.txt
+            relation: attests
+            bears-on: attestation
+      - form: But it is [one of the most interesting].
+        note: The reader must recover what is being assessed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2373.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [one of our fastest swimmers].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: true-partitive-001
+    relationship: related-to
+    notes: The member is selected from a group identified by a superlative.
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: The plural group can include members with different scores.
+grounds:
+  - source: cobuild-s1-one-of
+    locator: 'Superlative adjectives / Pattern 1: one of the/poss ADJ-SUPERL'
+    relation: discusses
+    note: Lists the member construction with a definite or genitive expression and describes variation in whether
+      a noun is expressed.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A speaker can continue with <i>though someone else holds the record</i> without retracting a claim of
+      membership in a group of leading performers.
+    evidence: COBUILD identifies the frame with or without a noun. OANC supplies both shapes. The ranking test is
+      a constructed comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,63 @@
+id: emotion-adjective-infinitival-001
+name: A discovery after <i>surprised to</i> or <i>puzzled to</i>
+pattern: Predicative adjective of surprise or puzzlement + to-infinitival headed by a verb of discovery or perception.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what brings about a reaction by describing an encounter with information or evidence.
+    details: In <i>Jo was surprised to find the gate open</i>, Jo makes the discovery and feels the surprise. The
+      finding can already have happened at the time of the reaction. The infinitival can also appear under a prediction
+      or warning, as in <i>Don’t be surprised to see snow</i>. Finding out is not a goal that the person sets out
+      to achieve by being surprised.
+    examples:
+      - form: I was [surprised to find it in Slate]
+        note: The writer reports a discovery.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3917.txt
+            relation: attests
+            bears-on: attestation
+      - form: Expecting you to reply "No," I was most [surprised to read your advice to the contrary].
+        note: A prior expectation explains the reaction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3565.txt
+            relation: attests
+            bears-on: attestation
+      - form: Don’t be [surprised to see the latest Hollywood blockbusters on release].
+        note: The guide anticipates a possible encounter.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToJapan.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo was [surprised to find the gate open].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: emotion-adjective-that-001
+    relationship: related-to
+    notes: A finite clause can present the information directly, as in <i>glad that the gate was open</i>.
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: In <i>Jo went outside to check the gate</i> the checking is a goal.
+  - id: adjective-hollow-infinitival-001
+    relationship: related-to
+    notes: Compare <i>The gate was hard to find</i>, where the gate is what someone seeks.
+grounds:
+  - source: cobuild-s1-surprised
+    locator: ADJ to-inf / The 'astonished' group
+    relation: discusses
+    note: Groups reactions of surprise and puzzlement followed by infinitivals of perception or discovery.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The experiencer can be understood as the person discovering something. A past report can convey an actual
+      discovery while a warning can leave the encounter open.
+    evidence: COBUILD describes the discovery group. The OANC examples illustrate <i>surprised</i> with three infinitivals.
+      Extension to <i>puzzled</i> draws on COBUILD.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: teach-fact-action-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who learns to dance?
+  summary: Look just past the learner’s name to find out what the lesson involves.
+  body: Jo gets a lesson in both sentences. The bees do the dancing in the first. In the next, Jo gets to practise
+    the steps.
+  examples:
+    - text: Lee [taught Jo that bees dance].
+      from: entry
+    - text: Lee [taught Jo to dance].
+      from: entry
+teacher:
+  summary: Identifies a lesson by stating a proposition or by naming something the learner is taught to do.
+  explain: Have students mark the learner and the dancer. In the version with <i>that</i>, the dancer has a
+    separate name in the clause. In the version with <i>to</i>, the learner fills both roles.
+  examples:
+    - text: Lee [taught Jo that bees dance].
+      from: entry
+  contrasts:
+    - text: Lee [taught Jo to dance].
+      from: entry
+  activity: Change Jo’s name to a friend’s name in each sentence. Decide whether the dancer changes too.
+child:
+  hook: Who is dancing?
+  explain: Jo can learn about dancing bees or learn some dance steps. Look for <i>bees</i> to see which lesson
+    it is.
+  examples:
+    - text: Lee [taught Jo that bees dance].
+      from: entry
+    - text: Lee [taught Jo to dance].
+      from: entry
+  play: Try <i>sing</i> with birds and a friend. Tell a story about each lesson.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

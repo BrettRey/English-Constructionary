@@ -1,0 +1,63 @@
+id: emotion-adjective-that-001
+name: A welcome fact after <i>glad</i> or <i>pleased</i>
+pattern: Predicative adjective of positive reaction + finite declarative content clause, with or without <i>that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the content of the clause as the occasion for a positive reaction.
+    details: In <i>I’m glad that you called</i>, the speaker takes the call as given and welcomes it. The subject
+      of the call can differ from the experiencer. Compare <i>I’m sure that you called</i>, where the issue is the
+      speaker’s confidence. The pattern here concerns the reaction reading. An offer such as <i>I’d be happy to call</i>
+      can convey willingness to perform a future action.
+    examples:
+      - form: And I am [glad that you talked to Ken Arrow].
+        note: The subject of the conversation differs from the person expressing approval.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2485.txt
+            relation: attests
+            bears-on: attestation
+      - form: They're [glad that they're getting some help].
+        note: The same people experience the feeling and receive the help.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Free_Legal_Assistance.txt
+            relation: attests
+            bears-on: attestation
+      - form: I'm so [pleased that I was recognized for my efforts]
+        note: The positive response concerns recognition.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/GreensburgDailyNews.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m [glad you called].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: factive-content-complement-001
+    relationship: related-to
+    notes: The reaction reading treats the event as given.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: A declarative content clause supplies the occasion for the reaction.
+  - id: emotion-adjective-infinitival-001
+    relationship: related-to
+    notes: An infinitival can identify a discovery that provokes a reaction.
+grounds:
+  - source: cobuild-s1-glad
+    locator: ADJ that / The 'glad' group
+    relation: discusses
+    note: Groups positive reactions with a declarative clause, including examples without overt <i>that</i>.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The listener can accept that the call occurred while querying why it was welcome. The two clauses need
+      not have the same subject.
+    evidence: COBUILD groups positive reactions and illustrates omission of <i>that</i>. The OANC examples here have
+      overt <i>that</i>. The contrast with certainty is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

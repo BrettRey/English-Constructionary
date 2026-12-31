@@ -1,0 +1,39 @@
+id: evaluative-it-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s exciting flying a kite
+  summary: You can say what an activity feels like and name the activity at the end.
+  body: What’s exciting? Flying a kite. You could say this on a rainy day with the kite still in the cupboard. The
+    words can also come in the other order.
+  examples:
+    - text: '[It’s exciting flying a kite].'
+      from: entry
+    - text: '[Flying a kite] is exciting.'
+      from: constructed
+teacher:
+  summary: You can say what an activity feels like and name the activity at the end.
+  explain: The gerund-participial clause identifies the experience being evaluated. Compare <i>It’s flying</i>, where
+    <i>it</i> could refer to a kite in the air. The judgement of excitement need not describe an event taking place
+    now.
+  examples:
+    - text: '[It’s exciting flying a kite].'
+      from: entry
+  contrasts:
+    - text: '[Flying a kite] is exciting.'
+      from: constructed
+      note: The activity comes first here.
+  activity: Write a judgement about a favourite activity. Ask a partner to start with the activity and keep the judgement.
+child:
+  hook: Is the kite in the air?
+  explain: You might say this while the kite is still in its box. You’re telling a friend what you find exciting.
+  examples:
+    - text: '[It’s exciting flying a kite].'
+      from: entry
+  play: Name a favourite activity. Put it after <i>It’s exciting</i>, then try starting with the activity.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

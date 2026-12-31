@@ -1,0 +1,41 @@
+id: label-as-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Labelled the trick a success
+  summary: You can give the same description with or without <i>as</i> after <i>label</i>.
+  body: The judges give their opinion in both examples. The trick gets the same label each time. You could
+    still add <i>but the audience disagreed</i>.
+  examples:
+    - text: The judges [labelled the trick a success].
+      from: entry
+    - text: The judges [labelled the trick as a success].
+      from: entry
+teacher:
+  summary: Assigns a description to a person or thing with a following nominal, either directly or after <i>as</i>.
+  explain: Ask what <i>a success</i> describes. Compare the choices with <i>label</i> and <i>regard</i>. A
+    learner who knows one verb still needs to check what the other allows.
+  examples:
+    - text: The judges [labelled the trick a success].
+      from: entry
+  contrasts:
+    - text: The judges [labelled the trick as a success].
+      from: entry
+  activity: Change <i>a success</i> to <i>a disaster</i>. Try each sentence with and without <i>as</i>, then
+    explain whose opinion it gives.
+child:
+  hook: Did the trick work?
+  explain: The judges think the trick worked. Putting <i>as</i> before <i>a success</i> leaves their opinion
+    the same.
+  examples:
+    - text: The judges [labelled the trick a success].
+      from: entry
+    - text: The judges [labelled the trick as a success].
+      from: entry
+  play: Make up a silly trick. Tell a friend what the judges called it, then try the other wording.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

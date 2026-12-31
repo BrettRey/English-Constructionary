@@ -1,0 +1,59 @@
+id: ask-person-question-clause-001
+name: Asking Someone a Question with <i>ask X where…</i>
+pattern: VP[ask + NP denoting addressee + finite subordinate interrogative clause]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person asked and the issue put to them.
+    details: The addressee need not be the subject of the embedded question. In <i>Jo asked Lee where the key
+      was</i>, Lee might have no idea. An open question can start with <i>where</i> or <i>why</i>. A closed one
+      can start with <i>whether</i> or <i>if</i>. The entry covers the reporting use.
+    examples:
+      - form: '[asked him how he made decisions]'
+        note: The question concerns a method.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3838.txt
+            relation: attests
+            bears-on: attestation
+      - form: the Post reporters [ask him whether it is true]
+        note: The issue is whether a claim is true.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3304.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [asked Lee where the key was].
+        note: Constructed illustration.
+      - form: Jo asked Lee, “Where was the key?”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: An open question can specify information to be supplied.
+  - id: closed-interrogative-whether-001
+    relationship: related-to
+    notes: A closed question can present alternatives with <i>whether</i>.
+  - id: tell-addressee-that-001
+    relationship: related-to
+    notes: The message after <i>tell</i> can supply an answer.
+  - id: ask-addressee-for-001
+    relationship: related-to
+    notes: Compare asking for an item rather than asking where it is.
+grounds:
+  - source: cobuild-s9-ask
+    locator: V n wh
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With a non-subject question phrase the embedded clause can have subject before auxiliary where a direct
+      question has inversion. Reporting the question leaves the reply open.
+    evidence: COBUILD distinguishes finite questions from infinitival ones. The corpus illustrates open and closed
+      complements. The paired word orders are illustrated with a constructed example.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

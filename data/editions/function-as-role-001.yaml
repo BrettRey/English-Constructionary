@@ -1,0 +1,38 @@
+id: function-as-role-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Served as a table
+  summary: Something can do a job beyond its original purpose.
+  body: We spread our lunch on a suitcase. We could still pack our clothes in it afterwards. The bench had an extra
+    job too. Someone could sleep on it as well as sit on it.
+  examples:
+    - text: Our suitcase [served as a table].
+      from: entry
+    - text: The bench [doubled as a bed].
+      from: entry
+teacher:
+  summary: Something can do a job beyond its original purpose.
+  explain: Ask what the subject names and what job that thing did. The expression after <i>as</i> names the job.
+    <i>Double</i> draws attention to a second use. A person can also <i>act as a guide</i> for part of a trip.
+  examples:
+    - text: Our suitcase [served as a table].
+      from: entry
+  contrasts:
+    - text: The bench [doubled as a bed].
+      from: entry
+  activity: Choose a classroom object with an improvised use. Ask for a sentence naming its usual role and another
+    naming the job it served on that occasion.
+child:
+  hook: Can you eat lunch on a suitcase?
+  explain: We used the flat top as a table. After lunch we picked up our suitcase and went on our way.
+  examples:
+    - text: Our suitcase [served as a table].
+      from: entry
+  play: Find a toy that can double as a paperweight. Explain both its jobs.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

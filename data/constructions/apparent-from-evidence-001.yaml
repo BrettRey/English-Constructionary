@@ -1,0 +1,54 @@
+id: apparent-from-evidence-001
+name: Evidence with <i>apparent from</i> and <i>evident from</i>
+pattern: AdjP[<i>apparent</i> or <i>evident</i> + PP[<i>from</i> + NP identifying evidence]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a source of evidence as making a fact or conclusion recognizable.
+    details: The fact can be identified in the subject or supplied in a following content clause with dummy <i>it</i>
+      as subject. The NP after <i>from</i> gives a basis for recognizing the fact. A time expression such as <i>from
+      the outset</i> can instead locate the onset of awareness.
+    examples:
+      - form: These differences are [apparent from the first page in the agencies' web sites]
+        note: The home pages provide a basis for comparing the sites.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/June30-2000_gg00135r.txt
+            relation: attests
+            bears-on: attestation
+      - form: it is [evident from the Starr transcripts] that she captivated many members of the grand jury.
+        note: The transcripts supply evidence. The following clause states the conclusion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18118.txt
+            relation: attests
+            bears-on: attestation
+      - form: It was [apparent from the wet footprints] that someone had come in.
+        note: Constructed illustration.
+      - form: The problem was [apparent] from the outset.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: With <i>it</i> in subject position the conclusion can be expressed by a content clause after the adjective
+      phrase.
+  - id: source-complement-001
+    relationship: related-to
+    notes: The source in the present construction is evidence for a conclusion. No physical movement need be involved.
+kind:
+  provisional: true
+  projection:
+    target: The same conclusion can be associated with different bodies of evidence by replacing the NP after <i>from</i>.
+      A time expression may answer a different question altogether.
+    evidence: COBUILD describes the evidential relation. The cited examples illustrate a referential subject and
+      a following clause. The timing contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-apparent-from
+    locator: Apparent group, account of evidence after from
+    relation: discusses
+    bears-on: projection

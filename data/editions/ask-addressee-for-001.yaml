@@ -1,0 +1,39 @@
+id: ask-addressee-for-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Ask someone for something
+  summary: Look after <i>ask</i> for the person approached and after <i>for</i> for the request.
+  body: Jo might be able to lend Lee a key. In the second story Lee wants to know where the key is. We have yet to
+    find out whether Jo can help.
+  examples:
+    - text: Lee [asked Jo for a key].
+      from: constructed
+    - text: Lee asked Jo where the key was.
+      from: constructed
+teacher:
+  summary: Look after <i>ask</i> for the person approached and after <i>for</i> for the request.
+  explain: Identify the addressee in both sentences. Compare a response that hands over a key with one that names
+    a place.
+  examples:
+    - text: Lee [asked Jo for a key].
+      from: constructed
+  contrasts:
+    - text: Lee asked Jo where the key was.
+      from: constructed
+  activity: Have partners ask for an object, a favour and information using <i>for</i>. Then invite a polite refusal
+    for each request.
+child:
+  hook: Who might lend Lee a key?
+  explain: Lee asks Jo. Jo might say yes, or Jo might need the key too.
+  examples:
+    - text: Lee [asked Jo for a key].
+      from: constructed
+  play: Choose something to borrow. Tell a friend who you asked and what you asked for.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

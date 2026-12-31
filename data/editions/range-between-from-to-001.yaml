@@ -1,0 +1,40 @@
+id: range-between-from-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Prices range from five to ten dollars
+  summary: Two prices can mark the ends of a scale even when nothing has gone up or down.
+  body: Imagine a ticket board showing just two prices. Children pay five dollars and adults pay ten. Either
+    sentence can describe that board. There needn’t be a ticket for seven dollars.
+  examples:
+    - text: Ticket prices [range between five and ten dollars].
+      from: entry
+    - text: Ticket prices [range from five to ten dollars].
+      from: entry
+teacher:
+  summary: Two prices can mark the ends of a scale even when nothing has gone up or down.
+  explain: Have learners pair <i>between</i> with <i>and</i> and <i>from</i> with <i>to</i>. The prices can
+    be for different people at the same moment. Compare <i>The price rose from five to ten dollars</i>, which
+    reports a change.
+  examples:
+    - text: Ticket prices [range between five and ten dollars].
+      from: entry
+  contrasts:
+    - text: Ticket prices [range from five to ten dollars].
+      from: entry
+  activity: Hand out a price list with only a low and a high price. Ask for two descriptions and then ask which
+    evidence would be needed to claim that prices rose.
+child:
+  hook: Is there a seven-dollar ticket?
+  explain: Maybe there is. Maybe the only tickets cost five dollars or ten dollars. We know the low and high
+    prices.
+  examples:
+    - text: Ticket prices [range between five and ten dollars].
+      from: entry
+  play: Set prices for three toys. Ask a friend to tell you the range using <i>from</i> and <i>to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

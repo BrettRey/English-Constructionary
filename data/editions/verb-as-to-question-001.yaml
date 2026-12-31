@@ -1,0 +1,41 @@
+id: verb-as-to-question-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Disagreed as to whether the ball was out
+  summary: You can name a question people disagree about without giving their answers.
+  body: Was the ball out? We know what divided the judges. We don’t know which judge thought the ball was in. The
+    second sentence tells us what they decided to do.
+  examples:
+    - text: The judges [disagreed as to whether the ball was out].
+      from: entry
+    - text: The judges agreed to watch the replay.
+      from: entry
+teacher:
+  summary: You can name a question people disagree about without giving their answers.
+  explain: Turn the embedded question into a direct question. Then try a question beginning with <i>how far</i>.
+    Compare the action after <i>agreed to</i>, where <i>to</i> introduces an infinitival.
+  examples:
+    - text: The judges [disagreed as to whether the ball was out].
+      from: entry
+  contrasts:
+    - text: The judges agreed to watch the replay.
+      from: entry
+  activity: Give pairs a dispute to report with <i>as to whether</i>. Ask another pair to recover the question and
+    identify any answer the report supplies.
+child:
+  hook: Was the ball out?
+  explain: The judges don’t agree on the answer. We can tell what the question was even if nobody tells us who voted
+    which way.
+  examples:
+    - text: The judges [disagreed as to whether the ball was out].
+      from: entry
+  play: Pretend you’re a judge. Give two toys different answers to the same question and report what they disagreed
+    about.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

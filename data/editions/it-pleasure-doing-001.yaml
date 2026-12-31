@@ -1,0 +1,41 @@
+id: it-pleasure-doing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What was fun?
+  summary: Listen past the verdict to find the experience.
+  body: In <i>It was great fun steering the boat</i>, you hear how enjoyable it was before you hear what the activity
+    was. Take away the verdict and use <i>we</i> as subject. Now you can describe the very same outing even if everyone
+    hated it.
+  examples:
+    - text: '[It was great fun steering the boat].'
+      from: constructed
+    - text: '[We were steering the boat].'
+      from: constructed
+      note: The progressive can answer what the crew were doing when the wind changed.
+teacher:
+  summary: Identify the experience and the phrase that evaluates it.
+  explain: Have learners move <i>steering the boat</i> to the front and drop <i>it</i>. Ask which words they would
+    change to convey disappointment.
+  examples:
+    - text: '[It was great fun steering the boat].'
+      from: constructed
+  contrasts:
+    - text: '[We were steering the boat].'
+      from: constructed
+      note: The progressive can answer what the crew were doing when the wind changed.
+  activity: Change <i>great fun</i> to <i>no fun</i>. Invent a reason for each report.
+child:
+  hook: Was the mud a good thing?
+  explain: You can say how you felt first. Then tell us which bit of the day made you feel that way.
+  examples:
+    - text: '[It was fun jumping in the mud].'
+      from: constructed
+  play: Start with <i>It was no fun</i> and say what happened when you got home.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

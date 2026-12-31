@@ -1,0 +1,39 @@
+id: indefinite-posthead-adjective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Something new
+  summary: The description can come after the word that points to a thing or person.
+  body: We might try a new game or a new recipe. Until we name it, we can say <i>something new</i>. Add a noun like
+    <i>game</i> and the word <i>new</i> can come first.
+  examples:
+    - text: Let’s try [something new].
+      from: entry
+    - text: Let’s try [a new game].
+      from: constructed
+teacher:
+  summary: Compare the position of <i>new</i> with and without a separate noun.
+  explain: In <i>something new</i>, the adjective modifies a compound that this dictionary treats as a determinative.
+    The working analysis assigns the phrase fused determiner-head function. Other descriptions call the word an indefinite
+    pronoun. The order is the same under either account.
+  examples:
+    - text: Let’s try [something new].
+      from: entry
+  contrasts:
+    - text: Let’s try [a new game].
+      from: constructed
+  activity: Write <i>a helpful neighbour</i> and <i>an interesting object</i>. Replace the named items with <i>someone</i>
+    or <i>something</i> and move the adjective.
+child:
+  hook: What could we try today?
+  explain: A new game would be fun. So would a new recipe. Before we decide, we can say we want to try something new.
+  examples:
+    - text: Let’s try [something new].
+      from: entry
+  play: Hide a soft toy. Give a clue starting with <i>It’s something</i> and add a describing word.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

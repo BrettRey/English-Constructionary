@@ -1,0 +1,60 @@
+id: it-pity-that-001
+name: Regret with <i>it’s a pity that</i> or <i>it’s a shame that</i>
+pattern: Dummy <i>it</i> + finite <i>be</i> + NP headed by <i>pity</i> or <i>shame</i> with <i>a</i> + declarative
+  <i>that</i>-clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the situation expressed by the clause as regrettable.
+    details: The speaker can accept the news and regret it. In <i>It’s a shame that the ferry has left</i>, nobody
+      need have done anything shameful. The grammatical subject <i>it</i> has no ferry or person as its referent.
+      The construction can also report the view of someone else.
+    examples:
+      - form: '[it was a pity that the Macau Policy Act wasn''t passed before the Christmas recess]'
+        note: The regret is attributed to an editorial.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_64699.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It is a great pity that the authors give so little space to plants and plant ecology]'
+        note: The adjective strengthens the assessment.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020147.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It is a shame that at this stage you would cite The Bell Curve]'
+        note: The author criticizes a choice of source.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3868.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s a shame that the ferry has left].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Here the postposed content receives a negative assessment from a predicative NP.
+  - id: the-noun-be-that-001
+    relationship: related-to
+    notes: <i>The problem is that the ferry has left</i> labels a difficulty. The speaker need not regret it personally.
+grounds:
+  - source: cobuild-s6-the-pity-group
+    locator: Opening description, examples and noun list
+    relation: discusses
+    bears-on: projection
+    note: Includes <i>pity</i> and <i>shame</i> among negative evaluations of a situation.
+kind:
+  provisional: true
+  projection:
+    target: A listener can agree that the event happened while disputing the regret. With <i>shame</i> the reading
+      can survive explicit denial that anyone was at fault.
+    evidence: COBUILD groups both nouns together. OANC illustrates regret and criticism. Regret without blame
+      is tested in the constructed ferry example.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

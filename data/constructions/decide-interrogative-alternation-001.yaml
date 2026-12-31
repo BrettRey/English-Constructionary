@@ -1,0 +1,54 @@
+id: decide-interrogative-alternation-001
+name: Deciding <i>what to do</i> or <i>what someone will do</i>
+pattern: VP[decide + (finite open interrogative clause or infinitival open interrogative clause)]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a choice through an embedded question, either naming the participant in a finite clause
+      or leaving the subject of an infinitival to be understood.
+    details: In <i>Jo decided where to sit</i> the natural reading has Jo sitting down. A finite question can
+      give the seat to somebody else, as in <i>Jo decided where Sam would sit</i>. It can also keep Jo as the
+      sitter. The contrast concerns how the participant is identified.
+    examples:
+      - form: who [decides what you do with it]
+        note: Switchboard t25 (B). The decision maker is questioned and the other clause names <i>you</i>.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2432-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [decide what to do] on a case-by-case basis.
+        note: The people deciding are understood to be planning their own action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4257.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [decided where to sit].
+        note: Constructed illustration.
+      - form: Jo [decided where Sam would sit].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: The infinitival expresses the choice without a separate overt subject.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: The finite embedded question allows its own subject and tense.
+grounds:
+  - source: cobuild-s12-decide
+    locator: V wh; V wh-to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: An overt subject in the finite complement can identify a participant other than the decision maker.
+      A switch to the infinitival can change the most accessible reading.
+    evidence: COBUILD contrasts both questions with <i>decide</i>. The OANC passages show distinct ways of
+      identifying a participant. The seating example illustrates a preferred reading, not a categorical rule.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

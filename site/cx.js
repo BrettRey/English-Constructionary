@@ -20,6 +20,9 @@
       const labels = fields(uses.map(u => u[1]));
       const words = fields(uses.map(u => u[0]));
       const patterns = fields(child ? [] : (r.cobuild || []).map(p => 'COBUILD ' + p));
+      // A whole frame (ADJ to-inf) outranks the same sequence inside a
+      // longer frame (v it ADJ to-inf). Retain the longer matches too.
+      for (const p of patterns) p.frames = p.text.split(/[,;/:]/).slice(1).map(norm);
       const context = fields(child ? [] : [r.s, r.p, r.id, r.f, r.definitions, ...uses.map(u => u[2])]);
       const tokens = new Set([...titles, ...examples, ...labels, ...words, ...context].flatMap(f => f.value.split(' ')));
       return { r, titles, examples, labels, words, context, patterns, tokens };
@@ -35,13 +38,14 @@
     const patternQuery = sourceQuery ? phrase.slice('cobuild'.length).trim() : phrase;
     const searchPatterns = sourceQuery || phrase.includes(' ');
     for (const row of rows) {
-      const pattern = searchPatterns && row.patterns.find(f =>
+      const exact = searchPatterns && patternQuery && row.patterns.find(f => f.frames.includes(patternQuery));
+      const pattern = exact || searchPatterns && row.patterns.find(f =>
         !patternQuery || (' ' + f.value + ' ').includes(' ' + patternQuery + ' '));
       if (!pattern && (sourceQuery || !terms.every(t => row.tokens.has(t)))) continue;
       const { r, titles, examples, labels, words, context } = row;
       const example = examples.find(contains);
       const profile = words.find(f => f.value === phrase);
-      const score = (pattern ? 65 : 0) + (titles.some(f => f.value === phrase) ? 150 : 0)
+      const score = (exact ? 95 : pattern ? 65 : 0) + (titles.some(f => f.value === phrase) ? 150 : 0)
         + (titles.some(contains) ? 80 : 0) + (example ? 45 : 0)
         + (profile ? 55 : 0) + (labels.some(contains) ? 30 : 0)
         + (context.some(contains) ? 12 : 0)

@@ -1,0 +1,68 @@
+id: indefinite-posthead-adjective-001
+name: A description after <i>something</i>, <i>anyone</i> or <i>nothing</i>
+pattern: NP with a compound determinative in <i>-thing</i>, <i>-one</i> or <i>-body</i> followed by an adjective phrase
+  in modifier function.
+type: mixed
+meanings:
+  '1':
+    definition: Restricts a reference to things or people with the specified property, including when their identity
+      is left open.
+    details: In <i>something useful</i> the short adjective follows the compound. Compare <i>a useful tool</i>, where
+      the same adjective precedes the noun. COBUILD calls the compounds indefinite pronouns. This dictionary classifies
+      them as determinatives and provisionally treats the DP as fused determiner-head. The position of the adjective
+      is observable independently of that choice.
+    examples:
+      - form: Neither side said [anything new].
+        note: A short modifier follows the compound.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1522.txt
+            relation: attests
+            bears-on: attestation
+      - form: Every day we see [something new and amazing].
+        note: Two descriptions are coordinated.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1904.txt
+            relation: attests
+            bears-on: attestation
+      - form: we constantly had to train [someone new] in the basic tasks.
+        note: The description applies to a person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3923.txt
+            relation: attests
+            bears-on: attestation
+      - form: Let’s try [something new].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: fused-determiner-head-001
+    relationship: related-to
+    notes: The broader entry records both the working analysis of compounds and a competing account of independent
+      determinatives.
+  - id: posthead-adjp-dependent-001
+    relationship: related-to
+    notes: In <i>people willing to help</i> the adjective has a dependent. In <i>someone new</i> a bare adjective
+      suffices.
+  - id: nom-adjp-mod-001
+    relationship: related-to
+    notes: A short modifier can precede a noun in <i>a new helper</i>.
+grounds:
+  - source: cobuild-s1-indef
+    locator: v-link ADJ / Other patterns, item 5
+    relation: discusses
+    note: Identifies adjectives after indefinite forms. Its pronoun terminology differs from this dictionary’s category
+      assignment.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Even a short adjective with no complement can follow the compound, and choosing a human compound can shift
+      the same description from a thing to a person.
+    evidence: COBUILD gives the order under a different category label. OANC illustrates the placement with person
+      and thing expressions. The analysis follows the dictionary’s working treatment of compound determinatives.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

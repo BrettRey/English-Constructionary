@@ -1,0 +1,38 @@
+id: by-transport-mode-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: By train
+  summary: You can name the way you travel without counting vehicles.
+  body: We got off one train and caught another. We still went by train. If we say <i>on the last train</i>, we
+    pick out a particular service instead.
+  examples:
+    - text: We travelled [by train] and changed twice.
+      from: constructed
+    - text: We travelled [on the last train].
+      from: constructed
+teacher:
+  summary: You can name the way you travel without counting vehicles.
+  explain: Use the singular without an article for this mode description. Contrast an identified service with
+    <i>on</i>. In <i>wait by the train</i> the noun phrase can name a landmark, so adding an article after <i>by</i>
+    can lead to a different reading.
+  examples:
+    - text: We travelled [by train] and changed twice.
+      from: constructed
+  contrasts:
+    - text: We travelled [on the last train].
+      from: constructed
+  activity: Plan a journey with a transfer. Have learners report the mode first, then name the individual services.
+child:
+  hook: Did we stay on the same train?
+  explain: We rode a train, got off and took another. Even with a change we can say we travelled by train.
+  examples:
+    - text: We travelled [by train] and changed twice.
+      from: constructed
+  play: Draw a route with a stop where you change trains. Tell a friend how you got there.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

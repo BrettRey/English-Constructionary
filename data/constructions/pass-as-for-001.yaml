@@ -1,0 +1,64 @@
+id: pass-as-for-001
+name: Being taken for something with <i>pass as</i> and <i>pass for</i>
+pattern: Subject + <i>pass</i> + <i>as</i> or <i>for</i> + NP giving an apparent or accepted classification.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone or something as able to count as, or be taken for, a member of a category.
+    details: The speaker may have doubts about the label. In <i>what passes for a kitchen</i> the room can serve
+      as a kitchen even though the speaker finds it inadequate. A modal can present a mere possibility. Neither
+      wording by itself requires a deliberate disguise. How far the two prepositions are interchangeable with
+      different sorts of subject remains open.
+    examples:
+      - form: If this is what [passes as American culture], God help us!
+        note: The speaker challenges the adequacy of the label.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3853.txt
+            relation: attests
+            bears-on: attestation
+      - form: This is what [passes for democracy]?
+        note: The question expresses scepticism.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3556.txt
+            relation: attests
+            bears-on: attestation
+      - form: the little wire cage that [passes for a locker]
+        note: An inanimate object serves a role.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3486.txt
+            relation: attests
+            bears-on: attestation
+      - form: This painted box could [pass as a cupboard].
+        note: Constructed illustration.
+      - form: This painted box could [pass for a cupboard].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: In <i>We regarded the box as a cupboard</i> the person making the judgment is the subject. Here the
+      thing classified is the subject.
+  - id: known-as-alias-001
+    relationship: related-to
+    notes: An established name need have no connection with a misleading appearance.
+grounds:
+  - source: cobuild-s11-as-for
+    locator: Paired pass examples and verb list
+    relation: discusses
+    bears-on: projection
+    note: Illustrates perceived identity with both prepositions. The examples with volunteer on the same page
+      distinguish a role from a task.
+kind:
+  provisional: true
+  projection:
+    target: Both modal versions can be used before anyone has seen the object. In a report of what passes for
+      something, the speaker can question the standard even while conceding local acceptance.
+    evidence: The Collins examples apply the descriptions to people. The OANC tokens support sceptical uses
+      with both prepositions. The matched modal examples test possible classification.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

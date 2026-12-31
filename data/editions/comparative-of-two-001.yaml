@@ -1,0 +1,40 @@
+id: comparative-of-two-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The larger of the two
+  summary: You can point out one thing by comparing it with its partner.
+  body: Both boxes might be tiny. We only need to know which has more room. In the second example the speaker points
+    to the same box by adding the noun right after <i>larger</i>.
+  examples:
+    - text: Take [the larger of the two boxes].
+      from: entry
+    - text: Take [the larger box].
+      from: constructed
+teacher:
+  summary: Ask whether a large box is required.
+  explain: The whole noun phrase picks out one box. The comparative tells us how it differs from the other. In the
+    first example <i>larger</i> does double duty as modifier and head on the proposed analysis. In the second <i>box</i>
+    supplies the head.
+  examples:
+    - text: Take [the larger of the two boxes].
+      from: entry
+  contrasts:
+    - text: Take [the larger box].
+      from: constructed
+  activity: Put two tiny boxes on the table. Ask learners to point to the larger of the two, then discuss whether
+    either would fit a pair of shoes.
+child:
+  hook: Which tiny box should I take?
+  explain: You have two tiny boxes. One has a little more room inside. That one is the larger of the two.
+  examples:
+    - text: Take [the larger of the two boxes].
+      from: entry
+  play: Draw two short lines and ask a friend to circle the longer of the two.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

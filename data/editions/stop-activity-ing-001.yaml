@@ -1,0 +1,39 @@
+id: stop-activity-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Stopped singing or stopped to sing?
+  summary: The song can be what ends or the reason for a pause.
+  body: Jo brought the singing to an end. In the second example Jo might have been walking and paused to sing.
+  examples:
+    - text: Jo [stopped singing].
+      from: constructed
+    - text: Jo stopped to sing.
+      from: constructed
+teacher:
+  summary: The song can be what ends or the reason for a pause.
+  explain: The first version names the activity that ends. The second supplies a purpose and leaves the interrupted
+    activity open.
+  examples:
+    - text: Jo [stopped singing].
+      from: constructed
+  contrasts:
+    - text: Jo stopped to sing.
+      from: constructed
+  activity: Act out both sentences. Ask what Jo was doing just before the pause.
+child:
+  hook: Was there music before the pause?
+  explain: Jo brought the singing to an end. In the second example Jo might have been walking and paused to sing.
+  examples:
+    - text: Jo [stopped singing].
+      from: constructed
+    - text: Jo stopped to sing.
+      from: constructed
+  play: Walk across the room singing. Stop singing but keep walking. Now stop to sing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

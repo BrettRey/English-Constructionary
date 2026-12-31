@@ -1,0 +1,40 @@
+id: genitive-honorific-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Your Honour and Her Majesty
+  summary: A formal title can take the place of someone’s name.
+  body: The first speaker is thanking a judge directly. The second tells us about a queen arriving. It is the
+    queen herself who walks in.
+  examples:
+    - text: Thank you, [Your Honour].
+      from: entry
+    - text: The guests stood as Her Majesty arrived.
+      from: constructed
+teacher:
+  summary: Identifies a person through a formal style, with the pronoun reflecting how the speaker is addressing
+    or referring to that person.
+  explain: Separate the person addressed from the grammatical job of the expression. In <i>Thank you, Your Honour</i>
+    the expression is a vocative. In <i>Would Your Honour agree?</i> it fills the subject position.
+  examples:
+    - text: Thank you, [Your Honour].
+      from: entry
+  contrasts:
+    - text: The guests stood as Her Majesty arrived.
+      from: constructed
+  activity: Give a court reporter and a speaker in court different lines about a judge. Ask which line addresses
+    the judge and which word group is the subject in each question.
+child:
+  hook: Who walked into the room?
+  explain: A story might say <i>Her Majesty arrived</i> when a queen enters. Someone greeting her might say <i>Welcome,
+    Your Majesty!</i>
+  examples:
+    - text: Thank you, [Your Honour].
+      from: entry
+  play: Pretend to greet a visiting queen. Then tell a friend who came to visit.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

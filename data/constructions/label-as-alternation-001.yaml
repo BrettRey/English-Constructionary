@@ -1,0 +1,57 @@
+id: label-as-alternation-001
+name: Giving something a label with or without <i>as</i>
+pattern: VP[label + Od:NP + (NP predicative or PP[as + NP predicative])]
+type: mixed
+meanings:
+  '1':
+    definition: Assigns a description to a person or thing with a following nominal, either directly or after
+      <i>as</i>.
+    details: In both versions the label describes the object referent. The speaker reporting the judgment can
+      disagree with it. Availability of the bare predicative depends on the verb. Compare <i>regard the plan
+      as a failure</i>, where dropping <i>as</i> is much harder.
+    examples:
+      - form: '[label it a self-evident truth]'
+        note: The description follows the object directly.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Fletcher/ch5.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[labeled them as high-risk cases]'
+        note: The phrase after <i>as</i> classifies the people picked out by <i>them</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1879.txt
+            relation: attests
+            bears-on: attestation
+      - form: The judges [labelled the trick a success].
+        note: Constructed illustration.
+      - form: The judges [labelled the trick as a success].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-ascriptive-001
+    relationship: related-to
+    notes: The bare description is an object-oriented predicative.
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: The variant with <i>as</i> resembles the classification frame with <i>regard</i>.
+  - id: elect-as-role-alternation-001
+    relationship: related-to
+    notes: Election can confer a role. A classification can be disputed without any change of status.
+grounds:
+  - source: cobuild-s12-label
+    locator: V n adj; V n as adj; V n as n; V n n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Inserting <i>as</i> in the proposed nominal pair retains both the target and the characterization.
+      The reporter need not endorse that characterization.
+    evidence: COBUILD illustrates both options with <i>label</i>. The OANC examples vary in number and description.
+      The proposed pair controls for both.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

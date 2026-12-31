@@ -1,0 +1,73 @@
+id: range-between-from-to-001
+name: Two ways of bounding a scale with <i>range</i> and <i>vary</i>
+pattern: Subject naming a variable quantity or property + <i>range</i> or <i>vary</i> + <i>between</i> X <i>and</i>
+  Y or <i>from</i> X <i>to</i> Y.
+type: mixed
+meanings:
+  '1':
+    definition: Gives two bounds for the values of a property across a set of cases or occasions.
+    details: The coordination after <i>between</i> supplies the bounds together. With <i>from</i> and <i>to</i>
+      the speaker traces the scale from one bound to the other. Both allow a comparison across different items
+      at one time. Neither requires each item to change or every intermediate value to occur. Compare <i>between
+      ten and twenty stalls</i>, where the PP helps quantify a nominal directly.
+    examples:
+      - form: Green fees [range between US$55 and US$135].
+        note: The two amounts bound a set of fees.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: prices [range from $3 to $50] depending on the appeal of the event.
+        note: The price varies across events.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3746.txt
+            relation: attests
+            bears-on: attestation
+      - form: Prices for these dolphin experiences [vary between US$65 and US$160].
+        note: The same preposition pair follows vary.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The size [varies from small to very large].
+        note: The endpoints can also be descriptive.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chP.txt
+            relation: attests
+            bears-on: attestation
+      - form: Ticket prices [range between five and ten dollars].
+        note: Constructed illustration.
+      - form: Ticket prices [range from five to ten dollars].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: range-pp-determiner-001
+    relationship: related-to
+    notes: Compare <i>between five and ten tickets</i>. In <i>Prices range between five and ten dollars</i>
+      the PP follows the verb and the bounds concern prices.
+  - id: scalar-change-by-measure-001
+    relationship: related-to
+    notes: A rise <i>by five dollars</i> reports the size of a change. A span of five dollars across a price
+      list need involve no change over time.
+grounds:
+  - source: cobuild-s11-between-from
+    locator: Opening distribution note, temperature and price examples, and verb list
+    relation: discusses
+    bears-on: projection
+    note: Groups range and vary with both ways of giving bounds. The comparison with a change over time is a
+      separate test.
+kind:
+  provisional: true
+  projection:
+    target: A price list showing just two different prices can support both wordings. A claim that each price
+      went up requires additional information.
+    evidence: COBUILD identifies the alternation. The corpus includes variation across events and nonnumerical
+      endpoints. The two-price test is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

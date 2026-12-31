@@ -1,0 +1,39 @@
+id: famous-as-role-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Famous as a singer
+  summary: A single extra <i>as</i> can turn a description into a comparison.
+  body: In the first sentence Jo is the singer. In the second Jo could be a scientist whose name is just as well
+    known as a singer’s.
+  examples:
+    - text: Jo is [famous as a singer].
+      from: entry
+    - text: Jo is [as famous as a singer].
+      from: entry
+teacher:
+  summary: Identifies the capacity or description under which someone or something has a reputation.
+  explain: Underline the two occurrences of <i>as</i> in the comparison. The first sentence identifies the role
+    in which Jo is famous. In the second a singer supplies a standard of fame. Jo’s occupation can remain unknown.
+  examples:
+    - text: Jo is [famous as a singer].
+      from: entry
+  contrasts:
+    - text: Jo is [as famous as a singer].
+      from: entry
+  activity: Give pairs a card naming a scientist and a singer. Ask for a comparison about fame. Remove the first
+    <i>as</i> and ask what the revised sentence says about the scientist.
+child:
+  hook: Does Jo sing?
+  explain: If Jo is famous as a singer, singing is what people know Jo for. Someone as famous as a singer might
+    be a football player.
+  examples:
+    - text: Jo is [famous as a singer].
+      from: entry
+  play: Pick two jobs. Describe a person who is famous for doing one and as famous as someone doing the other.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

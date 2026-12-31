@@ -1,0 +1,62 @@
+id: so-adjective-as-to-001
+name: A consequence with <i>so dark as to be impassable</i>
+pattern: <i>so</i> + adjective + <i>as</i> + to-infinitival specifying a consequence or a resulting assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Shows how far a property goes by describing what follows from that degree.
+    details: In <i>The print was so small as to be unreadable</i>, unreadability indicates just how small the print
+      was. The infinitival is interpreted with the print as its subject. Compare <i>She moved closer so as to read
+      it</i>, where there is no adjective between <i>so</i> and <i>as</i> and the infinitival expresses her aim.
+    examples:
+      - form: The unlit stairwells filled with smoke and were [so dark as to be impassable].
+        note: The condition of the stairwells is the consequence.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-9.txt
+            relation: attests
+            bears-on: attestation
+      - form: All this is [so anodyne as to be completely unobjectionable].
+        note: The consequence supplies an assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4103.txt
+            relation: attests
+            bears-on: attestation
+      - form: The old and new definitions are [so opposed as to be in mortal combat].
+        note: The writer uses a figurative consequence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: The print was [so small as to be unreadable].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: so-degree-result-001
+    relationship: related-to
+    notes: Compare the finite clause in <i>so small that nobody could read it</i>.
+  - id: would-you-be-so-kind-request-001
+    relationship: related-to
+    notes: The request frame puts <i>so kind as to</i> to a particular interpersonal use.
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: A purpose can be supplied by <i>so as to</i> without an intervening adjective.
+grounds:
+  - source: cobuild-s1-so-as
+    locator: 'Graded and ungraded adjectives / Pattern 28: so ADJ as to inf'
+    relation: discusses
+    note: Identifies the consequence reading with <i>as</i> followed by an infinitival.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: An inanimate subject can support the degree reading without having a purpose. A finite result clause can
+      express a similar link.
+    evidence: COBUILD identifies the consequence use. The OANC examples all have <i>to be</i>. The purpose comparison
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

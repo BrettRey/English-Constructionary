@@ -1,0 +1,53 @@
+id: heavy-on-content-001
+name: Relative amounts with <i>heavy on</i>, <i>light on</i> and <i>short on</i>
+pattern: AdjP[<i>heavy</i>, <i>light</i> or <i>short</i> + PP[<i>on</i> + NP naming a component or feature]]
+type: mixed
+meanings:
+  '1':
+    definition: Assesses how much of a feature something contains or displays against a contextual expectation.
+    details: <i>Heavy on</i> highlights abundance. <i>Light on</i> presents a contribution as small and <i>short
+      on</i> can suggest insufficiency. The assessment can concern abstract properties and need give no physical
+      measurement. Contrast a bag that is <i>heavy on my shoulder</i>.
+    examples:
+      - form: the film is [heavy on melodrama]
+        note: The assessed feature is a quality of the film.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1290.txt
+            relation: attests
+            bears-on: attestation
+      - form: Alexander is [short on novelty and excitement] but long on intelligence and dedication
+        note: Different properties of one person are assessed separately.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3397.txt
+            relation: attests
+            bears-on: attestation
+      - form: The book is [heavy on pictures] and [light on words].
+        note: Constructed illustration.
+      - form: The bag feels [heavy] on my shoulder.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: deficient-in-shortfall-001
+    relationship: related-to
+    notes: <i>Short on detail</i> can criticize the same omission as <i>lacking in detail</i>.
+  - id: measure-adjective-001
+    relationship: related-to
+    notes: <i>Two metres long</i> gives a measurement. <i>Short on detail</i> gives an assessment relative to expectations.
+kind:
+  provisional: true
+  projection:
+    target: Two speakers can agree on the length and weight of a book while judging it heavy on one kind of material
+      and light on another.
+    evidence: COBUILD places these adjectives in a quantity group. OANC supplies an account of a film and a contrast
+      between personal qualities. The book example tests two judgments on a single object.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-short-on
+    locator: Short and heavy group, quantity interpretation and list of adjectives
+    relation: discusses
+    bears-on: projection

@@ -1,0 +1,51 @@
+id: go-and-motion-001
+name: Movement and an activity with <i>go and</i> or <i>come and</i>
+pattern: Motion verb + <i>and</i> + verb describing an activity at the destination, with a shared subject.
+type: mixed
+meanings:
+  '1':
+    definition: Packages a trip or approach together with what someone does or is invited to do there.
+    details: In <i>Come and see the garden</i> the invitation covers a visit with a particular point. Compare two
+      independent instructions, <i>Come on Tuesday and call on Friday</i>. The integrated interpretation need not
+      settle the syntactic status of the coordination.
+    examples:
+      - form: a wish to [go and see Scotland].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35352.txt
+            relation: attests
+            bears-on: attestation
+      - form: They call the Hispanos to [come and see]
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chM.txt
+            relation: attests
+            bears-on: attestation
+      - form: to [go and see the war for himself]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4078.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: go-come-bare-verb-001
+    relationship: related-to
+    notes: Compare <i>Come see the garden</i>, where the verbs are adjacent.
+grounds:
+  - source: cobuild-s0-v-and-v
+    locator: V and V
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: A single time or place can apply to the visit as a whole. Giving each verb an independent time can separate
+      the events.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

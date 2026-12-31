@@ -1,0 +1,67 @@
+id: attributed-noun-be-that-001
+name: Attributing a view with <i>my guess is that</i> or <i>it’s my view that</i>
+pattern: NP with a genitive determiner and an assessment noun + finite <i>be</i> + declarative <i>that</i>-clause,
+  or introductory <i>it</i> + finite <i>be</i> + such an NP + declarative <i>that</i>-clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies whose assessment is being reported and gives its content.
+    details: The genitive can identify the person who holds a belief, has an impression or makes a guess. The
+      subject inside the content clause can identify someone else. In <i>Her guess is that I took the key</i>,
+      she is guessing and I am the suspected taker. <i>It’s her guess that I took the key</i> can preserve that
+      division of roles. The two presentations need not have identical syntax or emphasis.
+    examples:
+      - form: '[My guess is that Cassidy reached the same conclusion].'
+        note: The writer makes the guess about Cassidy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1928.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[His belief is that we should not shy away from geometry in the design and layout of gardens]'
+        note: The belief is attributed to someone referred to in the third person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3495.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it is my guess that Mr. Green had only one farm].'
+        note: Introductory <i>it</i> precedes the attribution.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Her guess is that I took the key].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: the-noun-be-that-001
+    relationship: related-to
+    notes: The genitive explicitly identifies a source whose assessment can differ from the speaker’s.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Only one of the two presentations begins with dummy <i>it</i>. The paired examples make no claim that
+      one derives from the other.
+grounds:
+  - source: cobuild-s6-poss-n-be-that
+    locator: Opening table and belief group listing
+    relation: discusses
+    bears-on: projection
+    note: Illustrates attribution by a genitive in the subject NP.
+  - source: cobuild-s6-it-v-link-poss-n-that
+    locator: Opening table and belief group listing
+    relation: discusses
+    bears-on: projection
+    note: Gives the corresponding order with introductory <i>it</i>.
+kind:
+  provisional: true
+  projection:
+    target: Changing <i>my</i> to <i>her</i> can shift responsibility for the assessment while leaving the person
+      described in the content clause unchanged.
+    evidence: COBUILD lists two frames. OANC illustrates both and supplies a third-person attribution. Whether
+      the two frames warrant a single entry remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

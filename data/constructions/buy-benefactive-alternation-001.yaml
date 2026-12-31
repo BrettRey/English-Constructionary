@@ -1,0 +1,57 @@
+id: buy-benefactive-alternation-001
+name: Buying someone a present or buying a present <i>for</i> someone
+pattern: VP[buy + Oi:beneficiary NP + Od:goods NP] or VP[buy + Od:goods NP + PP[for + beneficiary NP]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a purchase for someone with the intended beneficiary before the goods or in a following
+      <i>for</i> phrase.
+    details: On the gift reading the person is meant to get the purchase. Neither wording guarantees delivery.
+      A <i>for</i> phrase can instead state the price, as in <i>bought a scarf for ten dollars</i>. That reading
+      supplies no beneficiary for the double-object version.
+    examples:
+      - form: i [bought her a blanket]
+        note: Switchboard t36 (B). The intended recipient comes first.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2277-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: i [bought a curling iron for my daughter]
+        note: Switchboard t15 (A). The intended recipient follows <i>for</i>.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2798-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam [bought Jo a scarf].
+        note: Constructed illustration.
+      - form: Sam [bought a scarf for Jo].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: ditransitive-vp-001
+    relationship: related-to
+    notes: The double-object version places the intended beneficiary in indirect object function.
+  - id: transitive-to-recipient-001
+    relationship: related-to
+    notes: Compare <i>sent the scarf to Jo</i>. The purchase example uses <i>for</i>.
+  - id: reflexive-benefactive-ditransitive-001
+    relationship: related-to
+    notes: The intended beneficiary can also be the buyer.
+grounds:
+  - source: cobuild-s12-buy
+    locator: V n for n; V n n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A <i>for</i> phrase naming an intended recipient can correspond to the first object of <i>buy</i>.
+      A price phrase fails that test.
+    evidence: COBUILD lists <i>buy</i> among verbs with both patterns. Switchboard gives a purchase in each.
+      The price comparison is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

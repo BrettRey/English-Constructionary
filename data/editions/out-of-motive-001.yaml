@@ -1,0 +1,38 @@
+id: out-of-motive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Out of curiosity
+  summary: A few words can explain what made someone act.
+  body: Sam wanted to know what was in the box. That feeling led to the question. In the second example, the box
+    itself is the place the sound came from.
+  examples:
+    - text: Sam asked [out of curiosity].
+      from: constructed
+    - text: A sound came [out of the box].
+      from: constructed
+teacher:
+  summary: A few words can explain what made someone act.
+  explain: Ask whether the phrase answers <i>why?</i> or <i>where from?</i> In <i>Out of concern for Jo, Sam called</i>,
+    have learners identify who felt the concern and whom it concerned.
+  examples:
+    - text: Sam asked [out of curiosity].
+      from: constructed
+  contrasts:
+    - text: A sound came [out of the box].
+      from: constructed
+  activity: Give the class one action such as opening a door. Let pairs change the motive from curiosity to fear
+    and explain the resulting stories.
+child:
+  hook: Why did Sam ask?
+  explain: Sam was curious and wanted to find out. That feeling led Sam to ask a question.
+  examples:
+    - text: Sam asked [out of curiosity].
+      from: constructed
+  play: Hide something in a bag. Ask a question out of curiosity, then explain what made you ask.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

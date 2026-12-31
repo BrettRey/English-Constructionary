@@ -1,0 +1,39 @@
+id: reciprocal-agreement-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who reached an agreement with whom?
+  summary: The same deal can put both sides first or give one of them the lead.
+  body: The club and the school are the two sides. The fees are what they settled. Move the school after <i>with</i>
+    and the fees can stay right where they were.
+  examples:
+    - text: '[The club and the school reached an agreement] on fees.'
+      from: entry
+    - text: '[The club reached an agreement with the school] on fees.'
+      from: entry
+  try: Start with <i>The school reached</i>. Can you keep all the information?
+teacher:
+  summary: Separate the parties, the result and the issue.
+  explain: The direct object names the agreement in both versions. The other party can join the subject or appear
+    after <i>with</i>. The <i>on</i> phrase supplies the topic. A plural subject alone need not identify all parties.
+  examples:
+    - text: '[The club and the school reached an agreement] on fees.'
+      from: entry
+  contrasts:
+    - text: '[The club reached an agreement with the school] on fees.'
+      from: entry
+  activity: Name two councils and a disputed road. Ask students to report the compromise twice while keeping the
+    topic last.
+child:
+  hook: Who made the deal?
+  explain: The club and the school agreed on fees. You can name both sides together or save one for after <i>with</i>.
+  examples:
+    - text: '[The club and the school reached an agreement] on fees.'
+      from: entry
+  play: Make up a deal between two teams. Name both first, then put one team after <i>with</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

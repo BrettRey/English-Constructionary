@@ -1,0 +1,60 @@
+id: appointment-as-role-001
+name: Taking office with <i>appointment as</i> or <i>election as</i>
+pattern: Nom[appointment or election + PP[as + NP denoting role]]
+type: mixed
+meanings:
+  '1':
+    definition: Specifies the position to which a person is appointed or elected.
+    details: >-
+      In <i>Jo’s appointment as chair</i>, the person named by the genitive takes up the role. Someone else
+      can make the appointment. Compare <i>the board’s appointment of Jo as chair</i>. The role still belongs
+      to Jo even though the genitive now identifies the appointing body. A role NP can be bare or have a
+      determiner.
+    examples:
+      - form: his [appointment as independent counsel].
+        note: The role is expressed by a bare NP.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3875.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[appointment as a federal judge].'
+        note: The role NP has an indefinite article.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1824.txt
+            relation: attests
+            bears-on: attestation
+      - form: Andrew Jackson's [election as president] in 1828
+        note: The person elected is named before the event noun.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_5105.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: bare-role-001
+    relationship: related-to
+  - id: subject-determiner-001
+    relationship: related-to
+  - id: deverbal-noun-of-argument-001
+    relationship: related-to
+grounds:
+  - source: cobuild-s5-as
+    locator: N as n, opening examples and the appointment group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>the board’s appointment of Lee as chair</i>, replacing <i>Lee</i> with <i>Sam</i> changes who
+      becomes chair. Replacing only the board changes who selects that person.
+    evidence: >-
+      COBUILD and the corpus support the role reading. The contrast with an overt appointing body is a
+      constructed test.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

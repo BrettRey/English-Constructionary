@@ -1,0 +1,41 @@
+id: object-it-duty-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who says it’s my job?
+  summary: You can report someone’s view of whose job it is without agreeing with them.
+  body: The coach thinks I should lock up. I might think the caretaker should. A small change from <i>my</i> to <i>her</i>
+    moves the job to someone else while the coach still gets to express a view.
+  examples:
+    - text: The coach [sees it as my job to lock up].
+      from: constructed
+    - text: '[It’s my job to lock up].'
+      from: constructed
+      note: The speaker directly accepts the description of the job here.
+teacher:
+  summary: Separate the person expressing a judgement from the person assigned a task.
+  explain: Ask who holds the opinion and who should turn the key. Then compare <i>I think it my duty to lock up</i>
+    and <i>I see it as my duty to lock up</i>. Have learners mark where <i>as</i> occurs.
+  examples:
+    - text: The coach [sees it as my job to lock up].
+      from: constructed
+  contrasts:
+    - text: '[It’s my job to lock up].'
+      from: constructed
+      note: The speaker directly accepts the description of the job here.
+  activity: Keep the coach as subject and change the person responsible twice. Does any version say that the door
+    is locked?
+child:
+  hook: Who should feed the fish?
+  explain: Dad has an idea about whose turn it is. You might have another idea.
+  examples:
+    - text: Dad [sees it as my job to feed the fish].
+      from: constructed
+  play: Say it again with <i>his job</i>. Who gets the fish food now?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

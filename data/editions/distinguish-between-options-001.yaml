@@ -1,0 +1,39 @@
+id: distinguish-between-options-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Distinguish between the twins
+  summary: Telling two people apart leaves you free to give them the same marks.
+  body: The voices give me a way to tell who’s singing. If both twins sing equally well, I might still have trouble
+    picking a soloist.
+  examples:
+    - text: I can [distinguish between the twins] by their voices.
+      from: entry
+    - text: I can’t choose between the twins for the solo.
+      from: entry
+teacher:
+  summary: Telling two people apart leaves you free to give them the same marks.
+  explain: Compare <i>between Jo and Kit</i> with <i>between the twins</i>. Ask what the two phrases have in common
+    even though only one contains <i>and</i>.
+  examples:
+    - text: I can [distinguish between the twins] by their voices.
+      from: entry
+  contrasts:
+    - text: I can’t choose between the twins for the solo.
+      from: entry
+  activity: Name three birds. Describe a way to distinguish between them. Repeat the sentence using a plural phrase
+    in place of the list.
+child:
+  hook: Which twin is singing?
+  explain: If you know just by listening, you can distinguish between their voices. You can like both voices just
+    as much.
+  examples:
+    - text: I can [distinguish between the twins] by their voices.
+      from: entry
+  play: Close your eyes and ask two friends to take turns saying hello. How can you tell their voices apart?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

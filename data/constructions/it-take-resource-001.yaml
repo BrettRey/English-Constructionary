@@ -1,0 +1,61 @@
+id: it-take-resource-001
+name: Naming a quality a task calls for with <i>it takes courage to</i>
+pattern: Introductory <i>it</i> + finite <i>take</i> or <i>require</i> + NP naming a personal quality or ability
+  + <i>to</i>-infinitival clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a quality or ability as a requirement for doing something.
+    details: The NP can set a high or low threshold. <i>It took real skill to spot the forgery</i> can praise
+      whoever spotted it. <i>It takes no great skill to spot it</i> plays down the achievement. That effect depends
+      on what counts as demanding in the circumstances. The person who does the spotting can remain unnamed.
+    examples:
+      - form: '[It took intellectual courage to arrive at this conclusion].'
+        note: Courage is credited to whoever reached the conclusion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_4013.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it requires some patience to avoid the potholes]'
+        note: The writer identifies a quality needed to manage a difficulty.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cancun-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It takes no great imagination to see the resemblance of this outcrop to an elephant drinking in
+          the river]'
+        note: A low threshold makes the resemblance sound obvious.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/China-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It took courage to admit the foul].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: it-take-duration-001
+    relationship: related-to
+    notes: In <i>It takes an hour to climb</i>, the NP measures the time needed for the climb.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Compare the order of constituents in <i>It is hard to climb</i> and <i>To climb takes nerve</i>.
+grounds:
+  - source: cobuild-s6-it-v-n-to-inf
+    locator: Pattern table and discussion of verbs and qualities
+    relation: discusses
+    bears-on: projection
+    note: Describes the association of <i>take</i> and other verbs with qualities needed for the activity.
+kind:
+  provisional: true
+  projection:
+    target: The range of quality nouns and verbs in an assessment of what a task demands.
+    evidence: The citations include two verbs and qualities of different kinds. Compare pairs such as <i>It takes
+      patience to wait</i> and <i>Waiting takes patience</i>. The degree of specialization relative to other kinds
+      of requirements remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

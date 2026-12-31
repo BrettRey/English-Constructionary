@@ -1,0 +1,72 @@
+id: choose-between-from-001
+name: Alternatives and selection pools with <i>choose between</i> and <i>choose from</i>
+pattern: <i>Choose</i> + PP headed by <i>between</i> with plural or coordinated alternatives, or by <i>from</i>
+  with an expression identifying the source of the options.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a choice by setting alternatives against each other or by identifying the pool that
+      supplies them.
+    details: With <i>between</i> the speaker can contrast distinct options. With <i>from</i> even a singular
+      expression such as <i>the menu</i> can supply a whole pool. Both prepositions can introduce a list. In
+      <i>choose between two menus</i>, the menus themselves can be the alternatives. In <i>choose from two menus</i>,
+      a dish from either menu can be selected.
+    examples:
+      - form: You can [choose between the pleasant dining rooms and the waterfront terrace].
+        note: The alternatives are named separately.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HandRIsrael.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[choosing between imperfect, morally compromising options]'
+        note: A plural nominal can identify the options together.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1221.txt
+            relation: attests
+            bears-on: attestation
+      - form: Users then [choose from a menu] and navigate to different locations on an advertiser's Web site.
+        note: One menu supplies the options.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35246.txt
+            relation: attests
+            bears-on: attestation
+      - form: Alternatively, [choose from small Land Rover–type vehicles, scooters, and mopeds].
+        note: The items in the pool can also be listed.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIbiza.txt
+            relation: attests
+            bears-on: attestation
+      - form: We can [choose between two menus].
+        note: Constructed illustration.
+      - form: We can [choose from two menus].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The two prepositions are associated with different ways of specifying the choice.
+  - id: of-genitive-choice-001
+    relationship: related-to
+    notes: In <i>a dish of your choice</i>, the genitive identifies the chooser. The pool can remain implicit.
+grounds:
+  - source: cobuild-s11-between-from
+    locator: Opening note on choose and first two examples
+    relation: discusses
+    bears-on: projection
+    note: Distinguishes choose from verbs that express a range with from and to. The menu contrast is a constructed
+      probe.
+kind:
+  provisional: true
+  projection:
+    target: An answer naming one menu can resolve the choice with <i>between</i>. An answer naming a dish can
+      resolve the choice with <i>from</i>, even when the same plural NP follows both.
+    evidence: COBUILD pairs the two prepositions with choose. OANC shows both a plural group and a list, plus
+      a singular source of options. The interpretation of the menus is context-sensitive.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

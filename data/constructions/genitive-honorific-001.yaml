@@ -1,0 +1,62 @@
+id: genitive-honorific-001
+name: Formal address and reference with <i>Your Honour</i> and <i>Her Majesty</i>
+pattern: Dependent genitive personal pronoun + honorific expression such as <i>Honour</i>, <i>Majesty</i> or <i>Excellency</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a person through a formal style, with the pronoun reflecting how the speaker is addressing
+      or referring to that person.
+    details: In <i>Your Honour</i> the expression addresses a judge. In <i>Her Majesty arrived</i>, the subject
+      refers to the person who arrived. The corresponding ordinary noun can instead name a quality, as in <i>the
+      majesty of the mountains</i>. A second-person expression can also occur as a clause constituent, as in <i>Would
+      Your Honour agree?</i>
+    examples:
+      - form: the master of ceremonies introduced [Her Majesty]
+        note: The reference is to a person being introduced.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[His Excellency] Geza Jeszenszky was present'
+        note: The style precedes a personal name.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/406CUL238.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[His Holiness] is cashing in'
+        note: The style functions as subject in commentary about the Dalai Lama.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1818.txt
+            relation: attests
+            bears-on: attestation
+      - form: Thank you, [Your Honour].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: vocative-001
+    relationship: related-to
+    notes: The honorific can serve as a vocative. In subject function it is integrated into the clause.
+  - id: title-personal-name-001
+    relationship: related-to
+    notes: A personal name can follow the honorific, but the honorific can stand alone.
+kind:
+  provisional: true
+  projection:
+    target: In a suitable setting the expression alone can identify the participant who arrives, speaks or is
+      introduced. Addressing someone directly does not by itself require vocative function.
+    evidence: Collins supplies both address and reference uses. The OANC excerpts illustrate third-person reference.
+      The second-person subject test is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s4-majesty
+    locator: poss N, the ‘Majesty’ group
+    relation: discusses
+    bears-on: projection
+    note: The formal style can serve in address or reference. The dictionary uses its own terminology for the
+      genitive form.

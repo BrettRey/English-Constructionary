@@ -1,0 +1,61 @@
+id: at-request-instigation-001
+name: Prompting action with <i>at someone’s request</i>
+pattern: Adjunct <i>at</i> + genitive + <i>request</i>, <i>insistence</i> or <i>behest</i>, or <i>at the</i> +
+  corresponding noun + <i>of</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an action as undertaken in response to an identified person’s or group’s wishes.
+    details: The requester can be named before <i>request</i> or after <i>of</i>. The person acting may be someone
+      else. In a passive the person who acts can remain unmentioned. <i>Insistence</i> can suggest stronger pressure
+      than <i>request</i>. The choice of <i>at</i> here leaves aside expressions of freedom of choice such as
+      <i>at will</i>.
+    examples:
+      - form: Powell was briefed by the full CSG, [at his request].
+        note: The genitive identifies the requester. A separate phrase names who briefed him.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At the request of the FBI], CIA weapons analysts looked into this possibility'
+        note: The two groups have different roles.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2294.txt
+            relation: attests
+            bears-on: attestation
+      - form: I once had breakfast with him, [at his behest].
+        note: The other participant prompted the meeting.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3620.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo opened the hall [at Sam’s request].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-request-availability-001
+    relationship: related-to
+    notes: A standing offer <i>on request</i> can be made before anyone asks. The adjunct here can attribute a
+      particular action to someone’s request.
+  - id: be-passive-001
+    relationship: related-to
+    notes: A passive by-phrase can identify the person acting. The requester can be named independently.
+kind:
+  provisional: true
+  projection:
+    target: In <i>The hall was opened by Jo at Sam’s request</i>, reversing the names can preserve the event type
+      while exchanging who asked and who acted.
+    evidence: COBUILD groups expressions of wishes and requests. Two written examples explicitly distinguish the
+      actor from the source of the request. The name reversal is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-at-request
+    locator: at N, request group, examples with a genitive and an of phrase
+    relation: discusses
+    bears-on: projection

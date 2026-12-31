@@ -1,0 +1,39 @@
+id: contents-container-modifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A wine glass and a glass of wine
+  summary: A container can keep its name even when you change the drink inside.
+  body: There can be water in a wine glass. A glass of wine tells you which drink someone poured. The small word
+    <i>of</i> and the order of the words make a difference.
+  examples:
+    - text: She poured water into a [wine glass].
+      from: entry
+    - text: She poured a glass of wine.
+      from: constructed
+teacher:
+  summary: Classifies a container by what it is meant to hold or has held, leaving its present contents open.
+  explain: Ask learners to point first to the kind of container and then to a quantity of liquid. An empty milk
+    bottle still counts as a milk bottle. Compare <i>a bottle of milk</i> in a recipe.
+  examples:
+    - text: She poured water into a [wine glass].
+      from: entry
+  contrasts:
+    - text: She poured a glass of wine.
+      from: constructed
+  activity: Give students a shopping list with <i>milk bottles</i> and another with <i>bottles of milk</i>. Ask
+    whether a box of empty bottles would meet either request.
+child:
+  hook: What’s inside the bottle?
+  explain: An empty milk bottle is still a milk bottle. You might use it to hold flowers.
+  examples:
+    - text: She put flowers in a [milk bottle].
+      from: constructed
+  play: Draw a milk bottle holding something surprising. Tell a friend what the bottle is called and what you
+    put inside.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

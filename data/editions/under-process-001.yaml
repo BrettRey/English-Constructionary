@@ -1,0 +1,41 @@
+id: under-process-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Under construction
+  summary: A sign can tell you what’s happening to a building without naming the builders.
+  body: The bridge is the thing people are building. Look at <i>under the bridge</i> instead and you’ll be looking
+    for a place, perhaps where the ducks are swimming.
+  examples:
+    - text: The bridge is [under construction].
+      from: constructed
+    - text: Ducks are swimming [under the bridge].
+      from: constructed
+teacher:
+  summary: A sign can tell you what’s happening to a building without naming the builders.
+  explain: Paraphrase the first report with <i>Workers are building the bridge</i>. The bridge becomes the object
+    of <i>building</i>. In the second example the bridge is a landmark. Compare <i>the bridge under repair</i>
+    for a phrase modifying a noun.
+  examples:
+    - text: The bridge is [under construction].
+      from: constructed
+  contrasts:
+    - text: Ducks are swimming [under the bridge].
+      from: constructed
+  activity: Invite groups to write signs for a library being built and a bicycle being fixed. Have other groups
+    supply a sentence naming the workers.
+child:
+  hook: Who is building the bridge?
+  explain: We know people are working on the bridge. The sign doesn’t tell us their names or when the bridge will
+    be ready.
+  examples:
+    - text: The bridge is [under construction].
+      from: constructed
+  play: Build part of a bridge with blocks. Make an <i>Under construction</i> sign and decide when to take it
+    away.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

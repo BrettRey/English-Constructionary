@@ -1,0 +1,61 @@
+id: enough-that-result-001
+name: A result after <i>adjective + enough that</i>
+pattern: Adjective + post-head <i>enough</i> + finite declarative content clause introduced by <i>that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Indicates that a property reaches a degree sufficient for the situation described in the following
+      clause.
+    details: In <i>The bell was loud enough that everyone heard it</i>, the bell is loud and the listeners hear it.
+      The second clause can supply a different subject and can describe a prediction or an inference. Compare <i>It’s
+      bad enough that we missed lunch</i>, where missing lunch is what is judged bad. That reading falls outside the
+      result use.
+    examples:
+      - form: The computer market is [big enough that it does not need to be winner-take-all].
+        note: The proposed consequence is an absence of necessity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22845.txt
+            relation: attests
+            bears-on: attestation
+      - form: it must be [punitive enough that Republicans will be satisfied].
+        note: The consequence is projected and has a separate subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2328.txt
+            relation: attests
+            bears-on: attestation
+      - form: The hospital claims its procedures are [precise enough that only foul play could be responsible].
+        note: The writer reports an inference attributed to the hospital.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_644.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bell was [loud enough that everyone heard it].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: enough-degree-infinitival-001
+    relationship: related-to
+    notes: An infinitival can also specify the threshold in <i>loud enough to wake Jo</i>.
+  - id: so-degree-result-001
+    relationship: related-to
+    notes: Both patterns can specify a result in a finite clause.
+grounds:
+  - source: cobuild-s1-enough
+    locator: 'Graded and ungraded adjectives / Pattern 11: ADJ enough that'
+    relation: discusses
+    note: Describes a consequence clause after <i>enough</i> following an adjective.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The finite clause can introduce its own subject and modal. In the result reading it tells us what the
+      degree permits or leads us to infer.
+    evidence: COBUILD describes the consequence reading. The OANC examples include prospective and inferential uses.
+      The comparison with an evaluation of a fact is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

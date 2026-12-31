@@ -1,0 +1,61 @@
+id: distinguish-between-options-001
+name: Telling things apart with <i>distinguish between</i>
+pattern: <i>Distinguish</i>, <i>differentiate</i> or <i>discriminate</i> + <i>between</i> + NP identifying two or
+  more things.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the things that someone or something can tell apart or treats as distinct.
+    details: The NP can name the items separately, as in <i>between a rook and a crow</i>, or supply a set, as in
+      <i>between the birds</i>. You can distinguish between two candidates and still be unable to choose between
+      them.
+    examples:
+      - form: '[distinguish between violent criminal activity and legitimate dissent]'
+        note: Two kinds of activity are named separately.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[differentiate between the various candidates].'
+        note: A plural NP supplies a set of individuals.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34989.txt
+            relation: attests
+            bears-on: attestation
+      - form: ISPs can [discriminate between heavy and light users].
+        note: The distinction can affect how each group is treated.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1036.txt
+            relation: attests
+            bears-on: attestation
+      - form: I can [distinguish between the twins] by their voices.
+        note: Constructed illustration.
+      - form: I can’t choose between the twins for the solo.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: divide-among-between-001
+    relationship: related-to
+    notes: When we divide food between two groups, the groups receive shares. When we distinguish between the groups,
+      we draw a distinction.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: Here the PP identifies the items to be distinguished.
+kind:
+  provisional: true
+  projection:
+    target: A single plural description and a coordination can both supply the terms of the distinction.
+    evidence: COBUILD lists the three verbs together. OANC illustrates both forms of the comparison set. The contrast
+      with making a choice is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-distinguish-between-options
+    locator: V between pl-n, the differentiate group
+    relation: discusses
+    bears-on: projection

@@ -1,0 +1,71 @@
+id: reciprocal-mixture-alternation-001
+name: Merging things and things merging
+pattern: Joint subject + merge or blend, or subject + verb + with phrase. A causer subject can take the same verb
+  with joint object or object + with phrase.
+type: mixed
+meanings:
+  '1':
+    definition: Describes a combination by grouping its members or singling one out, with the additional option
+      of naming who brings it about.
+    details: Compare <i>The clubs merged</i>, <i>One club merged with the other</i>, <i>The council merged the clubs</i>
+      and <i>The council merged one club with the other</i>. A joint object identifies what is combined. The council
+      can arrange the merger without joining the new club.
+    examples:
+      - form: '[Three Japanese banks will merge] to create the world''s largest financial institution.'
+        note: The banks share subject position.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33255.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the Celts merged with the Iberians]'
+        note: One group follows <i>with</i>.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Costa-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[merging two divisions]'
+        note: A single object identifies both organizational units.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Sept14-2002_d011070.txt
+            relation: attests
+            bears-on: attestation
+      - form: Steven Covey [merged his firm with rival Franklin Quest].
+        note: The organizer is distinct from the two firms.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/6/Article247_781.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The two clubs merged].'
+        note: Constructed illustration.
+      - form: '[The council merged one club with the other].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: causative-inchoative-001
+    relationship: related-to
+    notes: The merging units can move between object and subject positions as a separate causer is added or omitted.
+  - id: reciprocal-verb-alternation-001
+    relationship: related-to
+    notes: The merging units can also be identified jointly or with a separate <i>with</i> phrase.
+grounds:
+  - source: cobuild-s10-ergative-reciprocal
+    locator: Chapter 8, pattern combination 1
+    relation: discusses
+    bears-on: projection
+    note: A grouping alternation intersects with the option of adding an external causer. The chapter illustrates
+      the combination with blend.
+kind:
+  provisional: true
+  projection:
+    target: Both with and without a named organizer, a pair can be grouped in one NP or divided between an NP and
+      a <i>with</i> phrase.
+    evidence: COBUILD illustrates the four-way pattern with blending. Four OANC uses of merge supply the configurations
+      in different contexts. Holding the participants fixed is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

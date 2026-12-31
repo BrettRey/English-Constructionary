@@ -1,0 +1,39 @@
+id: compare-joint-object-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Compare the two maps
+  summary: One group of words can name both sides of a comparison.
+  body: You could put one map on the left and one on the right. Now add the photograph. Which things belong on each
+    side this time?
+  examples:
+    - text: '[Compare the two maps].'
+      from: constructed
+    - text: Compare the two maps with this photograph.
+      from: constructed
+teacher:
+  summary: One group of words can name both sides of a comparison.
+  explain: The object stays the same. In the second version the phrase with <i>with</i> supplies a separate standard.
+  examples:
+    - text: '[Compare the two maps].'
+      from: constructed
+  contrasts:
+    - text: Compare the two maps with this photograph.
+      from: constructed
+  activity: Ask learners to draw arrows between the items they would compare in each version.
+child:
+  hook: Which pictures go side by side?
+  explain: You could put one map on the left and one on the right. Now add the photograph. Which things belong on
+    each side this time?
+  examples:
+    - text: '[Compare the two maps].'
+      from: constructed
+    - text: Compare the two maps with this photograph.
+      from: constructed
+  play: Choose two drawings and compare them. Then compare both with the same photo.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,56 @@
+id: elect-as-role-alternation-001
+name: Electing someone captain or <i>as</i> captain
+pattern: VP[elect + Od:NP + (bare role NP or PP[as + bare role NP])]
+type: mixed
+meanings:
+  '1':
+    definition: Names the office a person is chosen to hold, with or without <i>as</i> before the role.
+    details: The office describes the person elected. Compare <i>They elected a captain</i>, where <i>a captain</i>
+      itself identifies the person chosen. A singular office title can appear without an article in either
+      of the role slots illustrated here.
+    examples:
+      - form: '[elected William McKinley president]'
+        note: The office follows the name directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3715.txt
+            relation: attests
+            bears-on: attestation
+      - form: the people of Minnesota [elected him as governor]
+        note: The office follows <i>as</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3789.txt
+            relation: attests
+            bears-on: attestation
+      - form: The team [elected Jo captain].
+        note: Constructed illustration.
+      - form: The team [elected Jo as captain].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: bare-role-001
+    relationship: related-to
+    notes: The role expression can be bare in both versions.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: A successful election can give the person a new status.
+  - id: ditransitive-vp-001
+    relationship: related-to
+    notes: In <i>elect Kim captain</i> the two nominals concern the same person.
+grounds:
+  - source: cobuild-s12-elect
+    locator: V n as n; V n n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: For a role such as captain the same office can be specified with or without <i>as</i>. Omitting
+      the appointee instead makes the title available as part of the object NP.
+    evidence: COBUILD pairs election examples. The OANC excerpts show both options with different offices.
+      The constructed pair keeps the office fixed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

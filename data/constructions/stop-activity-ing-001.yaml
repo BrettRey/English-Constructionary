@@ -1,0 +1,44 @@
+id: stop-activity-ing-001
+name: Ending an activity with <i>stop doing</i>
+pattern: <i>stop</i> followed directly by a gerund-participial clause specifying what ceases.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an activity that comes to an end, possibly only for a while.
+    details: In <i>Jo stopped singing</i>, singing ceases. In <i>Jo stopped to sing</i>, some other activity is interrupted
+      so Jo can sing. The purpose clause need not describe something Jo actually did.
+    examples:
+      - form: she had [stopped working for Thomas]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1085.txt
+            relation: attests
+            bears-on: attestation
+      - form: it [stopped trying to get the financial credits]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4385.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: A following purpose infinitival can explain the interruption.
+grounds:
+  - source: cobuild-s0-v-ing
+    locator: V -ing
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: Changing the clause after <i>stopped</i> can reverse the inference about whether the activity was already
+      under way.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

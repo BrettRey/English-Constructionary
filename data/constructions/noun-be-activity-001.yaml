@@ -1,0 +1,70 @@
+id: noun-be-activity-001
+name: Naming an activity with <i>the hard part is finding</i> or <i>her job was writing</i>
+pattern: Subject NP naming a role, interest or difficulty + finite <i>be</i> + gerund-participial clause specifying
+  the activity.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the activity that fills the role or counts as the interest or difficulty.
+    details: In <i>Her job was writing letters</i> the writing identifies what the job consisted of. In <i>She
+      was writing letters</i> the progressive presents her as engaged in writing at a reference time. The contrast
+      depends on interpretation as well as form. A sentence such as <i>The job is becoming difficult</i> can have
+      a progressive even with <i>the job</i> as subject.
+    examples:
+      - form: Maybe [the problem was getting anyone to listen].
+        note: The activity identifies the difficulty.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2228.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Her job was writing press releases], for which she was paid $33,000.'
+        note: Writing specifies the work.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_17835.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[his hobby was polishing shoes]'
+        note: The activity supplies the content of a hobby.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1215.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Her job was writing letters].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: specificational-copular-001
+    relationship: related-to
+    notes: The activity supplies a value for the description in the subject NP.
+  - id: progressive-ing-001
+    relationship: related-to
+    notes: An ongoing event reading remains possible where the subject itself undergoes a change.
+  - id: the-noun-be-to-action-001
+    relationship: related-to
+    notes: The related infinitival pattern can label an aim or technique.
+grounds:
+  - source: cobuild-s6-the-n-be-ing
+    locator: Opening table and problem group listing
+    relation: discusses
+    bears-on: projection
+    note: Illustrates an activity specifying a difficulty.
+  - source: cobuild-s6-poss-n-be-ing
+    locator: Opening table and following examples
+    relation: discusses
+    bears-on: projection
+    note: Documents the genitive frame. The specific examples with <i>job</i> and <i>hobby</i> here come from
+      OANC.
+kind:
+  provisional: true
+  projection:
+    target: Describing someone’s job as writing letters is compatible with saying that they were asleep at a particular
+      moment during their employment. Reporting that they were writing at that moment is different.
+    evidence: COBUILD distinguishes the definite and genitive frames. OANC supplies examples with <i>problem</i>,
+      <i>job</i> and <i>hobby</i>. The comparison with the progressive is an editorial test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,53 @@
+id: evaluative-it-when-if-001
+name: Evaluating a situation with <i>it’s nice when</i> and <i>it would be nice if</i>
+pattern: Introductory it + be, optionally with a modal + evaluative AdjP + when or if clause
+type: mixed
+meanings:
+  '1':
+    definition: Assesses what happens on certain occasions or what it would be like for a possibility to hold.
+    details: In <i>It’s nice when the neighbours call</i>, their calling is what the speaker welcomes. <i>It would
+      be nice if the neighbours called</i> lets the speaker welcome a prospect while leaving its fulfilment open.
+      In <i>The porch looks bare. It would be nicer if we painted it</i>, the first <i>it</i> in the second sentence
+      can refer to the porch. The present entry leaves the attachment of the final clause open.
+    examples:
+      - form: '[it is very frustrating when people ask me whether I''m an international student, or their first question
+          is "Where are you from?"]'
+        note: The questions people ask are the source of frustration.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_14128.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it would be nice if people only spoke of things about which they were expert].'
+        note: The writer appraises a hypothetical practice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34861.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It would be nice if the neighbours called].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: if-conditional-001
+    relationship: related-to
+    notes: In the porch example, painting sets a condition on an assessment of the porch.
+  - id: when-time-adjunct-001
+    relationship: related-to
+    notes: Here the occasion described after <i>when</i> can supply the content of the judgement.
+grounds:
+  - source: cobuild-s3-it-when-if
+    locator: Pattern table and discussion of the situation being judged
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With no prior object available for <i>it</i> to identify, a listener can still tell from the following
+      clause what is welcome or unwelcome.
+    evidence: COBUILD treats the following situation as the target of judgement. The corpus shows both an experienced
+      frustration and a proposed improvement.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

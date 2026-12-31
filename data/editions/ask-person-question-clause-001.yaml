@@ -1,0 +1,38 @@
+id: ask-person-question-clause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Ask someone where something is
+  summary: We can name the person we asked and give the question without quoting it.
+  body: Lee might know where the key is. Jo wants to find out. Listen for the order of <i>the key</i> and <i>was</i>
+    when we move from a report to Jo’s own words.
+  examples:
+    - text: Jo [asked Lee where the key was].
+      from: constructed
+    - text: Jo asked Lee, “Where was the key?”
+      from: constructed
+teacher:
+  summary: We can name the person we asked and give the question without quoting it.
+  explain: Compare subject and auxiliary order after <i>where</i>. Add <i>Jo asked Lee whether the key was missing</i>
+    to bring out the difference between a location question and a yes-or-no question.
+  examples:
+    - text: Jo [asked Lee where the key was].
+      from: constructed
+  contrasts:
+    - text: Jo asked Lee, “Where was the key?”
+      from: constructed
+  activity: Give partners a mystery. Ask one to question the other, then report the question to the class before
+    revealing the answer.
+child:
+  hook: Does Lee know where the key is?
+  explain: Jo asked Lee. We still need to hear Lee’s answer.
+  examples:
+    - text: Jo [asked Lee where the key was].
+      from: constructed
+  play: Imagine you are Lee. Give a helpful answer, then a puzzled one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

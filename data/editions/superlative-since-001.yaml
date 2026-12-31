@@ -1,0 +1,39 @@
+id: superlative-since-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The biggest crowd since the hall opened
+  summary: A record can have a starting point.
+  body: We’re comparing crowds from the opening of the hall up to now. A bigger crowd at the old hall years before
+    would leave this record intact. A bigger crowd here last week would change the story.
+  examples:
+    - text: This is [the biggest crowd since the hall opened].
+      from: entry
+    - text: This is [the biggest crowd this week].
+      from: constructed
+teacher:
+  summary: Find the time span before checking a record claim.
+  explain: The <i>since</i> clause supplies an earlier boundary. In the second example the calendar supplies a shorter
+    window if the hall has been open for years. Ask which earlier crowds count in each case.
+  examples:
+    - text: This is [the biggest crowd since the hall opened].
+      from: entry
+  contrasts:
+    - text: This is [the biggest crowd this week].
+      from: constructed
+  activity: Draw a timeline with the opening day and three concerts. Place a larger crowd before the opening, then
+    move it inside the interval and retest the claim.
+child:
+  hook: How far back does the record go?
+  explain: Start on the day the hall opened. Think of all the crowds from then until now. Today’s crowd is the biggest
+    in that stretch of time.
+  examples:
+    - text: This is [the biggest crowd since the hall opened].
+      from: entry
+  play: Make a weather chart and point to the warmest day since your chart began.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

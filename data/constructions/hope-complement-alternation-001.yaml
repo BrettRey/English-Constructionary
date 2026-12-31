@@ -1,0 +1,70 @@
+id: hope-complement-alternation-001
+name: Hoping for something, hoping that something happens and hoping to act
+pattern: <i>Hope</i> + PP headed by <i>for</i> with an NP complement, finite declarative content clause, or
+  to-infinitival with subject control.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a desired outcome by naming it, stating a proposition or describing what the person
+      who hopes would do or experience.
+    details: In <i>I hope for a visit</i>, the identities of the visitor and host can depend on context. In
+      <i>I hope that Jo will visit</i>, the finite clause supplies its own subject. In <i>I hope to visit</i>,
+      the person hoping is understood to be the visitor. A finite clause can also concern a past event whose
+      outcome the speaker does not yet know.
+    examples:
+      - form: Francis [hoped for simplicity].
+        note: A noun names the desired quality.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020419.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [hope that you had a good holiday].
+        note: The holiday is already past. The subject of the subordinate clause is the addressee.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3692.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [hope to see you there]!
+        note: The writer expects to be the one doing the seeing if the hope is fulfilled.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/513C-L160.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [hope for a visit].
+        note: Constructed illustration.
+      - form: I [hope that Jo will visit].
+        note: Constructed illustration.
+      - form: I [hope to visit].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: The subject of <i>hope</i> supplies the understood subject of <i>to visit</i>.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: A finite clause can specify a different subject and locate the hoped-for situation in the past.
+  - id: factive-content-complement-001
+    relationship: related-to
+    notes: Hoping that something happened leaves open whether it happened.
+grounds:
+  - source: cobuild-s11-hope
+    locator: Three hope examples and verb list
+    relation: discusses
+    bears-on: projection
+    note: Illustrates the PP, finite clause and infinitival patterns. How the participants line up in other
+      listed verbs has to be checked separately.
+kind:
+  provisional: true
+  projection:
+    target: Changing <i>I hope that Jo will visit</i> to <i>I hope to visit</i> changes the understood visitor
+      unless Jo and the speaker are the same person. The PP alone can leave the visitor unidentified.
+    evidence: The three OANC examples show different complements, including a past event in the finite variant.
+      The visit series is constructed to test the interpretation of the subject.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

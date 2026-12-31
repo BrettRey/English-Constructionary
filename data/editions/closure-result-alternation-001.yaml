@@ -1,0 +1,40 @@
+id: closure-result-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The door slammed shut
+  summary: The door ends up shut whether or not you say what moved it.
+  body: You hear a bang. The first sentence tells you what happened to the door. The second also tells you why it
+    moved. It could have been the wind all along.
+  examples:
+    - text: '[The door slammed shut].'
+      from: entry
+    - text: '[The wind slammed the door shut].'
+      from: entry
+  try: Put a person in place of the wind. Which word tells you the state of the door afterward?
+teacher:
+  summary: Keep the resulting state attached to the participant that moves.
+  explain: The adjective describes the door in both examples. The door is subject in the first and object in the
+    second. No passive marking is needed in the first version. Omitting the cause leaves its identity open.
+  examples:
+    - text: '[The door slammed shut].'
+      from: entry
+  contrasts:
+    - text: '[The wind slammed the door shut].'
+      from: entry
+  activity: Place a label marked <i>shut</i> beside the noun it describes. Now add a cause at the front and rebuild
+    the sentence, checking the label.
+child:
+  hook: What made the door slam?
+  explain: We know the door ended up shut. We have to hear more to find out whether someone pushed it or the wind
+    blew it shut.
+  examples:
+    - text: '[The door slammed shut].'
+      from: entry
+  play: Make a bang with your hands. Tell a story about a door, then tell it again and add who closed it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

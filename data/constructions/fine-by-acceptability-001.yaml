@@ -1,0 +1,50 @@
+id: fine-by-acceptability-001
+name: Acceptance with <i>fine by me</i>
+pattern: Predicative AdjP[<i>fine</i>, <i>okay</i> or <i>all right</i> + PP[<i>by</i> + NP identifying the judge]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a situation or proposal as acceptable to the person identified after <i>by</i>.
+    details: The judgment can amount to a lack of objection. In <i>That’s fine by me</i> the speaker can agree to
+      another person’s suggestion without expressing a preference for it. Compare <i>The report will be fine by
+      Friday</i>, where a deadline is relevant.
+    examples:
+      - form: '[fine by me], but most big decisions in modern history have been taken without reference to Parliament'
+        note: The speaker immediately qualifies the importance of his own assent.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4045.txt
+            relation: attests
+            bears-on: attestation
+      - form: sleeping late in the mornings and things is just [fine by me]
+        note: A speaker gives a personal judgment about an activity.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/30/sw3099-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Friday is [fine by me], though I’d prefer Saturday.
+        note: Constructed illustration.
+      - form: Friday is [fine by Jo].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: in-genitive-viewpoint-001
+    relationship: related-to
+    notes: <i>In my view</i> can attribute any judgment to the speaker. <i>Fine by me</i> specifically signals acceptance.
+kind:
+  provisional: true
+  projection:
+    target: Assent can coexist with a stated preference for an alternative. Changing the pronoun changes whose consent
+      or tolerance is reported.
+    evidence: COBUILD identifies the person after <i>by</i> as the judge. Both OANC examples use <i>me</i>. The
+      alternative preference and third-person substitution are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-fine-by
+    locator: Fine group, account of the judge after by and adjective list
+    relation: discusses
+    bears-on: projection

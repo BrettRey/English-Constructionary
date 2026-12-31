@@ -1,0 +1,40 @@
+id: choose-between-from-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Choose between two menus or choose from them?
+  summary: You might be picking a menu or picking a dish.
+  body: The first choice might be the lunch menu or the dinner menu. For the second, <i>tomato soup</i> could
+    be a perfectly good answer. A single menu can offer plenty to choose from.
+  examples:
+    - text: We can [choose between two menus].
+      from: entry
+    - text: We can [choose from two menus].
+      from: entry
+teacher:
+  summary: You might be picking a menu or picking a dish.
+  explain: With <i>between</i>, the alternatives themselves are prominent. With <i>from</i>, the menus can provide
+    a pool of dishes. A list can follow either expression. Avoid a rule based solely on the number of options.
+  examples:
+    - text: We can [choose between two menus].
+      from: entry
+  contrasts:
+    - text: We can [choose from two menus].
+      from: entry
+  activity: Give each pair two menus. Ask what they chose and let the class work backwards from answers such
+    as <i>the lunch menu</i> and <i>the fruit salad</i>.
+child:
+  hook: Are you picking the menu or the soup?
+  explain: You could point to a whole menu and say you want that one. You could also open both menus and choose
+    a dish.
+  examples:
+    - text: We can [choose between two menus].
+      from: entry
+  play: Draw two menus for a café. Ask a friend to choose between them. Then let the friend choose a snack from
+    both menus.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

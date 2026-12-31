@@ -1,0 +1,39 @@
+id: qualify-infinitival-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who qualified for the final?
+  summary: A score can earn Jo a place. Jo still gets to decide whether to take it.
+  body: Jo could enter the final in both examples. The second tells us what earned Jo the chance. The score is the
+    reason Jo can enter, and Jo is the person who can do it.
+  examples:
+    - text: '[Jo qualified to enter the final].'
+      from: entry
+    - text: '[That score qualified Jo to enter the final].'
+      from: entry
+  try: Add <i>but Jo chose to stay home</i>. Does either sentence tell you that Jo competed in the final?
+teacher:
+  summary: Track the prospective participant in the infinitival.
+  explain: The subject of <i>qualified</i> identifies the prospective entrant in the first example. In the second,
+    the score is subject and Jo is object. Neither example asserts that Jo entered.
+  examples:
+    - text: '[Jo qualified to enter the final].'
+      from: entry
+  contrasts:
+    - text: '[That score qualified Jo to enter the final].'
+      from: entry
+  activity: Use a club rule and a qualifying score. Ask students to report eligibility twice, first naming the person
+    and then naming the score as subject.
+child:
+  hook: Can the score enter the race?
+  explain: Jo can enter the final. The score is what made it possible. Jo might decide to run or to sit it out.
+  examples:
+    - text: '[Jo qualified to enter the final].'
+      from: entry
+  play: Invent a score that lets a player join a final. Tell the story with the player first, then the score first.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

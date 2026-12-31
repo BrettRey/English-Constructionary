@@ -1,0 +1,60 @@
+id: under-process-001
+name: Work in progress with <i>under construction</i> and <i>under development</i>
+pattern: <i>Under</i> + bare process noun such as <i>construction</i>, <i>development</i> or <i>repair</i> describing
+  the thing being worked on.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an object or project as being built, developed or repaired.
+    details: The item described corresponds to what someone is working on. The workers can remain unidentified.
+      The expression can follow <i>be</i> or modify a noun. It leaves the time of completion open. Expressions
+      such as <i>under pressure</i> and a physical position <i>under the bridge</i> need separate interpretations.
+    examples:
+      - form: a small marina that is [under construction].
+        note: The marina is being built.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Shots of the Flatiron Building [under construction]
+        note: The phrase accompanies the building’s name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3472.txt
+            relation: attests
+            bears-on: attestation
+      - form: An equivalent presentation for intron conservation data is [under development].
+        note: The work need not be physical building.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2105-3-2.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bridge is [under construction].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: be-passive-001
+    relationship: related-to
+    notes: <i>The bridge is being built</i> describes similar work using a progressive passive with a verb. <i>Construction</i>
+      here is a noun.
+  - id: progressive-ing-001
+    relationship: related-to
+    notes: The ongoing reading can arise without a gerund-participle in the expression itself.
+kind:
+  provisional: true
+  projection:
+    target: A bridge described as <i>under construction</i> can be the object in <i>Workers are building the bridge</i>
+      even when the original report names no workers.
+    evidence: COBUILD lists the three process nouns. OANC examples show construction and development. The active
+      paraphrase tests the role of the item described.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-under-construction
+    locator: under N, construction group, work on an entity
+    relation: discusses
+    bears-on: projection

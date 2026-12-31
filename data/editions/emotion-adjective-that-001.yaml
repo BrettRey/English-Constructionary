@@ -1,0 +1,39 @@
+id: emotion-adjective-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I’m glad you called
+  summary: You can say how you feel about something someone else did.
+  body: The speaker takes the call for granted. The news is that the call was welcome. In <i>I’m sure you called</i>,
+    the speaker tells us how confident they are about the call.
+  examples:
+    - text: I’m [glad you called].
+      from: entry
+    - text: I’m [sure you called].
+      from: constructed
+teacher:
+  summary: Identify the person reacting and the person acting.
+  explain: <i>I</i> identifies who feels glad and <i>you</i> identifies who called. Try inserting <i>that</i> before
+    <i>you</i>. The call is still presented as something that happened. The comparison with <i>sure</i> shifts the
+    focus to confidence.
+  examples:
+    - text: I’m [glad you called].
+      from: entry
+  contrasts:
+    - text: I’m [sure you called].
+      from: constructed
+  activity: Give pairs a piece of good news. One person reports the news and the other responds with <i>I’m pleased
+    that</i>. Swap roles and try dropping <i>that</i>.
+child:
+  hook: Who made the call?
+  explain: You called. I’m happy about it. I can tell you both things in one short sentence.
+  examples:
+    - text: I’m [glad you called].
+      from: entry
+  play: Pretend a friend came to your game. Start your thanks with <i>I’m glad you</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

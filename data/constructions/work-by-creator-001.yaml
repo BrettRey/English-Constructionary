@@ -1,0 +1,53 @@
+id: work-by-creator-001
+name: Attributing a work with <i>a poem by X</i>
+pattern: Nom[noun denoting a work + PP[by + creator NP]]
+type: mixed
+meanings:
+  '1':
+    definition: Credits a person or group with creating the named work.
+    details: >-
+      In <i>a portrait of Jo by Lee</i>, Lee painted or drew the portrait and Jo appears in it. The work can
+      exist independently of the act of making it. This attribution can accompany a separate expression
+      identifying the subject. A genitive in <i>Lee’s portrait</i> allows a wider range of relations,
+      including ownership.
+    examples:
+      - form: a new [poem by Seamus Heaney].
+        note: The named person wrote the poem.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2162.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[paintings by Thomas Cole and Frederic Remington].'
+        note: The plural can group works by different painters without implying joint production.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1629.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: event-noun-by-agent-001
+    relationship: related-to
+  - id: genitive-s-001
+    relationship: related-to
+  - id: nom-001
+    relationship: related-to
+grounds:
+  - source: cobuild-s5-by
+    locator: N by n, Written works or works of art
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>a portrait of Jo by Lee</i>, changing only the name after <i>of</i> changes the sitter. Changing
+      the name after <i>by</i> changes the attribution.
+    evidence: >-
+      COBUILD and the corpus exemplify works across media. The portrait contrast is constructed. Whether
+      attribution needs a separate syntactic analysis remains open.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

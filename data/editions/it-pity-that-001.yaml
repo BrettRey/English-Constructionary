@@ -1,0 +1,41 @@
+id: it-pity-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s a shame the ferry has left
+  summary: You can wish something had gone differently without blaming anyone.
+  body: The ferry left exactly on time. We’re sorry we missed it. The crew did nothing wrong, yet we can still
+    say it’s a shame.
+  examples:
+    - text: '[It’s a shame that the ferry has left].'
+      from: constructed
+    - text: '[It’s a great pity that we missed it].'
+      from: constructed
+      note: The adjective <i>great</i> strengthens the regret.
+teacher:
+  summary: Separate an assessment of a situation from an accusation.
+  explain: The content clause gives the situation and the noun phrase evaluates it. Dummy <i>it</i> introduces
+    the assessment. The ferry can be perfectly punctual and the passengers disappointed.
+  examples:
+    - text: '[It’s a shame that the ferry has left].'
+      from: constructed
+  contrasts:
+    - text: '[It’s a great pity that we missed it].'
+      from: constructed
+      note: The adjective <i>great</i> strengthens the regret.
+  activity: Invite partners to agree about a cancelled event but disagree about whether it’s a pity. Ask what
+    changed between their accounts.
+child:
+  hook: Did anyone do anything wrong?
+  explain: We got to the dock too late. The boat left on time. We can be sad about missing it even when nobody
+    made a mistake.
+  examples:
+    - text: '[It’s a shame that we missed the boat].'
+      from: constructed
+  play: Name something you wish had gone differently. Start with <i>It’s a pity that</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

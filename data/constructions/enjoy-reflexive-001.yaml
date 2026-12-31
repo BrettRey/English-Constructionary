@@ -1,0 +1,45 @@
+id: enjoy-reflexive-001
+name: Having a good time with <i>enjoy oneself</i>
+pattern: <i>enjoy</i> + a reflexive pronoun referring to the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Describes having a good time on the occasion in question.
+    details: The reflexive varies with the subject. In <i>We enjoyed ourselves at the concert</i> the concert supplies
+      the occasion. In <i>We enjoyed the concert</i> it is the object of enjoyment. The first can be true even if
+      the music was disappointing.
+    examples:
+      - form: the ability to [enjoy themselves].
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/IntroEdinburgh.txt
+            relation: attests
+            bears-on: attestation
+      - form: I think everyone will [enjoy themselves].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_2.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: np-pron-reflexive-001
+    relationship: related-to
+    notes: The choice of pronoun tracks the participant having the experience.
+grounds:
+  - source: cobuild-s0-v-pron-refl
+    locator: V pron-refl
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: The speaker can identify the occasion in a separate phrase or leave it to context without naming an activity
+      as object.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

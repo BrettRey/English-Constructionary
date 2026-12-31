@@ -1,0 +1,51 @@
+id: afraid-for-welfare-001
+name: Concern for someone with <i>afraid for</i> or <i>concerned for</i>
+pattern: AdjP[adjective of anxiety + PP[<i>for</i> + NP naming a person, thing or interest at risk]]
+type: mixed
+meanings:
+  '1':
+    definition: Expresses worry about what may happen to the person or thing named after <i>for</i>.
+    details: The feared outcome can remain implicit. The object of concern can be a person or an interest such as
+      that person’s safety. In <i>afraid of the dog</i> the dog can be the source of fear. In <i>afraid for the
+      dog</i> the dog may itself be in danger.
+    examples:
+      - form: he could get out and wander down the street and i was [afraid for his safety]
+        note: The speaker identifies what might be jeopardized.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/35/sw3566-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: While they are [concerned for Korea], and send money back to relatives there
+        note: The object of concern is a country.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_486.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m [afraid for the dog].
+        note: Constructed illustration.
+      - form: I’m [afraid of the dog].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: The whole adjective phrase attributes a state to the person who worries. The person at risk can be someone
+      else.
+kind:
+  provisional: true
+  projection:
+    target: With <i>afraid</i> held fixed, changing <i>for</i> to <i>of</i> can switch the interpretation of the
+      same participant from threatened to threatening.
+    evidence: COBUILD describes the welfare use. OANC supplies a safety concern and a concern about a country. The
+      dog contrast tests the direction of fear.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-afraid-for
+    locator: Afraid group, welfare interpretation and adjective list
+    relation: discusses
+    bears-on: projection

@@ -1,0 +1,40 @@
+id: in-colour-clothing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The woman in blue
+  summary: A colour can tell you what someone is wearing without naming the clothes.
+  body: Imagine a crowd in a station. A blue coat might be enough to pick out the woman. A blue dress could do the
+    job too. Now look at the names in blue on a sign. Here the colour could be the colour of the ink.
+  examples:
+    - text: The [woman in blue] waved.
+      from: entry
+    - text: The [woman in a blue coat] waved.
+      from: constructed
+teacher:
+  summary: A colour can tell you what someone is wearing without naming the clothes.
+  explain: In <i>in blue</i> the colour word is a noun with no overt determiner. The clothing reading depends on the
+    setting. In a picture, the colour might describe how the figure was drawn.
+  examples:
+    - text: The [woman in blue] waved.
+      from: entry
+  contrasts:
+    - text: The [woman in a blue coat] waved.
+      from: constructed
+      note: The adjective <i>blue</i> describes a particular garment.
+  activity: Show pictures of two people, one in a blue coat and one in a blue dress. Ask which description could fit
+    either person and which singles one out.
+child:
+  hook: Can you find the woman in blue?
+  explain: Look for someone wearing blue. It could be a blue hat or a blue coat. You can use the colour without knowing
+    the name of the clothes.
+  examples:
+    - text: The [woman in blue] waved.
+      from: entry
+  play: Draw a crowd in bright colours. Ask a friend to find the person in green.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

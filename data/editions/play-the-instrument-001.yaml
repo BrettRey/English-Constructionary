@@ -1,0 +1,38 @@
+id: play-the-instrument-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: They both play the violin
+  summary: You can name a musical skill without pointing to a particular instrument.
+  body: The sisters might live in different towns and own different violins. A story about a repair in an attic
+    makes it easier to picture a particular violin.
+  examples:
+    - text: Both sisters [play the violin]. Each has her own.
+      from: entry
+    - text: Both sisters repaired the violin in the attic.
+      from: constructed
+teacher:
+  summary: Identifies an instrument someone plays without requiring the listener to identify an individual instrument.
+  explain: Ask whether the sisters have to share an instrument. A definite singular NP can identify the type in
+    a skill description. With an instrument already in view, even <i>play</i> can refer to that particular one.
+  examples:
+    - text: Both sisters [play the violin]. Each has her own.
+      from: entry
+  contrasts:
+    - text: Both sisters repaired the violin in the attic.
+      from: constructed
+  activity: Put the musicians in different cities. Then put them in a room with a violin and a cello. Ask what
+    <i>play the violin</i> could mean in each scene.
+child:
+  hook: Do they share a violin?
+  explain: The sisters can play the same kind of instrument while each plays her very own violin.
+  examples:
+    - text: Both sisters [play the violin]. Each has her own.
+      from: entry
+  play: Invent a band with two guitar players. Say what they both play and draw each person’s guitar.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

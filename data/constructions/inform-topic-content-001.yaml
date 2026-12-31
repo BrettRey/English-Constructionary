@@ -1,0 +1,54 @@
+id: inform-topic-content-001
+name: Naming the topic or reporting the message with <i>inform</i>
+pattern: VP[inform + Od:NP + (PP[about + NP] or declarative content clause with that)]
+type: mixed
+meanings:
+  '1':
+    definition: Keeps the addressee as object while identifying a topic with <i>about</i> or spelling out a
+      message in a clause.
+    details: A mention of the subject matter can leave several different messages possible. The content clause
+      gives a proposition. A sufficiently detailed NP after <i>about</i> can also convey a specific fact, as
+      in <i>about the cancellation of the race</i>.
+    examples:
+      - form: '[inform you about times and reservations]'
+        note: The topic phrase lists areas of information without giving a timetable.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToMalaysia.txt
+            relation: attests
+            bears-on: attestation
+      - form: a sign [informed me that the 8:30 ferry had already left]
+        note: The clause supplies the information conveyed by the sign.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3557.txt
+            relation: attests
+            bears-on: attestation
+      - form: The club [informed us about the race].
+        note: Constructed illustration.
+      - form: The club [informed us that the race was off].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: inform-person-of-content-001
+    relationship: related-to
+    notes: An <i>of</i> phrase can also identify the news.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The second variant states what the addressee is told.
+grounds:
+  - source: cobuild-s12-inform
+    locator: V n about n; V n that, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With a broad topic NP the reporter can leave the news unspecified. The same addressee can occur
+      with either complement.
+    evidence: COBUILD pairs both forms with <i>inform</i>. The travel and ferry examples illustrate the difference
+      in specificity. The constructed pair holds sender and addressee constant.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

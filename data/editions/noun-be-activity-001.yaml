@@ -1,0 +1,41 @@
+id: noun-be-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Her job was writing letters
+  summary: The same ending can tell you about a job or about what someone was doing at a particular moment.
+  body: Jo could have a job writing letters and still be asleep at noon. If you saw her writing a letter at noon,
+    you’d have a different story to tell about that moment.
+  examples:
+    - text: '[Her job was writing letters].'
+      from: constructed
+    - text: At noon [she was writing letters].
+      from: constructed
+      note: The time phrase helps locate the writing in progress.
+teacher:
+  summary: Compare specification of a job with the progressive.
+  explain: Ask what the job consisted of and what Jo was doing at noon. A noun such as <i>job</i> is a clue to
+    the first reading, but <i>The job was becoming difficult</i> describes an ongoing change.
+  examples:
+    - text: '[Her job was writing letters].'
+      from: constructed
+  contrasts:
+    - text: At noon [she was writing letters].
+      from: constructed
+      note: The time phrase helps locate the writing in progress.
+  activity: Choose one activity. Answer <i>What was the hard part?</i> and then <i>What were they doing?</i> using
+    the same activity.
+child:
+  hook: Can a letter writer take a nap?
+  explain: Jo’s job is writing letters. She can still be asleep at noon. Her job tells you what work she does,
+    even on a day off.
+  examples:
+    - text: '[Her job was writing letters].'
+      from: constructed
+  play: Give a puppet a hobby. Say what its hobby is and then say what it’s doing right now.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,61 @@
+id: out-of-motive-001
+name: Motive with <i>out of curiosity</i> or <i>out of fear</i>
+pattern: Adjunct <i>out of</i> + NP naming a feeling, attitude or other motive.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a motive for acting or refraining from action.
+    details: The phrase can supply a reason before or after the description of the act. In <i>Out of concern for
+      Jo, Sam called</i>, Sam has the concern and Jo is its object. The interpretation depends on how the phrase
+      relates to the predicate. In <i>Sam fell out of love</i> the feeling is a state left behind.
+    examples:
+      - form: '[out of curiosity], I picked up some exercise videos'
+        note: The motive precedes the act.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_55898.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[out of concern for the less fortunate]'
+        note: The phrase explains support for a policy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3696.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[out of fear of losing access to Chinese markets].'
+        note: The feared outcome is specified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_444.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam asked [out of curiosity].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: out-of-supply-001
+    relationship: related-to
+    notes: A speaker acting out of fear can still feel afraid. Being out of fuel describes a depleted resource.
+  - id: to-genitive-reaction-001
+    relationship: related-to
+    notes: A motive can explain the action. A reaction can instead be prompted by it.
+  - id: source-complement-001
+    relationship: related-to
+    notes: A place after <i>out of</i> can give a physical point of departure. A motive answers a why-question.
+kind:
+  provisional: true
+  projection:
+    target: The person acting out of concern for someone else can be different from the person identified after
+      <i>for</i>.
+    evidence: COBUILD identifies a motive use beyond particular fixed phrases. The examples name several motives.
+      The constructed comparison separates the concerned person from the focus of concern.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-out-curiosity
+    locator: out of N, curiosity group, discussion of motives and feelings
+    relation: discusses
+    bears-on: projection

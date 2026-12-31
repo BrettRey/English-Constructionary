@@ -1,0 +1,56 @@
+id: accustomed-to-familiarity-001
+name: Familiarity with <i>be used to</i> and <i>be accustomed to</i>
+pattern: AdjP[<i>used</i> or <i>accustomed</i> + PP[<i>to</i> + NP or gerund-participial clause]] after <i>be</i>
+  or <i>get</i>
+type: mixed
+meanings:
+  '1':
+    definition: Presents a situation as familiar through experience or describes a change towards that state.
+    details: In <i>We are used to walking</i>, <i>to</i> is a preposition and the activity can be replaced by an
+      NP such as <i>the walk</i>. <i>Get used to</i> profiles the change. Compare <i>We used to walk</i>, where
+      the plain form belongs to a construction about the past.
+    examples:
+      - form: We're so [accustomed to spin] that common sense sounds like treason.
+        note: The complement of the preposition is a noun phrase.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_82.txt
+            relation: attests
+            bears-on: attestation
+      - form: people have got [used to thinking about what their own outfits "say."]
+        note: The speaker describes people becoming familiar with considering what their clothes convey.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28432.txt
+            relation: attests
+            bears-on: attestation
+      - form: We are [used to walking to school].
+        note: Constructed illustration.
+      - form: We [used to walk] to school.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: habitual-used-to-001
+    relationship: related-to
+    notes: <i>We used to walk</i> locates a habit in the past. <i>We are used to walking</i> describes familiarity
+      and can hold now.
+  - id: comfort-adjective-ing-001
+    relationship: related-to
+    notes: <i>Comfortable walking</i> can describe ease directly. Familiarity with an activity may coexist with
+      discomfort.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can be used to doing something now. With the habitual construction and the plain form, the
+      speaker presents the habit as belonging to a past period.
+    evidence: COBUILD lists both adjectives and both complement forms. The two OANC examples illustrate an existing
+      state and a transition. The commuting contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-accustomed-to
+    locator: Accustomed group, adjective list and discussion of clauses after to
+    relation: discusses
+    bears-on: projection

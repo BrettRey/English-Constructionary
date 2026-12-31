@@ -1,0 +1,58 @@
+id: on-request-availability-001
+name: Conditional supply with <i>on request</i>
+pattern: <i>On request</i> accompanying an expression of availability, provision or service.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies asking as the step that can secure a particular item or service.
+    details: A notice can offer something <i>on request</i> before anyone has asked. With <i>only</i>, requesting
+      can be a necessary condition while further conditions remain. This entry isolates that use from reports
+      of an event immediately following another, such as <i>on arrival</i>.
+    examples:
+      - form: This software is available [on request].
+        note: The condition concerns access to software.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2202-3-5.txt
+            relation: attests
+            bears-on: attestation
+      - form: A fuller description of the analysis is available [on request].
+        note: The reader can ask for further details.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2458-3-20.txt
+            relation: attests
+            bears-on: attestation
+      - form: interviews for television news programs are done only [on request] and only when GAO deems them
+          appropriate
+        note: A further condition is explicitly added.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d01145g.txt
+            relation: attests
+            bears-on: attestation
+      - form: Large-print copies are available [on request].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: at-request-instigation-001
+    relationship: related-to
+    notes: An action at Jo’s request can be reported after Jo asked. An offer on request can precede any request.
+  - id: only-if-restriction-001
+    relationship: related-to
+    notes: <i>Only on request</i> can express a necessary condition much like <i>only if someone asks</i>.
+kind:
+  provisional: true
+  projection:
+    target: A sign offering copies <i>on request</i> can be accurate even if nobody has ever requested a copy.
+    evidence: COBUILD groups this with actions prompting a response. The availability examples leave uptake open.
+      The interview policy explicitly sets more than one condition.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-on-request
+    locator: on N, request group, availability example and list of bare action nouns
+    relation: discusses
+    bears-on: projection

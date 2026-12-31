@@ -1,0 +1,41 @@
+id: vote-for-against-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: For or against the new playground?
+  summary: Changing a few words can put the same voter on the opposite side.
+  body: Jo could also have voted <i>in favour of</i> the playground. That means a vote for it. Saying Jo didn’t vote
+    for it leaves another possibility open. Jo might have missed the vote.
+  examples:
+    - text: Jo [voted for the new playground].
+      from: entry
+    - text: Jo [voted against the new playground].
+      from: entry
+teacher:
+  summary: Changing a few words can put the same voter on the opposite side.
+  explain: Keep the proposal fixed and replace <i>for</i> first with <i>in favour of</i>, then with <i>against</i>.
+    Separate the position taken from the outcome. In a group that permits abstentions, a negative answer to <i>Did
+    Jo vote for it?</i> leaves Jo’s actual choice open.
+  examples:
+    - text: Jo [voted for the new playground].
+      from: entry
+  contrasts:
+    - text: Jo [voted against the new playground].
+      from: entry
+  activity: Hold a vote with options to support, oppose or abstain. Ask students to report one vote in two ways and
+    distinguish a person who abstained from one who opposed the motion.
+child:
+  hook: Did Jo vote in favour of the playground?
+  explain: A vote for the playground says yes. A vote against it says no. We still need to count the other votes to
+    find out what happens.
+  examples:
+    - text: Jo [voted for the new playground].
+      from: entry
+  play: Vote for or against a new game. Ask a friend to tell the group how you voted.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

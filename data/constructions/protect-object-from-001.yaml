@@ -1,0 +1,54 @@
+id: protect-object-from-001
+name: Protection with <i>protect</i> or <i>shield X from Y</i>
+pattern: VP[protect or shield + Od:NP denoting protected entity + PP[from + NP denoting threat or exposure]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what receives protection and the source of possible harm or unwanted exposure.
+    details: The threat can be physical or abstract. In <i>The rule shields the club from criticism</i>, the club
+      is protected. In <i>The rule protects critics from the club</i>, the club is a potential threat. An attempt
+      at protection leaves its success open.
+    examples:
+      - form: '[protect the building from fire]'
+        note: A physical structure receives protection.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/China-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: a 1974 law that [shields the organizations from liability for their decisions]
+        note: A legal consequence is held at bay.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3410.txt
+            relation: attests
+            bears-on: attestation
+      - form: The fence [protects the plants from the rabbits].
+        note: Constructed illustration.
+      - form: The fence protects the rabbits from the plants.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: conceal-information-from-001
+    relationship: related-to
+    notes: After <i>hide the plans from Jo</i>, Jo lacks access. With <i>protect Jo from danger</i>, Jo is the
+      beneficiary of protection.
+  - id: prevent-from-ing-001
+    relationship: related-to
+    notes: In <i>prevent Jo from entering</i>, Jo is the prospective actor in the blocked event.
+grounds:
+  - source: cobuild-s9-protect
+    locator: V n from n, protect group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A change from physical to institutional protection can preserve the roles of the two NPs. An expression
+      of purpose need not guarantee success.
+    evidence: The corpus illustrates fire and legal liability as distinct threats. The interpretation of a failed
+      attempt can be tested by adding a report of damage.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

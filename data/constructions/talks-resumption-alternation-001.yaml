@@ -1,0 +1,72 @@
+id: talks-resumption-alternation-001
+name: Talks resume and the two sides resume talks
+pattern: Talks or negotiations as subject + resume or begin, alternating with parties as subject + same verb + talks
+  or negotiations as object, optionally with a partner phrase.
+type: mixed
+meanings:
+  '1':
+    definition: Reports a stage in a negotiation by foregrounding the event or identifying the people responsible
+      for starting or restarting it.
+    details: In <i>Talks resumed</i>, there is no need to specify a participant. <i>The two sides resumed talks</i>
+      names the negotiators jointly. <i>The union resumed talks with management</i> names one side in the subject
+      and the other after <i>with</i>. Resumption presupposes an earlier phase and leaves eventual agreement open.
+    examples:
+      - form: '[Talks will resume] April 13.'
+        note: A date is given without naming a negotiator.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23059.txt
+            relation: attests
+            bears-on: attestation
+      - form: Presidents Clinton and Jiang Zemin instructed their negotiators to [resume talks] on China's entry
+          into the WTO.
+        note: The negotiators are to restart the talks.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3592.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[resume talks with Kosovo''s Albanians].'
+        note: A negotiating partner follows <i>with</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_608.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[His negotiations with Congress begin] next week.'
+        note: A partner can also be named inside the event subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3906.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Talks resumed] on Friday.'
+        note: Constructed illustration.
+      - form: '[The union resumed talks with management] on Friday.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: reciprocal-agreement-alternation-001
+    relationship: related-to
+    notes: Reaching an agreement identifies an outcome. Resuming the talks gives no guarantee of that outcome.
+  - id: reciprocal-mixture-alternation-001
+    relationship: related-to
+    notes: The joint participants here can start an event. With <i>merge</i> the participants themselves can be
+      the things combined.
+grounds:
+  - source: cobuild-s10-ergative-reciprocal
+    locator: Chapter 8, pattern combination 2
+    relation: discusses
+    bears-on: projection
+    note: The source distinguishes an event as subject, joint parties as subject and a separately expressed partner.
+kind:
+  provisional: true
+  projection:
+    target: An account with talks as subject can retain the date while omitting both sides. An account with a party
+      as subject can separately name a partner and a topic.
+    evidence: COBUILD gives the pattern with reopening talks. OANC supplies related configurations with resume and
+      begin. The comparison using a fixed date is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

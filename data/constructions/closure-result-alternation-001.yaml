@@ -1,0 +1,67 @@
+id: closure-result-alternation-001
+name: Doors slamming shut and people slamming doors shut
+pattern: NPᵢ + manner verb such as slam or snap + result adjective, alternating with causer + same verb + object
+  NPᵢ + same adjective.
+type: mixed
+meanings:
+  '1':
+    definition: Describes an opening or closing by specifying how the movement happens and the state reached, with
+      an option to name a cause.
+    details: The adjective applies to the thing that moves. The unexpressed cause in <i>The door slammed shut</i>
+      could be a person or the wind. Nothing in that form alone requires spontaneous motion. The contrast between
+      <i>open</i> and <i>shut</i> is particularly clear in a frame allowing either outcome. The entry makes no claim
+      that every motion verb admits both variants.
+    examples:
+      - form: every time [a door slammed shut]
+        note: The door is subject and ends up shut.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2058.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[slamming a door open or shut].'
+        note: The comparison explicitly offers alternative results for an object.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4014.txt
+            relation: attests
+            bears-on: attestation
+      - form: Should we [snap it shut] or release him?
+        note: A pronoun names what would be shut.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_9140.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The door slammed shut].'
+        note: Constructed illustration.
+      - form: '[The wind slammed the door shut].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-resultative-001
+    relationship: related-to
+    notes: In the version without a direct object the adjective gives the resulting state of the subject.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: When an external cause is expressed as subject, the adjective describes the resulting state of the object.
+  - id: causative-inchoative-001
+    relationship: related-to
+    notes: Here both members of the pair retain a result adjective.
+grounds:
+  - source: cobuild-s10-closure
+    locator: Chapter 7, pattern combination 3, discussion and examples with slam and snap
+    relation: discusses
+    bears-on: projection
+    note: The result adjective persists in the forms with and without an object.
+kind:
+  provisional: true
+  projection:
+    target: Adding a cause can change the grammatical function of the door without changing what <i>shut</i> describes.
+      The cause itself need not undergo any change.
+    evidence: COBUILD discusses the adjective in both frames. OANC supplies a door as subject and object with slam.
+      The controlled wind example is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

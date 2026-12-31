@@ -1,0 +1,39 @@
+id: substitute-for-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Substitute oats for breadcrumbs
+  summary: The words after <i>for</i> tell you what to leave out.
+  body: If you make the switch, the oats go into the bowl. The breadcrumbs stay on the shelf. Start the sentence
+    with the oats and the recipe still works the same way.
+  examples:
+    - text: You can [substitute oats for breadcrumbs].
+      from: entry
+    - text: Oats can [substitute for breadcrumbs].
+      from: entry
+teacher:
+  summary: The words after <i>for</i> tell you what to leave out.
+  explain: The replacement is the object in the instruction to the cook and the subject in the version beginning
+    with <i>oats</i>. In both, <i>for</i> introduces the displaced ingredient. This test concerns these two
+    patterns with <i>for</i>.
+  examples:
+    - text: You can [substitute oats for breadcrumbs].
+      from: entry
+  contrasts:
+    - text: Oats can [substitute for breadcrumbs].
+      from: entry
+  activity: Give learners two ingredient cards and a bowl. Ask them to carry out the change, rewrite it with
+    the replacement as subject and reverse the change.
+child:
+  hook: What goes into the bowl?
+  explain: Use the oats this time. The recipe called for breadcrumbs, but you can leave them on the shelf.
+  examples:
+    - text: You can [substitute oats for breadcrumbs].
+      from: entry
+  play: Pretend a recipe says <i>Substitute apples for pears</i>. Put the right pretend fruit in the bowl.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

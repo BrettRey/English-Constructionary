@@ -1,0 +1,54 @@
+id: good-at-skill-001
+name: Skill with <i>good at</i> and <i>bad at</i>
+pattern: AdjP[Head:Adj of competence + Comp:PP[<i>at</i> + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Assesses how well someone performs in the field or activity identified after <i>at</i>.
+    details: An NP can name a field such as chess or a task such as penalty shots. A clause can name the activity
+      more precisely. In <i>good at teaching chess</i>, the assessment concerns teaching. The same person could
+      be a weak player. Compare <i>good at noon</i> in an answer about a meeting time.
+    examples:
+      - form: the English team is [bad at penalty shots]
+        note: The complement identifies a task.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1756.txt
+            relation: attests
+            bears-on: attestation
+      - form: certain companies are exceptionally [good at integrating acquisitions into their existing operations].
+        note: A gerund-participial clause supplies the activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3438.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [good at teaching chess].
+        note: Constructed illustration.
+      - form: Jo is [good at chess].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: comfort-adjective-ing-001
+    relationship: related-to
+    notes: <i>Comfortable teaching chess</i> can report ease without assessing skill. The activity follows <i>comfortable</i>
+      directly.
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: A predicative adjective phrase can ascribe competence to the subject.
+kind:
+  provisional: true
+  projection:
+    target: Substituting a clause for a field name can narrow the assessed skill to one task involving that field.
+      The same participant can be judged differently on the two tasks.
+    evidence: COBUILD documents competence adjectives with both complement forms. The OANC instances attest both.
+      The distinction between teaching and playing is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-good-at
+    locator: Good group, description, adjective list and discussion of clauses after at
+    relation: discusses
+    bears-on: projection

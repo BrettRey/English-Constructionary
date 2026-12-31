@@ -1,0 +1,39 @@
+id: good-at-skill-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Good at playing or good at teaching?
+  summary: What follows <i>at</i> tells us which skill to judge.
+  body: A chess coach may explain the game beautifully and still lose to a pupil. In <i>good at teaching chess</i>,
+    we’re judging the lessons. In <i>good at chess</i>, we might be thinking of the games the coach plays.
+  examples:
+    - text: Jo is [good at teaching chess].
+      from: entry
+    - text: Jo is [good at chess].
+      from: entry
+teacher:
+  summary: Assesses how well someone performs in the field or activity identified after <i>at</i>.
+  explain: The preposition <i>at</i> can introduce a noun phrase or a clause naming an activity. Ask whether a result
+    from a tournament or a report from a pupil would be better evidence for each claim. In <i>I’m good at noon</i>,
+    a speaker discussing a meeting could be saying when they are available.
+  examples:
+    - text: Jo is [good at teaching chess].
+      from: entry
+  contrasts:
+    - text: Jo is [good at chess].
+      from: entry
+  activity: Give learners a subject such as music. Ask them to name several skills within it and describe a person
+    who is good at one and bad at another.
+child:
+  hook: Could you beat your chess teacher?
+  explain: Your teacher might be good at helping you learn chess. You might still beat your teacher in a game.
+  examples:
+    - text: Jo is [good at teaching chess].
+      from: entry
+  play: Pick a game. Tell someone a part you’re good at and a part you’d like to practise.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

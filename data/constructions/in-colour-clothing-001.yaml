@@ -1,0 +1,52 @@
+id: in-colour-clothing-001
+name: Clothing identified by colour with <i>in black</i>
+pattern: Person description with in + bare colour noun, including after dressed
+type: mixed
+meanings:
+  '1':
+    definition: Identifies someone by the colour of their clothing without naming a garment.
+    details: In <i>the woman in blue</i> the colour can identify clothing even though there is no noun such as <i>coat</i>.
+      Nothing specifies which garment is blue. In <i>the names in blue</i> the colour can instead identify the ink.
+      A picture or other context can also make the colour of a person’s depiction relevant. The clothing interpretation
+      relies on the person and setting.
+    examples:
+      - form: Women [dressed in black] chat outside their houses
+        note: The colour identifies what the women wear.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: the [man in black]
+        note: No garment is named in the description.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: The [woman in blue] waved.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: np-bare-001
+    relationship: related-to
+    notes: The colour noun has no overt determiner in this use.
+  - id: nom-adjp-mod-001
+    relationship: related-to
+    notes: In <i>the woman in a blue coat</i>, the adjective modifies the overt noun <i>coat</i>.
+grounds:
+  - source: cobuild-s3-colour-noun
+    locator: Noun uses, bare colour nouns, opening paragraph and clothing illustration
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A listener can use the colour to identify a wearer without knowing the kind of garment. Replacing the
+      person with written words favours another interpretation.
+    evidence: COBUILD illustrates the bare colour noun in clothing contexts. OANC shows it with and without <i>dressed</i>.
+      The proposed contribution beyond the general uses of <i>in</i> remains open.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: talks-resumption-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Talks resumed on Friday
+  summary: You can say when people started talking again before you know who was there.
+  body: Friday was the day the talks started up again. The second version tells us who was talking to whom. Neither
+    version tells us whether they reached a deal.
+  examples:
+    - text: '[Talks resumed] on Friday.'
+      from: entry
+    - text: '[The union resumed talks with management] on Friday.'
+      from: entry
+  try: Start with <i>The union and management</i> and end with the same day.
+teacher:
+  summary: Track an event NP across subject and object positions.
+  explain: In the first example the event is subject. In the second it is object and a negotiating party is subject.
+    Both parties can also share the subject. Compare <i>began</i> with <i>resumed</i> to bring out the earlier phase
+    implied by resumption.
+  examples:
+    - text: '[Talks resumed] on Friday.'
+      from: entry
+  contrasts:
+    - text: '[The union resumed talks with management] on Friday.'
+      from: entry
+  activity: Write a bulletin giving just a date for renewed talks. Add the parties in a second bulletin. Ask what
+    news is still missing about the outcome.
+child:
+  hook: Did they reach a deal?
+  explain: We know people started talking again on Friday. We still have to wait to hear whether they agreed.
+  examples:
+    - text: '[Talks resumed] on Friday.'
+      from: entry
+  play: Make two groups pause a discussion. Announce that talks have resumed, then name the two groups.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,38 @@
+id: so-adjective-as-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: So small as to be unreadable
+  summary: What happened as a result can tell you how small something was.
+  body: Tiny print can defeat a reader. The first sentence shows how small the letters were by telling us the result.
+    In the second the reader has a goal in mind.
+  examples:
+    - text: The print was [so small as to be unreadable].
+      from: entry
+    - text: Jo moved closer [so as to read the label].
+      from: constructed
+teacher:
+  summary: Look for the adjective between <i>so</i> and <i>as</i>.
+  explain: The print is small and the print is unreadable. The second description gives a result. In the comparison
+    Jo moves closer with a purpose, whether or not she manages to read the label.
+  examples:
+    - text: The print was [so small as to be unreadable].
+      from: entry
+  contrasts:
+    - text: Jo moved closer [so as to read the label].
+      from: constructed
+  activity: Turn the first example into a sentence with <i>so small that</i>. Ask students to name the reader in the
+    new clause.
+child:
+  hook: How tiny were the letters?
+  explain: They were so small that nobody could read them. That’s what <i>so small as to be unreadable</i> tells us.
+  examples:
+    - text: The print was [so small as to be unreadable].
+      from: entry
+  play: Draw a tiny label. Ask someone to describe how hard it is to read.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

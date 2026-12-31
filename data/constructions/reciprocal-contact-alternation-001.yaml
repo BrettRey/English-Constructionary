@@ -1,0 +1,66 @@
+id: reciprocal-contact-alternation-001
+name: Contact with a joint subject or a direct object
+pattern: NP naming a pair + embrace or hug, alternating with NP naming one participant + same verb + object NP naming
+  the other.
+type: mixed
+meanings:
+  '1':
+    definition: Packages physical contact as a joint interaction or singles out a participant as initiating or giving
+      it.
+    details: In <i>Jo and Kim hugged</i> the two can be understood to hug each other. In <i>Jo hugged Kim</i> the
+      direct object names the person receiving the hug. That sentence leaves room for Kim not to hug back. A larger
+      group as subject need not imply contact between every possible pair. Metaphorical acceptance in <i>embraced
+      the plan</i> falls outside this pairing.
+    examples:
+      - form: '[the two men embraced] for the cameras.'
+        note: The two participants share subject position.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_863.txt
+            relation: attests
+            bears-on: attestation
+      - form: When we got to her house, [she hugged me] and gave me a kiss
+        note: The person receiving the hug is object.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73377.txt
+            relation: attests
+            bears-on: attestation
+      - form: After [they hugged each other]
+        note: The reciprocal pronoun makes the mutual reading explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2520.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Jo and Kim hugged] at the station.'
+        note: Constructed illustration.
+      - form: '[Jo hugged Kim] at the station.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: reciprocal-verb-alternation-001
+    relationship: related-to
+    notes: The split participant after <i>clash</i> follows <i>with</i>. In <i>Kim hugged Jo</i> the other participant
+      is a direct object.
+  - id: np-pron-reciprocal-001
+    relationship: related-to
+    notes: A reciprocal pronoun can make the interpretation overt. A joint subject can also support it without that
+      pronoun.
+grounds:
+  - source: cobuild-s10-reciprocal
+    locator: Chapter 6, pattern combination 3
+    relation: discusses
+    bears-on: projection
+    note: The combination pairs a plural subject with a transitive variant whose object names the other participant.
+kind:
+  provisional: true
+  projection:
+    target: A continuation denying a return hug can follow the transitive form more readily than the joint form
+      on its mutual reading.
+    evidence: COBUILD identifies the direct-object alternation. OANC supplies a joint embrace, directed hug and
+      overt reciprocal. The proposed no-return contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

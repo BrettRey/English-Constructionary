@@ -1,0 +1,56 @@
+id: show-person-how-to-001
+name: Teaching a Procedure with <i>show</i> or <i>teach X how to…</i>
+pattern: VP[show or teach + NP denoting learner + subordinate interrogative clause with how + to-infinitival]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a method to someone who might use it.
+    details: In <i>Lee showed Jo how to fold the map</i>, Jo is the learner. Lee might do all the folding during
+      a demonstration. The clause specifies a procedure, leaving open whether Jo actually performs it. The entry
+      covers instruction rather than requests for guidance.
+    examples:
+      - form: Just [show me how to do it]
+        note: A request for a demonstration or instructions.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4465.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[teach them how to acquire free e-mail accounts]'
+        note: The procedure concerns getting an account.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4026.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [showed Jo how to fold the map].
+        note: Constructed illustration.
+      - form: Lee told Jo to fold the map.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: The method is the issue in the subordinate interrogative.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: Compare <i>told Jo to fold it</i>, which can direct Jo to act.
+  - id: ask-person-question-clause-001
+    relationship: related-to
+    notes: In <i>asked Jo how it worked</i>, Jo is approached as a possible source of information.
+grounds:
+  - source: cobuild-s9-show
+    locator: V n wh-to-inf
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A learner can receive a demonstration without performing the action. A directive to act need not communicate
+      a method.
+    evidence: The corpus gives two verbs from the COBUILD list in teaching contexts. The difference from directing
+      someone to act is illustrated with the same learner and task.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

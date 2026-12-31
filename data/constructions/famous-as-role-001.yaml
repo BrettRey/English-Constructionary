@@ -1,0 +1,53 @@
+id: famous-as-role-001
+name: Reputation with <i>famous as</i> and <i>notorious as</i>
+pattern: AdjP[<i>famous</i> or <i>notorious</i> + PP[<i>as</i> + NP describing the same person, place or thing]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the capacity or description under which someone or something has a reputation.
+    details: In <i>famous as a singer</i> the singer is the person with the reputation. The NP need supply no individual’s
+      name. In <i>as famous as a singer</i> the singer can instead supply a standard for the degree of fame.
+    examples:
+      - form: The picturesque village of Avoca has become [famous as the setting for the BBC TV program Ballykissangel].
+        note: The village itself is the setting.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToDublin.txt
+            relation: attests
+            bears-on: attestation
+      - form: Roseanne is [notorious as the worst workplace in television]
+        note: The description after <i>as</i> conveys an unfavourable reputation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1820.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [famous as a singer].
+        note: Constructed illustration.
+      - form: Jo is [as famous as a singer].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: equative-as-as-001
+    relationship: related-to
+    notes: <i>As famous as a singer</i> can compare different people.
+  - id: known-as-alias-001
+    relationship: related-to
+    notes: An alias provides another name. A profession or role can describe what the person is known as without
+      providing a name.
+kind:
+  provisional: true
+  projection:
+    target: The subject can be identified with the role named after <i>as</i>. Adding a degree marker <i>as</i>
+      before <i>famous</i> opens a comparison in which the two need not coincide.
+    evidence: COBUILD groups this use with recognition and description. The corpus provides two reputation readings.
+      The paired sentences test the change to degree comparison.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-famous-as
+    locator: Famous group, reputation examples and adjective list
+    relation: discusses
+    bears-on: projection

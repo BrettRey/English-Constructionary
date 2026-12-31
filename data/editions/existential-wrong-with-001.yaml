@@ -1,0 +1,40 @@
+id: existential-wrong-with-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: There’s something wrong with the clock
+  summary: You can spot a problem before you can name it.
+  body: The clock is losing time. You don’t know whether the battery is weak or a part is broken. You can still tell
+    someone where the trouble lies. Change <i>something</i> to <i>nothing</i> and you can defend a choice too.
+  examples:
+    - text: '[There’s something wrong with the clock].'
+      from: entry
+    - text: '[There’s nothing wrong with taking a break].'
+      from: constructed
+teacher:
+  summary: You can spot a problem before you can name it.
+  explain: The phrase after <i>with</i> identifies what is being assessed. A noun phrase can name a faulty device.
+    A gerund-participial clause can name an activity someone might object to.
+  examples:
+    - text: '[There’s something wrong with the clock].'
+      from: entry
+  contrasts:
+    - text: '[There’s nothing wrong with taking a break].'
+      from: constructed
+      note: The speaker can dismiss an objection without advising anyone to stop work.
+  activity: Give one partner a clock showing the wrong time. Ask for a report of the problem and then a possible diagnosis.
+    Which can be given without opening the clock?
+child:
+  hook: Why are we late?
+  explain: The clock is slow. Maybe it needs a battery. Even if you don’t know the cause, you can say which thing
+    has a problem.
+  examples:
+    - text: '[There’s something wrong with the clock].'
+      from: entry
+  play: Think of a toy that won’t work. Tell a friend there’s something wrong with it and let them guess why.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

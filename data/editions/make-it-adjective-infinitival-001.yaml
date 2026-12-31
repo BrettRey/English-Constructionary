@@ -1,0 +1,40 @@
+id: make-it-adjective-infinitival-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The ramp made it easier for us to get in
+  summary: You can name what helps, who gets the help and what they can do.
+  body: The ramp helps us. We’re the ones who can reach the door. We might still decide to stay outside. A change
+    in what’s possible leaves room for a choice.
+  examples:
+    - text: The ramp [made it easier for us to reach the door].
+      from: entry
+    - text: We [found it easier to reach the door].
+      from: constructed
+teacher:
+  summary: You can name what helps, who gets the help and what they can do.
+  explain: The subject of <i>made</i> identifies the cause of the improvement. In the infinitival clause <i>us</i>
+    supplies the subject of <i>reach</i>. The statement leaves the outcome open.
+  examples:
+    - text: The ramp [made it easier for us to reach the door].
+      from: entry
+  contrasts:
+    - text: We [found it easier to reach the door].
+      from: constructed
+      note: This reports an assessment without identifying the cause.
+  activity: Replace the ramp with a heavy door and <i>easier</i> with <i>harder</i>. Ask who faces the difficulty
+    and what creates it.
+child:
+  hook: Who gets a helping hand from the ramp?
+  explain: The ramp helps us get to the door. It can help even if we decide to stay outside today.
+  examples:
+    - text: The ramp [made it easier for us to reach the door].
+      from: entry
+  play: Pick something that helps you. Say what it makes easier for you to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

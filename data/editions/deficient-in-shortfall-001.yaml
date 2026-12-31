@@ -1,0 +1,43 @@
+id: deficient-in-shortfall-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s missing from the report?
+  summary: You can describe the same gap from either end.
+  body: The report needs more detail. You can begin with the report and say what it needs. Or you can begin with detail
+    and say where it is missing.
+  examples:
+    - text: The report is [lacking in detail].
+      from: entry
+    - text: Detail is [lacking in the report].
+      from: entry
+teacher:
+  summary: Describes a shortfall by relating a missing or insufficient feature to the person or thing expected to
+    have it.
+  explain: Ask learners to paraphrase both versions with <i>The report lacks detail</i>. In the first, <i>in</i> introduces
+    what is missing. In the second it introduces the place where the gap is found. Test the pair with <i>lacking</i>
+    before considering other adjectives.
+  examples:
+    - text: The report is [lacking in detail].
+      from: entry
+  contrasts:
+    - text: Detail is [lacking in the report].
+      from: entry
+  activity: Give pairs <i>the story</i> and <i>excitement</i>. Have one learner begin with each expression and ask
+    whether both readers want a livelier story.
+child:
+  hook: What does the report need?
+  explain: You can say the report is lacking in detail. You can also say detail is lacking in the report. Both descriptions
+    tell us the report leaves something out.
+  examples:
+    - text: The report is [lacking in detail].
+      from: entry
+  play: Imagine a soup that needs salt. Try saying what is lacking, first starting with the soup and then with the
+    salt.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

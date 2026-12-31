@@ -1,0 +1,55 @@
+id: difference-between-comparands-001
+name: What is compared in <i>a difference between X and Y</i>
+pattern: Nom[difference or distinction + PP[between + plural NP or coordinated expressions]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the things or activities being compared together after the noun of contrast.
+    details: >-
+      The complement of <i>between</i> can identify the set in a single plural NP, as in <i>the two
+      situations</i>. It can also spell out the members, as in <i>taking a train and driving a car</i>. The
+      comparison can be raised without specifying how the members differ.
+    examples:
+      - form: a [difference between the two situations]
+        note: The plural NP supplies both situations.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_81.txt
+            relation: attests
+            bears-on: attestation
+      - form: a firm [distinction between working and socializing]
+        note: >-
+          The contrasted activities are named separately. The isolated forms do not settle the category of
+          each expression.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2953.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: difference-than-from-001
+    relationship: related-to
+  - id: in-contrast-to-standard-001
+    relationship: related-to
+  - id: coordination-001
+    relationship: related-to
+grounds:
+  - source: cobuild-s5-between
+    locator: N between pl-n, opening comparison example and the difference group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>the difference between paying a deposit and paying the full price</i>, the two direct objects make
+      the verbal structure of the paired expressions visible. Replacing both expressions with <i>these payment
+      options</i> retains a comparison set.
+    evidence: >-
+      COBUILD gives plural and paired activity patterns. The corpus illustrates both orders of expression. The
+      direct-object test is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

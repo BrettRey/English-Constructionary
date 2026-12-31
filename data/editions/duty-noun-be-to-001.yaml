@@ -1,0 +1,41 @@
+id: duty-noun-be-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose job is it?
+  summary: One little word can tell us who has to do the work.
+  body: We’re on the door team. The word <i>our</i> tells you we should check the doors. You still need to ask
+    us whether we’ve actually checked them.
+  examples:
+    - text: '[Our job is to check the doors].'
+      from: constructed
+    - text: '[It’s their job to check the doors].'
+      from: constructed
+      note: The responsibility has moved to a different group. Starting with <i>it</i> alone would leave it unchanged.
+teacher:
+  summary: Track who is expected to act in the infinitival.
+  explain: The genitive points to the people responsible in either order. Change <i>our job</i> to <i>our advice</i>.
+    The people giving advice need not carry it out themselves.
+  examples:
+    - text: '[Our job is to check the doors].'
+      from: constructed
+  contrasts:
+    - text: '[It’s their job to check the doors].'
+      from: constructed
+      note: The responsibility has moved to a different group. Starting with <i>it</i> alone would leave it unchanged.
+  activity: Assign three jobs to a group. Retell each assignment with introductory <i>it</i> and ask who should
+    do each action.
+child:
+  hook: Who checks the doors?
+  explain: Our team has a job. The word <i>our</i> gives away who should do it. You still have to ask whether
+    we’ve done it yet.
+  examples:
+    - text: '[Our job is to check the doors].'
+      from: constructed
+  play: Share out jobs for a picnic. Tell each helper what their job is.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

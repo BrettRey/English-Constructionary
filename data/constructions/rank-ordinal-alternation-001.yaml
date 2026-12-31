@@ -1,0 +1,64 @@
+id: rank-ordinal-alternation-001
+name: Holding or assigning a place with <i>rank</i>
+pattern: NPᵢ + rank + ordinal + comparison phrase, alternating with judge or basis of ranking + rank + NPᵢ + ordinal
+  + comparison phrase.
+type: mixed
+meanings:
+  '1':
+    definition: States the position an item occupies or identifies who or what assigns it that position.
+    details: The ordinal describes the item ranked. A phrase such as <i>among the teams</i> names the comparison
+      set. Another such as <i>in speed</i> gives the dimension. Both can occur. A transitive subject can identify
+      a judge or a result that determines the place. This is an assignment of standing and need involve no change
+      of position.
+    examples:
+      - form: '[Alaska ranks second among states in total federal spending per inhabitant]'
+        note: The states supply the set and spending per inhabitant supplies the dimension.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1890.txt
+            relation: attests
+            bears-on: attestation
+      - form: the phrase appeared 272 times in the CR database for 1999, [ranking it second among all submissions].
+        note: The object refers to the phrase. Its frequency accounts for the place assigned to it.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4258.txt
+            relation: attests
+            bears-on: attestation
+      - form: In 1992, [China ranked fourth in the Olympic-medal haul].
+        note: The subject is the country ranked.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2377.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Our team ranked second among the finalists].'
+        note: Constructed illustration.
+      - form: '[The panel ranked our team second among the finalists].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: numerative-ordinal-adjective-001
+    relationship: related-to
+    notes: The ordinal identifies a position in an ordering. Its precise function after rank is left open here.
+  - id: object-ascriptive-001
+    relationship: related-to
+    notes: The rank in the transitive version describes the object. No change of state need be involved.
+grounds:
+  - source: cobuild-s10-rank
+    locator: Chapter 7, pattern combination 6, rank
+    relation: discusses
+    bears-on: projection
+    note: The source pairs the frames with an ordinal and a following phrase. The function assigned to the ordinal
+      is left open here.
+kind:
+  provisional: true
+  projection:
+    target: In a report of the same ranking, moving the item from subject to object can preserve the ordinal and
+      the comparison set while giving an assessor subject position.
+    evidence: COBUILD identifies rank in both frames. OANC illustrates the item as subject and as object of a participial
+      ranking expression. An overt panel as judge is a constructed illustration.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

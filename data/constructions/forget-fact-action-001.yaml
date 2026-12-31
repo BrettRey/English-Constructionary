@@ -1,0 +1,53 @@
+id: forget-fact-action-001
+name: Forgetting <i>that</i> something happened or forgetting <i>to</i> do it
+pattern: VP[forget + (declarative content clause with that or to-infinitival)]
+type: mixed
+meanings:
+  '1':
+    definition: Contrasts losing sight of a fact with missing an intended action through a lapse of memory.
+    details: With <i>forgot that I had called</i>, the call is taken for granted. With <i>forgot to call</i>,
+      the call was missed on the relevant occasion. The person can still call later. A negative or hypothetical
+      context requires a fresh check of what actually happened.
+    examples:
+      - form: I plumb [forgot that the Commission would be in the final throes of the R2000-1 rate case in late October].
+        note: The speaker overlooked a scheduling fact about a future period.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Post_Rate_Comm/Gleiman_EMASpeech.txt
+            relation: attests
+            bears-on: attestation
+      - form: i [forgot to cut the article out] i was mad at myself that i didn't
+        note: Switchboard t100 (B). The following words confirm the omission.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2786-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [forgot that she had posted the letter].
+        note: Constructed illustration.
+      - form: Jo [forgot to post the letter].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: factive-content-complement-001
+    relationship: related-to
+    notes: The finite version presents its content as given.
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: The person who forgot is the one expected to act.
+grounds:
+  - source: cobuild-s12-forget
+    locator: V that; V to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: In a simple past affirmative pair, the earlier occurrence can be taken for granted with <i>that</i>
+      while the action is missed at the relevant time with <i>to</i>.
+    evidence: COBUILD illustrates the two readings. The Switchboard speaker explicitly confirms the omission.
+      The identical task across the proposed pair makes the difference testable.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

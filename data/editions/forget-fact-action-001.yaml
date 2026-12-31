@@ -1,0 +1,42 @@
+id: forget-fact-action-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did Jo post the letter?
+  summary: The words after <i>forgot</i> can tell you whether the job got done.
+  body: In the first story Jo has already posted the letter. She might be looking for it in her bag. In the other
+    story she missed the chance to post it. She can still go back later.
+  examples:
+    - text: Jo [forgot that she had posted the letter].
+      from: entry
+    - text: Jo [forgot to post the letter].
+      from: entry
+teacher:
+  summary: Contrasts losing sight of a fact with missing an intended action through a lapse of memory.
+  explain: Draw a timeline for the posting and the lapse of memory. Ask which story permits <i>She posted it later
+    that day</i> as the first posting.
+  examples:
+    - text: Jo [forgot that she had posted the letter].
+      from: entry
+  contrasts:
+    - text: Jo [forgot to post the letter].
+      from: entry
+  activity: Pick a task such as locking a door. Write a sentence with <i>forgot that</i> and another with <i>forgot
+    to</i>. Ask a partner whether the person who forgot performed the task on that occasion.
+child:
+  hook: Is the letter still in Jo’s bag?
+  explain: If Jo forgot to post it, she might still have it. If she forgot that she had posted it, she did post it.
+  examples:
+    - text: Jo [forgot that she had posted the letter].
+      from: entry
+    - text: Jo [forgot to post the letter].
+      from: entry
+  play: Imagine feeding a pet. Tell a friend how forgetting to feed it is different from forgetting that you already
+    did.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

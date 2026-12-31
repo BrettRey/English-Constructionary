@@ -1,0 +1,44 @@
+id: inquiry-into-topic-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An inquiry into the delay
+  summary: The words after <i>into</i> tell you what someone wants to find out about.
+  body: >-
+    The train arrived late. Is anyone looking into the delay? The longer version below singles out a question
+    the investigators might ask. It leaves the answer open.
+  examples:
+    - text: They opened [an inquiry into the delay].
+      from: constructed
+    - text: They opened [an inquiry into whether the train left late].
+      from: constructed
+teacher:
+  summary: The words after <i>into</i> tell you what someone wants to find out about.
+  explain: >-
+    Underline the topic in the short version. Ask how a question could narrow it. Point out the order
+    <i>whether the train left</i> in the longer version. The question is embedded in a phrase headed by a
+    noun.
+  examples:
+    - text: They opened [an inquiry into the delay].
+      from: constructed
+  contrasts:
+    - text: They opened [an inquiry into whether the train left late].
+      from: constructed
+  activity: >-
+    Give students a headline about an inquiry into a cancelled game. Ask for two different questions the
+    inquiry could address and have them fit each after <i>into whether</i>.
+child:
+  hook: What is the mystery?
+  explain: >-
+    Someone found muddy footprints. The class starts an investigation. The words after <i>into</i> tell you
+    what everyone is trying to explain.
+  examples:
+    - text: We started [an investigation into the muddy footprints].
+      from: constructed
+  play: Draw a mystery for your friend to solve. Give it a title starting with <i>An investigation into</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

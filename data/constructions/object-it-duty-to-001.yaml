@@ -1,0 +1,71 @@
+id: object-it-duty-to-001
+name: Taking responsibility with <i>think it my duty to</i> or <i>see it as my job to</i>
+pattern: Subject + <i>think</i> + <i>it</i> + NP naming a duty or role + <i>to</i>-infinitival clause, or subject
+  + <i>see</i> or <i>regard</i> + <i>it as</i> + such an NP and clause.
+type: mixed
+meanings:
+  '1':
+    definition: Reports a judgement that carrying out an action falls within someone’s responsibilities.
+    details: In <i>They saw it as their job to warn us</i>, the subject identifies whose judgement we hear. The
+      genitive identifies the people assigned the task. The two can differ, as in <i>They saw it as my job to
+      warn you</i>. The report leaves open whether anyone issued a warning. The choice of verb matters for the
+      presence of <i>as</i>.
+    examples:
+      - form: '[think it his duty to explore things that the rest of us, deep down, want to know about but wouldn''t
+          dream of investigating ourselves].'
+        note: The duty phrase follows <i>it</i> directly after <i>think</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22064.txt
+            relation: attests
+            bears-on: attestation
+      - form: we [see it as our job to select important articles].
+        note: The writers report their understanding of their own role.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0020272.txt
+            relation: attests
+            bears-on: attestation
+      - form: Landa [saw it as a sacred duty to destroy the old Mayan ways]
+        note: The duty can be characterized without an overt possessor.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cancun-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: The coach [sees it as my job to lock up].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: duty-noun-be-to-001
+    relationship: related-to
+    notes: Compare the direct statement <i>It’s our job to warn you</i> with a report of someone’s view of that
+      job.
+  - id: complement-it-extraposition-001
+    relationship: related-to
+    notes: Compare object <i>it</i> with a following assessment and a finite content clause.
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: In <i>I regard the warning as my duty</i>, a referential object names what is being assessed.
+grounds:
+  - source: cobuild-s6-v-it-det-n-to-inf
+    locator: Pattern table and opinion verbs
+    relation: discusses
+    bears-on: projection
+    note: Includes <i>think</i> among verbs followed by <i>it</i>, a noun phrase and an infinitival clause.
+  - source: cobuild-s6-v-it-as-det-n-to-inf
+    locator: Pattern table and discussion of duty
+    relation: discusses
+    bears-on: projection
+    note: Records the pattern with <i>see</i> and <i>regard</i> followed by <i>it as</i>.
+kind:
+  provisional: true
+  projection:
+    target: The extent to which verb-specific patterns with object <i>it</i> support a common interpretation of
+      responsibility.
+    evidence: The citations show a direct NP after <i>it</i> with <i>think</i> and an <i>as</i>-phrase with <i>see</i>.
+      They support a comparison of the readings while leaving the attachment of the infinitival clause open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

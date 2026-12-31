@@ -1,0 +1,38 @@
+id: one-of-superlative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: One of our fastest swimmers
+  summary: You can put someone near the top without saying who won.
+  body: Jo might hold the club record, or someone else might be faster. Calling Jo <i>one of our fastest swimmers</i>
+    leaves both possibilities open. Compare the claim that Jo is the fastest.
+  examples:
+    - text: Jo is [one of our fastest swimmers].
+      from: entry
+    - text: Jo is [our fastest swimmer].
+      from: constructed
+teacher:
+  summary: Distinguish the selected member from the group.
+  explain: The singular <i>one</i> selects a person. The plural <i>swimmers</i> names the group. Ask whether a teammate
+    could beat Jo’s best time while the first statement remains true.
+  examples:
+    - text: Jo is [one of our fastest swimmers].
+      from: entry
+  contrasts:
+    - text: Jo is [our fastest swimmer].
+      from: constructed
+  activity: Invent finishing times for a club race. Praise several swimmers with <i>one of</i>, then identify the
+    one who finished first.
+child:
+  hook: Did Jo win the race?
+  explain: Jo is one of our fastest swimmers. We know Jo is in a speedy group. Another swimmer might still come first.
+  examples:
+    - text: Jo is [one of our fastest swimmers].
+      from: entry
+  play: Choose a few of the longest pencils in a box. Hold up one and say what you chose.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

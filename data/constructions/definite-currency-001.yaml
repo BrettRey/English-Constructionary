@@ -1,0 +1,61 @@
+id: definite-currency-001
+name: A currency in <i>the dollar</i>
+pattern: Definite singular NP with a currency name in a statement about the currency as a whole.
+type: mixed
+meanings:
+  '1':
+    definition: Refers to a monetary unit as a currency whose value or status can change.
+    details: An exchange rate can change even if no particular coin or note is being discussed. Compare <i>the
+      dollar in my pocket</i>, which can identify physical money, and <i>three dollars</i>, which states an amount.
+      The context may need to identify which country’s dollar is meant.
+    examples:
+      - form: '[the dollar] has remained strong against the world''s other major currencies.'
+        note: The comparison concerns relative currency values.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3713.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the yen] was trading at 85 to a dollar.'
+        note: The subject names a currency and the rate supplies a comparison.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2652.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the euro] is more likely to become one of the great international currencies.'
+        note: The assessment concerns international status.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_12850.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The dollar] rose against the yen.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: np-def-001
+    relationship: related-to
+    notes: The definite NP identifies a currency in the relevant monetary system.
+  - id: amount-singular-agreement-001
+    relationship: related-to
+    notes: A measured sum can have singular agreement too. An amount and a currency have different roles in a
+      rate statement.
+kind:
+  provisional: true
+  projection:
+    target: The subject can be compared with another currency without identifying or counting any particular notes
+      or coins.
+    evidence: The Collins pattern and three OANC passages support a currency use. The pocket example tests the
+      separate physical reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s4-dollar
+    locator: the N, the ‘dollar’ group
+    relation: discusses
+    bears-on: projection
+    note: The group identifies currency names in the definite pattern. The distinction between a currency and
+      an individual token is the proposed lookup contrast.

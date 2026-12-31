@@ -1,0 +1,56 @@
+id: evaluative-it-ing-001
+name: Judging an activity with <i>it was nice chatting</i>
+pattern: Introductory it + be + evaluative AdjP + gerund-participial clause
+type: mixed
+meanings:
+  '1':
+    definition: Describes what an activity or experience is like, naming it after the judgement.
+    details: In <i>It’s exciting flying a kite</i>, flying the kite is exciting. The activity can also come first
+      in <i>Flying a kite is exciting</i>. Compare <i>Jo is busy flying a kite</i>, where <i>busy</i> describes Jo.
+      The final clause in the introductory pattern can describe a general experience. It need not report an activity
+      in progress at speech time.
+    examples:
+      - form: '[it was nice chatting with you]'
+        note: The speaker looks back on the conversation.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2152-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it was really exciting growing up] when when the Cowboys were really big'
+        note: The speaker recalls the excitement of growing up at a particular time.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2157-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s exciting flying a kite].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Compare <i>It’s fun to fly a kite</i>. The later expression here has the gerund-participial form.
+  - id: progressive-ing-001
+    relationship: related-to
+    notes: In <i>It’s flying</i>, the subject can be the kite and the flying can be happening now.
+  - id: it-pleasure-doing-001
+    relationship: related-to
+    notes: Compare <i>It was nice chatting</i> with <i>It was a pleasure chatting</i>. Bare <i>fun</i> in the same
+      position gives less evidence for the category.
+grounds:
+  - source: cobuild-s3-it-ing
+    locator: Pattern table and the groups of evaluative adjectives
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The judgement can survive putting the activity first, and can be offered on a day when nobody is doing
+      it.
+    evidence: COBUILD identifies the introductory pattern. Two telephone conversations illustrate assessments of past
+      experiences. The kite examples are constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,43 @@
+id: precaution-against-risk-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A precaution against losing the key
+  summary: The words after <i>against</i> name the trouble you hope to avoid.
+  body: >-
+    A bright tag might help you keep track of a key. You can call it a precaution even if the key goes
+    missing. The word tells us why you added the tag and leaves the outcome open.
+  examples:
+    - text: We added a bright tag as [a precaution against losing the key].
+      from: constructed
+    - text: We added a bright tag, but we lost the key anyway.
+      from: constructed
+teacher:
+  summary: The words after <i>against</i> name the trouble you hope to avoid.
+  explain: >-
+    Ask students to separate the action, the risk and the outcome. The first sentence names the action and the
+    risk. The second tells how things turned out. Ask whether both could be true.
+  examples:
+    - text: We added a bright tag as [a precaution against losing the key].
+      from: constructed
+  contrasts:
+    - text: We added a bright tag, but we lost the key anyway.
+      from: constructed
+  activity: >-
+    Choose a school safety measure. Write a caption using <i>a precaution against</i>. Underline the possible
+    problem, then write two different endings to the story.
+child:
+  hook: What could go wrong?
+  explain: >-
+    You put a bright tag on your key so you can find it. That’s a precaution. The words after <i>against</i>
+    tell us what you hope won’t happen.
+  examples:
+    - text: A bright tag is [a precaution against losing the key].
+      from: constructed
+  play: Choose a precious toy. Think of a precaution against losing it. Draw how it works.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

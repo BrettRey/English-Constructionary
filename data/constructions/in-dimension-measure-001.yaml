@@ -1,0 +1,59 @@
+id: in-dimension-measure-001
+name: Naming a dimension with <i>in length</i> or <i>in diameter</i>
+pattern: Measure expression + <i>in</i> + bare dimension noun such as <i>length</i>, <i>depth</i> or <i>diameter</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies which dimension the preceding measurement quantifies.
+    details: The same units can measure different properties. A disc five centimetres in diameter may be only
+      a millimetre thick. The measure may describe an object or the amount by which a dimension changes. The phrase
+      after <i>in</i> labels the dimension. It gives no unit of its own.
+    examples:
+      - form: The wheel was [250 feet in diameter] and had 36 cars.
+        note: The diameter is the measured dimension.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34172.txt
+            relation: attests
+            bears-on: attestation
+      - form: each wall measured [208 feet in length].
+        note: The dimension is named after the unit.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-9.txt
+            relation: attests
+            bears-on: attestation
+      - form: boats [less than 16 feet in length].
+        note: The measurement can be bounded rather than exact.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3516.txt
+            relation: attests
+            bears-on: attestation
+      - form: The pool is [two metres in depth].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: measure-adjective-001
+    relationship: related-to
+    notes: Compare <i>two metres in length</i> and <i>two metres long</i>. A scale adjective can do similar work.
+  - id: dimension-by-001
+    relationship: related-to
+    notes: The <i>by</i> frame can combine several measurements. Here the following noun identifies the dimension
+      of one measurement.
+kind:
+  provisional: true
+  projection:
+    target: Keeping a measure fixed and changing the dimension noun can produce different descriptions of the
+      same object without changing the unit.
+    evidence: COBUILD also illustrates a gain in height. The written examples show measurements of objects. Exchanging
+      dimensions is a proposed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-in-height
+    locator: in N, height group, discussion of an amount before in
+    relation: discusses
+    bears-on: projection

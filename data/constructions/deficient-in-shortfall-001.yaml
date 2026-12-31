@@ -1,0 +1,53 @@
+id: deficient-in-shortfall-001
+name: Missing features with <i>lacking in</i> and <i>deficient in</i>
+pattern: AdjP[<i>lacking</i> or <i>deficient</i> + PP[<i>in</i> + NP]], with two role assignments for <i>lacking</i>
+type: mixed
+meanings:
+  '1':
+    definition: Describes a shortfall by relating a missing or insufficient feature to the person or thing expected
+      to have it.
+    details: In <i>The report is lacking in detail</i>, the report needs detail. In <i>Detail is lacking in the
+      report</i>, the same shortfall is presented with the feature as subject. This reversal is illustrated for
+      <i>lacking</i>. The entry leaves open whether the two uses have the same internal analysis and whether other
+      adjectives allow the reversal.
+    examples:
+      - form: someone [deficient in the social graces and good sense departments]
+        note: The description identifies what the person is judged to lack.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21502.txt
+            relation: attests
+            bears-on: attestation
+      - form: a precision sorely [lacking in the mainstream coverage of this episode].
+        note: Precision is what the coverage lacks. The phrase after <i>in</i> identifies the coverage.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3919.txt
+            relation: attests
+            bears-on: attestation
+      - form: The report is [lacking in detail].
+        note: Constructed illustration.
+      - form: Detail is [lacking in the report].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: posthead-adjp-dependent-001
+    relationship: related-to
+    notes: In <i>precision lacking in the report</i> the adjective phrase follows the noun. Its position alone does
+      not tell us what is missing.
+kind:
+  provisional: true
+  projection:
+    target: With <i>lacking</i>, either the bearer of the shortfall or the missing feature can be introduced first.
+      The interpretation depends on which participant can plausibly supply the feature.
+    evidence: COBUILD distinguishes both directions. The two OANC examples illustrate different directions with
+      different adjectives. The report pair holds the adjective fixed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s2-lacking-in
+    locator: Lacking group, two interpretations of the phrase after in
+    relation: discusses
+    bears-on: projection

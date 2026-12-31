@@ -1,0 +1,38 @@
+id: fine-by-acceptability-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Fine by me
+  summary: You can agree to a plan without picking it as your favourite.
+  body: The group suggests Friday. Jo would prefer Saturday but can go along with Friday. Listen for the person
+    after <i>by</i> to find out who accepts the plan.
+  examples:
+    - text: Friday is [fine by me], though I’d prefer Saturday.
+      from: entry
+    - text: Friday is [fine by Jo].
+      from: entry
+teacher:
+  summary: Presents a situation or proposal as acceptable to the person identified after <i>by</i>.
+  explain: In the first example the speaker accepts Friday and prefers Saturday. In the second Jo is the judge.
+    Compare <i>The report will be fine by Friday</i>, where <i>by Friday</i> gives a time limit.
+  examples:
+    - text: Friday is [fine by me], though I’d prefer Saturday.
+      from: entry
+  contrasts:
+    - text: Friday is [fine by Jo].
+      from: entry
+  activity: Have a class choose an outing. Let one learner accept a second choice with <i>fine by me</i>. Have a
+    partner report whose consent the group has.
+child:
+  hook: Can you like Saturday better?
+  explain: Yes. If Friday works for you, you can say <i>Friday is fine by me</i> even when you’d like Saturday better.
+  examples:
+    - text: Friday is [fine by me], though I’d prefer Saturday.
+      from: entry
+  play: Let a friend choose between two games. If you’re happy to play their choice, try saying <i>Fine by me!</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

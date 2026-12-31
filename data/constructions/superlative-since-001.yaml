@@ -1,0 +1,61 @@
+id: superlative-since-001
+name: A record over a period with <i>the biggest … since</i>
+pattern: NP with definite or genitive determination, a superlative and a noun, followed by <i>since</i> + a time expression
+  or finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Sets the starting point for the period over which the extreme is claimed.
+    details: Calling a storm <i>the worst storm since the station opened</i> leaves earlier storms outside the comparison.
+      Opening the station need have no causal connection to the weather. The reference point may name an event of
+      the same kind, but that event need not be assigned a particular rank by the phrase alone.
+    examples:
+      - form: '[its lowest level since record-keeping began].'
+        note: A finite clause sets the beginning of observation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3963.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the biggest day in Flytrap since the scandal broke].'
+        note: An event in the account opens the interval.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1799.txt
+            relation: attests
+            bears-on: attestation
+      - form: Colombia suffered [its worst earthquake since 1875].
+        note: A date supplies the boundary.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_17797.txt
+            relation: attests
+            bears-on: attestation
+      - form: This is [the biggest crowd since the hall opened].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: since-time-anchor-001
+    relationship: related-to
+    notes: The earlier boundary limits a ranking here.
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: Location and time can each delimit a comparison class.
+grounds:
+  - source: cobuild-s1-since
+    locator: 'Superlative adjectives / Pattern 4: the/poss ADJ-SUPERL n since'
+    relation: discusses
+    note: Describes a superlative nominal with a following finite <i>since</i> clause. The date example is a proposed
+      extension.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Evidence of a more extreme case before the boundary can be consistent with the claim. A more extreme case
+      in the same comparison class inside the interval challenges it.
+    evidence: COBUILD describes the finite-clause pattern. OANC also illustrates a date. The extension to both shapes
+      relies on their shared time-boundary function.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

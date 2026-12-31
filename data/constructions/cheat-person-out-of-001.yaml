@@ -1,0 +1,56 @@
+id: cheat-person-out-of-001
+name: Fraudulent Loss with <i>cheat X out of Y</i>
+pattern: VP[cheat, bilk or fleece + Od:NP denoting affected party + PP[out of + NP denoting loss]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a person or group as unfairly deprived of something through deception.
+    details: In <i>They cheated Jo out of a prize</i>, Jo may never have received the prize. The loss can also
+      concern money already held. The sequence <i>out of</i> introduces what is lost. Its internal analysis is
+      left open.
+    examples:
+      - form: phone scams that [bilk the elderly out of $40 billion a year]
+        note: A published claim about losses. The amount is part of the citation, not an independently verified
+          estimate.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1191.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[cheat the federal government out of disaster money]'
+        note: The larger passage reports an alleged attempt.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1883.txt
+            relation: attests
+            bears-on: attestation
+      - form: They [cheated Jo out of a prize].
+        note: Constructed illustration.
+      - form: They talked Jo out of entering the race.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: deprivation-of-001
+    relationship: related-to
+    notes: Compare <i>rob Jo of a prize</i> with <i>cheat Jo out of a prize</i>. The latter highlights unfair
+      dealing.
+  - id: out-of-ing-causative-001
+    relationship: related-to
+    notes: In <i>talk Jo out of entering</i>, entering is what Jo is persuaded against. A lost prize names no
+      action for Jo to abandon.
+grounds:
+  - source: cobuild-s9-cheat
+    locator: V n out of n, cheat group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A prospective entitlement can fill the loss position even if the affected party never took possession
+      of it.
+    evidence: The corpus illustrates monetary loss with two verbs. The extension to an unreceived prize is illustrated
+      with a constructed contrast.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

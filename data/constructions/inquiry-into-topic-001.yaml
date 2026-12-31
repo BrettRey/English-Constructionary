@@ -1,0 +1,61 @@
+id: inquiry-into-topic-001
+name: The subject of <i>an inquiry into X</i>
+pattern: Nom[inquiry or investigation + PP[into + NP or subordinate interrogative clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the matter under examination or the question being investigated.
+    details: >-
+      In <i>an inquiry into the delay</i>, the delay is what investigators examine. A clause can make a
+      particular question explicit, as in <i>an inquiry into whether the train left late</i>. When both
+      <i>by</i> and <i>into</i> appear, the person conducting the inquiry and the matter investigated can be
+      distinguished.
+    examples:
+      - form: a renewed [inquiry into the events]
+        note: An NP identifies the matter under scrutiny.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3494.txt
+            relation: attests
+            bears-on: attestation
+      - form: their [investigation into Chinese nuclear espionage].
+        note: The topic follows the noun <i>investigation</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3350.txt
+            relation: attests
+            bears-on: attestation
+      - form: a journalist's [inquiry into whether or not Bush could pass a background check]
+        note: The subordinate question spells out an issue. The quotation ends before a relative modifier.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3456.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: noun-as-to-question-001
+    relationship: related-to
+  - id: closed-interrogative-whether-001
+    relationship: related-to
+  - id: event-noun-by-agent-001
+    relationship: related-to
+grounds:
+  - source: cobuild-s5-into
+    locator: N into n, inquest example and the investigation group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>an investigation by the council into the delay</i>, changing the council changes the investigator.
+      Changing the delay changes the topic. A question introduced by <i>whether</i> can narrow that topic
+      without committing the writer to an answer.
+    evidence: >-
+      COBUILD identifies the investigation use of <i>into</i> with a nominal complement. The question example
+      comes from OANC. The combined <i>by</i> and <i>into</i> test is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

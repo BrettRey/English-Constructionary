@@ -1,0 +1,41 @@
+id: evaluative-it-when-if-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It would be nice if they called
+  summary: You can say what you’d welcome before saying whether it will happen.
+  body: Maybe the neighbours will call and maybe they won’t. You like the idea. With <i>when</i> you can describe
+    how you feel on the occasions when they do call.
+  examples:
+    - text: '[It would be nice if the neighbours called].'
+      from: entry
+    - text: '[It’s nice when the neighbours call].'
+      from: constructed
+teacher:
+  summary: You can say what you’d welcome before saying whether it will happen.
+  explain: The situation supplied by the final clause receives the assessment. Compare <i>The porch looks bare. It
+    would be nicer if we painted it</i>, where a particular porch is under discussion. Keep the exact attachment of
+    the final clause open.
+  examples:
+    - text: '[It would be nice if the neighbours called].'
+      from: entry
+  contrasts:
+    - text: '[It’s nice when the neighbours call].'
+      from: constructed
+      note: Here the speaker describes a welcome occasion.
+  activity: Ask learners to identify what is welcome in the two examples. Then ask what would look nicer in the porch
+    example.
+child:
+  hook: Will the neighbours call?
+  explain: You’d be happy to hear from them. You can tell someone that even if you have no idea whether they will
+    call.
+  examples:
+    - text: '[It would be nice if the neighbours called].'
+      from: entry
+  play: Say one thing you’d enjoy tomorrow. Start with <i>It would be nice if</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

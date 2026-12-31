@@ -1,0 +1,40 @@
+id: attributed-noun-be-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: My guess is that…
+  summary: You can say whose idea it is before you tell us the idea.
+  body: Jo thinks I took the key. That makes me the person she suspects. I can tell you her guess without agreeing
+    with it. Starting with <i>it’s</i> leaves the guess with Jo.
+  examples:
+    - text: '[Her guess is that I took the key].'
+      from: constructed
+    - text: '[It’s her guess that I took the key].'
+      from: constructed
+      note: Introductory <i>it</i> leaves the source and the content intact.
+teacher:
+  summary: Separate the person guessing from the person in the guess.
+  explain: The genitive <i>her</i> identifies the source. The subject <i>I</i> belongs to the content clause.
+    Compare the two ways to present this information without assuming that one is derived from the other.
+  examples:
+    - text: '[Her guess is that I took the key].'
+      from: constructed
+  contrasts:
+    - text: '[It’s her guess that I took the key].'
+      from: constructed
+      note: Introductory <i>it</i> leaves the source and the content intact.
+  activity: Keep <i>that I took the key</i> fixed. Substitute <i>my guess</i>, <i>her belief</i> and <i>their
+    impression</i>. Ask whose view is reported each time.
+child:
+  hook: Who thinks I took the key?
+  explain: Jo has a guess about me. I can tell you her idea even if I think she’s wrong.
+  examples:
+    - text: '[Her guess is that I took the key].'
+      from: constructed
+  play: Hide a toy and collect guesses about where it is. Tell a friend whose guess is whose.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,60 @@
+id: function-as-role-001
+name: Doing a job with <i>act</i>, <i>function</i> or <i>serve as</i>
+pattern: Verb such as <i>act</i>, <i>function</i>, <i>serve</i> or <i>double</i> + <i>as</i> + NP describing the
+  role of the subject referent.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a person or thing as performing a particular function in the circumstances.
+    details: A suitcase can serve as a table while remaining a suitcase. A person can act as a guide for a day. <i>Double
+      as</i> adds a further use to an existing one. Compare <i>pose as a guide</i>, which concerns the identity a
+      person presents to others.
+    examples:
+      - form: the boating lake, which [doubles as an ice-skating rink] in winter.
+        note: Another function is available in a different season.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Budapest-WhereoGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[acted as Capote''s bodyguard] during his Kansas visits.'
+        note: The function is tied to particular visits.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1197.txt
+            relation: attests
+            bears-on: attestation
+      - form: the nation-state currently [functions as the enforcer of contracts]
+        note: The phrase supplies an institutional function.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3863.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our suitcase [served as a table].
+        note: Constructed illustration.
+      - form: The bench [doubled as a bed].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-ascriptive-001
+    relationship: related-to
+    notes: A role is attributed to the person or thing identified by the subject.
+  - id: masquerade-as-identity-001
+    relationship: related-to
+    notes: A presented identity alone cannot establish that the corresponding function was performed.
+kind:
+  provisional: true
+  projection:
+    target: An item can serve in a role while keeping its original identity and other uses.
+    evidence: COBUILD groups the function verbs. The OANC lake example illustrates two uses of one site. The improvised
+      furniture comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-function-as-role
+    locator: V as n, the function group
+    relation: discusses
+    bears-on: projection

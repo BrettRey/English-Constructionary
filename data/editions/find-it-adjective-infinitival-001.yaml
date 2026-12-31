@@ -1,0 +1,39 @@
+id: find-it-adjective-infinitival-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: I find it hard to read the timetable
+  summary: The speaker names a task after saying how difficult it feels.
+  body: The timetable may be new to the conversation. We get to <i>read</i> and then find out what the speaker is
+    trying to read. If we already know about the timetable, <i>it</i> can do a different job.
+  examples:
+    - text: I [find it hard to read the timetable].
+      from: entry
+    - text: I’ve got the timetable. I [find it hard to read].
+      from: constructed
+teacher:
+  summary: The speaker names a task after saying how difficult it feels.
+  explain: In the first example the speaker judges a task and <i>read</i> has an overt object. In the contrast, <i>it</i>
+    can refer back to the timetable, which is understood as the object of <i>read</i>.
+  examples:
+    - text: I [find it hard to read the timetable].
+      from: entry
+  contrasts:
+    - text: I’ve got the timetable. I [find it hard to read].
+      from: constructed
+      note: The context gives the listener something for <i>it</i> to pick out.
+  activity: Ask students to underline the expression naming the thing to be read in each version. Which sentence can
+    start the conversation on its own?
+child:
+  hook: What’s hard to read?
+  explain: You can say <i>I find it hard</i> and then explain the tricky job. Here the job is reading the timetable.
+  examples:
+    - text: I [find it hard to read the timetable].
+      from: entry
+  play: Choose a job you find easy. Tell someone with <i>I find it easy to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

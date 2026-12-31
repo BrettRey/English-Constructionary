@@ -1,0 +1,51 @@
+id: evaluative-it-how-001
+name: Evaluating a degree with <i>it’s amazing how</i>
+pattern: Introductory it + be + evaluative AdjP + how-clause expressing degree or quantity
+type: mixed
+meanings:
+  '1':
+    definition: Presents the degree or amount conveyed by the following clause as striking.
+    details: In <i>It’s remarkable how quickly the ice melted</i> the speed exceeds an expectation. The speaker need
+      not give a time or ask for one. In <i>It’s unclear how quickly the ice melted</i> the speed is an unresolved
+      issue. The choice of adjective and the context matter. The entry covers the degree reading and leaves manner
+      readings aside.
+    examples:
+      - form: '[It was amazing how many there were].'
+        note: The number itself is remarkable.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2378.txt
+            relation: attests
+            bears-on: attestation
+      - form: and [it's remarkable how well the music has aged].
+        note: The assessment concerns how well the music has stood up over time.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3160.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s remarkable how quickly the ice melted].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: exclamative-clause-001
+    relationship: related-to
+    notes: Compare the independent exclamative <i>How quickly the ice melted!</i>
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The same opening can precede a question left unsettled, as in <i>It’s unclear how quickly it melted</i>.
+grounds:
+  - source: cobuild-s3-it-how
+    locator: Opening account of the extent reading and pattern table
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A speaker can commit to exceptional speed or quantity even when unable to supply an exact measurement.
+    evidence: COBUILD distinguishes the extent reading. The OANC examples concern quantity and degree. The contrast
+      with an unresolved issue is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

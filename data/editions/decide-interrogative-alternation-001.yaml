@@ -1,0 +1,42 @@
+id: decide-interrogative-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who chooses the seat?
+  summary: A decision about seats can be for yourself or for someone else.
+  body: Jo makes the choice in both stories. You might picture Jo sitting down in the first story. In the next,
+    the words <i>Sam would sit</i> tell you whose seat Jo has picked.
+  examples:
+    - text: Jo [decided where to sit].
+      from: entry
+    - text: Jo [decided where Sam would sit].
+      from: entry
+teacher:
+  summary: Presents a choice through an embedded question, either naming the participant in a finite clause
+    or leaving the subject of an infinitival to be understood.
+  explain: Ask who makes the decision and whose seat is being chosen. Add <i>Jo decided where she herself would
+    sit</i> to show that the longer version can also identify the decision maker as the sitter.
+  examples:
+    - text: Jo [decided where to sit].
+      from: entry
+  contrasts:
+    - text: Jo [decided where Sam would sit].
+      from: entry
+  activity: Draw a seating plan. Ask students to write about choosing their own seats and then assigning seats
+    to friends. Compare the words after <i>where</i>.
+child:
+  hook: Whose chair is it?
+  explain: Jo picks a spot. When you hear <i>where Sam would sit</i>, you know Jo is picking a spot for Sam.
+  examples:
+    - text: Jo [decided where to sit].
+      from: entry
+    - text: Jo [decided where Sam would sit].
+      from: entry
+  play: Draw chairs around a table. Choose a seat for yourself, then choose one for a friend. Tell someone
+    about each choice.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

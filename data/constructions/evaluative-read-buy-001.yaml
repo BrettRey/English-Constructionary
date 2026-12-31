@@ -1,0 +1,61 @@
+id: evaluative-read-buy-001
+name: Assessing an item as <i>a good read</i> or <i>a good buy</i>
+pattern: Predicative NP with indefinite article + evaluative adjective + <i>read</i> or <i>buy</i> applied to
+  an item.
+type: mixed
+meanings:
+  '1':
+    definition: Assesses an item in terms of the experience of reading it or the value of buying it.
+    details: The subject identifies the thing one might read or buy. A book can be a good read even at a price
+      that makes it a poor buy. In <i>I had a good read</i>, the noun can instead describe a spell of reading.
+      Evaluations can be prospective. Calling an item a good buy need not report a purchase.
+    examples:
+      - form: His book, however, is not merely [a great read].
+        note: A judgment about a book is the starting point for further praise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2292.txt
+            relation: attests
+            bears-on: attestation
+      - form: Woven cotton and linen are also [a good buy].
+        note: The guide assesses possible purchases for visitors.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: outdoor gear sporting fake labels is not [a good buy]
+        note: The advice concerns the likely value to a buyer.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Nepal-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The novel is [a good read], but at that price it’s a poor buy.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: performance-adjective-noun-001
+    relationship: related-to
+    notes: A <i>good reader</i> can read well. A <i>good read</i> can be a book that rewards the reader.
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: With <i>have a good read</i> the noun can denote an episode of reading.
+kind:
+  provisional: true
+  projection:
+    target: The same item can receive opposite assessments under <i>read</i> and <i>buy</i> without a contradiction.
+      A proposed purchase can be evaluated before anyone makes it.
+    evidence: The book review and shopping advice illustrate distinct standards of assessment. The double assessment
+      of a single novel is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s4-buy
+    locator: adj N, the ‘buy’ group
+    relation: discusses
+    bears-on: projection
+    note: The group includes <i>read</i> and <i>buy</i> in assessments of an item as something to engage with
+      or acquire.

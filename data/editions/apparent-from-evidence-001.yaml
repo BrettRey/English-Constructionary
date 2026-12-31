@@ -1,0 +1,40 @@
+id: apparent-from-evidence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Apparent from the footprints
+  summary: The words after <i>from</i> can tell you what gave the game away.
+  body: Wet footprints lead straight into the kitchen. That’s the clue that tells us someone came in. In the second
+    example we learn when the problem was clear. We still don’t know what the clue was.
+  examples:
+    - text: It was [apparent from the wet footprints] that someone had come in.
+      from: entry
+    - text: The problem was [apparent] from the outset.
+      from: entry
+teacher:
+  summary: Presents a source of evidence as making a fact or conclusion recognizable.
+  explain: Ask what evidence led to the conclusion in the first sentence and when the problem was clear in the second.
+    The first uses dummy <i>it</i>. In <i>The leak was evident from the stain</i>, the subject itself identifies
+    what has become clear.
+  examples:
+    - text: It was [apparent from the wet footprints] that someone had come in.
+      from: entry
+  contrasts:
+    - text: The problem was [apparent] from the outset.
+      from: entry
+  activity: Give groups a conclusion about a missing cake. Ask for three different clues to put after <i>apparent
+    from</i>. Try a time expression in the same position and ask which question it answers.
+child:
+  hook: Who left those wet footprints?
+  explain: The wet footprints are a clue. <i>Apparent from the wet footprints</i> tells us how someone figured out
+    that a visitor had come in.
+  examples:
+    - text: It was [apparent from the wet footprints] that someone had come in.
+      from: entry
+  play: Invent a mystery about a pet. Name a clue and tell a friend what was clear from it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

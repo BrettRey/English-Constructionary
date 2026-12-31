@@ -1,0 +1,69 @@
+id: duty-noun-be-to-001
+name: Assigning responsibility with <i>our job is to</i> and <i>it’s our duty to</i>
+pattern: NP with genitive determiner and <i>job</i>, <i>duty</i> or <i>responsibility</i> + finite <i>be</i> +
+  to-infinitival, or introductory <i>it</i> + finite <i>be</i> + such an NP + to-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a person or group as responsible for carrying out an action.
+    details: In <i>Our job is to check the doors</i>, the genitive identifies the people expected to do the checking.
+      The job itself cannot check a door. The same assignment is possible with <i>It’s our job to check the doors</i>.
+      A statement of responsibility leaves performance open. A different head noun can change the link. In <i>Our
+      advice is to wait</i>, the advisers may be addressing someone else.
+    examples:
+      - form: '[His job is to make the contestants sweat], but he''s no good at it.'
+        note: The speaker distinguishes the assignment from competence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56265.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it is her duty to carry on]'
+        note: The duty falls to the person identified by <i>her</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3411.txt
+            relation: attests
+            bears-on: attestation
+      - form: we believe [it is our responsibility to lead by example].
+        note: The group takes responsibility for acting.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Testimony_Jul15-2002_d02940t.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Our job is to check the doors].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: the-noun-be-to-action-001
+    relationship: related-to
+    notes: A definite task label can leave the person who should act implicit.
+  - id: object-it-duty-to-001
+    relationship: related-to
+    notes: In <i>We see it as our job to check</i>, the speaker reports an assessment of the duty.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The introductory version presents the task after a predicate with a dummy subject.
+grounds:
+  - source: cobuild-s6-poss-n-be-to-inf
+    locator: Opening pattern and duty group listing
+    relation: discusses
+    bears-on: projection
+    note: Lists responsibility among the uses of a genitive subject NP with an infinitival after <i>be</i>.
+  - source: cobuild-s6-it-v-link-poss-n-to-inf
+    locator: Opening table and duty group listing
+    relation: discusses
+    bears-on: projection
+    note: Includes the initial <i>it</i> frame with a job assigned to a group.
+kind:
+  provisional: true
+  projection:
+    target: Changing the genitive can change who is expected to perform the action. The same test with <i>advice</i>
+      can instead change the adviser.
+    evidence: COBUILD identifies duty groups under both orders. OANC illustrates the participant link. The comparison
+      with advice is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

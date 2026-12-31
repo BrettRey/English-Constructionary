@@ -1,0 +1,38 @@
+id: of-abstract-property-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Of little use to me
+  summary: How much help something gives can depend on who needs it.
+  body: I know the town well, so the map won’t help me much. Someone visiting for the first time may be glad to
+    have it.
+  examples:
+    - text: The map is [of little use to me].
+      from: constructed
+    - text: The map is [of great use to a visitor].
+      from: constructed
+teacher:
+  summary: How much help something gives can depend on who needs it.
+  explain: Compare <i>of little use</i> with <i>not very useful</i>. The first has a noun after <i>of</i> and
+    the second has an adjective. Both can describe the map. Ask whose needs the phrase after <i>to</i> identifies.
+  examples:
+    - text: The map is [of little use to me].
+      from: constructed
+  contrasts:
+    - text: The map is [of great use to a visitor].
+      from: constructed
+  activity: Give two people different goals. Ask learners to explain how one object can be of use to one person
+    and of no help to the other.
+child:
+  hook: Who needs a map?
+  explain: I already know the way, so a map won’t help me much. A visitor could use it to find the park.
+  examples:
+    - text: The map is [of little use to me].
+      from: constructed
+  play: Choose an object and think of a person who needs it. Who else could say <i>That’s of little use to me</i>?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

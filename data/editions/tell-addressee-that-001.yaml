@@ -1,0 +1,37 @@
+id: tell-addressee-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Tell someone that something happened
+  summary: Reporting what someone said leaves room to disagree.
+  body: Jo is the person who hears the news. Lee could be wrong about the key and Jo could still give a faithful
+    account of the conversation.
+  examples:
+    - text: Lee [told Jo that the key was missing].
+      from: constructed
+    - text: The key was in the lock all along.
+      from: constructed
+teacher:
+  summary: Reporting what someone said leaves room to disagree.
+  explain: Identify the source, addressee and message. Ask whether both sentences can be true together. Then try
+    <i>Jo was told that the key was missing</i> and identify the missing source.
+  examples:
+    - text: Lee [told Jo that the key was missing].
+      from: constructed
+  contrasts:
+    - text: The key was in the lock all along.
+      from: constructed
+  activity: Give groups a short message and a surprise discovery. Have them report both without changing the message.
+child:
+  hook: Who heard the news?
+  explain: Lee did the telling. Jo heard about the missing key. Maybe Lee forgot to check the lock!
+  examples:
+    - text: Lee [told Jo that the key was missing].
+      from: constructed
+  play: Hide an imaginary key and tell a friend where you think it is. Let your friend report what you said.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

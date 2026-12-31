@@ -1,0 +1,40 @@
+id: sensory-like-clause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It sounds like Jo missed the bus
+  summary: What someone tells you can give you an idea of what happened.
+  body: Perhaps a friend has just told you that Jo is still at the bus stop. You can draw a conclusion without hearing
+    the bus. In the second example you compare two noises.
+  examples:
+    - text: It [sounds like Jo missed the bus].
+      from: constructed
+    - text: The engine sounds like a tractor.
+      from: constructed
+teacher:
+  summary: What someone tells you can give you an idea of what happened.
+  explain: Compare a clause giving an impression with an NP naming something that makes a similar sound.
+  examples:
+    - text: It [sounds like Jo missed the bus].
+      from: constructed
+  contrasts:
+    - text: The engine sounds like a tractor.
+      from: constructed
+  activity: Give a partner two clues. Ask for a guess beginning with <i>It looks like</i>.
+child:
+  hook: Do you need to hear the bus?
+  explain: Perhaps a friend has just told you that Jo is still at the bus stop. You can draw a conclusion without
+    hearing the bus. In the second example you compare two noises.
+  examples:
+    - text: It [sounds like Jo missed the bus].
+      from: constructed
+    - text: The engine sounds like a tractor.
+      from: constructed
+  play: Tell a friend about footprints by the door. Ask them to guess what happened using <i>It looks like</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

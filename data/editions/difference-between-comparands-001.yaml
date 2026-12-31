@@ -1,0 +1,44 @@
+id: difference-between-comparands-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The difference between the two
+  summary: You can name what you are comparing together or spell out each choice.
+  body: >-
+    Suppose you can walk or cycle to school. Your friend already knows the choices, so you can simply ask
+    about <i>the difference between the two</i>. Someone who has just joined you may need to hear both
+    choices.
+  examples:
+    - text: What’s [the difference between walking to school and riding a bike]?
+      from: constructed
+    - text: What’s [the difference between the two]?
+      from: constructed
+teacher:
+  summary: You can name what you are comparing together or spell out each choice.
+  explain: >-
+    Bracket the entire comparison set after <i>between</i>. The longer version describes each activity. In the
+    shorter one, <i>the two</i> retrieves both from the conversation.
+  examples:
+    - text: What’s [the difference between walking to school and riding a bike]?
+      from: constructed
+  contrasts:
+    - text: What’s [the difference between the two]?
+      from: constructed
+  activity: >-
+    Invite pairs to compare taking a bus and catching a train. Then ask them to shorten the question without
+    dropping either option from the comparison.
+child:
+  hook: Which two things?
+  explain: >-
+    Think about a frog and a toad. Once you name them, you can call them <i>the two</i> when you ask how they
+    differ.
+  examples:
+    - text: What’s [the difference between a frog and a toad]?
+      from: constructed
+  play: Pick two animals. Ask about the difference between them first with their names, then with <i>the two</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

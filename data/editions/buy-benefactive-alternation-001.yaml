@@ -1,0 +1,41 @@
+id: buy-benefactive-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Bought Jo a scarf
+  summary: The person the gift is meant for can come before or after the name of the gift.
+  body: In both examples Sam goes shopping and Jo is meant to get the scarf. The order changes. If the scarf comes
+    first, <i>for</i> brings Jo back into the picture.
+  examples:
+    - text: Sam [bought Jo a scarf].
+      from: entry
+    - text: Sam [bought a scarf for Jo].
+      from: entry
+teacher:
+  summary: Presents a purchase for someone with the intended beneficiary before the goods or in a following <i>for</i>
+    phrase.
+  explain: Identify the buyer, gift and intended recipient. Try replacing <i>for Jo</i> with <i>for ten dollars</i>.
+    A price answers a different question.
+  examples:
+    - text: Sam [bought Jo a scarf].
+      from: entry
+  contrasts:
+    - text: Sam [bought a scarf for Jo].
+      from: entry
+  activity: Write a shopping list with a gift and a name on each line. Partners report the purchases using both orders.
+child:
+  hook: Who gets the scarf?
+  explain: Sam buys the scarf. Jo is the person Sam wants to give it to. Listen for Jo’s name in both sentences.
+  examples:
+    - text: Sam [bought Jo a scarf].
+      from: entry
+    - text: Sam [bought a scarf for Jo].
+      from: entry
+  play: Pick a present for a friend. Say who you bought it for, then try putting your friend’s name first after <i>bought</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

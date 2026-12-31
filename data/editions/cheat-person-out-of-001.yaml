@@ -1,0 +1,38 @@
+id: cheat-person-out-of-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Cheat someone out of a prize
+  summary: Look after <i>out of</i> for what someone unfairly loses.
+  body: Jo might have won by a mile. If somebody secretly changed the scores, the prize could go to someone else.
+    Jo can lose a prize without ever holding it.
+  examples:
+    - text: They [cheated Jo out of a prize].
+      from: constructed
+    - text: They talked Jo out of entering the race.
+      from: constructed
+teacher:
+  summary: Look after <i>out of</i> for what someone unfairly loses.
+  explain: Ask what Jo lost in the first version. In the second, identify the activity Jo gave up. Discuss which
+    story allows Jo to have run the race.
+  examples:
+    - text: They [cheated Jo out of a prize].
+      from: constructed
+  contrasts:
+    - text: They talked Jo out of entering the race.
+      from: constructed
+  activity: Have learners tell two stories about a contest. In one, someone changes the scores. In the other,
+    a friend persuades Jo to stay home.
+child:
+  hook: Did Jo ever hold the prize?
+  explain: Maybe Jo won the game but somebody changed the scores. Someone else got the prize instead.
+  examples:
+    - text: They [cheated Jo out of a prize].
+      from: constructed
+  play: Make up a fair ending. What should the judges do when they find the real scores?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

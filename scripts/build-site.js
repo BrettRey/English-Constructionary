@@ -511,13 +511,58 @@ ${ed === 'curious' ? `<p><a href="${BASE}about/#what-is-a-construction">What’s
 <form class="search" role="search" action="${landingUrl(ed)}"><label for="q">${ed === 'child' ? 'Find a pattern' : 'Search by name, word or example'}</label>
 <div class="search-row"><input id="q" name="q" type="search" autocomplete="off" placeholder="${ed === 'child' ? 'a word, like room' : 'if anything, let alone, advice'}"><button type="submit">Search</button></div>
 <noscript><p class="meta">Search needs JavaScript; the lists below work without it.</p></noscript></form>
-${ed === 'linguist' ? '<p class="meta">Try <a href="?q=COBUILD">COBUILD</a> or a pattern such as <a href="?q=V+n+by+n">V n by n</a>.</p>' : ''}
+${['teacher', 'linguist'].includes(ed) ? `<p class="meta"><a href="${BASE}linguist/patterns/">Browse COBUILD patterns by example</a> or search for <a href="?q=V+n+by+n">V n by n</a>.</p>` : ''}
 <p id="search-word" hidden></p><p id="search-status" class="meta" role="status"></p><ol id="search-results"></ol><button id="search-more" type="button" hidden>Show more</button></section>
 ${fam ? `<section><h2>Browse by topic</h2>${fam}</section>` : ''}
 <section><h2>All constructions</h2><div class="az">${az}</div>${lists}</section>
 ${drafts}`;
   const titles = { curious: 'English Constructionary', teacher: 'English Constructionary for teachers', linguist: 'English Constructionary: linguist edition', child: 'Word patterns to play with · English Constructionary' };
   return page({ ed, kind: 'landing', title: `${titles[ed]} · Brett Reynolds`, description: L.deck, canonical: landingUrl(ed), crumbs: ed === 'curious' ? [] : [ED[ed].label], body, jsonld: ed === 'curious' ? { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'English Constructionary', url: `${ORIGIN}${BASE}`, description: L.deck, license: 'https://creativecommons.org/licenses/by/4.0/', creator: { '@type': 'Person', name: 'Brett Reynolds', url: `${ORIGIN}/` } } : null });
+}
+
+function cobuildReferences(e) {
+  return (e.grounds || []).filter(g => g.source.startsWith('cobuild-')).map(g => {
+    const { text, url } = sourceLink(g.source);
+    const label = text.replace(/^Collins COBUILD Grammar Patterns, /, '');
+    const [category, ...rest] = label.split(', ');
+    return { label, category: category.toLowerCase(), detail: rest.join(', '), url };
+  });
+}
+
+function patternsPage() {
+  const groups = new Map();
+  for (const [id, e] of entries) {
+    for (const ref of cobuildReferences(e)) {
+      if (!groups.has(ref.category)) groups.set(ref.category, new Map());
+      const group = groups.get(ref.category);
+      if (!group.has(id)) group.set(id, []);
+      group.get(id).push(ref);
+    }
+  }
+  const nav = [], sections = [];
+  for (const [category, group] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
+    const heading = category[0].toUpperCase() + category.slice(1);
+    nav.push(`<a href="#${esc(category)}">${esc(heading)} (${group.size})</a>`);
+    const items = [...group].sort((a, b) => a[1][0].detail.localeCompare(b[1][0].detail));
+    const list = items.map(([id, refs]) => {
+      const e = entries.get(id);
+      const reader = editions.get(id)?.curious;
+      const example = reader?.examples[0]?.text || Object.values(e.meanings)[0].examples?.[0]?.form;
+      const links = refs.map(r => `<a href="${esc(r.url)}">${esc(r.detail)}</a>`);
+      const teaching = has(id, 'teacher') ? ` · <a href="${entryUrl(id, 'teacher')}">Teaching notes</a>` : '';
+      return `<li><a href="${entryUrl(id, 'linguist')}">${esc(e.name)}</a>${isUnreviewed(id) ? ' <span class="tag">unreviewed</span>' : ''}
+        ${example ? `<div class="ex">${target(example)}</div>` : ''}
+        <span class="sum">COBUILD · ${links.join(' · ')}${teaching}</span></li>`;
+    });
+    sections.push(`<section><h2 id="${esc(category)}">${esc(heading)}</h2><ul class="toc">${list.join('')}</ul></section>`);
+  }
+  const body = `<h1>COBUILD patterns by example</h1>
+    <p>Compare <i>inform Jo of a change</i> and <i>convict Jo of theft</i>. Both fit <a href="../?q=COBUILD+V+n+of+n">V n of n</a>. Jo gets news in one and a verdict in the other.</p>
+    <p class="meta">These entries cite <a href="https://www.collinsdictionary.com/grammar/grammar-pattern">Collins COBUILD Grammar Patterns</a>. The examples come from the Constructionary. Choose an entry for its analysis or a pattern for the Collins discussion.</p>
+    <nav aria-label="Patterns by word class" class="az">${nav.join(' · ')}</nav>${sections.join('')}`;
+  return page({ ed: 'linguist', kind: 'patterns', title: 'COBUILD patterns · English Constructionary',
+    description: 'Compare English constructions by example, with links to Collins patterns and teaching notes.',
+    canonical: `${BASE}linguist/patterns/`, crumbs: [`<a href="${landingUrl('linguist')}">Linguist</a>`, 'Patterns'], body });
 }
 
 function wordsPage() {
@@ -719,6 +764,7 @@ for (const id of entries.keys()) {
 }
 for (const ed of ED_ORDER) write(`${ED[ed].dir}index.html`, landingPage(ed));
 write('linguist/words/index.html', wordsPage());
+write('linguist/patterns/index.html', patternsPage());
 write('about/index.html', aboutPage(counts));
 
 // Attach uses to their actual construction, not to every sense of the lemma.
@@ -751,8 +797,7 @@ const search = [...entries.keys()].map((id) => {
     x: [...new Set(ex.map(plain))].join(' | '),
     uses: lookup.get(id),
     // Keep source notation separate from examples and from our own analyses.
-    cobuild: (e.grounds || []).filter(g => g.source.startsWith('cobuild-'))
-      .map(g => sources[g.source].citation.replace(/^Collins COBUILD Grammar Patterns, /, '')),
+    cobuild: cobuildReferences(e).map(ref => ref.label),
     definitions: Object.values(e.meanings).map(m => plain(m.definition || m.specialization)).join(' | '),
     childExamples: ed?.child?.examples.map(x => plain(plainText(x.text))),
     unreviewed: isUnreviewed(id) || undefined,

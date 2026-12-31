@@ -1,0 +1,53 @@
+id: ask-addressee-for-001
+name: Requesting Something with <i>ask X for Y</i>
+pattern: VP[ask + NP denoting addressee + PP[for + NP denoting what is requested]]
+type: mixed
+meanings:
+  '1':
+    definition: Names the person approached and identifies what the speaker wants from them.
+    details: In <i>Lee asked Jo for a key</i>, Jo is approached as someone who might supply a key or arrange for
+      one. Jo may decline. What is sought can also be information, advice or help. Compare a gift bought for Jo,
+      where Jo is the intended recipient.
+    examples:
+      - form: a third [asked me for a copy of my 'earlier scheme.']
+        note: The speaker is asked to supply a copy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3359.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[ask him for help in finding Lewinsky a job]'
+        note: The request concerns assistance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2307.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [asked Jo for a key].
+        note: Constructed illustration.
+      - form: Lee asked Jo where the key was.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: ask-person-question-clause-001
+    relationship: related-to
+    notes: A finite interrogative after the person can specify a question without requesting the object in question.
+  - id: transitive-to-recipient-001
+    relationship: related-to
+    notes: Giving a key to Jo puts Jo at the receiving end of the transfer.
+grounds:
+  - source: cobuild-s9-request
+    locator: V n for n, structure II.1, ask group
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A request can remain unfulfilled. Replacing the thing requested with a service leaves the addressee
+      in the same position.
+    evidence: COBUILD groups requests with related attempts to obtain something. Both OANC examples specify a
+      prospective provider. Refusal is a constructed continuation.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

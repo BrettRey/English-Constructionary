@@ -1,0 +1,69 @@
+id: pair-of-plural-item-001
+name: One item in <i>a pair of scissors</i>
+pattern: NP with <i>pair</i> or <i>pairs</i> + <i>of</i> + a plural expression for an implement or garment.
+type: mixed
+meanings:
+  '1':
+    definition: Counts complete items whose ordinary name has plural form.
+    details: A single pair of scissors is one cutting tool. In <i>two pairs of trousers</i> the number counts
+      garments. Compare <i>a pair of socks</i>, where two separate socks form a set. Outside the counting frame,
+      <i>the scissors</i> can pick out a single tool and still take plural agreement. This entry concerns the
+      counting use of <i>pair</i> and leaves open which alternative counting strategies individual nouns permit.
+    examples:
+      - form: a hand appears to grasp [a pair of scissors].
+        note: A single cutting tool.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1623.txt
+            relation: attests
+            bears-on: attestation
+      - form: suits with [two pairs of pants] instead of one
+        note: The number distinguishes how many garments come with the suit.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Abernathy/ch1.txt
+            relation: attests
+            bears-on: attestation
+      - form: armed with [a pair of binoculars]
+        note: An optical instrument for viewing sculpture.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: We packed [two pairs of shorts].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: plural-001
+    relationship: related-to
+    notes: The plural form can pick out one tool or garment.
+  - id: measure-pseudopartitive-001
+    relationship: related-to
+    notes: Both use a unit expression with <i>of</i>. Here the counted unit can be a complete object with a plural
+      name.
+  - id: quasi-count-noun-001
+    relationship: related-to
+    notes: Compare <i>head of cattle</i> for individual animals within an aggregate.
+kind:
+  provisional: true
+  projection:
+    target: The count of complete items can stay constant when one substitutes <i>pairs of trousers</i> for <i>pairs
+      of shorts</i>. With socks, counting each separate piece gives twice the pair count.
+    evidence: The Collins groups and written examples cover garments and instruments. The contrasting inventory
+      of separate socks is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s4-binoculars
+    locator: Plural nouns, the ‘binoculars’ group
+    relation: discusses
+    bears-on: projection
+    note: The group includes tools whose plural form can denote one item, including scissors.
+  - source: cobuild-s4-trousers
+    locator: Plural nouns, the ‘trousers’ group
+    relation: discusses
+    bears-on: projection
+    note: The clothing group also illustrates counting a single item with <i>pair</i>.

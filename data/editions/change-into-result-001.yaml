@@ -1,0 +1,39 @@
+id: change-into-result-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Turned into water
+  summary: What did the ice become? Where did the duck go? Both sentences end in <i>into water</i>.
+  body: After the change, the ice is water. After the dive, the duck is in water. Adding that little word <i>in</i>
+    makes the difference clear.
+  examples:
+    - text: The ice [turned into water].
+      from: entry
+    - text: The duck dived into water.
+      from: entry
+teacher:
+  summary: What did the ice become? Where did the duck go? Both sentences end in <i>into water</i>.
+  explain: Compare the state after each event. Ask whether the subject can then be described by <i>is water</i> or
+    <i>is in water</i>. The phrase <i>into water</i> alone leaves both possibilities open.
+  examples:
+    - text: The ice [turned into water].
+      from: entry
+  contrasts:
+    - text: The duck dived into water.
+      from: entry
+  activity: Give pairs <i>into a forest</i>. Ask them to invent a sentence about seedlings and another about hikers.
+    Let a partner supply the question each phrase answers.
+child:
+  hook: Where did the ice go?
+  explain: The ice became water. A duck can dive into water and come up still a duck.
+  examples:
+    - text: The ice [turned into water].
+      from: entry
+  play: Imagine a wizard who can turn into a frog. What’s different if the wizard just bumps into a frog?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

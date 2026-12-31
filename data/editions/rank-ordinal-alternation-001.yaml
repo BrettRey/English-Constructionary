@@ -1,0 +1,40 @@
+id: rank-ordinal-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who ranked second?
+  summary: The team can hold a place and a panel can assign it.
+  body: Our team is second in both versions. The panel makes the judgement. The words after <i>among</i> tell you
+    which teams were in the running.
+  examples:
+    - text: '[Our team ranked second among the finalists].'
+      from: entry
+    - text: '[The panel ranked our team second among the finalists].'
+      from: entry
+  try: Add <i>in speed</i>. Which words now tell you the test and which tell you the group?
+teacher:
+  summary: Separate the judge, the item being ranked and the comparison set.
+  explain: With <i>ranked second</i>, the subject holds the place. With <i>ranked our team second</i>, the object
+    holds it. The ordinal still identifies the same place. The panel need have no place in the contest.
+  examples:
+    - text: '[Our team ranked second among the finalists].'
+      from: entry
+  contrasts:
+    - text: '[The panel ranked our team second among the finalists].'
+      from: entry
+  activity: Create a ranking of three teams on two different tests. Keep the test and comparison set constant while
+    students alternate between the two word orders.
+child:
+  hook: Did the judges come second?
+  explain: The judges chose who came second. Our team got that place. The sentence gives our team’s place.
+  examples:
+    - text: '[Our team ranked second among the finalists].'
+      from: entry
+  play: Line up three toys. Announce which one ranks second, then begin again with <i>I ranked</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

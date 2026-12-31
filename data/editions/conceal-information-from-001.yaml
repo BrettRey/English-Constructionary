@@ -1,0 +1,38 @@
+id: conceal-information-from-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Hide the news from someone
+  summary: The words after <i>from</i> identify the person left out.
+  body: Lee might already know the score from a friend. The sentence tells us what Jo kept quiet about and who
+    was left out of Jo’s news.
+  examples:
+    - text: Jo [hid the result from Lee].
+      from: constructed
+    - text: Jo told Lee that the team had won.
+      from: constructed
+teacher:
+  summary: The words after <i>from</i> identify the person left out.
+  explain: Identify the information and the excluded audience. Contrast the position of Lee with its position
+    after <i>told</i>. Ask how Lee might still have learned the result.
+  examples:
+    - text: Jo [hid the result from Lee].
+      from: constructed
+  contrasts:
+    - text: Jo told Lee that the team had won.
+      from: constructed
+  activity: Give a group a surprise plan. Have them report who hid what from whom, then say how the secret got
+    out.
+child:
+  hook: Could Lee know the score anyway?
+  explain: Jo kept quiet about the result. Lee might have seen it on a screen.
+  examples:
+    - text: Jo [hid the result from Lee].
+      from: constructed
+  play: Invent a surprise party. Who hides the plan from whom? Think of a funny way the guest could find out.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

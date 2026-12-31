@@ -1,0 +1,38 @@
+id: show-person-how-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Show someone how to do it
+  summary: Learning the steps and being asked to carry them out can happen separately.
+  body: Lee might fold the map while Jo watches. In the second story Lee gives Jo a job. Jo might already know
+    all the steps.
+  examples:
+    - text: Lee [showed Jo how to fold the map].
+      from: constructed
+    - text: Lee told Jo to fold the map.
+      from: constructed
+teacher:
+  summary: Learning the steps and being asked to carry them out can happen separately.
+  explain: Identify who is learning the method. In the contrast, ask who is expected to fold the map and whether
+    Lee has explained how.
+  examples:
+    - text: Lee [showed Jo how to fold the map].
+      from: constructed
+  contrasts:
+    - text: Lee told Jo to fold the map.
+      from: constructed
+  activity: Write a request for a demonstration and a direction to perform the same task. Have partners report
+    each with Jo as the learner or helper.
+child:
+  hook: Who folded the map?
+  explain: Maybe Lee did all the folding while Jo watched. It can be Jo’s turn next.
+  examples:
+    - text: Lee [showed Jo how to fold the map].
+      from: constructed
+  play: Show a friend how to fold a sheet of paper into a fan. Then swap jobs.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,61 @@
+id: comparative-of-two-001
+name: Choosing with <i>the larger of the two</i>
+pattern: NP[<i>the</i> + comparative adjective + PP[<i>of</i> + NP identifying a pair]].
+type: mixed
+meanings:
+  '1':
+    definition: Picks out one member of a pair by comparing the two on a relevant scale.
+    details: In <i>the older of the two boys</i>, the age comparison identifies a boy. Both boys could be very young.
+      The noun in the <i>of</i> phrase can be left to context, as in <i>the older of the two</i>. The comparative
+      adjective has a fused modifier-head use on the analysis adopted here. This entry focuses on pairs and makes
+      no prescription about choosing between comparative and superlative forms.
+    examples:
+      - form: '[The older of the two boys] is now in college, and the second will enter in the fall.'
+        note: The comparison identifies the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13690.txt
+            relation: attests
+            bears-on: attestation
+      - form: It sits in [the lower of two squares in the town].
+        note: The pair is introduced without a second definite article.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/PuertoRico-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: whom he judged to be [the weaker of the two].
+        note: The item type is left implicit.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryEdinburgh.txt
+            relation: attests
+            bears-on: attestation
+      - form: Take [the larger of the two boxes].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: fused-adjective-anaphoric-001
+    relationship: related-to
+    notes: The description after <i>of</i> can identify the comparison set even when no noun appears beside the adjective.
+  - id: comparative-er-001
+    relationship: related-to
+    notes: The comparative encodes a difference. The whole NP selects a member.
+grounds:
+  - source: cobuild-s1-compar
+    locator: 'Comparative adjectives / Pattern 2: the ADJ-COMPAR of pl-n'
+    relation: discusses
+    note: Identifies comparative expressions with a plural group after <i>of</i>. This entry narrows the comparison
+      to pairs.
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The whole phrase can identify an individual even without a noun after the comparative. The standard is
+      recoverable from the other member of the pair.
+    evidence: COBUILD describes the comparative followed by an <i>of</i> phrase. The OANC examples show different
+      clause positions and different descriptions of the pair. Fusion is the proposed analysis.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

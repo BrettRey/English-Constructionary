@@ -1,0 +1,63 @@
+id: play-the-instrument-001
+name: Musical skill with <i>play the piano</i>
+pattern: <i>Play</i> + definite singular NP naming a type of musical instrument in an activity or skill description.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an instrument someone plays without requiring the listener to identify an individual
+      instrument.
+    details: In <i>Both girls play the flute</i> each may have her own flute. In <i>Both girls repaired the flute</i>
+      a reading with a single identifiable instrument is available. An individual reading is also possible with
+      <i>play</i>, as when choosing between instruments in a particular room. This entry leaves the distribution
+      of articleless alternatives open.
+    examples:
+      - form: Jiang loves to break into song and [play the piano] and recite poetry
+        note: Playing an instrument is one of several activities.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_441.txt
+            relation: attests
+            bears-on: attestation
+      - form: Hilary [played the flute]
+        note: The writer recalls childhood musicianship.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18127.txt
+            relation: attests
+            bears-on: attestation
+      - form: musicians [playing the guitar]
+        note: A guide describes the accompaniment for dancers.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/CostaBlanca-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Both sisters [play the violin]. Each has her own.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: An activity reading can leave the identity of the instrument open. The relation between a type reading
+      and a weak definite analysis remains open.
+  - id: np-def-001
+    relationship: related-to
+    notes: The definite NP can also single out a particular instrument.
+kind:
+  provisional: true
+  projection:
+    target: The same definite singular expression can describe a shared skill even when the players use different
+      instruments.
+    evidence: Collins describes the general instrument reading. The published examples put instruments in activity
+      descriptions. The different-instruments test is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s4-piano
+    locator: the N, the ‘piano’ group
+    relation: discusses
+    bears-on: projection
+    note: The group links a definite instrument expression with a general reference to the instrument type, including
+      in skill descriptions.

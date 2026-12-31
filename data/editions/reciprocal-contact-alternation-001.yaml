@@ -1,0 +1,41 @@
+id: reciprocal-contact-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Jo and Kim hugged
+  summary: Changing where the names go can change what we learn about a hug.
+  body: Picture two friends with their arms around each other. The first sentence fits. Now imagine Kim’s arms are
+    full of parcels. Jo could still hug Kim, even if Kim couldn’t hug back.
+  examples:
+    - text: '[Jo and Kim hugged] at the station.'
+      from: entry
+    - text: '[Jo hugged Kim] at the station.'
+      from: entry
+  try: Add <i>but Kim didn’t hug back</i> to each version. Which story is easier to picture?
+teacher:
+  summary: Distinguish a joint action from an action directed at a partner.
+  explain: A coordinated subject permits a mutual interpretation. A direct object names the recipient and leaves
+    the response open. Compare <i>Jo and Kim hugged each other</i>, where a reciprocal pronoun makes the relation
+    explicit.
+  examples:
+    - text: '[Jo and Kim hugged] at the station.'
+      from: entry
+  contrasts:
+    - text: '[Jo hugged Kim] at the station.'
+      from: entry
+  activity: Draw two stick figures. Ask learners to add an arrow for each direction of a hug and compare which arrows
+    each wording calls for.
+child:
+  hook: Can Kim hug back with arms full of parcels?
+  explain: Jo can give Kim a hug. If Kim puts the parcels down, they can hug each other.
+  examples:
+    - text: '[Jo and Kim hugged] at the station.'
+      from: entry
+  play: Tell a story about two bears greeting each other. Try one sentence with both names first and another with
+    one name after <i>hugged</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

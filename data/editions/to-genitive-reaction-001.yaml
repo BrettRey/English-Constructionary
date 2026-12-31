@@ -1,0 +1,38 @@
+id: to-genitive-reaction-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: To Jo’s delight
+  summary: A sentence about a winner can tell you how someone else felt.
+  body: Sam won the race. Jo was delighted. We can change the name before <i>delight</i> and tell you about a
+    different happy person without changing who won.
+  examples:
+    - text: '[To Jo’s delight], Sam won the race.'
+      from: constructed
+    - text: '[To Lee’s delight], Sam won the race.'
+      from: constructed
+teacher:
+  summary: A sentence about a winner can tell you how someone else felt.
+  explain: The genitive identifies the person experiencing the reaction. The subject of <i>won</i> stays the same.
+    Move the phrase into the report, as in <i>Sam, to Jo’s delight, won the race</i>, and ask who is delighted.
+  examples:
+    - text: '[To Jo’s delight], Sam won the race.'
+      from: constructed
+  contrasts:
+    - text: '[To Lee’s delight], Sam won the race.'
+      from: constructed
+  activity: Give groups a race result and two spectators with different hopes. Report the same finish with <i>delight</i>
+    and <i>dismay</i>.
+child:
+  hook: Who won and who was glad?
+  explain: Sam won. Jo was glad to see it happen. You can tell us both things in one sentence.
+  examples:
+    - text: '[To Jo’s delight], Sam won the race.'
+      from: constructed
+  play: Choose a winner and a friend who cheers. Put the friend’s name before <i>delight</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

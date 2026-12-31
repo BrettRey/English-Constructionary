@@ -1,0 +1,56 @@
+id: make-it-adjective-infinitival-001
+name: Changing what someone can do with <i>make it easier for X to</i>
+pattern: Cause as subject + make + introductory it + AdjP of possibility or difficulty + for + NP + to-infinitival
+  predicate
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what enables, hinders or changes the difficulty of an action for a specified participant.
+    details: In <i>The ramp made it easier for us to reach the door</i>, the ramp contributes to the improvement and
+      we are the ones who can get to the door. Making access easier leaves open whether anyone took the opportunity.
+      The participant need not be a person. Compare boats mooring in a harbour.
+    examples:
+      - form: And the signs [made it easier for visitors to find their way around].
+        note: The signs help. The visitors do the finding.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35569.txt
+            relation: attests
+            bears-on: attestation
+      - form: a tiny hidden harbour [makes it possible for boats to moor here].
+        note: Boats are the subject of the infinitival clause.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIbiza.txt
+            relation: attests
+            bears-on: attestation
+      - form: The ramp [made it easier for us to reach the door].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: for-infinitival-001
+    relationship: related-to
+    notes: The NP after <i>for</i> supplies the subject for the action.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: In <i>They made the door wider</i>, the door acquires a property. Here no object named by <i>it</i> acquires
+      a property.
+  - id: find-it-adjective-infinitival-001
+    relationship: related-to
+    notes: Compare the visitor’s assessment in <i>I found it easy to get in</i>.
+grounds:
+  - source: cobuild-s3-v-it-for-inf
+    locator: Opening comparison of verb types and first pattern-table illustration
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A nonhuman cause and a distinct actor can both be named without asserting that the enabled action took
+      place.
+    evidence: COBUILD distinguishes the causative pattern. The OANC examples identify different participants. The
+      inference about non-occurrence can be tested by adding <i>but we stayed outside</i> to the ramp example.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

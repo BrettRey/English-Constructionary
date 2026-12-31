@@ -1,0 +1,40 @@
+id: warning-addressee-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Warn the swimmers or warn against the swimmers?
+  summary: Word order can tell you who should listen and what to avoid.
+  body: The warning is about diving in both examples. The first tells us who should take care. Say <i>Jo warned
+    against the swimmers</i> and now the swimmers themselves sound like trouble.
+  examples:
+    - text: Jo [warned the swimmers against diving].
+      from: entry
+    - text: Jo [warned against diving].
+      from: entry
+teacher:
+  summary: Word order can tell you who should listen and what to avoid.
+  explain: The object before <i>against</i> identifies the addressee. Without it the context may supply a specific
+    audience. A noun phrase after <i>against</i> can identify a hazard. Compare <i>caution visitors against
+    touching the glass</i>.
+  examples:
+    - text: Jo [warned the swimmers against diving].
+      from: entry
+  contrasts:
+    - text: Jo [warned against diving].
+      from: entry
+  activity: Make a safety poster. Have one student report the warning with a named audience and another leave
+    the audience unstated. Keep the activity unchanged.
+child:
+  hook: Who should listen to Jo?
+  explain: Jo is talking to the swimmers. The thing Jo wants them to avoid is diving.
+  examples:
+    - text: Jo [warned the swimmers against diving].
+      from: entry
+  play: Invent a warning for players near a muddy patch. Say who should listen, then give the warning again
+    without naming them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

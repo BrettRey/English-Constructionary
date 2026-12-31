@@ -1,0 +1,40 @@
+id: work-by-creator-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A portrait of Jo by Lee
+  summary: A picture can show one person and be the work of another.
+  body: Imagine a gallery label. Read the name after <i>of</i> to find the person in the picture. Read the name after
+    <i>by</i> to find the artist. Switch the names. Who painted whom now?
+  examples:
+    - text: We saw [a portrait of Jo by Lee].
+      from: constructed
+    - text: We saw [a portrait of Lee by Jo].
+      from: constructed
+teacher:
+  summary: A picture can show one person and be the work of another.
+  explain: Ask which name belongs beside the artist’s signature. Compare the less informative <i>Lee’s portrait</i>,
+    where Lee might be the artist or the owner.
+  examples:
+    - text: We saw [a portrait of Jo by Lee].
+      from: constructed
+  contrasts:
+    - text: We saw [a portrait of Lee by Jo].
+      from: constructed
+  activity: Display a sketch. Ask students to write a label that tells visitors who drew it and who sat for it. Exchange
+    labels and reconstruct the scene.
+child:
+  hook: Who held the pencil?
+  explain: Jo sat still. Lee drew Jo. A label can tell us both their names. The name after <i>by</i> tells us who
+    drew the picture.
+  examples:
+    - text: Here is [a picture of Jo by Lee].
+      from: constructed
+  play: Draw a friend or a pet. Make a label with <i>of</i> and <i>by</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

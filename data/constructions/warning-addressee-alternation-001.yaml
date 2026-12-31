@@ -1,0 +1,73 @@
+id: warning-addressee-alternation-001
+name: Naming the listener with <i>warn</i> and <i>caution against</i>
+pattern: <i>Warn</i> or <i>caution</i> + optional direct object identifying the addressee + <i>against</i> +
+  NP or gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what the warning discourages and allows its intended recipient to be named separately.
+    details: In <i>Jo warned the swimmers against diving</i>, the swimmers are addressed and are understood
+      as the potential divers. In <i>Jo warned against diving</i>, the audience can be left to context. Compare
+      <i>Jo warned against the swimmers</i>, where the swimmers themselves are presented as a potential danger.
+      The warning need not be obeyed.
+    examples:
+      - form: he [warned against excessive saving]
+        note: The activity is identified without a named audience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3852.txt
+            relation: attests
+            bears-on: attestation
+      - form: the National Security Council had [warned the White House against consorting with shady characters]
+        note: The White House is the recipient.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1398.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[cautions against practicing moral hegemony]'
+        note: The discouraged activity appears without an object naming the audience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2442.txt
+            relation: attests
+            bears-on: attestation
+      - form: The first piece [cautions him against alienating his core supporters]
+        note: The object identifies who is being cautioned.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31868.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [warned the swimmers against diving].
+        note: Constructed illustration.
+      - form: Jo [warned against diving].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: inform-person-of-content-001
+    relationship: related-to
+    notes: The recipient can be the object in both. A warning with <i>against</i> identifies a hazard or a course
+      to avoid.
+  - id: implicit-object-use-001
+    relationship: related-to
+    notes: An unexpressed audience can be known in context. The omission by itself need not indicate an indefinite
+      audience.
+grounds:
+  - source: cobuild-s11-against
+    locator: Paired warn examples and list including caution
+    relation: discusses
+    bears-on: projection
+    note: Illustrates warnings with and without a recipient NP before against. Other verbs at this heading have
+      different object roles.
+kind:
+  provisional: true
+  projection:
+    target: Removing the object can keep the discouraged action constant. Putting that NP after <i>against</i>
+      instead can change its role from audience to danger.
+    evidence: COBUILD compares the recipient options. OANC attests both frames with both verbs. The contrast
+      involving the swimmers as a danger is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

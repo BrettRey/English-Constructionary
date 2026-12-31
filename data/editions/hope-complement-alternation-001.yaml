@@ -1,0 +1,41 @@
+id: hope-complement-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who hopes and who visits?
+  summary: The person doing the hoping can also be the visitor, but the wording matters.
+  body: In the first sentence I want to make the trip. In the second I want Jo to make it. A third option, <i>I
+    hope for a visit</i>, lets the rest of the conversation tell us who might travel.
+  examples:
+    - text: I [hope to visit].
+      from: entry
+    - text: I [hope that Jo will visit].
+      from: entry
+teacher:
+  summary: The person doing the hoping can also be the visitor, but the wording matters.
+  explain: The subject of <i>hope</i> is also the understood subject of <i>to visit</i>. A finite clause can
+    name someone else. The PP can just name the event. Try <i>I hope that you enjoyed the visit</i> to show
+    uncertainty about a past event.
+  examples:
+    - text: I [hope to visit].
+      from: entry
+  contrasts:
+    - text: I [hope that Jo will visit].
+      from: entry
+  activity: Use name cards for a visitor and a host. Let the host speak first. Change the wording until the
+    visitor can express the same wish from the other side.
+child:
+  hook: Who would like to go?
+  explain: When I say <i>I hope to visit</i>, I’m the one who wants to go. I can name Jo after <i>that</i> to
+    say I want Jo to go.
+  examples:
+    - text: I [hope to visit].
+      from: entry
+  play: Give two toys different names. Make one toy say it hopes to visit the other. Then let the other toy
+    say who it hopes will come.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,42 @@
+id: weigh-measure-value-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The parcel weighs two kilos
+  summary: A parcel can weigh something even when nobody is weighing it.
+  body: The first sentence gives a weight. The second tells us what the clerk does. Have we learned the weight in
+    that one?
+  examples:
+    - text: The parcel [weighs two kilos].
+      from: constructed
+    - text: The clerk weighs the parcel.
+      from: constructed
+teacher:
+  summary: A parcel can weigh something even when nobody is weighing it.
+  explain: Track the parcel across the two versions. The same thing is measured in each, but it is the subject in
+    only one.
+  examples:
+    - text: The parcel [weighs two kilos].
+      from: constructed
+  contrasts:
+    - text: The clerk weighs the parcel.
+      from: constructed
+  activity: Give learners a weight and an object. Ask for a sentence reporting the weight and another reporting the
+    act of weighing.
+child:
+  hook: Can a parcel weigh itself?
+  explain: The first sentence gives a weight. The second tells us what the clerk does. Have we learned the weight
+    in that one?
+  examples:
+    - text: The parcel [weighs two kilos].
+      from: constructed
+    - text: The clerk weighs the parcel.
+      from: constructed
+  play: Pretend to put a parcel on a scale. Say what you do and then say what the parcel weighs.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

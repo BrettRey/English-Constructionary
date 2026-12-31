@@ -1,0 +1,64 @@
+id: vote-for-against-001
+name: Taking sides with <i>vote for</i>, <i>vote in favour of</i> and <i>vote against</i>
+pattern: <i>Vote</i> followed by <i>for</i>, <i>in favour of</i> or <i>against</i> + NP identifying a candidate
+  or proposal.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies which side of a choice a vote supports or opposes.
+    details: The proposal can stay fixed while the expression before it changes the orientation. <i>For</i>
+      and <i>in favour of</i> can both mark support. <i>Against</i> marks opposition. Failing to vote for a
+      proposal can also mean abstaining. The report of a person’s vote need say nothing about the final result.
+    examples:
+      - form: They can [vote for public censure].
+        note: One possible choice is to support the proposal.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1776.txt
+            relation: attests
+            bears-on: attestation
+      - form: A majority of Texans [voted in favor of annexation] in an 1845 plebiscite.
+        note: The longer expression uses the spelling favor.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1057.txt
+            relation: attests
+            bears-on: attestation
+      - form: Gore [voted against the cut], which was rejected 196-216.
+        note: The vote and the result are reported separately.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3690.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [voted for the new playground].
+        note: Constructed illustration.
+      - form: Jo [voted against the new playground].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: be-all-for-endorsement-001
+    relationship: related-to
+    notes: Jo can be all for a proposal without ever casting a vote.
+  - id: primary-auxiliary-negation-001
+    relationship: related-to
+    notes: Compare <i>Jo didn’t vote for it</i>. A negative report can cover absence or abstention as well as
+      opposition.
+grounds:
+  - source: cobuild-s11-stance
+    locator: Verb list under the three stance patterns
+    relation: discusses
+    bears-on: projection
+    note: Lists vote alongside argue, campaign and demonstrate. The distinction involving abstention is a specific
+      test for voting.
+kind:
+  provisional: true
+  projection:
+    target: With abstention available, denying support need not amount to reporting an opposing vote. Replacing
+      <i>for</i> with <i>in favour of</i> can preserve the same recorded vote.
+    evidence: COBUILD lists all three options and the OANC examples attest each with a proposal. The abstention
+      test is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

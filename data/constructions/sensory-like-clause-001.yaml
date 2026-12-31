@@ -1,0 +1,44 @@
+id: sensory-like-clause-001
+name: An impression with <i>looks like</i> or <i>sounds like</i> + clause
+pattern: <i>look</i> or <i>sound</i> + <i>like</i> followed by a finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a situation as the impression conveyed by the available evidence.
+    details: The evidence can be a description someone has given. In <i>It sounds like Jo missed the bus</i>, the
+      speaker need not have heard either Jo or the bus. Compare resemblance to a thing in <i>The engine sounds like
+      a tractor</i>.
+    examples:
+      - form: It [looks like the bad old days are back again]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1745.txt
+            relation: attests
+            bears-on: attestation
+      - form: From your sweet account, it [sounds like he wasn't far off].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3467.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: as-if-as-though-comparison-001
+    relationship: related-to
+    notes: Compare <i>It looks as if we’re late</i>.
+grounds:
+  - source: cobuild-s0-v-as-if-v-as-though-v-like
+    locator: V as if, V as though, V like
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can question whether the inferred situation holds while accepting the description of the evidence.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

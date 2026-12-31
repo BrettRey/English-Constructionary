@@ -1,0 +1,39 @@
+id: masquerade-as-identity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Posed as a guide
+  summary: Claiming a role and doing the job can come apart.
+  body: The visitor wanted people to take her for a guide. In this story the attempt failed. In the second story
+    she actually showed us around.
+  examples:
+    - text: The visitor [posed as a guide], but nobody believed her.
+      from: entry
+    - text: The visitor served as our guide for the day.
+      from: entry
+teacher:
+  summary: Claiming a role and doing the job can come apart.
+  explain: Ask whether anyone accepted the claim. Then ask whether the visitor actually led the group. With <i>masquerade
+    as</i>, a critic can also reject the label attached to a book or a programme.
+  examples:
+    - text: The visitor [posed as a guide], but nobody believed her.
+      from: entry
+  contrasts:
+    - text: The visitor served as our guide for the day.
+      from: entry
+  activity: Have groups write a story about a pretend guide and one about a helpful visitor. Underline the words
+    that tell the reader which story involves a claim to an identity.
+child:
+  hook: Was the visitor really a guide?
+  explain: She wanted us to think she was a guide. Nobody believed her. Someone who served as our guide would have
+    shown us around.
+  examples:
+    - text: The visitor [posed as a guide], but nobody believed her.
+      from: entry
+  play: Make up a story in which a fox poses as a sheep. What gives the fox away?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

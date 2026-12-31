@@ -1,0 +1,39 @@
+id: enough-that-result-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Loud enough that everyone heard it
+  summary: The bell reached the level of loudness needed for everyone to hear it.
+  body: Everyone heard the bell. That’s the result of its being loud enough. Compare <i>loud enough to wake Jo</i>.
+    The second version gives us a way to judge how loud the bell was.
+  examples:
+    - text: The bell was [loud enough that everyone heard it].
+      from: entry
+    - text: The bell was [loud enough to wake Jo].
+      from: constructed
+teacher:
+  summary: Find the subject of the result clause.
+  explain: The bell is the source of the noise. <i>Everyone</i> is the subject of <i>heard</i>. Compare <i>loud enough
+    that everyone should hear it</i>, where a modal turns the result into an expectation.
+  examples:
+    - text: The bell was [loud enough that everyone heard it].
+      from: entry
+  contrasts:
+    - text: The bell was [loud enough to wake Jo].
+      from: constructed
+  activity: Set a sound level for a school announcement. Predict who should hear it, then report who actually heard
+    it.
+child:
+  hook: Did the sound reach the back row?
+  explain: Everyone heard the bell, even the people far away. The bell was so loud that everyone heard it.
+  examples:
+    - text: The bell was [loud enough that everyone heard it].
+      from: entry
+  play: Invent a lamp bright enough that everyone can see something tiny. Say what they can see.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

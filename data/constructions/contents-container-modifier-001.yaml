@@ -1,0 +1,59 @@
+id: contents-container-modifier-001
+name: Naming a container by its contents in <i>milk bottle</i> and <i>wine glass</i>
+pattern: Pre-head nominal naming characteristic contents + noun naming a container.
+type: mixed
+meanings:
+  '1':
+    definition: Classifies a container by what it is meant to hold or has held, leaving its present contents open.
+    details: An empty milk bottle can keep its name. A wine glass can hold juice. Compare <i>a glass of wine</i>,
+      which can measure an amount of wine. The order of the nouns and the presence of <i>of</i> change which information
+      the expression gives. The entry does not distinguish a compound from a syntactic combination in every example.
+    examples:
+      - form: selling empty [milk bottles]
+        note: The modifier is retained with an explicit description of emptiness.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1837.txt
+            relation: attests
+            bears-on: attestation
+      - form: cranberry juice and soda, in a [wine glass].
+        note: The drink is identified separately from the kind of glass.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3571.txt
+            relation: attests
+            bears-on: attestation
+      - form: deposit the raw egg in a small pitcher or [juice glass]
+        note: The glass is proposed as a container for an egg.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3530.txt
+            relation: attests
+            bears-on: attestation
+      - form: She poured water into a [wine glass].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: nom-n-mod-001
+    relationship: related-to
+    notes: The contents expression can identify the intended use of the container.
+  - id: measure-pseudopartitive-001
+    relationship: related-to
+    notes: With <i>a glass of wine</i> the container can supply a unit for measuring the substance.
+kind:
+  provisional: true
+  projection:
+    target: The modifier can remain unchanged when the container is empty or filled with a different substance.
+      Changing the substance after <i>of</i> in the measure reading changes what is measured.
+    evidence: Published examples explicitly identify empty bottles and a glass holding another drink. The measure
+      comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s4-bottle
+    locator: n N, the ‘bottle’ group
+    relation: discusses
+    bears-on: projection
+    note: The container group permits reference to an empty container via the name of its characteristic contents.

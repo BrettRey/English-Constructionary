@@ -1,0 +1,55 @@
+id: find-it-adjective-infinitival-001
+name: Judgement with <i>find it hard to</i>
+pattern: Subject + find + introductory it + evaluative AdjP + to-infinitival
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject’s assessment of performing an action.
+    details: With <i>I find it hard to read the timetable</i>, the speaker does the assessing and is understood to
+      do the reading. The infinitival has its own object, <i>the timetable</i>. Compare <i>I’ve got the timetable.
+      I find it hard to read</i>. In the second sentence, <i>it</i> can stand for the timetable, understood as the
+      object of <i>read</i>. This entry focuses on judgements of difficulty with a complete infinitival.
+    examples:
+      - form: I [find it difficult to discuss Marx today]
+        note: The speaker identifies the topic of discussion inside the infinitival.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3377.txt
+            relation: attests
+            bears-on: attestation
+      - form: those parts companies will [find it difficult to replace the business].
+        note: The businesses assess a task they themselves face.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2626.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [find it hard to read the timetable].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: complement-it-extraposition-001
+    relationship: related-to
+    notes: Compare a judgement on a proposition in <i>I find it odd that the timetable changed</i>.
+  - id: adjective-hollow-infinitival-001
+    relationship: related-to
+    notes: In <i>The timetable is hard to read</i> the timetable is understood as the object of <i>read</i>.
+  - id: make-it-adjective-infinitival-001
+    relationship: related-to
+    notes: An obstacle can make the task hard for someone who then finds it hard.
+grounds:
+  - source: cobuild-s3-v-it-inf
+    locator: Opening distinction between the believe and make types, first illustration
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The pattern can introduce a new task without a previously mentioned object for <i>it</i>. The infinitival
+      can already contain the object of its verb.
+    evidence: COBUILD places <i>find</i> among judgement verbs. The OANC examples have explicit objects inside the
+      infinitival. The timetable pair illustrates the boundary.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

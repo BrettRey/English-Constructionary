@@ -1,0 +1,40 @@
+id: transformation-into-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What turned into a pumpkin?
+  summary: You can name the cause of a transformation without changing what ends up as a pumpkin.
+  body: The coach changes in both stories. In the second we also learn what caused the change. The spell gets the
+    first position and the coach moves after <i>turned</i>.
+  examples:
+    - text: '[The coach turned into a pumpkin].'
+      from: entry
+    - text: '[The spell turned the coach into a pumpkin].'
+      from: entry
+  try: Try <i>The coach turned into a lane</i>. Is the lane a new form for the coach or a place to go?
+teacher:
+  summary: Compare a resulting identity with a destination.
+  explain: The changing participant is subject in the first example and object in the second. The <i>into</i> phrase
+    characterizes the result in both. In a directional use it identifies where the participant goes.
+  examples:
+    - text: '[The coach turned into a pumpkin].'
+      from: entry
+  contrasts:
+    - text: '[The spell turned the coach into a pumpkin].'
+      from: entry
+  activity: Ask learners to add a cause to <i>The puddle turned into ice</i>. Then ask which participant the ice
+    used to be.
+child:
+  hook: Did the spell become a pumpkin?
+  explain: The coach was a carriage. Now it’s a pumpkin. The spell made that happen.
+  examples:
+    - text: '[The coach turned into a pumpkin].'
+      from: entry
+  play: Invent a spell that changes a sock into a hat. Tell the story once starting with the sock and once with
+    the spell.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

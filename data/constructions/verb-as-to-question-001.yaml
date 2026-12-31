@@ -1,0 +1,60 @@
+id: verb-as-to-question-001
+name: Agreement or dispute with <i>as to whether</i> or <i>as to how</i>
+pattern: Verb of agreement, disagreement or difference + <i>as to</i> + subordinate interrogative clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the question on which positions coincide or diverge.
+    details: With <i>whether</i> the participants can give different answers to a closed question. An open interrogative
+      can identify a disputed value, such as how well a task was done. Reports of disagreement can leave the answer
+      unstated. Compare <i>They agreed to leave</i>, which describes a commitment to act.
+    examples:
+      - form: They [disagree as to how well private employers have taken up the slack].
+        note: The issue is the degree of success.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3735.txt
+            relation: attests
+            bears-on: attestation
+      - form: they [disagree as to whether this collection provides fresh evidence].
+        note: The issue permits a yes or no answer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18562.txt
+            relation: attests
+            bears-on: attestation
+      - form: Individual account proposals also [differ as to whether individuals' participation would be mandatory
+          or voluntary].
+        note: The alternatives concern the terms of competing proposals.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d01591sp.txt
+            relation: attests
+            bears-on: attestation
+      - form: The judges [disagreed as to whether the ball was out].
+        note: Constructed illustration.
+      - form: The judges agreed to watch the replay.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: noun-as-to-question-001
+    relationship: related-to
+    notes: A noun such as <i>disagreement</i> can also introduce the issue. Here the verb does that work.
+  - id: closed-interrogative-whether-001
+    relationship: related-to
+    notes: With <i>whether</i> the issue can be a yes-or-no question or a choice between stated alternatives.
+kind:
+  provisional: true
+  projection:
+    target: Listeners can identify what to ask each participant without knowing which answer either participant gives.
+    evidence: COBUILD groups agreement and dispute verbs with <i>as to</i>. OANC gives questions of degree, yes or
+      no, and an explicit choice. The commitment contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-verb-as-to-question
+    locator: V as to wh, the agree group
+    relation: discusses
+    bears-on: projection

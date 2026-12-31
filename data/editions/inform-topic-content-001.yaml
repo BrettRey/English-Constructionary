@@ -1,0 +1,41 @@
+id: inform-topic-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What did the club tell us?
+  summary: You can name the topic of a message or say what the message was.
+  body: If all you know is that the club wrote about the race, you might still be getting your running shoes
+    ready. Once you hear <i>that the race was off</i>, you can put them away.
+  examples:
+    - text: The club [informed us about the race].
+      from: entry
+    - text: The club [informed us that the race was off].
+      from: entry
+teacher:
+  summary: Keeps the addressee as object while identifying a topic with <i>about</i> or spelling out a message
+    in a clause.
+  explain: Keep the sender and the people who receive the news fixed. Compare <i>about the race</i>, <i>about
+    the cancellation</i> and <i>that the race was off</i>. Which versions settle whether to run?
+  examples:
+    - text: The club [informed us about the race].
+      from: entry
+  contrasts:
+    - text: The club [informed us that the race was off].
+      from: entry
+  activity: Write different messages about the race. Report each with <i>that</i> and see which ones fit the
+    same broad <i>about</i> phrase.
+child:
+  hook: Should you put on your running shoes?
+  explain: The club sends a message about the race. Read on to find out if the race will happen.
+  examples:
+    - text: The club [informed us about the race].
+      from: entry
+    - text: The club [informed us that the race was off].
+      from: entry
+  play: Invent some news about a race. Have a friend tell the group what the club said.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

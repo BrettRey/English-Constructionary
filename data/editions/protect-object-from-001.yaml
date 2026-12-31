@@ -1,0 +1,39 @@
+id: protect-object-from-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Protect something from harm
+  summary: What comes after <i>from</i> is what someone wants to keep at bay.
+  body: The fence stays in the same place. In the first garden the rabbits might eat the plants. In the second,
+    some of the plants might make the rabbits ill.
+  examples:
+    - text: The fence [protects the plants from the rabbits].
+      from: constructed
+    - text: The fence protects the rabbits from the plants.
+      from: constructed
+teacher:
+  summary: What comes after <i>from</i> is what someone wants to keep at bay.
+  explain: Have learners label the protected group and the threat. Reverse the nouns and ask what would make the
+    second sentence reasonable.
+  examples:
+    - text: The fence [protects the plants from the rabbits].
+      from: constructed
+  contrasts:
+    - text: The fence protects the rabbits from the plants.
+      from: constructed
+  activity: Give pairs a fence, a roof and a rule. Ask them to describe a different threat that each could guard
+    against.
+child:
+  hook: Who needs the fence?
+  explain: Maybe the rabbits want to eat the garden. Or maybe a plant could make a rabbit sick. The order of the
+    words gives you a clue.
+  examples:
+    - text: The fence [protects the plants from the rabbits].
+      from: constructed
+  play: Draw a fence between a garden and a group of rabbits. Tell a story in which the fence helps the rabbits.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,37 @@
+id: on-request-availability-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Available on request
+  summary: A notice can tell you how to get something without saying anyone has asked yet.
+  body: The library has large-print copies. Ask at the desk and you can get one. The second example tells a different
+    story. Jo has already asked and the staff have acted.
+  examples:
+    - text: Large-print copies are available [on request].
+      from: constructed
+    - text: We printed a copy [at Jo’s request].
+      from: constructed
+teacher:
+  summary: A notice can tell you how to get something without saying anyone has asked yet.
+  explain: Ask which example reports a completed request. The bare noun in <i>on request</i> can give a condition
+    in a standing offer. In a rule with <i>only on request</i>, ask whether further conditions could apply too.
+  examples:
+    - text: Large-print copies are available [on request].
+      from: constructed
+  contrasts:
+    - text: We printed a copy [at Jo’s request].
+      from: constructed
+  activity: Write a notice offering a service. Then report what happened when a named visitor asked for it.
+child:
+  hook: How can you get a copy?
+  explain: Ask the person at the desk. The notice tells you what to do even if you’re the first person to ask.
+  examples:
+    - text: Large-print copies are available [on request].
+      from: constructed
+  play: Make a sign offering a map on request. Let a friend act out the next step.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

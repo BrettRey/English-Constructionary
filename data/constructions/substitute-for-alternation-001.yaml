@@ -1,0 +1,59 @@
+id: substitute-for-alternation-001
+name: Which item replaces which with <i>substitute for</i>?
+pattern: Replacement NP + <i>substitute</i> + <i>for</i> + displaced NP, alternating with agent NP + <i>substitute</i>
+  + replacement NP + <i>for</i> + displaced NP.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a replacement and the item it takes the place of, with the option of naming who makes
+      the switch.
+    details: In <i>Oats can substitute for breadcrumbs</i>, the replacement is the subject. In <i>You can substitute
+      oats for breadcrumbs</i>, it is the object. The expression after <i>for</i> still identifies what the
+      recipe would otherwise use. This account concerns the two frames with <i>for</i>. It leaves other prepositions
+      open.
+    examples:
+      - form: In such a situation, [description substitutes for opinionizing].
+        note: Description takes over the role.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1662.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[substituting an m for an n]'
+        note: The writer identifies the replacement sound before the preposition.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: Oats can [substitute for breadcrumbs].
+        note: Constructed illustration.
+      - form: You can [substitute oats for breadcrumbs].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-place-of-replacement-001
+    relationship: related-to
+    notes: Compare <i>Use oats in place of breadcrumbs</i>. The item after <i>of</i> corresponds to the one
+      after <i>for</i>.
+  - id: instead-of-substitution-001
+    relationship: related-to
+    notes: The displaced option can also follow <i>instead of</i> in a paraphrase with <i>use</i>.
+grounds:
+  - source: cobuild-s11-for
+    locator: Paired substitute examples and verb list
+    relation: discusses
+    bears-on: projection
+    note: Contrasts a replacement in subject position with one named after the verb. The heading also covers
+      unrelated changes in the role of the object.
+kind:
+  provisional: true
+  projection:
+    target: Adding the cook as subject shifts the ingredient that goes in to object position. The same ingredient
+      remains outside the bowl in both instructions when the substitution is made.
+    evidence: The OANC examples place the replacement before and after the verb. The recipe pair tests the direction
+      of replacement with fixed ingredients.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

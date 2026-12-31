@@ -1,0 +1,40 @@
+id: at-request-instigation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: At Sam’s request
+  summary: One person can ask and another can act.
+  body: Sam wanted the hall open. Jo had the key and opened it. We can also say <i>at the request of Sam</i> to
+    tell you who asked.
+  examples:
+    - text: Jo opened the hall [at Sam’s request].
+      from: constructed
+    - text: Sam opened the hall [at Jo’s request].
+      from: constructed
+teacher:
+  summary: One person can ask and another can act.
+  explain: Have students identify the requester and the opener. In <i>The hall was opened by Jo at Sam’s request</i>,
+    the by-phrase names the opener. The genitive still gives the source of the request. Compare <i>at Sam’s insistence</i>
+    for stronger pressure.
+  examples:
+    - text: Jo opened the hall [at Sam’s request].
+      from: constructed
+  contrasts:
+    - text: Sam opened the hall [at Jo’s request].
+      from: constructed
+  activity: Give one partner a key and the other a request card. Report the action, then swap props and update
+    both names.
+child:
+  hook: Who had the key?
+  explain: Sam asked Jo to open the hall. Jo did the opening. Look for the name just before <i>request</i> to
+    find out who asked.
+  examples:
+    - text: Jo opened the hall [at Sam’s request].
+      from: constructed
+  play: Ask a friend to open a pretend door. Tell the story using your own name after <i>at</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

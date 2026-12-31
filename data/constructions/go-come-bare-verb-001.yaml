@@ -1,0 +1,51 @@
+id: go-come-bare-verb-001
+name: Motion with <i>go see</i> and <i>come look</i>
+pattern: Unsuffixed <i>go</i> or <i>come</i> directly followed by a plain-form VP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents movement and the activity envisaged at the destination together.
+    details: In <i>Go get a towel</i>, the person sent off is also the one to fetch the towel. In the usage illustrated
+      here, the shorter pattern is sensitive to the form of the motion verb. Compare <i>She can go see</i> with past
+      <i>She went to see</i>. The full distribution across varieties remains open.
+    examples:
+      - form: Now I need to [go check my blood pressure].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4023.txt
+            relation: attests
+            bears-on: attestation
+      - form: inviting her to [come see for herself]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_657.txt
+            relation: attests
+            bears-on: attestation
+      - form: I'd better [go get some coffee].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3793.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: A purpose can also be expressed with <i>to</i>, as in <i>We walked over to check</i>.
+grounds:
+  - source: cobuild-s0-v-inf
+    locator: V inf
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: Speakers who use <i>go check</i> after a modal may switch to <i>went to check</i> or <i>went and checked</i>
+      in a past narrative.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

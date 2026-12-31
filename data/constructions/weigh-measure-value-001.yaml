@@ -1,0 +1,44 @@
+id: weigh-measure-value-001
+name: Reporting weight with <i>weigh</i> + measure
+pattern: Subject naming the thing measured + <i>weigh</i> + expression of weight.
+type: mixed
+meanings:
+  '1':
+    definition: Assigns the subject a value on a weight scale.
+    details: A parcel can weigh two kilos while a clerk weighs the parcel. In one use the subject is the thing measured.
+      In the other the subject carries out a measurement. Neither the reading nor the precise function of a following
+      NP follows from its position alone.
+    examples:
+      - form: Kirby, [weighs 75 pounds].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_19310.txt
+            relation: attests
+            bears-on: attestation
+      - form: He stands 6 feet tall, [weighs 275 pounds], and bench-presses more than 600 pounds.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3460.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: extent-measure-np-001
+    relationship: related-to
+    notes: Compare measures of distance after a motion verb.
+grounds:
+  - source: cobuild-s0-v-amount
+    locator: V amount
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: A question with <i>how much</i> can ask for the weight without implying that anyone has used a scale.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

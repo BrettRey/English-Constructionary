@@ -1,0 +1,41 @@
+id: accustomed-to-familiarity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Used to walking or used to walk?
+  summary: A small change tells us whether the speaker is talking about familiarity or an old routine.
+  body: The walk feels familiar to us now. We might still make it every day. Take out <i>are</i> and change <i>walking</i>
+    to <i>walk</i>, and we’re looking back at an earlier routine.
+  examples:
+    - text: We are [used to walking to school].
+      from: entry
+    - text: We [used to walk] to school.
+      from: entry
+teacher:
+  summary: Presents a situation as familiar through experience or describes a change towards that state.
+  explain: In the first sentence the preposition <i>to</i> can take an activity or a noun phrase, as in <i>used
+    to the walk</i>. After <i>get</i> the speaker describes becoming familiar with it. In the second sentence <i>walk</i>
+    is plain and the routine belongs to a past period.
+  examples:
+    - text: We are [used to walking to school].
+      from: entry
+  contrasts:
+    - text: We [used to walk] to school.
+      from: entry
+  activity: Give pairs a commute they have just learned and an old commute. Ask them to say what they are used to
+    doing and what they used to do. Ask which journey could be happening today.
+child:
+  hook: Do we still walk to school?
+  explain: If we’re used to walking, the walk feels familiar. If we used to walk, we’re talking about how we got
+    to school in the past.
+  examples:
+    - text: We are [used to walking to school].
+      from: entry
+  play: Describe something that felt strange on your first day at school. Tell someone what you’re used to doing
+    now.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

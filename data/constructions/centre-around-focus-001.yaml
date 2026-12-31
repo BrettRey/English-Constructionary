@@ -1,0 +1,61 @@
+id: centre-around-focus-001
+name: Focus with <i>centre</i> or <i>revolve around</i>
+pattern: <i>Centre</i> (also <i>center</i>) or <i>revolve</i> + PP headed by <i>around</i> or <i>round</i> with an
+  NP identifying a focus.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what organizes the activity, concerns or events described by the subject.
+    details: A meeting can revolve around one proposal and a story can centre around a character. The focus need
+      not be the only topic or participant. Compare <i>The dancers revolved around a pole</i>, where the positions
+      of people in space matter. The interpretation here is confined to organizing focus.
+    examples:
+      - form: debates that [center around genes, science, and race].
+        note: The coordinated terms identify issues in the debates.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020263.txt
+            relation: attests
+            bears-on: attestation
+      - form: The action [revolves around six characters]
+        note: The characters organize the plot.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1345.txt
+            relation: attests
+            bears-on: attestation
+      - form: additional matters [revolving round phase analysis]
+        note: The shorter preposition introduces a subject of discussion.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2202-3-1.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our discussion [revolved around the school garden].
+        note: Constructed illustration.
+      - form: The dancers revolved around a pole.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The preposition links the activity to its focus.
+  - id: path-complement-001
+    relationship: related-to
+    notes: Physical revolution can describe a route instead.
+kind:
+  provisional: true
+  projection:
+    target: A lively exchange can revolve around one subject even if its participants remain seated and other subjects
+      come up.
+    evidence: COBUILD groups centre and revolve in the focus use. OANC illustrates debates, a plot and a topic. The
+      absence of motion and the possibility of subsidiary topics are proposed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-centre-around-focus
+    locator: V around/round n, I.1 the centre group
+    relation: discusses
+    bears-on: projection

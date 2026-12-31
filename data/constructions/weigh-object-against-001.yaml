@@ -1,0 +1,53 @@
+id: weigh-object-against-001
+name: Deliberation with <i>weigh</i> or <i>balance X against Y</i>
+pattern: VP[weigh or balance + Od:NP denoting consideration + PP[against + NP denoting competing consideration]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents considerations to be assessed in relation to one another when making a judgment.
+    details: The comparison can involve a benefit and a cost or competing risks. The speaker need not say which
+      carries more weight. Other verbs with <i>against</i> can introduce a standard for checking accuracy, as
+      in <i>check the copy against the original</i>.
+    examples:
+      - form: '[weigh risks to some people against risks to others]'
+        note: Both considerations concern possible harm.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/42/ArticleIP_3144.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[balancing uh personal freedom against uh the general welfare]'
+        note: The speaker compares two public goods.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/45/sw4572-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [weighed the time saved against the extra fare].
+        note: Constructed illustration.
+      - form: We decided to pay the extra fare.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The comparison reading uses <i>against</i> for the second consideration.
+  - id: at-expense-of-tradeoff-001
+    relationship: related-to
+    notes: Deliberation need not bring about the sacrifice conveyed by <i>at the expense of</i>.
+grounds:
+  - source: cobuild-s9-weigh
+    locator: V n against n, structure I
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Two considerations can both be desirable or both unwelcome. The construction leaves the eventual choice
+      open.
+    evidence: COBUILD includes evaluation among the uses of this structure. The OANC passages compare two risks
+      and two goods. The narrower deliberative reading is provisional.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

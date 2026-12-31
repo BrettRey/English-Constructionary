@@ -1,0 +1,58 @@
+id: want-infinitival-alternation-001
+name: Wanting to go or wanting someone to go
+pattern: VP[want + to-infinitival] or VP[want + NP + to-infinitival]
+type: mixed
+meanings:
+  '1':
+    definition: Expresses a wish about the subject’s own action or about a situation involving a separately
+      identified participant.
+    details: In <i>I want to go</i> the speaker wants to be the one going. In <i>I want you to go</i> the speaker
+      still has the wish, but the addressee is to go. The second pattern extends to <i>I want there to be a
+      choice</i>. It need involve no order or request.
+    examples:
+      - form: I [want to go back to Chicago]
+        note: The speaker hopes to make the trip.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ChapmanDebbie.txt
+            relation: attests
+            bears-on: attestation
+      - form: I really [want you to go to college]
+        note: The speaker expresses a hope for the addressee.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ReidSandra.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [want to go home].
+        note: Constructed illustration.
+      - form: I [want you to go home].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: With no separate NP, the subject of <i>want</i> is understood as the traveller.
+  - id: object-raising-infinitival-001
+    relationship: related-to
+    notes: The possibility of dummy <i>there</i> cautions against treating every intervening NP as a person
+      being influenced.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: Compare <i>persuade Jo to leave</i>, where Jo is the person persuaded.
+grounds:
+  - source: cobuild-s12-want
+    locator: V n to-inf; V to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Inserting a personal pronoun between <i>want</i> and <i>to</i> can change who goes while leaving
+      the holder of the wish constant.
+    evidence: COBUILD lists <i>want</i> with both patterns. The OANC speakers express wishes involving different
+      travellers. The example with <i>there</i> is a constructed test of the analysis.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

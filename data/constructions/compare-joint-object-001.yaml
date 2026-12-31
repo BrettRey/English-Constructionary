@@ -1,0 +1,43 @@
+id: compare-joint-object-001
+name: Both sides in one object with <i>compare</i>
+pattern: <i>compare</i> + a plural or coordinated object denoting the things compared with one another.
+type: mixed
+meanings:
+  '1':
+    definition: Groups the items on both sides of a comparison in one object.
+    details: In <i>Compare the two maps</i>, the maps can be compared with each other. In <i>Compare the two maps
+      with this photograph</i>, they can be grouped together on one side instead. Plural form alone leaves this open.
+    examples:
+      - form: It's interesting to [compare the two education plans].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3698.txt
+            relation: attests
+            bears-on: attestation
+      - form: If we [compare the two painters] on Vermeer's terms
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_12869.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: monotransitive-vp-001
+    relationship: related-to
+    notes: Two comparands can be expressed by one object NP.
+grounds:
+  - source: cobuild-s0-v-pl-n
+    locator: V pl-n
+    relation: discusses
+    bears-on: projection
+    note: The Collins pattern supplies the comparison class. The narrower analysis here is provisional.
+kind:
+  provisional: true
+  projection:
+    target: Adding a separate standard can change which pairs the listener is asked to examine.
+    evidence: The examples attest the wording. The contrast with the neighbouring construction is a prediction to
+      check in further contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

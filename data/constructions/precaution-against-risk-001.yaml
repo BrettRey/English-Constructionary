@@ -1,0 +1,52 @@
+id: precaution-against-risk-001
+name: Naming a risk with <i>a precaution against</i>
+pattern: Nom[precaution or safeguard + PP[against + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a possible harm that a measure is meant to prevent or limit.
+    details: >-
+      In <i>a precaution against flooding</i>, the flood is a possibility. The expression leaves open whether
+      flooding happens and whether the measure works. Compare <i>a campaign against the proposal</i>, where
+      the proposal is the target of opposition. The risk reading depends in part on the head noun.
+    examples:
+      - form: a [precaution against the sort of fuel tank explosion that destroyed TWA Flight 800].
+        note: A potential accident motivates the measure.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/4/Article247_558.txt
+            relation: attests
+            bears-on: attestation
+      - form: a [safeguard against overhasty legislation].
+        note: The danger is a decision made too quickly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4045.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: in-case-contingency-001
+    relationship: related-to
+  - id: prevent-from-ing-001
+    relationship: related-to
+  - id: nom-001
+    relationship: related-to
+grounds:
+  - source: cobuild-s5-against
+    locator: N against n and N against -ing, insurance and precaution examples
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>a precaution against losing the key</i>, <i>the key</i> is the object of <i>losing</i>. The phrase
+      remains compatible with <i>but we lost it anyway</i>.
+    evidence: >-
+      COBUILD includes a precaution with an activity clause. The two corpus examples have nominal complements.
+      The failure continuation is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

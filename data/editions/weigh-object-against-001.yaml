@@ -1,0 +1,39 @@
+id: weigh-object-against-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Weigh one thing against another
+  summary: A speaker can put two things in the balance without saying which wins.
+  body: A fast train saves time. A slow one leaves you more money. Did the family buy the faster ticket? The first
+    sentence leaves us wondering.
+  examples:
+    - text: We [weighed the time saved against the extra fare].
+      from: constructed
+    - text: We decided to pay the extra fare.
+      from: constructed
+teacher:
+  summary: A speaker can put two things in the balance without saying which wins.
+  explain: Identify the competing considerations. Ask whether the first sentence fits a story in which the family
+    takes the slower train.
+  examples:
+    - text: We [weighed the time saved against the extra fare].
+      from: constructed
+  contrasts:
+    - text: We decided to pay the extra fare.
+      from: constructed
+  activity: Give groups two travel plans. Have them report what they balanced against what before revealing their
+    choice.
+child:
+  hook: Did we take the faster train?
+  explain: We thought about saving time. We also thought about the extra money the ticket would cost. We could
+    still pick either train.
+  examples:
+    - text: We [weighed the time saved against the extra fare].
+      from: constructed
+  play: Plan a day out. Tell a friend what you would weigh against the price of a ticket.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

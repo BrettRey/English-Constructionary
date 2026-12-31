@@ -1,0 +1,41 @@
+id: want-infinitival-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who wants to go home?
+  summary: A little word after <i>want</i> can change who makes the trip.
+  body: In each sentence I’m telling you what I want. Add <i>you</i> and the person I picture going home changes.
+    You might want to stay.
+  examples:
+    - text: I [want to go home].
+      from: entry
+    - text: I [want you to go home].
+      from: entry
+teacher:
+  summary: Expresses a wish about the subject’s own action or about a situation involving a separately identified
+    participant.
+  explain: Ask who has the wish and who would go home. Try <i>I want her to go home</i>. Who would leave now?
+  examples:
+    - text: I [want to go home].
+      from: entry
+  contrasts:
+    - text: I [want you to go home].
+      from: entry
+  activity: Give a speaker and a traveller different coloured cards. Read each example and hand the cards to the people
+    who fit those roles.
+child:
+  hook: Who goes home?
+  explain: I want something in both stories. Listen for <i>you</i> to hear who I want to go home.
+  examples:
+    - text: I [want to go home].
+      from: entry
+    - text: I [want you to go home].
+      from: entry
+  play: Try <i>I want to sing</i> and <i>I want you to sing</i>. Point to the singer each time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

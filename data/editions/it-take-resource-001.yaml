@@ -1,0 +1,40 @@
+id: it-take-resource-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A compliment without a name
+  summary: Say what a task demands and you can give someone credit for it.
+  body: Your teammate owns up to a foul. Saying that takes courage lets everyone hear what you admire. Replace
+    courage with ten seconds and the same sentence shape tells us how long the admission took.
+  examples:
+    - text: '[It took courage to admit the foul].'
+      from: constructed
+    - text: '[It took ten seconds to admit the foul].'
+      from: constructed
+      note: The measure answers a question about time.
+teacher:
+  summary: Distinguish the demands a task makes on a person from its duration.
+  explain: Offer <i>patience</i>, <i>a minute</i> and <i>real nerve</i> as replacements. Which describe something
+    a person could show in the course of acting?
+  examples:
+    - text: '[It took courage to admit the foul].'
+      from: constructed
+  contrasts:
+    - text: '[It took ten seconds to admit the foul].'
+      from: constructed
+      note: The measure answers a question about time.
+  activity: Give two accounts of solving a puzzle, one with <i>real skill</i> and one with <i>no great skill</i>.
+    Discuss how each would sound to the solver.
+child:
+  hook: Can you praise someone without saying their name?
+  explain: A friend tells the truth even though it is hard. You can say what they needed to do it.
+  examples:
+    - text: '[It took courage to tell the truth].'
+      from: constructed
+  play: Think of something that takes patience. Tell us with <i>It takes patience to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

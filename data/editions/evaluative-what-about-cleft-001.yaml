@@ -1,0 +1,39 @@
+id: evaluative-what-about-cleft-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s unusual about the clock is its single hand
+  summary: You can tell people what to look for before you reveal the answer.
+  body: The speaker asks us to look for an unusual feature of the clock. Then we hear what it is. The ending can be
+    a few words naming the feature or a fuller explanation.
+  examples:
+    - text: '[What’s unusual about the clock is its single hand].'
+      from: entry
+    - text: '[What’s unusual about the clock is that it has only one hand].'
+      from: constructed
+teacher:
+  summary: You can tell people what to look for before you reveal the answer.
+  explain: On the proposed pseudo-cleft analysis, the fused relative sets the topic and the criterion. The expression
+    after the second <i>is</i> identifies the feature. In this dictionary <i>what</i> is a determinative.
+  examples:
+    - text: '[What’s unusual about the clock is its single hand].'
+      from: entry
+  contrasts:
+    - text: '[What’s unusual about the clock is that it has only one hand].'
+      from: constructed
+      note: A clause can supply the same information as the noun phrase <i>its single hand</i>.
+  activity: Pause before the second <i>is</i>. Ask partners to complete the thought with a noun phrase and then a
+    clause.
+child:
+  hook: Can you spot the odd thing about this clock?
+  explain: First you hear that the clock is unusual. Then you learn why. It has just one hand.
+  examples:
+    - text: '[What’s unusual about the clock is its single hand].'
+      from: entry
+  play: Draw a funny clock. Ask a friend to finish <i>What’s unusual about this clock is…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

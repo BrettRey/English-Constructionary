@@ -1,0 +1,54 @@
+id: it-mistake-to-001
+name: Challenging an inference with <i>it’s a mistake to think</i>
+pattern: Introductory <i>it</i> + finite <i>be</i> + <i>a mistake</i> or <i>a fallacy</i> + <i>to</i>-infinitival
+  clause describing a judgement or assertion.
+type: mixed
+meanings:
+  '1':
+    definition: Warns against accepting a particular idea or making a particular claim.
+    details: In <i>It would be a mistake to assume the keys are safe</i>, the speaker can head off a conclusion
+      before anyone draws it. The keys might in fact be safe. What the speaker challenges is our entitlement to
+      assume that. <i>It was a mistake to leave the keys outside</i> can instead evaluate an action in retrospect.
+      The entry concentrates on criticism of reasoning.
+    examples:
+      - form: '[it''s a mistake to invoke the original meaning arbitrarily and without warning].'
+        note: The writer criticizes a way of arguing from word history.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3836.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it''s a mistake to say they''re emblematic of the investing world as a whole].'
+        note: The infinitival clause identifies a generalization the writer opposes.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4397.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It would be a mistake to assume the show has sold out].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The infinitival clause comes after the assessment, as in <i>It’s unwise to assume that</i>.
+  - id: it-pity-that-001
+    relationship: related-to
+    notes: Calling it a pity that someone drew a conclusion can express regret while taking the event for granted.
+grounds:
+  - source: cobuild-s6-the-fallacy-group
+    locator: Opening description and noun list
+    relation: discusses
+    bears-on: projection
+    note: Groups nouns including <i>mistake</i> by the unfavourable assessment of a thought or statement.
+kind:
+  provisional: true
+  projection:
+    target: Whether criticism of thinking or saying warrants a separate entry within evaluations of an action
+      as a mistake.
+    evidence: Both citations challenge arguments. Compare advice about future conduct and reports of past errors
+      with the same noun. These tokens give limited evidence about the range of assessment nouns.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

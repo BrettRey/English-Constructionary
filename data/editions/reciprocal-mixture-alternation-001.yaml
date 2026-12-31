@@ -1,0 +1,40 @@
+id: reciprocal-mixture-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The clubs merged
+  summary: You can name the groups that joined together and the person who brought them together.
+  body: Two clubs become one. The council can arrange the merger without becoming part of it. To mention the council
+    first, move the clubs after <i>merged</i>.
+  examples:
+    - text: '[The two clubs merged].'
+      from: entry
+    - text: '[The council merged one club with the other].'
+      from: entry
+  try: Say the second example again with <i>the two clubs</i> in place of <i>one club with the other</i>.
+teacher:
+  summary: Vary the grouping of participants independently of the presence of a causer.
+  explain: With no object, the merging units can share the subject or one can follow <i>with</i>. Add an organizer
+    as subject and the units can share the object or split between object and <i>with</i> phrase.
+  examples:
+    - text: '[The two clubs merged].'
+      from: entry
+  contrasts:
+    - text: '[The council merged one club with the other].'
+      from: entry
+  activity: Give learners two clubs and a council. Ask them to write all four versions and underline the two organizations
+    that end up together each time.
+child:
+  hook: Did the council join the club too?
+  explain: The council helped two clubs become one. That doesn’t mean the council became part of the club.
+  examples:
+    - text: '[The two clubs merged].'
+      from: entry
+  play: Imagine two teams joining together. Say what happened, then say who arranged it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,39 @@
+id: evaluative-read-buy-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A good read or a good buy?
+  summary: A book can be fun to read and still cost far too much.
+  body: You could borrow the novel from a library to enjoy the story without paying the high price. On the train,
+    <i>a good read</i> can mean the time you spent reading.
+  examples:
+    - text: The novel is [a good read], but at that price it’s a poor buy.
+      from: entry
+    - text: I had a good read on the train.
+      from: constructed
+teacher:
+  summary: Assesses an item in terms of the experience of reading it or the value of buying it.
+  explain: Ask whether the subject is the person reading or the text being read. Compare <i>a good reader</i>
+    for a person. Then ask which activity determines the assessment of the price.
+  examples:
+    - text: The novel is [a good read], but at that price it’s a poor buy.
+      from: entry
+  contrasts:
+    - text: I had a good read on the train.
+      from: constructed
+  activity: Give a favourite book a very high price. Write a review of the reading experience and a separate piece
+    of shopping advice.
+child:
+  hook: Would you borrow it or buy it?
+  explain: A good read is a book you enjoy. That same book might cost too much to be a good buy.
+  examples:
+    - text: The novel is [a good read], but at that price it’s a poor buy.
+      from: entry
+  play: Pretend to run a bookshop. Recommend a story, then change the price and ask whether it’s still a good
+    buy.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

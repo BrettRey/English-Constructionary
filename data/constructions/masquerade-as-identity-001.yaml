@@ -1,0 +1,60 @@
+id: masquerade-as-identity-001
+name: A presented identity with <i>pose</i> or <i>masquerade as</i>
+pattern: <i>Pose</i> or <i>masquerade</i> + <i>as</i> + NP identifying what the subject referent is presented as.
+type: mixed
+meanings:
+  '1':
+    definition: Describes an identity or status put forward as genuine while calling its authenticity into question.
+    details: The subject can name a person adopting a guise. A critic can also speak of one kind of work masquerading
+      as another. In that use the critic disputes the label. Neither use guarantees that anyone accepts the presentation.
+      Photographic posing and the performance of an actual function are separate matters.
+    examples:
+      - form: people [posing as customer-service reps]
+        note: The phrase names the identity presented.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3480.txt
+            relation: attests
+            bears-on: attestation
+      - form: misinformed political commentary [masquerading as humor]
+        note: The writer contests the description of the material.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4412.txt
+            relation: attests
+            bears-on: attestation
+      - form: This book [masquerades as reputable social science], which it is not.
+        note: The writer explicitly rejects the classification.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3915.txt
+            relation: attests
+            bears-on: attestation
+      - form: The visitor [posed as a guide], but nobody believed her.
+        note: Constructed illustration.
+      - form: The visitor served as our guide for the day.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: function-as-role-001
+    relationship: related-to
+    notes: A person who serves as a guide actually performs the function. Posing as one concerns the identity presented.
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: In <i>They regarded Jo as a guide</i> the classification concerns the object of <i>regarded</i>. Here
+      the purported identity concerns the subject.
+kind:
+  provisional: true
+  projection:
+    target: It is possible to say that a person posed as an official and that nobody believed the claim.
+    evidence: COBUILD identifies a group involving apparent identity. OANC includes people and critical judgments
+      about texts. The distinction between an attempt and its success is a proposed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-masquerade-as-identity
+    locator: V as n, the masquerade group
+    relation: discusses
+    bears-on: projection

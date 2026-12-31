@@ -1,0 +1,54 @@
+id: existential-wrong-with-001
+name: Locating a fault with <i>there’s something wrong with X</i>
+pattern: Existential there + be + something, anything or nothing + wrong + with + NP or gerund-participial clause
+type: mixed
+meanings:
+  '1':
+    definition: Raises, asserts or denies a problem with the person, thing or activity named after <i>with</i>.
+    details: <i>Something</i> can signal a fault without naming it. <i>Anything</i> can leave its existence open in
+      a question. With an activity, <i>nothing wrong</i> can defend the activity against an objection without recommending
+      it. Compare <i>There is something wrong in the report</i>, which can locate an error inside a text.
+    examples:
+      - form: '[there was something wrong with my DNS server].'
+        note: The server is identified but the nature of the problem remains unspecified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22554.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There is nothing wrong with balancing your budget].'
+        note: The writer defends a practice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1921.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s something wrong with the clock].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-there-001
+    relationship: related-to
+    notes: The existence of a fault can be asserted or questioned.
+  - id: whats-the-matter-with-001
+    relationship: related-to
+    notes: A listener who accepts that something is wrong can ask for the diagnosis.
+  - id: existential-quality-to-about-001
+    relationship: related-to
+    notes: Compare <i>There’s something odd about the clock</i>. A striking feature need not be a fault.
+grounds:
+  - source: cobuild-s3-wrong-with
+    locator: Introductory pattern table and the paragraph on -ing clauses
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Someone can identify the object at fault yet be unable to say what the trouble is. With <i>nothing</i>
+      the speaker can reject the charge without endorsing the action.
+    evidence: COBUILD describes the restricted adjective choice and the activity variant. The OANC passages show both
+      an unspecified fault and a defence.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

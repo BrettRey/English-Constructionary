@@ -1,0 +1,65 @@
+id: qualify-infinitival-alternation-001
+name: Qualifying and qualifying someone to do something
+pattern: NPᵢ + qualify + to-infinitival, alternating with qualifying factor or authority + qualify + object NPᵢ
+  + to-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Presents eligibility from the perspective of the eligible party or identifies what makes that party
+      eligible.
+    details: The eligible party supplies the understood subject of the infinitival in both forms. Qualifying to
+      enter a race leaves actual entry open. In <i>The team qualified to compete</i> the verb is active. The adjectival
+      possibility in <i>the team is fully qualified</i> needs a separate analysis.
+    examples:
+      - form: students in the Houston Independent School District [qualify to opt out of failing public schools]
+          under this program.
+        note: The students have the option of leaving.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3665.txt
+            relation: attests
+            bears-on: attestation
+      - form: how Reilly had [qualified them to borrow $360,000].
+        note: The pronoun identifies the potential borrowers.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/predatory_loans.txt
+            relation: attests
+            bears-on: attestation
+      - form: which both countries have [qualified to join].
+        note: The countries are eligible to join the currency arrangement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1739.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Jo qualified to enter the final].'
+        note: Constructed illustration.
+      - form: '[That score qualified Jo to enter the final].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: Without an object, the subject identifies the prospective participant in the infinitival situation.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: With an object, it is the object referent that can perform the infinitival action.
+grounds:
+  - source: cobuild-s10-infinitival
+    locator: Chapter 7, pattern combination 5, structure combination (ii), qualify
+    relation: discusses
+    bears-on: projection
+    note: The source pairs the two forms. This entry leaves the source’s treatment of the infinitival as adjunct
+      or object separate from the participant mapping.
+kind:
+  provisional: true
+  projection:
+    target: An eligibility condition can be introduced as subject without changing who would perform the later act.
+      In either version, a continuation reporting a decision not to participate is possible.
+    evidence: COBUILD groups the two frames with qualify. The OANC instances identify the prospective participants.
+      The choice not to enter after qualifying is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

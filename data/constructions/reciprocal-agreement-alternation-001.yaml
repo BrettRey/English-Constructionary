@@ -1,0 +1,64 @@
+id: reciprocal-agreement-alternation-001
+name: Joint and separate parties with <i>reach an agreement</i>
+pattern: NP naming parties together + reach + agreement or compromise NP, alternating with NP naming one side +
+  reach + result NP + with phrase naming the other side.
+type: mixed
+meanings:
+  '1':
+    definition: Reports a negotiated result with the parties named together or one party singled out as subject.
+    details: In both versions the object names the outcome. <i>With</i> can introduce the other party while <i>on</i>
+      introduces the issue. A plural subject can still have an external negotiating partner, as in <i>The neighbours
+      reached an agreement with the city</i>. The precise attachment of the partner phrase remains open.
+    examples:
+      - form: '[the United States and Israel will reach an agreement] within 12 days'
+        note: The forecast names both sides in the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1738.txt
+            relation: attests
+            bears-on: attestation
+      - form: British Telecommunications, which had previously [reached an agreement with MCI]
+        note: The other company follows <i>with</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_433.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[reach a compromise with the Senate] on new gun control measures'
+        note: The partner and the issue have different markers.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3309.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The club and the school reached an agreement] on fees.'
+        note: Constructed illustration.
+      - form: '[The club reached an agreement with the school] on fees.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: reciprocal-verb-alternation-001
+    relationship: related-to
+    notes: The joint and split options resemble <i>clash</i>. Here an NP naming a negotiated outcome remains as
+      object in both versions.
+  - id: reciprocal-noun-with-001
+    relationship: related-to
+    notes: The partner can be expressed with <i>with</i> in both families. <i>An agreement</i> here is an object
+      and can be singular.
+grounds:
+  - source: cobuild-s10-reciprocal
+    locator: Chapter 6, pattern combination 2
+    relation: discusses
+    bears-on: projection
+    note: The outcome is retained as object across the two arrangements of participants.
+kind:
+  provisional: true
+  projection:
+    target: Moving one of two parties from the joint subject into a <i>with</i> phrase can preserve the result NP
+      and a separate <i>on</i> phrase identifying the issue.
+    evidence: COBUILD illustrates the combination with compromise. OANC supplies joint and split reports with agreement
+      and separates the partner from the issue with compromise.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

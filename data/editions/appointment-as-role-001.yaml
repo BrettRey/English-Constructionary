@@ -1,0 +1,43 @@
+id: appointment-as-role-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Jo’s appointment as chair
+  summary: The words after <i>as</i> tell us which job someone gets.
+  body: >-
+    Who gets the job? In the short version, Jo’s name comes at the beginning. In the longer version, the
+    board’s name comes first, but Jo still gets the job.
+  examples:
+    - text: We announced [Jo’s appointment as chair].
+      from: constructed
+    - text: We announced [the board’s appointment of Jo as chair].
+      from: constructed
+teacher:
+  summary: The words after <i>as</i> tell us which job someone gets.
+  explain: >-
+    Use the two versions to separate the people choosing from the person chosen. The word before the
+    possessive ending can identify either side. Ask learners to locate the person who will serve as chair.
+  examples:
+    - text: We announced [Jo’s appointment as chair].
+      from: constructed
+  contrasts:
+    - text: We announced [the board’s appointment of Jo as chair].
+      from: constructed
+  activity: >-
+    Give the class a committee, a candidate and a post. Have pairs announce the appointment with and without
+    naming the committee.
+child:
+  hook: Who got the job?
+  explain: >-
+    The class picked Jo. Say <i>Jo’s election as captain</i> and the word after <i>as</i> tells you what Jo
+    gets to be.
+  examples:
+    - text: We celebrated [Jo’s election as captain].
+      from: constructed
+  play: Think up a different job for Jo. Change the word after <i>as</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

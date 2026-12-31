@@ -1,0 +1,40 @@
+id: evaluative-it-how-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It’s remarkable how quickly the ice melted
+  summary: A speaker can use <i>how</i> to show surprise at the speed of something.
+  body: The speaker finds the speed of the melting remarkable. They might have no idea how long it took. Change <i>remarkable</i>
+    to <i>unclear</i> and the speed becomes a puzzle to solve.
+  examples:
+    - text: '[It’s remarkable how quickly the ice melted].'
+      from: entry
+    - text: '[It’s unclear how quickly the ice melted].'
+      from: constructed
+teacher:
+  summary: A speaker can use <i>how</i> to show surprise at the speed of something.
+  explain: The evaluative adjective introduces a striking degree. Ask learners to distinguish a judgement of exceptional
+    speed from a statement that leaves the speed open. The words after <i>how</i> alone leave the distinction open.
+  examples:
+    - text: '[It’s remarkable how quickly the ice melted].'
+      from: entry
+  contrasts:
+    - text: '[It’s unclear how quickly the ice melted].'
+      from: constructed
+      note: The speed is an unsettled issue.
+  activity: Ask which speaker finds the speed surprising and which leaves it open.
+child:
+  hook: Where did the ice go?
+  explain: You left an ice cube on a plate. You turn around and there’s a puddle already. You can be surprised at
+    the speed even if you didn’t time it.
+  examples:
+    - text: '[It’s remarkable how quickly the ice melted].'
+      from: entry
+  play: Think of something that went faster than you expected. Finish <i>It’s amazing how quickly…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

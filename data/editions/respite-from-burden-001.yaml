@@ -1,0 +1,43 @@
+id: respite-from-burden-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A break from work
+  summary: What follows <i>from</i> tells you what lets up for a while.
+  body: >-
+    A break can mean putting a task aside. It can also mean getting some relief, as when a cool room gives you
+    a break from the heat. You can talk about either without saying how long the break lasts.
+  examples:
+    - text: Jo took [a break from writing reports].
+      from: constructed
+    - text: The cool room gave Jo [a break from the heat].
+      from: constructed
+teacher:
+  summary: What follows <i>from</i> tells you what lets up for a while.
+  explain: >-
+    Ask what Jo stopped doing in the first sentence. Then ask whether Jo was doing anything called <i>the
+    heat</i> in the second. Contrast taking a pause with experiencing relief.
+  examples:
+    - text: Jo took [a break from writing reports].
+      from: constructed
+  contrasts:
+    - text: The cool room gave Jo [a break from the heat].
+      from: constructed
+  activity: >-
+    Have students describe a school break using <i>from</i> and an activity. Then have them describe what a
+    patch of shade offers on a hot day.
+child:
+  hook: What can you take a break from?
+  explain: >-
+    You stop digging to have a snack. That’s a break from digging. If you sit in the shade you get a break
+    from the sun too.
+  examples:
+    - text: We took [a break from digging].
+      from: constructed
+  play: Mime an activity, then stop. Ask a partner to finish <i>You took a break from …</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

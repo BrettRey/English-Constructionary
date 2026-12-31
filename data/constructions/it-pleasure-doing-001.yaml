@@ -1,0 +1,74 @@
+id: it-pleasure-doing-001
+name: Evaluating an experience with <i>it was a pleasure working</i> or <i>it’s fun being</i>
+pattern: Introductory <i>it</i> + finite <i>be</i> + <i>a pleasure</i>, <i>fun</i> or a variant such as <i>great fun</i>
+  + gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Gives an assessment of how enjoyable an activity or experience is.
+    details: The activity supplies the experience being assessed. <i>It was a pleasure meeting you</i> can serve as
+      a courtesy at parting. <i>It’s no fun waiting outside</i> makes a complaint. In each, the assessment intervenes
+      between <i>be</i> and the activity. The entry leaves open the category of unmodified <i>fun</i> and the syntactic
+      status of the final clause.
+    examples:
+      - form: '[It was a pleasure working with you].'
+        note: The writer evaluates an experience shared with the addressee.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4092.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s great fun helping the keepers open the locks].'
+        note: The evaluation applies to taking part in a particular task.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it’s fun being out on the water for children and adults alike].'
+        note: Being somewhere counts as an experience too.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToEgypt.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It was great fun steering the boat].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: noun-be-activity-001
+    relationship: related-to
+    notes: In <i>The best part was helping</i>, the activity identifies which part the speaker rates highest.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Compare <i>It was a pleasure to work with you</i>, where the activity is expressed by an infinitival clause.
+  - id: progressive-ing-001
+    relationship: related-to
+    notes: In <i>We were helping</i>, auxiliary <i>be</i> takes the verb phrase headed by <i>helping</i>.
+  - id: evaluative-it-ing-001
+    relationship: related-to
+    notes: Compare <i>It was nice chatting</i> with <i>It was a pleasure chatting</i>. Bare <i>fun</i> in the same
+      position gives less evidence for the category.
+grounds:
+  - source: cobuild-s6-it-v-link-det-n-ing
+    locator: Pattern table and pleasure group
+    relation: discusses
+    bears-on: projection
+    note: Illustrates the assessment with <i>a pleasure</i> followed by an activity.
+  - source: cobuild-s6-it-v-link-n-ing
+    locator: Pattern table and fun group
+    relation: discusses
+    bears-on: projection
+    note: Records <i>great fun</i> before a clause headed by <i>being</i>.
+kind:
+  provisional: true
+  projection:
+    target: How far assessments with <i>fun</i> and <i>a pleasure</i> share a construction with a final gerund-participial
+      clause.
+    evidence: Both expressions occur before descriptions of an experience. Correspondences such as <i>Helping was
+      great fun</i> suggest a comparison with extraposition. The citations alone cannot decide how integrated the
+      final clause is.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

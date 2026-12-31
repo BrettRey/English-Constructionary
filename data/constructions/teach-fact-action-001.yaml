@@ -1,0 +1,54 @@
+id: teach-fact-action-001
+name: Teaching someone <i>that</i> something holds or <i>to</i> do something
+pattern: VP[teach + learner NP + (declarative content clause with that or to-infinitival)]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a lesson by stating a proposition or by naming something the learner is taught to
+      do.
+    details: With <i>to</i>, the learner is understood as the subject of the following verb. With <i>that</i>,
+      the clause has its own subject. The lesson can concern an action in either version. Compare a rule about
+      what drivers do with training someone to drive.
+    examples:
+      - form: My mother [taught me that one excuse is plausible]
+        note: The speaker receives the lesson. The subject of the content clause is <i>one excuse</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33417.txt
+            relation: attests
+            bears-on: attestation
+      - form: my grandmother [taught me to crochet]
+        note: Switchboard t26 (B). The speaker is the one learning to crochet.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/38/sw3892-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [taught Jo that bees dance].
+        note: Constructed illustration.
+      - form: Lee [taught Jo to dance].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: The learner supplies the understood subject of the infinitival.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The finite lesson can be expressed as a complete proposition.
+grounds:
+  - source: cobuild-s12-teach
+    locator: V n that; V n to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Changing the learner changes who is understood to perform the action in the infinitival. An explicitly
+      named subject inside the finite clause can stay the same.
+    evidence: COBUILD pairs the two forms of <i>teach</i>. The corpus excerpts differ in what is taught. The
+      proposed learner substitution isolates the grammatical contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -6,7 +6,7 @@ const index = require(path.resolve(process.argv[2], 'search.json'));
 const cases = [
   ['V n by n', 'grasp-person-by-body-part'],
   ['N as to wh', 'noun-as-to-question'],
-  ['ADJ to-inf', 'response-quick-to'],
+  ['ADJ at n', 'good-at-skill'],
   ['subject auxiliary inversion', 'subject-auxiliary-inversion'],
   ['The gate needs painted', 'need-past-participle'],
   ['see you later', 'see-you-farewell'],
@@ -52,7 +52,11 @@ for (const edition of ['curious', 'teacher', 'linguist', 'child']) {
     assert.equal(find(rows, 'COBUILD').length, 0);
     continue;
   }
-  assert.ok(find(rows, 'COBUILD').length >= 20);
+  assert.equal(find(rows, 'COBUILD').length, index.filter(r => r.cobuild?.length).length);
+  const infinitivals = find(rows, 'ADJ to-inf').map(hit => hit.r.id);
+  assert.deepEqual(infinitivals.slice(0, 2).sort(),
+    ['emotion-adjective-infinitival-001', 'response-quick-to-001']);
+  assert.ok(infinitivals.includes('find-it-adjective-infinitival-001'));
   const ofPatterns = find(rows, 'COBUILD V n of n').map(hit => hit.r.id);
   assert.ok(ofPatterns.includes('inform-person-of-content-001'));
   assert.ok(ofPatterns.includes('verdict-person-of-offence-001'));

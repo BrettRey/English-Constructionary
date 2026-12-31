@@ -1,0 +1,52 @@
+id: evaluative-what-about-cleft-001
+name: Identifying a feature with <i>what’s unusual about X is Y</i>
+pattern: What + be + evaluative AdjP + about + NP, followed by specifying be + NP or clause
+type: mixed
+meanings:
+  '1':
+    definition: Sets up a topic and an assessment before identifying the feature that warrants it.
+    details: In <i>What’s unusual about the clock is its single hand</i>, the clock is the topic. The speaker invites
+      us to look for an unusual feature, then supplies it. The last part can also be a clause. Compare the open question
+      <i>What’s unusual about the clock?</i>, which leaves the feature for someone else to supply. The initial <i>what</i>
+      is a determinative in this dictionary’s analysis.
+    examples:
+      - form: '[What''s unusual about the business is its secretiveness].'
+        note: A noun phrase identifies the feature.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18810.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What''s odd about this is that in certain respects soccer seems to be a natural].'
+        note: A clause supplies what the speaker finds odd.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3419.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What’s unusual about the clock is its single hand].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: pseudo-cleft-001
+    relationship: related-to
+    notes: The proposed analysis treats the opening as a fused relative and the following expression as its value.
+  - id: what-about-topic-001
+    relationship: related-to
+    notes: <i>What about the clock?</i> can introduce a topic without choosing an evaluative criterion.
+grounds:
+  - source: cobuild-s3-what-about
+    locator: Pattern 6, pattern table and discussion of adjective meanings
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The speaker can keep the opening fixed and specify the feature with a noun phrase or a clause, as in <i>that
+      it has only one hand</i>.
+    evidence: COBUILD lists both possibilities. The OANC examples attest the two shapes. The clock comparison holds
+      the topic and adjective fixed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

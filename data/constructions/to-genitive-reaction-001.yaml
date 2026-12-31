@@ -1,0 +1,60 @@
+id: to-genitive-reaction-001
+name: Reaction with <i>to my surprise</i> or <i>to their delight</i>
+pattern: <i>To</i> + genitive + reaction noun, accompanying a report of a situation.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the situation as prompting the named reaction in the person or group identified by the
+      genitive.
+    details: The person reacting need have no role in bringing the event about. In <i>To Jo’s delight, Sam won</i>,
+      Jo is delighted and Sam is the winner. The phrase can also interrupt a report. The related wording <i>to
+      the delight of Jo</i> identifies the person after the noun.
+    examples:
+      - form: '[To my amazement], all the subjects survived the soaking.'
+        note: The narrator reacts to the outcome.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22662.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To our surprise] a few entries had two countries listed in their affiliation field.'
+        note: A group reports a reaction to what it found.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1472-6920-2-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Gary Bauer, [to my surprise], was the least nutty of the nuts.
+        note: The reaction interrupts the report.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4111.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[To Jo’s delight], Sam won the race.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: to-genitive-credit-001
+    relationship: related-to
+    notes: <i>To Jo’s credit</i> evaluates Jo favourably. <i>To Jo’s delight</i> identifies Jo as feeling delight.
+  - id: out-of-motive-001
+    relationship: related-to
+    notes: In <i>out of fear</i>, the emotion can motivate an action. The emotion here is a response to the reported
+      situation.
+kind:
+  provisional: true
+  projection:
+    target: Changing just the genitive can change who is described as feeling delight while leaving the winner
+      unchanged.
+    evidence: COBUILD gives an emotion grouping. The written examples separate a speaker or group from what they
+      observe. The named-winner contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-to-surprise
+    locator: to N, surprise group, discussion of the feelings accompanying an event
+    relation: discusses
+    bears-on: projection

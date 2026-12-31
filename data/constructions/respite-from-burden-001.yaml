@@ -1,0 +1,60 @@
+id: respite-from-burden-001
+name: An interruption or relief with <i>a break from</i> or <i>respite from</i>
+pattern: Nom[break or respite + PP[from + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the pressure that eases or the activity that stops for a time.
+    details: >-
+      A person can get <i>a break from the heat</i> without controlling the weather, or take <i>a break from
+      writing reports</i> by stopping work. The object of <i>from</i> need not be a place. In <i>a break from
+      tradition</i>, a departure from established practice can be permanent. That use calls for a separate
+      reading.
+    examples:
+      - form: a refreshing [respite from the summer heat]
+        note: The heat is the condition that lets up for the visitor.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: take a [break from politics]
+        note: The activity is named by an NP.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2321.txt
+            relation: attests
+            bears-on: attestation
+      - form: took a [break from harrying Spanish treasure galleons]
+        note: The clause after <i>from</i> describes an interrupted activity.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/California-History.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: pp-001
+    relationship: related-to
+  - id: nom-001
+    relationship: related-to
+  - id: prevent-from-ing-001
+    relationship: related-to
+grounds:
+  - source: cobuild-s5-from
+    locator: N from n, opening examples with break and respite
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: >-
+      With <i>a break from marking exams</i>, returning to marking is compatible with the description. With
+      <i>a break from the heat</i>, it is the experience of heat that is interrupted.
+    evidence: >-
+      COBUILD and OANC give pressure and activity readings. Treating them together makes a prediction about
+      interruption, without requiring that the activity actually resume.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

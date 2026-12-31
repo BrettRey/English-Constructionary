@@ -1,0 +1,38 @@
+id: in-dimension-measure-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Two metres in length
+  summary: A number and a unit still leave a question. Which way did you measure?
+  body: A pool can be two metres deep and much longer than that. The word after <i>in</i> tells you where to put
+    the tape measure.
+  examples:
+    - text: The pool is [two metres in depth].
+      from: constructed
+    - text: The pool is [two metres in length].
+      from: constructed
+teacher:
+  summary: A number and a unit still leave a question. Which way did you measure?
+  explain: Hold the measure steady and change the dimension noun. Ask students to turn <i>in depth</i> into <i>deep</i>
+    and <i>in length</i> into <i>long</i>. The length can differ from the depth.
+  examples:
+    - text: The pool is [two metres in depth].
+      from: constructed
+  contrasts:
+    - text: The pool is [two metres in length].
+      from: constructed
+  activity: Draw a side view of a pool. Mark the two possible measurements with arrows, then change one number
+    to fit a long swimming pool.
+child:
+  hook: Which way does the tape go?
+  explain: To measure depth, go down from the surface. To measure length, go from one end to the other.
+  examples:
+    - text: The pool is [two metres in depth].
+      from: constructed
+  play: Draw a box. Add an arrow for its height and another for its length.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

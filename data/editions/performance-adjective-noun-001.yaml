@@ -1,0 +1,39 @@
+id: performance-adjective-noun-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A good cook
+  summary: A compliment can be about one thing a person does well.
+  body: Jo cooks well. That leaves plenty of room to be a terrible listener. Being tall tells us something else about
+    Jo and very little about dinner.
+  examples:
+    - text: Jo is a [good cook] but a terrible listener.
+      from: entry
+    - text: Jo is a tall cook.
+      from: constructed
+teacher:
+  summary: Describes a person by how well or in what manner they perform the activity named through the noun.
+  explain: Try paraphrasing the adjective with an adverb attached to a related verb. <i>Jo cooks well</i> gives one
+    reading of <i>Jo is a good cook</i>. Height belongs to Jo, whatever the meal tastes like.
+  examples:
+    - text: Jo is a [good cook] but a terrible listener.
+      from: entry
+  contrasts:
+    - text: Jo is a tall cook.
+      from: constructed
+  activity: Give students <i>a good listener</i> and <i>a tall listener</i>. Ask which description would help someone
+    choose a partner to hear a story and why.
+child:
+  hook: How good is Jo’s cooking?
+  explain: Calling Jo a good cook can tell us how well Jo cooks. Jo might still have trouble listening.
+  examples:
+    - text: Jo is a [good cook] but a terrible listener.
+      from: entry
+  play: Choose a skill. Describe a friend with a noun such as <i>swimmer</i> and then say how they swim.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,61 @@
+id: by-transport-mode-001
+name: Mode of travel with <i>by train</i> or <i>by air</i>
+pattern: PP with <i>by</i> and a bare transport expression such as <i>train</i>, <i>ferry</i>, <i>rail</i> or
+  <i>air</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies how a journey is made by naming the kind of transport or the medium of travel.
+    details: A singular count noun such as <i>train</i> occurs without an article on this reading. Compare <i>on
+      the train</i>, which can identify a particular service. A medium such as <i>air</i> can specify the mode
+      without identifying a vehicle. The same preposition with a definite vehicle NP can have a location reading,
+      as in <i>wait by the car</i>.
+    examples:
+      - form: he travelled [by train].
+        note: The noun names a kind of vehicle.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Those interested can cross over [by ferry] at this point.
+        note: The proposed crossing has a mode of transport.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Budapest-WhereoGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: circled the globe [by water] and [by air].
+        note: Two media of travel are contrasted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1847.txt
+            relation: attests
+            bears-on: attestation
+      - form: We travelled [by train] and changed twice.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: bare-institutional-use-001
+    relationship: related-to
+    notes: Both allow a bare singular in a restricted environment. <i>By train</i> gives a mode of transport rather
+      than an institutional role.
+  - id: by-way-of-001
+    relationship: related-to
+    notes: An intermediate point in a route and a choice of transport can be specified independently.
+kind:
+  provisional: true
+  projection:
+    target: A journey made on several different trains can still be reported as travel <i>by train</i>. The singular
+      form need not count vehicles.
+    evidence: COBUILD groups transport expressions. The OANC examples include singular vehicle names and names
+      of media. A trip with transfers tests the interpretation of the singular.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s7-by-transport
+    locator: by N, car, air and rail groups, transport and travel
+    relation: discusses
+    bears-on: projection

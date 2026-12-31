@@ -1,0 +1,62 @@
+id: change-into-result-001
+name: Becoming something with <i>turn</i>, <i>grow</i> or <i>develop into</i>
+pattern: Subject NP + intransitive change verb + <i>into</i> + NP describing the result.
+type: mixed
+meanings:
+  '1':
+    definition: Describes what the subject becomes as it changes.
+    details: The subject can name something as brief as an expression on a face. Try answering <i>What did it become?</i>
+      with the NP after <i>into</i>. A destination after a motion verb answers a different question.
+    examples:
+      - form: The smirk [turned into a cackle]
+        note: One expression gives way to another.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4108.txt
+            relation: attests
+            bears-on: attestation
+      - form: This has [developed into a language in its own right].
+        note: The result is described as a language.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[grow into responsible and caring citizens].'
+        note: The NP describes people at a later stage of development.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/113CWL018.txt
+            relation: attests
+            bears-on: attestation
+      - form: The ice [turned into water].
+        note: Constructed illustration.
+      - form: The duck dived into water.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-resultative-001
+    relationship: related-to
+    notes: Both patterns describe a state reached by the subject. Compare <i>The water froze solid</i> with <i>The
+      water turned into ice</i>.
+  - id: goal-complement-001
+    relationship: related-to
+    notes: A motion verb can introduce a destination in the same form.
+  - id: transformation-into-alternation-001
+    relationship: related-to
+    notes: The alternation pairs a change with a report of what caused that change.
+kind:
+  provisional: true
+  projection:
+    target: The NP after <i>into</i> describes the subject at the end of the change.
+    evidence: COBUILD identifies the result reading with these verbs. OANC illustrates a shift in expression and
+      two kinds of development. The water comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-change-into-result
+    locator: V into n, I.1 the turn group
+    relation: discusses
+    bears-on: projection

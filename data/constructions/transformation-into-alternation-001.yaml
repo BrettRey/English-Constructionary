@@ -1,0 +1,77 @@
+id: transformation-into-alternation-001
+name: Changing and causing a change with <i>into</i>
+pattern: NPᵢ + change or turn + into + result NP, alternating with causer + same verb + object NPᵢ + into + result
+  NP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a transformation with the changing participant as subject or with the cause as subject
+      and the changing participant as object.
+    details: In <i>The coach turned into a pumpkin</i> the coach becomes the pumpkin. In <i>The spell turned the
+      coach into a pumpkin</i> the result still holds of the coach. The first version leaves the cause open. In
+      <i>The coach turned into the lane</i>, the lane is a destination. The coach does not become a lane. The alternating
+      transformation frame is distinct from persuasion with <i>into doing</i>.
+    examples:
+      - form: When we discuss our common interest [it turns into a fiery political debate].
+        note: The subject supplies what develops into a debate.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3563.txt
+            relation: attests
+            bears-on: attestation
+      - form: We have [turned monetary success into a crime].
+        note: The object identifies what the writer says has been reclassified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3862.txt
+            relation: attests
+            bears-on: attestation
+      - form: For a deterministic dynamical system, [each state changes into a unique successor state].
+        note: A change is described without a separate causer.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch8.txt
+            relation: attests
+            bears-on: attestation
+      - form: he [changed himself into an ant] and followed it.
+        note: The reflexive identifies the one changed with the agent of the transformation.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chQ.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The coach turned into a pumpkin].'
+        note: Constructed illustration.
+      - form: '[The spell turned the coach into a pumpkin].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: causative-inchoative-001
+    relationship: related-to
+    notes: The changing participant alternates between subject and object. A result phrase here specifies what it
+      becomes.
+  - id: into-causative-001
+    relationship: related-to
+    notes: A gerund-participial after <i>into</i> can identify an induced action. The result NP in the present pattern
+      identifies what the participant becomes.
+  - id: goal-complement-001
+    relationship: related-to
+    notes: A physical destination permits a change of location without any transformation.
+grounds:
+  - source: cobuild-s10-transformation
+    locator: Chapter 7, pattern combination 2, structure combination (i)
+    relation: discusses
+    bears-on: projection
+    note: The result phrase is retained while the participant undergoing the change alternates between subject and
+      object.
+kind:
+  provisional: true
+  projection:
+    target: If the intransitive reading assigns a new identity to the subject, a matching transitive version can
+      retain the identity phrase and put the changed participant in object position.
+    evidence: COBUILD illustrates the alternation with change. OANC gives active uses of turn with and without an
+      object and a reflexive use of change. The paired spell examples are constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

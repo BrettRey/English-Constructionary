@@ -1,0 +1,62 @@
+id: in-favour-of-support-001
+name: Expressing support or deciding a case with <i>in favour of</i>
+pattern: Verb of advocacy or decision + <i>in favour of</i> (also <i>in favor of</i>) + NP or gerund-participial
+  clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the proposal someone supports or the side a decision favours.
+    details: With <i>speak</i> or <i>argue</i>, the phrase identifies the position defended. With <i>rule</i> it
+      can identify the party that prevailed. The same person could speak in favour of a tenant and later learn that
+      the court ruled in favour of the landlord.
+    examples:
+      - form: no senator [spoke in favor of the credit].
+        note: The report concerns speeches. Senators could still vote for the credit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_403.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[arguing in favor of fiercely resisting Republican cuts in social spending]'
+        note: A clause describes the proposed action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2261.txt
+            relation: attests
+            bears-on: attestation
+      - form: the court [ruled in favor of the tribe].
+        note: The tribe is the party favoured by the ruling.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1081.txt
+            relation: attests
+            bears-on: attestation
+      - form: A neighbour [spoke in favour of the tenant].
+        note: Constructed illustration.
+      - form: The court ruled in favour of the landlord.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: vote-for-against-001
+    relationship: related-to
+    notes: A vote can also express support. The voting entry compares the two sides of a vote and the shorter form
+      with <i>for</i>.
+  - id: be-all-for-endorsement-001
+    relationship: related-to
+    notes: Someone can be all for a proposal without speaking publicly in its favour.
+kind:
+  provisional: true
+  projection:
+    target: The phrase marks the favoured side while the verb tells us whether a position was defended or a decision
+      reached.
+    evidence: COBUILD groups verbs of support and decision. The OANC examples illustrate speech, argument and a court
+      ruling with the spelling <i>favor</i>. The tenant comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-s8-in-favour-of-support
+    locator: V in favour of n
+    relation: discusses
+    bears-on: projection
