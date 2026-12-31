@@ -1,0 +1,37 @@
+id: problem-with-locus-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A problem with the lock
+  summary: You can name the thing giving you trouble before you know what went wrong.
+  body: The door won’t open. You suspect the lock, but the key could be bent. Naming the problem is a start.
+  examples:
+    - text: We found [a problem with the lock].
+      from: constructed
+    - text: We found [a problem with the key].
+      from: constructed
+teacher:
+  summary: You can name the thing giving you trouble before you know what went wrong.
+  explain: >-
+    Ask what the reader knows about the difficulty so far. Contrast <i>I have a problem with that rule</i>,
+    where the speaker may be objecting.
+  examples:
+    - text: We found [a problem with the lock].
+      from: constructed
+  contrasts:
+    - text: We found [a problem with the key].
+      from: constructed
+  activity: Write a short repair request. First identify the object, then describe the fault.
+child:
+  hook: Why won’t the door open?
+  explain: Something seems wrong with the lock. You might find out later that you used the wrong key.
+  examples:
+    - text: We found [a problem with the lock].
+      from: constructed
+  play: Name a toy with a problem and let a friend ask what went wrong.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

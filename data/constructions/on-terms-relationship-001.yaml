@@ -1,0 +1,42 @@
+id: on-terms-relationship-001
+name: Describing relations with <i>on good terms</i> or <i>on speaking terms</i>
+pattern: <i>On</i> + modifier + <i>terms</i>, describing a relationship, optionally followed by <i>with</i> +
+  NP.
+type: mixed
+meanings:
+  '1':
+    definition: Characterizes how well two parties get along or whether they communicate.
+    details: A plural subject can supply both parties. With one party as subject, <i>with</i> can introduce the
+      other. People who are back on speaking terms may still have serious disagreements.
+    examples:
+      - form: be [on good terms] with journalism's growliest attack dog.
+        note: The other party follows <i>with</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2237.txt
+            relation: attests
+            bears-on: attestation
+      - form: China and Japan were not [on speaking terms]
+        note: Both parties occur in the subject.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToHongKong.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo is [on good terms with Sam].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-terms-of-dimension-001
+    relationship: related-to
+    notes: <i>In terms of</i> introduces a respect in which to judge something.
+kind:
+  provisional: true
+  projection:
+    target: The range of interpersonal modifiers before <i>terms</i>.
+    evidence: Speaking and favourable relations are attested. Equal terms in competition can instead concern parity
+      of conditions.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

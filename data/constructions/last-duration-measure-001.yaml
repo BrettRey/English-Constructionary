@@ -1,0 +1,43 @@
+id: last-duration-measure-001
+name: Duration with <i>last</i>
+pattern: Subject naming an event or state + <i>last</i> + duration, with or without <i>for</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Measures how long an event or state continues.
+    details: <i>The concert lasted two hours</i> measures the concert. <i>We waited two hours for the concert</i>
+      measures the wait. Neither duration fixes the other. Compare <i>The concert lasted for two hours</i>. The version
+      without <i>for</i> still expresses duration.
+    examples:
+      - form: the marriage [lasted about 15 minutes].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2292.txt
+            relation: attests
+            bears-on: attestation
+      - form: the purported bear market [lasted only a few weeks]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3957.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: for-duration-adjunct-001
+    relationship: related-to
+    notes: Compare <i>We waited for two hours</i>, where the waiting supplies the interval.
+grounds:
+  - source: cobuild-s0-v-amount
+    locator: V amount pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: The event measured can be recovered from the subject even if there is no expression of its starting time.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

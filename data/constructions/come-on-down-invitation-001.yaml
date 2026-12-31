@@ -1,0 +1,39 @@
+id: come-on-down-invitation-001
+name: An invitation with <i>Come on down!</i>
+pattern: Imperative <i>come on down</i>, often with a term of address.
+type: mixed
+meanings:
+  '1':
+    definition: Encourages someone to join the speaker or step forward.
+    details: The speaker may single out someone by name or invite a group. The invitation can be enthusiastic
+      even when there is no obvious change of height.
+    examples:
+      - form: Walter Shapiro, [come on down!]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4029.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Come on down], y''all, I want to take you out'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: Rae, [come on down!] We saved you a seat.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: go-ahead-turn-001
+    relationship: related-to
+    notes: Compare inviting physical participation with giving someone the floor.
+kind:
+  provisional: true
+  projection:
+    target: A seat alongside the speaker can motivate the invitation on level ground.
+    evidence: Compare the constructed illustration with <i>Rae, come down the ladder slowly.</i> The invitation
+      can be enthusiastic even when there is no obvious change of height.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

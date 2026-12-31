@@ -1,0 +1,61 @@
+id: instruct-subject-direction-001
+name: Instructing people <i>in</i> a subject, <i>on</i> a topic or <i>to</i> act
+pattern: instruct + person NP + (in or on + topic NP, or to-infinitival)
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as receiving teaching on a subject or directions to carry out an action.
+    details: <i>In</i> and <i>on</i> can identify what a lesson covers. With <i>to</i> followed by a plain
+      verb, the person instructed gets a direction. A lesson can include directions, so the distinction concerns
+      what the report makes explicit.
+    examples:
+      - form: '[instruct their children in social and moral rules]'
+        note: The phrase identifies an area of teaching.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[instructed them on Western culture and travel]'
+        note: The object identifies the learners and the following phrase gives the subject.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-5.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[instructed the jurors in the O.J. Simpson civil trial to ignore everything that happened in
+          the criminal trial]'
+        note: The trial identifies the jurors. The infinitival expresses the direction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2035.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [instructed the crew in first aid].
+        note: Constructed illustration.
+      - form: Lee [instructed the crew to fetch a blanket].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: order-actor-outcome-001
+    relationship: related-to
+    notes: Giving someone an instruction to act resembles issuing an order.
+  - id: teach-fact-action-001
+    relationship: related-to
+    notes: Teaching someone to perform a skill and instructing them to act can have different consequences.
+grounds:
+  - source: cobuild-f12-instruct
+    locator: V n in n; V n on n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The topic version alone need not direct the listener to take action. The infinitival can specify
+      an action without presenting it as a skill taught.
+    evidence: COBUILD groups the in and on versions. The direction comparison rests on OANC. The choice between
+      topic prepositions in particular subject areas remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

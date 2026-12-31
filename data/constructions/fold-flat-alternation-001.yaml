@@ -1,0 +1,39 @@
+id: fold-flat-alternation-001
+name: Design and action with <i>fold flat</i>
+pattern: Item + <i>fold flat</i>, or agent + <i>fold</i> + object + <i>flat</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies the flat configuration reached or available through folding.
+    details: <i>The seat folds flat</i> can advertise a feature without reporting any act of folding. In <i>Jo folded
+      the seat flat</i>, Jo acts on the seat. Compare <i>Jo folded the seat</i>. The shorter version leaves the exact
+      end position open. The distinction between a feature and an event also depends on tense and context.
+    examples:
+      - form: the back [seat folds flat]
+        grounds:
+          - source: cars-trax
+            locator: Review of cargo space
+            relation: attests
+            bears-on: attestation
+      - form: '[fold the seat flat] to create a cavernous cargo area'
+        grounds:
+          - source: cars-fit
+            locator: Discussion of cargo space
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: closure-result-alternation-001
+    relationship: related-to
+    notes: Compare <i>The door slammed shut</i> and <i>Jo slammed the door shut</i>.
+kind:
+  provisional: true
+  projection:
+    target: The same item can be subject or object while remaining the thing described as flat. Neither the presence
+      of an object nor the verb alone guarantees flatness.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

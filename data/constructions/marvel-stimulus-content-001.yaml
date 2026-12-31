@@ -1,0 +1,50 @@
+id: marvel-stimulus-content-001
+name: What prompts wonder with <i>marvel at</i> and <i>marvel that</i>
+pattern: <i>Marvel</i> + <i>at</i> PP or declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Names a focus of wonder or presents a situation as remarkable.
+    details: With a short nominal the striking feature can remain implicit. The finite clause spells out a situation
+      the speaker typically takes for granted. Wonder need not imply approval.
+    examples:
+      - form: Pundits [marveled at his robotic repetition].
+        note: The nominal expression identifies a striking feature.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33060.txt
+            relation: attests
+            bears-on: attestation
+      - form: The commentariat [marvels that politicians are willing to discuss Issue 2, Social Security reforms,
+          at all].
+        note: The willingness itself is presented as remarkable.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1681.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [marvelled at the bridge].
+        note: Constructed illustration.
+      - form: We [marvelled that the bridge was still standing].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: factive-content-complement-001
+    relationship: related-to
+    notes: The startling situation is ordinarily treated as given.
+grounds:
+  - source: cobuild-f11-3089
+    locator: Opening sequence with marvel
+    relation: discusses
+    bears-on: projection
+    note: Pairs stimulus, proposition and quoted reaction.
+kind:
+  provisional: true
+  projection:
+    target: Someone can marvel at a bridge because of its beauty or because it is still standing.
+    evidence: The corpus supports both forms. How far a clause projects as true under negation requires further
+      tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

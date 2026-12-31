@@ -1,0 +1,46 @@
+id: possessive-feature-ed-001
+name: A physical feature in <i>blue-eyed</i> and <i>long-haired</i>
+pattern: Adj[modifier + body-part noun + -ed]
+type: morphological
+meanings:
+  '1':
+    definition: Describes someone or something as having a body part with the specified property.
+    details: The colour in <i>a blue-eyed dog</i> belongs to the eyes. The dog itself could be brown. The noun base
+      can be singular in form even when several parts are understood. The ending here builds an adjective from a nominal
+      base. There need be no event of giving the dog eyes.
+    examples:
+      - form: '[long-haired] model'
+        note: Length describes the hair.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_25161.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[red-eyed] little polar bear'
+        note: The colour applies to the eyes.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: A [blue-eyed] dog came to the gate.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: word-part-coordination-001
+    relationship: related-to
+    notes: Compare <i>red- or auburn-haired</i>, with the shared material expressed once.
+  - id: adjective-001
+    relationship: related-to
+    notes: The resulting expression can describe a referent as a modifier in a nominal.
+kind:
+  provisional: true
+  projection:
+    target: A plural body-part expression such as <i>blue eyes</i> can correspond to a compound with a singular noun
+      base.
+    evidence: The hair and eye examples differ in the countability of the feature. The extension to unusual body parts
+      remains open.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

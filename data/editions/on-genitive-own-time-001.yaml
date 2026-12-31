@@ -1,0 +1,38 @@
+id: on-genitive-own-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was the teacher there?
+  summary: A teacher could join a rehearsal after school.
+  body: The first version tells us whose time went into rehearsal. We could have had company. The second can suggest
+    that we rehearsed alone.
+  examples:
+    - text: We rehearsed [on our own time].
+      from: entry
+    - text: We rehearsed [on our own].
+      from: entry
+teacher:
+  summary: Places an activity in time the person controls or supplies personally.
+  explain: The first version tells us whose time went into rehearsal. We could have had company. The second can
+    suggest that we rehearsed alone.
+  examples:
+    - text: We rehearsed [on our own time].
+      from: entry
+  contrasts:
+    - text: We rehearsed [on our own].
+      from: entry
+  activity: Plan a rehearsal outside class with a helper. Which sentence still fits?
+child:
+  hook: Was the teacher there?
+  explain: We used our free time to practise.
+  examples:
+    - text: We rehearsed [on our own time].
+      from: entry
+  play: Plan a rehearsal after class with a friend. Tell your teacher when you can practise on your own time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

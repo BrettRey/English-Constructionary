@@ -1,0 +1,40 @@
+id: on-evaluative-side-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Good news for whom?
+  summary: Labels a consideration as favourable or unfavourable.
+  body: The label can tell us how the writer wants a neutral fact to count. A small class might mean more help
+    for each pupil or fewer possible teammates. The phrase can introduce just one side of the assessment.
+  examples:
+    - text: '[On the plus side], the class is small.'
+      from: constructed
+    - text: '[On the minus side], the class is small.'
+      from: constructed
+      note: Exactly the same fact counts differently for different goals.
+teacher:
+  summary: Labels a consideration as favourable or unfavourable.
+  explain: <i>On the</i> + evaluative modifier such as <i>plus</i>, <i>minus</i>, <i>positive</i> or <i>negative</i>
+    + <i>side</i> accompanying a statement. The other hand signals contrast without necessarily assigning a positive
+    or negative value.
+  examples:
+    - text: '[On the plus side], the class is small.'
+      from: constructed
+  contrasts:
+    - text: '[On the minus side], the class is small.'
+      from: constructed
+      note: Exactly the same fact counts differently for different goals.
+  activity: Give a reason for each speaker’s judgement without changing the fact.
+child:
+  hook: Is an empty pool good news?
+  explain: You get lots of room to swim. You might also miss your friends.
+  examples:
+    - text: '[On the plus side], we have the pool to ourselves.'
+      from: constructed
+  play: Tell us about the minus side.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

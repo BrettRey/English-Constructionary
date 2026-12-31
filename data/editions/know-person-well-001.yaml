@@ -1,0 +1,38 @@
+id: know-person-well-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Know someone well
+  summary: Describes the extent of someone’s personal familiarity with another person.
+  body: Jo may have read every book about Lee without ever meeting Lee. Which sentence would make you think they
+    had spent time together?
+  examples:
+    - text: Jo [knows Lee well].
+      from: constructed
+    - text: Jo knows a lot about Lee.
+      from: constructed
+teacher:
+  summary: Describes the extent of someone’s personal familiarity with another person.
+  explain: Ask which description would fit a biographer who never met the subject. Then add a context in which
+    the writer and subject grew up together.
+  examples:
+    - text: Jo [knows Lee well].
+      from: constructed
+  contrasts:
+    - text: Jo knows a lot about Lee.
+      from: constructed
+  activity: Give each pair a famous musician and a childhood friend. Ask what would justify each sentence in the
+    examples.
+child:
+  hook: Has Jo ever met Lee?
+  explain: It sounds as if they have spent time together. Jo could learn facts about Lee just by reading.
+  examples:
+    - text: Jo [knows Lee well].
+      from: constructed
+  play: Think of a friend you know well. What have you learned by spending time together?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

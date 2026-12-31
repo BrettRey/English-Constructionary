@@ -1,0 +1,37 @@
+id: have-time-of-life-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was camp any fun?
+  summary: The same stretch of words can tell us how much fun you had or when you lived somewhere.
+  body: The first camper loved it. The second might go on to tell us how homesick they were. Look for <i>had</i>
+    and listen for the clause after <i>life</i>.
+  examples:
+    - text: I [had the time of my life] at camp.
+      from: entry
+    - text: I remember [the time of my life when I lived at camp].
+      from: entry
+teacher:
+  summary: Expresses exceptionally high enjoyment of an experience.
+  explain: The first camper loved it. The second might go on to tell us how homesick they were. Look for <i>had</i>
+    and listen for the clause after <i>life</i>.
+  examples:
+    - text: I [had the time of my life] at camp.
+      from: entry
+  contrasts:
+    - text: I remember [the time of my life when I lived at camp].
+      from: entry
+  activity: Tell someone where you had the time of your life. What made it so special?
+child:
+  hook: Was camp any fun?
+  explain: I had a wonderful time at camp.
+  examples:
+    - text: I [had the time of my life] at camp.
+      from: entry
+  play: Tell someone where you had the time of your life. What made it so special?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

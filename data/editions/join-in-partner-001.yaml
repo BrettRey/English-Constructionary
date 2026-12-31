@@ -1,0 +1,37 @@
+id: join-in-partner-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who gets the welcome?
+  summary: Pat gets the welcome. The people called <i>us</i> help give it.
+  body: Leave out <i>us</i> and the invitation still makes sense. You are still being asked to welcome Pat.
+  examples:
+    - text: '[Join us in welcoming Pat].'
+      from: entry
+    - text: '[Join in welcoming Pat].'
+      from: entry
+teacher:
+  summary: Pat gets the welcome. The people called <i>us</i> help give it.
+  explain: Compare <i>Join Pat in welcoming us</i>. In the first invitation we help give the welcome and Pat receives
+    it. In the new version those roles switch.
+  examples:
+    - text: '[Join us in welcoming Pat].'
+      from: entry
+  contrasts:
+    - text: '[Join in welcoming Pat].'
+      from: entry
+  activity: Give three students role cards. Ask who speaks, who joins and who receives the welcome.
+child:
+  hook: A welcome for Pat
+  explain: We want you to say hello to Pat along with us.
+  examples:
+    - text: '[Join us in welcoming Pat].'
+      from: entry
+  play: Pick a new person to welcome and invite a friend to help.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

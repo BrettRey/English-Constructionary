@@ -1,0 +1,42 @@
+id: pull-reflexive-together-001
+name: Regaining composure with <i>pull oneself together</i>
+pattern: VP[pull + reflexive NP + together]
+type: mixed
+meanings:
+  '1':
+    definition: Describes recovering enough self-control to act again.
+    details: The object refers back to the subject. With a distinct object, <i>pull the team together</i> can describe
+      uniting people rather than recovering from distress.
+    examples:
+      - form: de Kooning [pulled himself together] and began painting again
+        note: The resumption of work follows recovery.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2912.txt
+            relation: attests
+            bears-on: attestation
+      - form: Shields quickly [pulled herself together]
+        note: The reflexive changes with the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_30038.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [pulled myself together] and tried again.
+        note: Constructed illustration.
+      - form: I [pulled the team together] and we tried again.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: get-act-together-001
+    relationship: related-to
+    notes: Getting organized need involve no emotional upset.
+kind:
+  provisional: true
+  projection:
+    target: With a plural subject regaining composure, expect a plural reflexive and no need for physical reunion.
+    evidence: The resumption of work follows recovery. The reflexive changes with the subject.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

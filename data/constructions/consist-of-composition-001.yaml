@@ -1,0 +1,43 @@
+id: consist-of-composition-001
+name: Parts of a whole with <i>consist of</i>
+pattern: Subject naming a whole + <i>consist of</i> + NP specifying its make-up.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the items or material after <i>of</i> as making up the whole.
+    details: The description can give a count without naming each member. A list after <i>consist of</i> invites
+      an exhaustive reading at the level described. <i>Include</i> can leave other members unmentioned.
+    examples:
+      - form: Suppose the world [consisted of only two people].
+        note: A count gives the entire population.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3827.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[consists of four drugs taken daily under meticulous supervision].'
+        note: The ingredients are specified by number and kind.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/26/ArticleIP_1407.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our band [consists of two singers and a drummer].
+        note: Constructed illustration.
+      - form: Our band includes two singers and a drummer.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: true-partitive-001
+    relationship: related-to
+    notes: In <i>two of the players</i> the larger set follows <i>of</i>. Here the whole comes first.
+kind:
+  provisional: true
+  projection:
+    target: The description can give a count without naming each member.
+    evidence: The OANC excerpts illustrate the frame. A count gives the entire population. The ingredients are specified
+      by number and kind. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

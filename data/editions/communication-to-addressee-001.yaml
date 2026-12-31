@@ -1,0 +1,39 @@
+id: communication-to-addressee-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Spoke to Jo
+  summary: Who was I talking to?
+  body: In the first sentence I addressed Jo. In the second I addressed Lee. Swapping the names switches who is being
+    discussed too.
+  examples:
+    - text: I [spoke to Jo] about Lee.
+      from: entry
+    - text: I spoke to Lee about Jo.
+      from: entry
+teacher:
+  summary: Who was I talking to?
+  explain: The addressee can be one person or an audience. The wording leaves the response open. Someone can write
+    to a friend who does not receive the letter.
+  examples:
+    - text: I [spoke to Jo] about Lee.
+      from: entry
+  contrasts:
+    - text: I spoke to Lee about Jo.
+      from: entry
+  activity: Give each pair a speaker, an audience and a topic. Have a listener draw an arrow from the speaker to the
+    addressee and label it with the topic.
+child:
+  hook: Who was I talking to?
+  explain: I was talking to Jo. I was talking about Lee.
+  examples:
+    - text: I [spoke to Jo] about Lee.
+      from: entry
+  play: Tell one toy a story about another. Swap them and tell the story again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

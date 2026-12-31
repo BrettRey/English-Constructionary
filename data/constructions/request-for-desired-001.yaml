@@ -1,0 +1,45 @@
+id: request-for-desired-001
+name: <i>A request for information</i>
+pattern: Nom[request + PP[for + NP identifying what is sought]]
+type: mixed
+meanings:
+  '1':
+    definition: Specifies what someone asks to receive.
+    details: >-
+      In <i>a request for help from Jo</i>, the request concerns help. The attachment of <i>from Jo</i> can be
+      ambiguous. A clearer contrast is <i>Lee sent a request for help to the council</i>, with the council as
+      addressee.
+    examples:
+      - form: a [request for payment]
+        note: The requested outcome is payment.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/41/sw4171-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: a [request for information] to a different service
+        note: The recipient of the request is identified separately.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-8.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: at-request-instigation-001
+    relationship: related-to
+  - id: on-request-availability-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      A request for information can be sent to several recipients and refused by all of them. The noun names
+      the act of asking without guaranteeing a response.
+    evidence: >-
+      OANC distinguishes the requested item from the recipient. The ambiguous attachment is a constructed
+      example.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

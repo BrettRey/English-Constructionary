@@ -1,0 +1,35 @@
+id: satisfied-with-assessment-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Good enough?
+  summary: Being satisfied with a result can mean it meets your needs.
+  body: You might accept the drawing as it stands while still seeing ways to improve it. The second speaker goes further.
+  examples:
+    - text: I’m satisfied with my drawing.
+      from: entry
+    - text: My drawing is perfect.
+      from: constructed
+teacher:
+  summary: Being satisfied with a result can mean it meets your needs.
+  explain: Ask whose standard is relevant and whether an improvement is still possible.
+  examples:
+    - text: I’m satisfied with my drawing.
+      from: entry
+  contrasts:
+    - text: My drawing is perfect.
+      from: constructed
+  activity: Suggest a small change the first speaker could happily make.
+child:
+  hook: Ready to put it up?
+  explain: You like the drawing enough to use it as it is.
+  examples:
+    - text: I’m satisfied with my drawing.
+      from: entry
+  play: Tell a friend which part of a picture you’re satisfied with.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

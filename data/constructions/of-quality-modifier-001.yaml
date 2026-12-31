@@ -1,0 +1,53 @@
+id: of-quality-modifier-001
+name: Describing a person or thing with <i>a person of courage</i>
+pattern: Noun + post-head <i>of</i> + NP naming a quality attributed to the referent.
+type: mixed
+meanings:
+  '1':
+    definition: Characterizes someone or something by a quality they possess or display.
+    details: The quality can be graded, as in <i>of remarkable courage</i>. In <i>a portrait of great beauty</i>,
+      beauty belongs to the portrait. In <i>a portrait of a child</i>, the final NP can identify the sitter. The
+      noun before <i>of</i> can be the same in both.
+    examples:
+      - form: a man [of integrity].
+        note: The description credits the man with integrity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2301.txt
+            relation: attests
+            bears-on: attestation
+      - form: a work [of great distinction].
+        note: The modifier evaluates a novel.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2942.txt
+            relation: attests
+            bears-on: attestation
+      - form: a work [of beauty].
+        note: The quality appears without an explicit degree.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3834.txt
+            relation: attests
+            bears-on: attestation
+      - form: We met a pilot [of great courage].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: of-abstract-property-001
+    relationship: related-to
+    notes: A predicative assessment such as <i>is of little use</i> follows a linking verb. Here the PP is inside
+      a nominal.
+  - id: adjective-001
+    relationship: related-to
+    notes: An adjective such as <i>courageous</i> can convey a similar assessment before the noun.
+kind:
+  provisional: true
+  projection:
+    target: Describing a person as <i>of great courage</i> supports a paraphrase with <i>has great courage</i>.
+      An ordinary subject-matter phrase need not.
+    evidence: The examples include both people and works. The available paraphrase depends on the quality noun.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

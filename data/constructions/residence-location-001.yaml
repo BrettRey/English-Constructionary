@@ -1,0 +1,43 @@
+id: residence-location-001
+name: A home with <i>live</i> or <i>reside</i> and a place
+pattern: Residence verb + PP giving a place of residence.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies where someone has a home, even a temporary one.
+    details: The place helps select the residence sense of <i>live</i>. In <i>She lived to be ninety</i> the issue
+      is length of life. A place can also give the setting for an activity without saying where someone lives.
+    examples:
+      - form: He has [lived in a series of residential hotels] since that time
+        note: Successive homes can fill the place slot.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: temporarily [reside in the U.S.]
+        note: A country can serve as the location.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4470.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [live in York].
+        note: Constructed illustration.
+      - form: We danced in York.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The town where someone lives need not be the destination of a journey.
+kind:
+  provisional: true
+  projection:
+    target: The place helps select the residence sense of <i>live</i>.
+    evidence: The OANC excerpts illustrate the frame. Successive homes can fill the place slot. A country can serve
+      as the location. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

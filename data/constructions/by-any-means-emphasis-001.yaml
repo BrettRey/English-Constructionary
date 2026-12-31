@@ -1,0 +1,41 @@
+id: by-any-means-emphasis-001
+name: Emphasizing a negative with <i>by any means</i>
+pattern: Negative expression + <i>by any means</i>, adjacent to the negator or later in its scope.
+type: mixed
+meanings:
+  '1':
+    definition: Makes a denial more emphatic.
+    details: In <i>It isn’t by any means clear</i>, the speaker rejects the description <i>clear</i>. With an
+      action such as escape, the same words can refer to whatever method works. A question about how to escape
+      then makes sense.
+    examples:
+      - form: Ellison was not, [by any means], the first black writer to explore these issues.
+        note: The emphatic phrase follows the negator.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2943.txt
+            relation: attests
+            bears-on: attestation
+      - form: isn't confined to children, [by any means].
+        note: It follows the whole description.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/402CWL184.txt
+            relation: attests
+            bears-on: attestation
+      - form: The puzzle isn’t [by any means] easy.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: by-no-means-001
+    relationship: related-to
+    notes: The negative can instead occur within the phrase itself, as in <i>It is by no means clear</i>.
+kind:
+  provisional: true
+  projection:
+    target: Where emphasis can be separated from unrestricted choice of method.
+    evidence: Descriptions without a plausible method argument support emphasis. Action verbs can allow both readings.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

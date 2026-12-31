@@ -1,0 +1,37 @@
+id: strike-it-as-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What strikes Kim as odd?
+  summary: Kim finds a situation odd. The rest of the sentence tells us which situation.
+  body: Perhaps the building should be empty by now. Kim may find the timing strange even if the lamps look perfectly
+    ordinary.
+  examples:
+    - text: '[It strikes Kim as odd that the lights are on.]'
+      from: entry
+    - text: The lamps strike Kim as odd.
+      from: constructed
+teacher:
+  summary: Kim finds a situation odd. The rest of the sentence tells us which situation.
+  explain: Compare a judgement about the lights being on with one about the lamps themselves.
+  examples:
+    - text: '[It strikes Kim as odd that the lights are on.]'
+      from: entry
+  contrasts:
+    - text: The lamps strike Kim as odd.
+      from: constructed
+      note: The lamps could have unusual shapes.
+  activity: Report the same impression on three people. Check the form of <i>strike</i>.
+child:
+  hook: Does Kim look odd?
+  explain: Kim is the one who spots something strange. The lights are still on.
+  examples:
+    - text: '[It strikes Kim as odd that the lights are on.]'
+      from: entry
+  play: Think of something that would surprise Kim in an empty school.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

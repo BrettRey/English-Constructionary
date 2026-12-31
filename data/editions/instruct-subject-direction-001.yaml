@@ -1,0 +1,40 @@
+id: instruct-subject-direction-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was it a lesson or an instruction?
+  summary: An instructor can teach a subject or tell someone to do a job.
+  body: The crew receives instruction in first aid in one account. In the next they have a job to do. Lee can also
+    give them a lesson <i>on first aid</i>.
+  examples:
+    - text: Lee [instructed the crew in first aid].
+      from: entry
+    - text: Lee [instructed the crew to fetch a blanket].
+      from: entry
+teacher:
+  summary: Presents someone as receiving teaching on a subject or directions to carry out an action.
+  explain: Compare <i>in first aid</i> with <i>to give first aid</i>. Which names a subject to learn about? Which
+    tells the crew what to do?
+  examples:
+    - text: Lee [instructed the crew in first aid].
+      from: entry
+  contrasts:
+    - text: Lee [instructed the crew to fetch a blanket].
+      from: entry
+  activity: Invent a safety lesson. Name the subject, then report a direction someone gave during the lesson.
+child:
+  hook: What did the crew have to do?
+  explain: Lee can give a lesson about first aid or tell the crew to fetch something. Listen for the word after <i>crew</i>.
+  examples:
+    - text: Lee [instructed the crew in first aid].
+      from: entry
+    - text: Lee [instructed the crew to fetch a blanket].
+      from: entry
+  play: Choose a class topic. Give an instruction for a game about that topic.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

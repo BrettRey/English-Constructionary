@@ -1,0 +1,37 @@
+id: make-short-work-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is the puzzle finished?
+  summary: A small amount of work can be enough to finish the job.
+  body: Only the first team is presented as having solved it. <i>Short</i> tells us how quickly the team got through
+    the whole task.
+  examples:
+    - text: Our team [made short work of the puzzle].
+      from: entry
+    - text: Our team [did a little work on the puzzle].
+      from: entry
+teacher:
+  summary: Presents a task or opponent as dealt with swiftly and easily.
+  explain: Only the first team is presented as having solved it. <i>Short</i> tells us how quickly the team got
+    through the whole task.
+  examples:
+    - text: Our team [made short work of the puzzle].
+      from: entry
+  contrasts:
+    - text: Our team [did a little work on the puzzle].
+      from: entry
+  activity: Name a job a machine could make short work of. What would take you much longer?
+child:
+  hook: Is the puzzle finished?
+  explain: We solved the puzzle in no time.
+  examples:
+    - text: Our team [made short work of the puzzle].
+      from: entry
+  play: Name a job a machine could make short work of. What would take you much longer?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

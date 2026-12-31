@@ -1,0 +1,36 @@
+id: adjective-as-to-question-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What are you curious about?
+  summary: The words <i>as to</i> can lead into the question on someone’s mind.
+  body: "With <i>curious</i>, the question names what someone wants to know. With <i>divided</i>, it names the point of disagreement. Try leaving out <i>as to</i> in each case. Does the result sound equally natural?"
+  examples:
+    - text: I’m curious as to who made the kite.
+      from: entry
+    - text: I’m curious who made the kite.
+      from: constructed
+teacher:
+  summary: The words <i>as to</i> can lead into the question on someone’s mind.
+  explain: Recover the direct question and compare the two ways of embedding it.
+  examples:
+    - text: I’m curious as to who made the kite.
+      from: entry
+  contrasts:
+    - text: I’m curious who made the kite.
+      from: constructed
+  activity: Use <i>we’re divided as to whether</i> to pose a choice about flying the kite.
+child:
+  hook: Who made that kite?
+  explain: The speaker has a question. The words after <i>as to</i> tell you what it is.
+  examples:
+    - text: I’m curious as to who made the kite.
+      from: entry
+  play: Make up a new question about the kite and put it after <i>I’m curious as to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

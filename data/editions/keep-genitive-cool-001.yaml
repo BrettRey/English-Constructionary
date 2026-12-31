@@ -1,0 +1,37 @@
+id: keep-genitive-cool-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was it hot?
+  summary: A delay can test your patience even in winter.
+  body: The first speaker stayed calm. The second might have found a shady bench. Adding <i>my</i> helps rule out
+    the weather reading.
+  examples:
+    - text: I [kept my cool] during the delay.
+      from: entry
+    - text: I [kept cool] during the delay.
+      from: entry
+teacher:
+  summary: Credits someone with staying calm enough to cope under pressure.
+  explain: The first speaker stayed calm. The second might have found a shady bench. Adding <i>my</i> helps rule
+    out the weather reading.
+  examples:
+    - text: I [kept my cool] during the delay.
+      from: entry
+  contrasts:
+    - text: I [kept cool] during the delay.
+      from: entry
+  activity: Tell a story about a late bus on a cold day. Who kept their cool?
+child:
+  hook: Was it hot?
+  explain: I stayed calm while I waited.
+  examples:
+    - text: I [kept my cool] during the delay.
+      from: entry
+  play: Tell a story about a late bus on a cold day. Who kept their cool?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

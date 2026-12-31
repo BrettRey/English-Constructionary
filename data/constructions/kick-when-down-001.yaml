@@ -1,0 +1,43 @@
+id: kick-when-down-001
+name: Exploiting vulnerability with <i>kick someone when they’re down</i>
+pattern: VP[kick + NP + when + clause with corresponding subject and predicative down]
+type: mixed
+meanings:
+  '1':
+    definition: Criticizes an attack on someone already in difficulty.
+    details: The object of <i>kick</i> supplies the understood target of the attack and is picked up as the subject
+      after <i>when</i>. The person described as down need never have fallen.
+    examples:
+      - form: the WP doesn't [kick you when you're down].
+        note: The second person appears in both positions.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/4/Article247_571.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[kicking a Southern governor when he''s down].'
+        note: A pronoun picks up a description of the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31115.txt
+            relation: attests
+            bears-on: attestation
+      - form: Don’t [kick Jo when she’s down].
+        note: Constructed illustration.
+      - form: Don’t [kick Jo when you’re down].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: take-fall-blame-001
+    relationship: related-to
+    notes: Someone already blamed for a failure is vulnerable to further attack.
+kind:
+  provisional: true
+  projection:
+    target: With a plural target, expect <i>they</i> or an equivalent expression after <i>when</i> on the vulnerability
+      reading.
+    evidence: The second person appears in both positions. A pronoun picks up a description of the target.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

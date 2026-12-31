@@ -1,0 +1,42 @@
+id: play-it-strategy-001
+name: Strategy with <i>play it safe</i> or <i>play it cool</i>
+pattern: VP[play it + safe / cool]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a way of handling a situation through caution or apparent composure.
+    details: The adjective characterizes the approach. The pronoun need have no particular game as antecedent. Staying
+      outwardly calm can be compatible with taking a risk.
+    examples:
+      - form: they [played it safe]
+        note: The strategy is caution.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1298.txt
+            relation: attests
+            bears-on: attestation
+      - form: not [playing it cool]
+        note: The writer rejects a restrained approach.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4184.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [played it safe] and took the train.
+        note: Constructed illustration.
+      - form: We [played it cool] when the singer sat beside us.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: keep-genitive-cool-001
+    relationship: related-to
+    notes: Keeping one’s cool concerns maintaining control. Playing it cool can concern appearances.
+kind:
+  provisional: true
+  projection:
+    target: In a new decision involving risk, expect <i>safe</i> to suggest caution even outside games.
+    evidence: The strategy is caution. The writer rejects a restrained approach.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

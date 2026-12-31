@@ -1,0 +1,36 @@
+id: open-door-possibility-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the companies merge?
+  summary: Makes a new development possible or easier.
+  body: The vote cleared a hurdle. The companies could still walk away from the deal.
+  examples:
+    - text: The vote [opened the door to a merger].
+      from: entry
+    - text: The vote completed the merger.
+      from: constructed
+teacher:
+  summary: Makes a new development possible or easier.
+  explain: The outcome may be welcome or feared. The expression leaves open whether anyone takes advantage of
+    the opportunity. Compare admitting a visitor at an actual door.
+  examples:
+    - text: The vote [opened the door to a merger].
+      from: entry
+  contrasts:
+    - text: The vote completed the merger.
+      from: constructed
+  activity: Continue each example with <i>but negotiations later failed</i>. Identify what the vote achieved.
+child:
+  hook: Did the companies merge?
+  explain: The vote made a big change possible. There could still be more steps.
+  examples:
+    - text: The vote [opened the door to a merger].
+      from: entry
+  play: Name something that could open the door to a school trip.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

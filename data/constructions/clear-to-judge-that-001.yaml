@@ -1,0 +1,47 @@
+id: clear-to-judge-that-001
+name: Whose conclusion? <i>It’s clear to me that…</i>
+pattern: Dummy it + be or seem + clear or obvious + to + NP + declarative content clause
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person to whom a conclusion seems plain.
+    details: The person named after <i>to</i> can be quite different from the person the conclusion concerns. In <i>It
+      was clear to Jo that Lee had won</i>, Jo can know the result before Lee does. A phrase with <i>from</i> can
+      separately identify the evidence.
+    examples:
+      - form: '[It seems clear to me that this kind of intimidation should be recognized for what it is and specifically
+          punished.]'
+        note: The writer offers a judgement about what should happen.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3433.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it''s pretty clear to me that it''s the free software that is rigorously tested]'
+        note: The first <i>it</i> introduces the assessment. The second begins a cleft.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22845.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It was clear to Jo that Lee had won.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The conclusion follows the predicate.
+  - id: apparent-from-evidence-001
+    relationship: related-to
+    notes: Compare the person drawing a conclusion with the grounds for drawing it.
+kind:
+  provisional: true
+  projection:
+    target: A change from <i>to Jo</i> to <i>to Lee</i> changes whose assessment is reported while leaving the content
+      clause intact.
+    evidence: The extracts show the same viewpoint phrase with both <i>seem</i> and <i>be</i>. The wider adjective
+      range needs testing.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

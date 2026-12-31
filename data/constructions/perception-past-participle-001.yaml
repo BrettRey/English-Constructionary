@@ -1,0 +1,43 @@
+id: perception-past-participle-001
+name: Perception with <i>hear</i> or <i>see X done</i>
+pattern: VP[hear or see + NP + past-participial predication]
+type: mixed
+meanings:
+  '1':
+    definition: Reports noticing something being done to or said about someone or something.
+    details: In <i>Jo heard the song sung</i>, the song is what someone sang. The singer may remain unidentified.
+      In <i>Jo heard the choir sing</i>, the choir does the singing. Descriptions and names can also be reported
+      with this pattern.
+    examples:
+      - form: i've [heard it called Rockabilly]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/39/sw3969-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[heard the word used as a “bridge.”]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [heard the song sung].
+        note: Constructed illustration.
+      - form: Jo heard the choir sing.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: perception-bare-infinitival-001
+    relationship: related-to
+    notes: The participant after the perception verb can be the performer with a plain form and the thing performed
+      with a past participle.
+kind:
+  provisional: true
+  projection:
+    target: Changing the performer need not change the named object in a report such as <i>heard the song sung</i>.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

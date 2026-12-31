@@ -1,0 +1,37 @@
+id: fortunate-for-person-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Lucky for Jo
+  summary: Whose good luck was it? Look just after <i>for</i>.
+  body: Lee has the key both times. First Jo is the lucky one. Then Sam is.
+  examples:
+    - &id001
+      text: '[It was fortunate for Jo that Lee had a key].'
+      from: constructed
+    - &id002
+      text: It was fortunate for Sam that Lee had a key.
+      from: constructed
+teacher:
+  summary: Whose good luck was it? Look just after <i>for</i>.
+  explain: Find the person who benefits and the subject of the clause beginning with <i>that</i>.
+  examples:
+    - text: '[It was fortunate for Jo that Lee had a key].'
+      from: constructed
+  contrasts:
+    - text: It was fortunate for Sam that Lee had a key.
+      from: constructed
+  activity: Keep the key in the same hands. Change who needs to get in.
+child:
+  hook: Who has the key?
+  explain: Lee has the key both times. First Jo is the lucky one. Then Sam is.
+  examples:
+    - *id001
+    - *id002
+  play: Make up two locked doors. Let Lee help a different friend each time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

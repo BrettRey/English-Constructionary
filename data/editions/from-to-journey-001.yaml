@@ -1,0 +1,35 @@
+id: from-to-journey-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which way did they go?
+  summary: Read the place after <i>from</i> first and the place after <i>to</i> last.
+  body: The train might stop in York in either direction. It matters which end of the journey is home.
+  examples:
+    - text: We travelled [from London to Edinburgh] via York.
+      from: constructed
+    - text: We travelled [from Edinburgh to London] via York.
+      from: constructed
+teacher:
+  summary: Read the place after <i>from</i> first and the place after <i>to</i> last.
+  explain: Keep the middle stop fixed while reversing the endpoints.
+  examples:
+    - text: We travelled [from London to Edinburgh] via York.
+      from: constructed
+  contrasts:
+    - text: We travelled [from Edinburgh to London] via York.
+      from: constructed
+  activity: Draw arrows for both trips and label the start of each.
+child:
+  hook: Where did we start?
+  explain: We started in London, went through York and ended in Edinburgh.
+  examples:
+    - text: We travelled [from London to Edinburgh] via York.
+      from: constructed
+  play: Send a toy train back the other way and describe its trip.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

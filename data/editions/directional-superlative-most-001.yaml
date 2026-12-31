@@ -1,0 +1,35 @@
+id: directional-superlative-most-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How far north?
+  summary: Look for the member of the group furthest north.
+  body: Several camps can be northern. The ending on <i>northernmost</i> puts a camp at the limit for this group.
+  examples:
+    - text: We reached the northernmost camp.
+      from: entry
+    - text: We reached a northern camp.
+      from: constructed
+teacher:
+  summary: Look for the member of the group furthest north.
+  explain: Fix the set of camps before asking how the ending changes the description.
+  examples:
+    - text: We reached the northernmost camp.
+      from: entry
+  contrasts:
+    - text: We reached a northern camp.
+      from: constructed
+  activity: Plot several camps on a map. Draw a smaller boundary and check whether the answer changes.
+child:
+  hook: Which camp is at the top?
+  explain: On a map with north at the top, look for the camp highest on the page.
+  examples:
+    - text: We reached the northernmost camp.
+      from: entry
+  play: Turn the map sideways and find the same camp again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

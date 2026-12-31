@@ -1,0 +1,38 @@
+id: point-target-evidence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can a meter point?
+  summary: A person can use a finger. A set of numbers can give you a clue.
+  body: The plumber could also point <i>to</i> the leak. The readings suggest a leak even when nobody can see
+    it yet.
+  examples:
+    - text: The plumber [pointed at a leak].
+      from: entry
+    - text: The readings [pointed to a leak].
+      from: entry
+teacher:
+  summary: A person can use a finger. A set of numbers can give you a clue.
+  explain: Substitute each preposition in a gesture report and then in a report about evidence. Compare how
+    readily each keeps its original reading.
+  examples:
+    - text: The plumber [pointed at a leak].
+      from: entry
+  contrasts:
+    - text: The readings [pointed to a leak].
+      from: entry
+  activity: Ask for two descriptions of a missing key. Have a witness point out a hiding place and let the clues
+    suggest one.
+child:
+  hook: A clue in the numbers
+  explain: The plumber can show you the leak. A water meter can give you a hint that something is wrong.
+  examples:
+    - text: The plumber [pointed at a leak].
+      from: entry
+  play: Point at a puddle. What could the puddle be a clue to?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

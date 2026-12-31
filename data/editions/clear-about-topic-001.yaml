@@ -1,0 +1,37 @@
+id: clear-about-topic-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What have we settled?
+  summary: Being clear about a point can involve understanding it or spelling it out for others.
+  body: A coach might ask the team to check the plan together. A player might then praise the instructions themselves.
+  examples:
+    - text: Let’s be clear about who goes first.
+      from: entry
+    - text: The instructions are clear.
+      from: constructed
+teacher:
+  summary: Being clear about a point can involve understanding it or spelling it out for others.
+  explain: Locate the person who understands or explains the issue. Compare that person with a set of instructions
+    that readers understand.
+  examples:
+    - text: Let’s be clear about who goes first.
+      from: entry
+  contrasts:
+    - text: The instructions are clear.
+      from: constructed
+  activity: Use the first sentence before announcing a running order. Then use it to check that everyone knows the
+    order.
+child:
+  hook: Whose turn is it?
+  explain: The players want everyone to know who starts.
+  examples:
+    - text: Let’s be clear about who goes first.
+      from: entry
+  play: Use <i>Let’s be clear about</i> to settle another rule.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

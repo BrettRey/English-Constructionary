@@ -1,0 +1,64 @@
+id: guess-answer-issue-001
+name: Guessing <i>that</i> an answer is right or guessing <i>who</i>, <i>what</i> or <i>where</i>
+pattern: guess + declarative content clause or embedded open interrogative clause
+type: mixed
+meanings:
+  '1':
+    definition: Gives the answer someone proposes or identifies the question they are trying to resolve.
+    details: A report with <i>that</i> can tell us the proposed solution even if it turned out wrong. A question
+      after <i>guess</i> can leave the proposal unreported. In <i>Can you guess who called?</i> the listener
+      is invited to supply one.
+    examples:
+      - form: the worst scorers [guessed that they'd done better than average]
+        note: The guess is given, even though it was inaccurate.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4428.txt
+            relation: attests
+            bears-on: attestation
+      - form: You don't have to [guess who wrote the story inside]
+        note: The issue is authorship. The writer supplies the answer later.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3413.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Guess who called and left a message?]'
+        note: A quoted invitation to solve the question.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/SpeckmanNancy.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [guessed who rang the bell].
+        note: Constructed illustration.
+      - form: Lee [guessed that Jo rang the bell].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The clause presents a candidate answer as the content of the guess.
+  - id: open-interrogative-clause-001
+    relationship: related-to
+    notes: A question can identify what remains to be guessed.
+  - id: decide-interrogative-alternation-001
+    relationship: related-to
+    notes: Both can use an embedded question to pick out the issue under consideration.
+grounds:
+  - source: cobuild-f12-guess
+    locator: V that; V wh; V with quote, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A reader who knows what the guesser guessed in the declarative version can repeat the proposed
+      answer. The interrogative alone need not identify it.
+    evidence: COBUILD illustrates both types with guess. The attested interrogatives include an invitation
+      and a negated need. The constructed comparison holds the matrix wording fixed. An affirmative simple
+      past with an interrogative can suggest success.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

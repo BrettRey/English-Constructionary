@@ -1,0 +1,39 @@
+id: legislature-floor-001
+name: Legislative proceedings <i>on the floor of</i> an assembly
+pattern: <i>On the floor of</i> + institutional NP with a legislative action or statement.
+type: mixed
+meanings:
+  '1':
+    definition: Places business before the assembled body in its formal proceedings.
+    details: Reading a petition on the floor brings it before the chamber. Reading the same petition in a private
+      office or committee meeting can be a separate event. The words can also locate objects physically.
+    examples:
+      - form: decry it [on the floor of the House of Representatives].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3405.txt
+            relation: attests
+            bears-on: attestation
+      - form: reading of anti-slavery petitions [on the floor of the House].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32241.txt
+            relation: attests
+            bears-on: attestation
+      - form: She challenged the bill [on the floor of the Senate].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: The conventional setting helps identify a characteristic activity.
+kind:
+  provisional: true
+  projection:
+    target: A speech can qualify even if the speaker stays behind a lectern.
+    evidence: Compare the constructed illustration with <i>She dropped her notes on the floor of the Senate.</i>
+      The words can also locate objects physically.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

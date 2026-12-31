@@ -1,0 +1,43 @@
+id: put-down-to-cause-001
+name: Attribution with <i>put something down to</i>
+pattern: VP[put + object NP + down to + NP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the last phrase as a proposed explanation for the object.
+    details: A speaker can offer an explanation without proving it. In the passive the phenomenon being explained
+      becomes subject and the person doing the explaining may disappear.
+    examples:
+      - form: '[put that down to shrewd career management]'
+        note: A pronoun picks up what needs explaining.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/39/ArticleIP_2890.txt
+            relation: attests
+            bears-on: attestation
+      - form: it can be [put down to television]
+        note: The passive leaves the source of the judgement open.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [put the delay down to fog].
+        note: Constructed illustration.
+      - form: I [put the delay down as ten minutes].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: verb-particle-object-001
+    relationship: related-to
+    notes: A short pronoun fits before <i>down</i>. The following <i>to</i> phrase supplies a cause.
+kind:
+  provisional: true
+  projection:
+    target: A new event explained by a speaker should be able to appear as object or passive subject with its explanation
+      following <i>to</i>.
+    evidence: A pronoun picks up what needs explaining. The passive leaves the source of the judgement open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

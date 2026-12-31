@@ -1,0 +1,40 @@
+id: attach-reflexive-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can a reputation act on its own?
+  summary: People came to see the job in a bad light. Either sentence can tell that story.
+  body: With <i>itself</i> we can picture the job gradually getting a bad name. The bad reputation can still come
+    entirely from what people said.
+  examples:
+    - text: '[A stigma attached to the job].'
+      from: entry
+    - text: '[A stigma attached itself to the job].'
+      from: entry
+  try: Try <i>Two rumours</i> in place of <i>A stigma</i>. Which word takes the place of <i>itself</i>?
+teacher:
+  summary: Reflexive form alone gives little evidence of deliberate action.
+  explain: Trace <i>itself</i> back to <i>a stigma</i>. Compare <i>Lee attached herself to the project</i>, where
+    a decision by Lee is easy to imagine.
+  examples:
+    - text: '[A stigma attached to the job].'
+      from: entry
+  contrasts:
+    - text: '[A stigma attached itself to the job].'
+      from: entry
+  activity: Have students invent a history for the job. Ask whether removing <i>itself</i> forces any change in who
+    started the gossip.
+child:
+  hook: Can a bad name stick?
+  explain: A stigma is a bad name that’s hard to shake. A job can get one if people keep saying bad things about it.
+  examples:
+    - text: '[A stigma attached to the job].'
+      from: entry
+  play: Imagine a silly nickname that stuck to a toy. Say it attached itself to the toy.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

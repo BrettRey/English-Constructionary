@@ -1,0 +1,53 @@
+id: it-fun-to-001
+name: Enjoyment with <i>it’s fun to</i>
+pattern: Introductory <i>it</i> + finite form of <i>be</i>, possibly with a modal + <i>fun</i> or <i>no fun</i>
+  + <i>to</i>-infinitival clause.
+type: mixed
+meanings:
+  '1':
+    definition: Rates an activity for the enjoyment it offers.
+    details: An anticipated experience can be rated before anyone tries it. In <i>no fun</i>, the determinative
+      supports a noun analysis. The entry leaves the category of plain <i>fun</i> open. Compare <i>This game is
+      fun to play</i>, where the subject supplies what gets played.
+    examples:
+      - form: '[It will be fun to watch him get his legs].'
+        note: The writer anticipates an experience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4140.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It''s always fun to share favorite authors].'
+        note: The speaker gives a general verdict.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3932.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It''s no fun to strap that stuff on] when the thermometer hits the upper 90s.'
+        note: The circumstances qualify the negative judgment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3490.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s no fun to carry a wet tent].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: it-pleasure-doing-001
+    relationship: related-to
+    notes: The activity is expressed by a gerund-participial clause in <i>It’s fun sharing books</i>.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The introductory subject leaves the activity to be named later.
+kind:
+  provisional: true
+  projection:
+    target: The object of a transitive verb in the infinitival clause can be expressed independently of introductory
+      <i>it</i>.
+    evidence: The examples include overt objects of <i>share</i> and <i>strap on</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,41 @@
+id: translate-language-endpoints-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is French the starting language?
+  summary: Name the language you start with, the one you finish with or both.
+  body: If Jo translates from French, you know the language of the original. If Jo translates into French,
+    you know the language of the new version. You can name both languages in the same sentence.
+  examples:
+    - text: Jo [translated the story from French].
+      from: entry
+    - text: Jo [translated the story into French].
+      from: entry
+teacher:
+  summary: Identifies the language a text starts in, the language it ends up in, or both.
+  explain: Draw an arrow from French to Spanish. Ask which sentence describes that arrow and which would fit
+    an arrow going the other way.
+  examples:
+    - text: Jo [translated the story from French].
+      from: entry
+  contrasts:
+    - text: Jo [translated the story into French].
+      from: entry
+  activity: Supply a starting language and an ending language. Take turns leaving one out and explaining which
+    information remains.
+child:
+  hook: Which book is in French?
+  explain: Look for <i>from</i> to find the language Jo starts with and <i>into</i> for the language Jo writes
+    in.
+  examples:
+    - text: Jo [translated the story from French].
+      from: entry
+    - text: Jo [translated the story into French].
+      from: entry
+  play: Draw a book on each side of an arrow. Name the languages and describe the trip the story takes.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

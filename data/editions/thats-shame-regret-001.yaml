@@ -1,0 +1,36 @@
+id: thats-shame-regret-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who did anything wrong?
+  summary: Expresses regret or sympathy about what has just been reported.
+  body: Rain spoiled the picnic. You can feel sorry for the children without blaming the organizer.
+  examples:
+    - text: “The picnic was rained out.” “[That’s a shame.]”
+      from: entry
+    - text: The organizer felt ashamed.
+      from: constructed
+teacher:
+  summary: Expresses regret or sympathy about what has just been reported.
+  explain: The speaker need not think anyone behaved badly. Compare attributing shame to a person, which can describe
+    embarrassment or guilt.
+  examples:
+    - text: “The picnic was rained out.” “[That’s a shame.]”
+      from: entry
+  contrasts:
+    - text: The organizer felt ashamed.
+      from: constructed
+  activity: Try the response after a lost match and after a cancelled trip. Ask who, if anyone, is being criticized.
+child:
+  hook: Who did anything wrong?
+  explain: The picnic is off. You feel sorry for your friends.
+  examples:
+    - text: “The picnic was rained out.” “[That’s a shame.]”
+      from: entry
+  play: Say it kindly when a friend misses a game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

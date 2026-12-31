@@ -1,0 +1,41 @@
+id: plural-name-singular-agreement-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The United Nations is meeting
+  summary: A name ending in a plural word can still name a single organization.
+  body: >-
+    The word <i>nations</i> looks the same in both examples. The first subject names an organization. The
+    second picks out countries.
+  examples:
+    - text: '[The United Nations is] meeting today.'
+      from: constructed
+    - text: '[Several nations are] meeting today.'
+      from: constructed
+teacher:
+  summary: A name ending in a plural word can still name a single organization.
+  explain: >-
+    Identify the full subject before looking at the verb. Distinguish the number on the final noun from the
+    agreement of the whole name.
+  examples:
+    - text: '[The United Nations is] meeting today.'
+      from: constructed
+  contrasts:
+    - text: '[Several nations are] meeting today.'
+      from: constructed
+  activity: Have students replace the organization’s name with <i>it</i>, then replace the countries with <i>they</i>.
+child:
+  hook: One name or several countries?
+  explain: >-
+    The United Nations is the name of a group. When you use the whole name, you can talk about it as one
+    group.
+  examples:
+    - text: '[The United Nations is] meeting today.'
+      from: constructed
+  play: Pretend to read a news report. Say what the United Nations is doing today.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

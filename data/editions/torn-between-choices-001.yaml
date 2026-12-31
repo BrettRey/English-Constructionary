@@ -1,0 +1,35 @@
+id: torn-between-choices-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Pulled both ways
+  summary: You can be torn between things you would love to do.
+  body: The first speaker feels the pull of both activities. The second has made a choice.
+  examples:
+    - text: I’m torn between swimming and skating.
+      from: entry
+    - text: I chose swimming over skating.
+      from: constructed
+teacher:
+  summary: You can be torn between things you would love to do.
+  explain: Name the competing activities and ask whether a decision follows from the first example.
+  examples:
+    - text: I’m torn between swimming and skating.
+      from: entry
+  contrasts:
+    - text: I chose swimming over skating.
+      from: constructed
+  activity: Rewrite it with the names of two places you would like to visit.
+child:
+  hook: Which sounds better?
+  explain: You want to swim and you want to skate. Picking is hard.
+  examples:
+    - text: I’m torn between swimming and skating.
+      from: entry
+  play: Give a friend a choice between favourite games. Can you make the choice hard?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

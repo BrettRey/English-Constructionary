@@ -1,0 +1,37 @@
+id: reason-behind-explanation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The reason behind the move
+  summary: The move is what needs explaining. You still have to find out why it happened.
+  body: >-
+    If a friend knows that Lee moved but wonders why, the first sentence asks for the missing piece. The
+    second supplies one possible answer.
+  examples:
+    - text: What was [the reason behind the move]?
+      from: constructed
+    - text: '[The reason behind the move] was a new job.'
+      from: constructed
+teacher:
+  summary: The move is what needs explaining. You still have to find out why it happened.
+  explain: Ask students to distinguish the event from its cause. Recast the question with <i>why</i>.
+  examples:
+    - text: What was [the reason behind the move]?
+      from: constructed
+  contrasts:
+    - text: '[The reason behind the move] was a new job.'
+      from: constructed
+  activity: Give each pair an action and a possible motive. Write the question on one card and the answer on another.
+child:
+  hook: Why did they move?
+  explain: You know someone moved house. To ask why, you can ask about the reason behind the move.
+  examples:
+    - text: What was [the reason behind the move]?
+      from: constructed
+  play: Imagine a family moving to a tree house. Invent a reason.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

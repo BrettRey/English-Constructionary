@@ -1,0 +1,37 @@
+id: marvel-stimulus-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What surprised them about the bridge?
+  summary: You can point to something remarkable or explain what makes it so surprising.
+  body: Maybe the bridge had survived a flood. Maybe someone had built it in a day. Only the second sentence
+    tells us that its survival was the surprise.
+  examples:
+    - text: We [marvelled at the bridge].
+      from: entry
+    - text: We [marvelled that the bridge was still standing].
+      from: entry
+teacher:
+  summary: You can point to something remarkable or explain what makes it so surprising.
+  explain: Distinguish the object of attention from a proposition about it. Try adding <i>never</i> before the
+    verb and ask what still seems true.
+  examples:
+    - text: We [marvelled at the bridge].
+      from: entry
+  contrasts:
+    - text: We [marvelled that the bridge was still standing].
+      from: entry
+  activity: Give three reasons for admiring or wondering at the same object. Report one with <i>that</i>.
+child:
+  hook: Look at that bridge!
+  explain: Something about it amazed us. Was it very high, very old or very strange?
+  examples:
+    - text: We [marvelled at the bridge].
+      from: entry
+  play: Finish the sentence <i>We marvelled that the bridge …</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: without-a-doubt-certainty-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Does certainty settle the question?
+  summary: Presents the speaker as completely sure of an assessment.
+  body: The speaker may be making a personal judgement, even a bold ranking like <i>the best</i>. The phrase tells
+    us how firmly the speaker stands behind the judgement. It supplies no independent proof.
+  examples:
+    - text: This is [without a doubt] our best song.
+      from: constructed
+    - text: This is probably our best song.
+      from: constructed
+      note: The second verdict openly allows another choice.
+teacher:
+  summary: Presents the speaker as completely sure of an assessment.
+  explain: <i>Without a doubt</i> modifying a claim or assessment. A probability judgement can explicitly leave
+    room for error.
+  examples:
+    - text: This is [without a doubt] our best song.
+      from: constructed
+  contrasts:
+    - text: This is probably our best song.
+      from: constructed
+      note: The second verdict openly allows another choice.
+  activity: State an opinion with both degrees of confidence. Ask whether you supplied any evidence.
+child:
+  hook: How sure are you?
+  explain: There is no question in your mind about your choice.
+  examples:
+    - text: This is [without a doubt] my favourite book.
+      from: constructed
+  play: Name your favourite game just as confidently.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

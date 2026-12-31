@@ -1,0 +1,39 @@
+id: full-activity-intensity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Has the fair got going?
+  summary: Presents activity as fully underway or running at a high level.
+  body: A fair in full swing has got well beyond preparations. An economy at full throttle is operating intensely.
+    The image of the throttle highlights intensity while the swing expression can mark the stage of an event.
+  examples:
+    - text: The fair was [in full swing].
+      from: constructed
+    - text: Preparations for the fair were [in full swing].
+      from: constructed
+      note: Changing the subject changes which event is underway.
+teacher:
+  summary: Presents activity as fully underway or running at a high level.
+  explain: Activity, event or operating system + <i>be in full swing</i> or <i>be at full throttle</i>. A rising
+    level may still be well short of full activity.
+  examples:
+    - text: The fair was [in full swing].
+      from: constructed
+  contrasts:
+    - text: Preparations for the fair were [in full swing].
+      from: constructed
+      note: Changing the subject changes which event is underway.
+  activity: Describe a concert before and after the doors open. Specify what is in full swing each time.
+child:
+  hook: Were people still setting up?
+  explain: The music was playing and everyone was dancing.
+  examples:
+    - text: The party was [in full swing].
+      from: constructed
+  play: Describe a game that is already well underway.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

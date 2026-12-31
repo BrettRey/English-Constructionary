@@ -1,0 +1,51 @@
+id: come-bring-to-light-001
+name: Discovery with <i>come to light</i> and <i>bring to light</i>
+pattern: NP + come to light or NP + bring + NP + to light
+type: mixed
+meanings:
+  '1':
+    definition: Presents information as becoming known, optionally naming what revealed it.
+    details: The discovery is the subject with <i>come</i> and the object with active <i>bring</i>. The latter subject
+      can name an investigator or a revealing event.
+    examples:
+      - form: the scheme [came to light] only by chance
+        note: The scheme is the discovery.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4468.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[bring this issue to light]'
+        note: The issue follows the causative verb.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/The_State_of_Pro_Bono.txt
+            relation: attests
+            bears-on: attestation
+      - form: if they had been [brought to light]
+        note: The discovery can also appear as passive subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2275.txt
+            relation: attests
+            bears-on: attestation
+      - form: A mistake [came to light] last week.
+        note: Constructed illustration.
+      - form: The audit [brought a mistake to light] last week.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-resultative-001
+    relationship: related-to
+    notes: Compare a change attributed to the subject with a change caused in an object.
+kind:
+  provisional: true
+  projection:
+    target: A newly discovered fact should be able to alternate between subject with <i>come</i> and object with
+      <i>bring</i>.
+    evidence: The scheme is the discovery. The issue follows the causative verb. The discovery can also appear as
+      passive subject.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

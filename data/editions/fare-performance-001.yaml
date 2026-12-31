@@ -1,0 +1,38 @@
+id: fare-performance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Fared badly
+  summary: Can good sports fare badly?
+  body: A team can play fairly, shake hands afterwards and still lose by ten goals. One sentence evaluates the outcome,
+    the other the players’ conduct.
+  examples:
+    - text: The team [fared badly] in the final.
+      from: entry
+    - text: The team behaved badly in the final.
+      from: entry
+teacher:
+  summary: Can good sports fare badly?
+  explain: The evaluation supplies an answer to <i>How did they fare?</i> The subject need not control the outcome.
+    Compare <i>behave well</i>, which evaluates conduct.
+  examples:
+    - text: The team [fared badly] in the final.
+      from: entry
+  contrasts:
+    - text: The team behaved badly in the final.
+      from: entry
+  activity: Ask learners to give different answers to <i>How did they fare?</i> and <i>How did they behave?</i> about
+    the same match.
+child:
+  hook: Can good sports fare badly?
+  explain: You can lose a game and still be kind to everyone who played.
+  examples:
+    - text: The team [fared badly] in the final.
+      from: entry
+  play: Tell a story about a friendly team that lost.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

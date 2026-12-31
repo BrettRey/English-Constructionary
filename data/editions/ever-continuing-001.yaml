@@ -1,0 +1,37 @@
+id: ever-continuing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Does the queue stop growing?
+  summary: People keep joining and the queue keeps getting longer.
+  body: A queue can change in other ways too. One person might leave each time another joins.
+  examples:
+    - text: We joined an [ever-growing] queue.
+      from: entry
+    - text: We watched an ever-changing queue.
+      from: constructed
+teacher:
+  summary: People keep joining and the queue keeps getting longer.
+  explain: Sketch the queue at three times. Which picture shows the longest queue? Which picture shows the longest
+    queue?
+  examples:
+    - text: We joined an [ever-growing] queue.
+      from: entry
+  contrasts:
+    - text: We watched an ever-changing queue.
+      from: constructed
+      note: People can change places without changing the length of the queue.
+  activity: Draw a sequence that fits both descriptions and one that fits only the second.
+child:
+  hook: Is the line getting longer?
+  explain: It keeps growing as people join.
+  examples:
+    - text: We joined an [ever-growing] queue.
+      from: entry
+  play: Make an ever-growing line of toys.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

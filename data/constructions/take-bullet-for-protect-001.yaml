@@ -1,0 +1,40 @@
+id: take-bullet-for-protect-001
+name: Accepting harm with <i>take a bullet for X</i>
+pattern: <i>Take a bullet for</i> + NP naming the protected party.
+type: mixed
+meanings:
+  '1':
+    definition: Accepts serious harm or blame to protect someone or something.
+    details: A person may literally intercept a shot. The same wording can describe personal sacrifice for an
+      organization, especially when reputation or position is at risk.
+    examples:
+      - form: '[taking a bullet for Ronald Reagan] in 1981'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3595.txt
+            relation: attests
+            bears-on: attestation
+      - form: Gates is [taking a bullet for his company].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73373.txt
+            relation: attests
+            bears-on: attestation
+      - form: The director [took a bullet for her team] at the inquiry.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: stakes-on-the-line-001
+    relationship: related-to
+    notes: Compare accepting harm for others with risking something of one’s own.
+kind:
+  provisional: true
+  projection:
+    target: The protected party can be an organization incapable of sustaining a physical wound.
+    evidence: Compare the constructed illustration with <i>The director took the blame for her own error.</i>
+      The same wording can describe personal sacrifice for an organization, especially when reputation or position
+      is at risk.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

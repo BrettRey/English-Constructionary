@@ -1,0 +1,39 @@
+id: at-hand-source-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Were you there?
+  summary: Distinguishes direct experience from information passed on by someone else.
+  body: A witness can know what happened at first hand. Someone repeating the witness’s story has it at second
+    hand. The distinction concerns how the information reached someone, regardless of whether it is true.
+  examples:
+    - text: I heard the story [at second hand].
+      from: constructed
+    - text: I experienced the storm [at first hand].
+      from: constructed
+      note: The second speaker was present. The first may be repeating a reliable report.
+teacher:
+  summary: Distinguishes direct experience from information passed on by someone else.
+  explain: Experience or report + <i>at</i> + ordinal + <i>hand</i>. Converging reports can support a claim even
+    when the speaker has no direct experience.
+  examples:
+    - text: I heard the story [at second hand].
+      from: constructed
+  contrasts:
+    - text: I experienced the storm [at first hand].
+      from: constructed
+      note: The second speaker was present. The first may be repeating a reliable report.
+  activity: Pass a report from a witness to a classmate. Ask each to describe the source.
+child:
+  hook: Who saw it happen?
+  explain: You were there and watched. A friend hearing it from you gets the news at second hand.
+  examples:
+    - text: I saw the rescue [at first hand].
+      from: constructed
+  play: Tell a friend about something you saw today.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

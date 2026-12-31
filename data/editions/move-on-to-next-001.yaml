@@ -1,0 +1,38 @@
+id: move-on-to-next-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Move on to the next question
+  summary: Do we need to get up?
+  body: You can leave one question unanswered and start the next from the same chair. Moving to another room changes
+    where you are.
+  examples:
+    - text: Let’s [move on to the next question].
+      from: entry
+    - text: Let’s move to the next room.
+      from: entry
+teacher:
+  summary: Do we need to get up?
+  explain: The subject can remain seated. The earlier item may be complete, or the speaker may simply want to leave
+    it for now. Compare <i>move on</i> without a named next item.
+  examples:
+    - text: Let’s [move on to the next question].
+      from: entry
+  contrasts:
+    - text: Let’s move to the next room.
+      from: entry
+  activity: Give pairs an agenda. Ask them to signal a switch of topic twice, once after agreement and once while
+    the issue remains open.
+child:
+  hook: Do we need to get up?
+  explain: We can try the next question right here. We might come back to the hard one later.
+  examples:
+    - text: Let’s [move on to the next question].
+      from: entry
+  play: Make up three riddles. If a friend gets stuck, suggest moving on to the next one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

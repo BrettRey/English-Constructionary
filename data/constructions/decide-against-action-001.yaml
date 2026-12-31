@@ -1,0 +1,69 @@
+id: decide-against-action-001
+name: Rejecting an option, choosing an action and reaching a conclusion with <i>decide</i>
+pattern: <i>Decide</i> + <i>against</i> PP, to-infinitival clause or declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Reports a rejected option, an intended course of action or a judgment.
+    details: After <i>against</i> the option can be named by an NP or a gerund-participial clause. With an infinitive
+      the decision maker normally undertakes the action. A finite clause can report a judgment about the past
+      as well as a future plan.
+    examples:
+      - form: I [decided against carry-ons].
+        note: A kind of luggage stands for an option.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2058.txt
+            relation: attests
+            bears-on: attestation
+      - form: the principals [decided against recommending to the President that he order a strike].
+        note: The rejected action is making a recommendation.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: So we [decided to take a vote].
+        note: The decision makers plan to act.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_7367.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [decided that the department had acted illegally].
+        note: The conclusion concerns earlier conduct.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Too_Crucial_to_Take_Cut.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [decided against driving].
+        note: Constructed illustration.
+      - form: We [decided to take the train].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: decide-interrogative-alternation-001
+    relationship: related-to
+    notes: An interrogative can identify the issue being settled while leaving the answer unstated.
+grounds:
+  - source: cobuild-f11-3074
+    locator: Initial examples of decide
+    relation: discusses
+    bears-on: projection
+    note: Pairs rejection and a finite judgment.
+  - source: cobuild-f11-3076
+    locator: Verb list including decide
+    relation: discusses
+    bears-on: projection
+    note: Links the negative choice to the action pattern.
+kind:
+  provisional: true
+  projection:
+    target: Deciding against one activity need not specify the alternative chosen.
+    evidence: The corpus supplies all three patterns. The inference that a particular alternative was chosen
+      needs a restricted choice set.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

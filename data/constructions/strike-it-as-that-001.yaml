@@ -1,0 +1,49 @@
+id: strike-it-as-that-001
+name: An impression with <i>it strikes me as odd that…</i>
+pattern: Dummy it + strike + object NP + as + AdjP + declarative that-clause
+type: mixed
+meanings:
+  '1':
+    definition: Reports how a situation strikes someone before saying what the situation is.
+    details: The object names the judge. The adjective after <i>as</i> describes the situation in the following clause.
+      In <i>It strikes Kim as odd that the lights are on</i>, the oddity is having the lights on. Kim need have no
+      odd qualities.
+    examples:
+      - form: '[it strikes me as completely unarguable that his "living icon" status has been a tremendous asset to
+          Microsoft]'
+        note: The writer assesses the claim about the value of that status.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3499.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it strikes many people as odd that “anyone can download medical nonsense from the Web for free, but
+          citizens must pay to see the results of carefully conducted biomedical research that was financed by their
+          taxes,”]'
+        note: The judgement concerns a contrast between two kinds of access.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020353.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It strikes Kim as odd that the lights are on.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: strike-experiencer-as-001
+    relationship: related-to
+    notes: With an ordinary NP subject that NP identifies what makes the impression.
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Initial <i>it</i> leaves the situation to be identified later.
+kind:
+  provisional: true
+  projection:
+    target: An object denoting several judges can occur with singular <i>strikes</i>. The assessment can concern an
+      entire claim.
+    evidence: The two extracts vary the number of judges and the adjective while retaining the singular verb and delayed
+      claim.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

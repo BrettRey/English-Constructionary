@@ -1,0 +1,49 @@
+id: comparative-at-value-001
+name: Giving the measured value after a comparative with <i>at</i>
+pattern: Comparative AdjP followed by <i>at</i> + measurement
+type: mixed
+meanings:
+  '1':
+    definition: The measurement reports the value for the item being compared, leaving the size of the difference
+      to be inferred.
+    details: For a price, area or other quantity, <i>at</i> can give the item’s own figure. <i>By</i> can introduce
+      the gap instead. A setting such as <i>at noon</i> has a different function. Attachment may extend beyond the
+      adjective.
+    examples:
+      - form: The gene diversity in Malawi was slightly [greater at 0.85] (SD 0.01).
+        note: The figure gives the measured level.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/gb-2003-4-4-r24.txt
+            relation: attests
+            bears-on: attestation
+      - form: Culebra, much [smaller at 21 sq miles]
+        note: The first area figure describes the island itself.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/PuertoRico-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The red ribbon is longer at a metre.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: differential-measure-comparative-001
+    relationship: related-to
+    notes: Compare a measurement of the difference before the adjective.
+kind:
+  provisional: true
+  projection:
+    target: Check whether the value answers a question about the item alone. The cited price use motivates comparison
+      with measurements in other domains.
+    evidence: The figure gives the measured level. The first area figure describes the island itself.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-value
+    locator: ADJ at n / Productive use
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

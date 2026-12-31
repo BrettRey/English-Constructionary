@@ -1,0 +1,44 @@
+id: consensus-among-group-001
+name: <i>Consensus among the players</i>
+pattern: Nom[agreement or consensus + PP[among + NP identifying a group]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the people or bodies whose views converge or who reach a settlement.
+    details: >-
+      In <i>consensus among the teachers about lunch</i>, the teachers are the group with a shared position.
+      Lunch is the topic. The construction leaves open whether everyone agreed without exception.
+    examples:
+      - form: an [agreement among Tripoli, London, and Washington]
+        note: The parties are named together.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21784.txt
+            relation: attests
+            bears-on: attestation
+      - form: The [consensus among the papers] is that
+        note: The newspapers supply the group whose views are summarized.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3727.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: reciprocal-agreement-alternation-001
+    relationship: related-to
+  - id: difference-between-comparands-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Changing <i>among the teachers</i> to <i>among the pupils</i> changes whose views the report summarizes
+      while the topic can remain constant.
+    evidence: >-
+      OANC supports both a coordinated list and a plural NP. The limits on reference to a single collective
+      body need checking.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

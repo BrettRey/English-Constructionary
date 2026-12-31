@@ -1,0 +1,38 @@
+id: opposition-against-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Campaigned against the closure
+  summary: Who wanted the pool to stay open?
+  body: If the proposal was to close the pool, the campaign against closure was a campaign to keep it open. A change
+    in how we name the proposal can reverse the wording we need.
+  examples:
+    - text: We [campaigned against the closure].
+      from: entry
+    - text: We campaigned for the closure.
+      from: entry
+teacher:
+  summary: Who wanted the pool to stay open?
+  explain: Changing <i>against</i> to <i>for</i> can reverse the position taken while leaving the proposal unchanged.
+    A campaign can oppose an idea without confronting anyone physically.
+  examples:
+    - text: We [campaigned against the closure].
+      from: entry
+  contrasts:
+    - text: We campaigned for the closure.
+      from: entry
+  activity: Ask learners to write two slogans for the same side. Have one begin with <i>For</i> and the other with
+    <i>Against</i>.
+child:
+  hook: Who wanted the pool to stay open?
+  explain: We wanted to keep swimming there. We asked people to help stop the pool closing.
+  examples:
+    - text: We [campaigned against the closure].
+      from: entry
+  play: Make a sign against closing a park. Make another sign for keeping it open.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

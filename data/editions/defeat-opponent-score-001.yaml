@@ -1,0 +1,36 @@
+id: defeat-opponent-score-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Beat the other team 3–1
+  summary: Names the opponent and gives the winning side’s score first.
+  body: Which team got three goals? Read the team name before <i>beat</i>. The score also tells you how close
+    the match was.
+  examples:
+    - text: Rovers [beat City 3–1].
+      from: constructed
+    - text: Rovers beat City by two goals.
+      from: constructed
+teacher:
+  summary: Names the opponent and gives the winning side’s score first.
+  explain: Point out that the team next to the score is the losing team. The second version reports only the difference.
+  examples:
+    - text: Rovers [beat City 3–1].
+      from: constructed
+  contrasts:
+    - text: Rovers beat City by two goals.
+      from: constructed
+  activity: Ask for several scores that would fit the second sentence. Have partners report who won each time.
+child:
+  hook: Who scored three goals?
+  explain: Rovers won. Their score comes first even though City is right beside the numbers.
+  examples:
+    - text: Rovers [beat City 3–1].
+      from: constructed
+  play: Make up two team names and draw a scoreboard. Tell a friend who beat whom and give the score.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

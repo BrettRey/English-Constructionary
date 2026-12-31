@@ -1,0 +1,39 @@
+id: this-is-it-ending-001
+name: A closing moment with <i>This is it</i>
+pattern: Independent or embedded <i>this is it</i>, optionally with <i>for</i> + activity NP.
+type: mixed
+meanings:
+  '1':
+    definition: Marks the present point as the end of an activity or series.
+    details: A following phrase can name the last event. Compare identifying an object someone was looking for.
+      Both readings depend on context, but only the closing use implies no more in the series.
+    examples:
+      - form: I guess [this is it]--our last exchange.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3580.txt
+            relation: attests
+            bears-on: attestation
+      - form: If [this is it for this week's Breakfast Table],
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3830.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[This is it] for tonight’s show.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: see-you-farewell-001
+    relationship: related-to
+    notes: A parting formula can follow an announcement that the show is over.
+kind:
+  provisional: true
+  projection:
+    target: A further segment of the same show would call the first announcement into question.
+    evidence: Compare the constructed illustration with <i>You wanted the red bag? This is it.</i> Both readings
+      depend on context, but only the closing use implies no more in the series.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

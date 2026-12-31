@@ -1,0 +1,37 @@
+id: show-genitive-age-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose age can you guess?
+  summary: A bike can give away its own age or yours.
+  body: Rust might tell us the bike is old. A design only riders of a certain generation would choose might date
+    the owner.
+  examples:
+    - text: My bike is [showing its age].
+      from: entry
+    - text: My bike is [showing my age].
+      from: entry
+teacher:
+  summary: Presents something as giving away how old a person or thing is.
+  explain: Rust might tell us the bike is old. A design only riders of a certain generation would choose might date
+    the owner.
+  examples:
+    - text: My bike is [showing its age].
+      from: entry
+  contrasts:
+    - text: My bike is [showing my age].
+      from: entry
+  activity: Think of a song a grandparent remembers. Have them say <i>That shows my age!</i> What was the clue?
+child:
+  hook: Whose age can you guess?
+  explain: My old bike is starting to look worn out.
+  examples:
+    - text: My bike is [showing its age].
+      from: entry
+  play: Think of a song a grandparent remembers. Have them say <i>That shows my age!</i> What was the clue?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

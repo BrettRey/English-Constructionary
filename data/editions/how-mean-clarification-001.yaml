@@ -1,0 +1,36 @@
+id: how-mean-clarification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: In what way?
+  summary: Invites someone to unpack a preceding remark or question.
+  body: The room feels wrong because the chairs all face the wall. That detail makes the vague remark more precise.
+  examples:
+    - text: “The room feels wrong.” “[How do you mean?]”
+      from: entry
+    - text: “The room feels wrong.” “How do you know?”
+      from: constructed
+teacher:
+  summary: Invites someone to unpack a preceding remark or question.
+  explain: The speaker can ask in what respect a description applies or which interpretation of a question was
+    intended. The earlier words can remain entirely implicit.
+  examples:
+    - text: “The room feels wrong.” “[How do you mean?]”
+      from: entry
+  contrasts:
+    - text: “The room feels wrong.” “How do you know?”
+      from: constructed
+  activity: Let a partner make a vague assessment. Ask for clarification and then for evidence. Compare the replies.
+child:
+  hook: In what way?
+  explain: Your friend says a room feels odd. You want them to explain what feels odd.
+  examples:
+    - text: “The room feels wrong.” “[How do you mean?]”
+      from: entry
+  play: Describe a strange room one detail at a time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

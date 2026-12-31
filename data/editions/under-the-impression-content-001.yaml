@@ -1,0 +1,39 @@
+id: under-the-impression-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did I get the time wrong?
+  summary: Reports what someone understands or understood to be the case.
+  body: A past belief can prepare the listener for a correction. The words alone leave its truth open. A present
+    belief can invite confirmation, as when you check what time a meeting starts.
+  examples:
+    - text: I was [under the impression that we started at ten].
+      from: constructed
+    - text: I was wrong about the start time.
+      from: constructed
+      note: Only the second speaker admits an error outright.
+teacher:
+  summary: Reports what someone understands or understood to be the case.
+  explain: <i>Be under the impression</i> + declarative content clause, optionally introduced by <i>that</i>.
+    Compare <i>My impression is that we start at ten</i>, with the holder of the belief identified by a genitive.
+  examples:
+    - text: I was [under the impression that we started at ten].
+      from: constructed
+  contrasts:
+    - text: I was wrong about the start time.
+      from: constructed
+      note: Only the second speaker admits an error outright.
+  activity: Continue the first report once with confirmation and once with a correction.
+child:
+  hook: Did I read the timetable right?
+  explain: You can say what you thought while someone checks.
+  examples:
+    - text: I was [under the impression we had art today].
+      from: constructed
+  play: Answer once as if art is today and once as if it is tomorrow.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

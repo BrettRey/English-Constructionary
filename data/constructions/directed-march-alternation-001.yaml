@@ -1,0 +1,61 @@
+id: directed-march-alternation-001
+name: Marching and directing a march
+pattern: NPᵢ + march ↔ director + march + NPᵢ, optionally with a route or manner phrase.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the same walkers as the subject of <i>march</i> or as the object of someone directing their
+      march.
+    details: The walkers still supply the effort in the transitive version. Their director may give orders from
+      a distance or walk alongside them. A route can specify where the walkers go. Even a change in pace can be
+      enough to show what was directed.
+    examples:
+      - form: '[A French army marched in] to subdue the country.'
+        note: The army does the marching.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[marched his armies across the border].'
+        note: The armies cross the border under direction.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryMadeira.txt
+            relation: attests
+            bears-on: attestation
+      - form: the officer [marched his troops faster than was recommended]
+        note: The officer controls the pace.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3837.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The band marched across the field].'
+        note: Constructed illustration.
+      - form: '[Jo marched the band across the field].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: caused-motion-001
+    relationship: related-to
+    notes: A route can accompany the directed movement. The walkers can act on instructions.
+  - id: causative-inchoative-001
+    relationship: related-to
+    notes: The same change of function can occur with an inanimate object that simply breaks.
+grounds:
+  - source: cobuild-f10-animate
+    locator: Chapter 7, animate doer and causer, march
+    relation: discusses
+    bears-on: projection
+    note: The discussion illustrates directing troops and distinguishes the participant who moves from the person
+      in charge.
+kind:
+  provisional: true
+  projection:
+    target: Direction of an activity in which the object participants still do the work of moving.
+    evidence: The army examples support both functions for the movers. The director’s location is left open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

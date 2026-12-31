@@ -1,0 +1,68 @@
+id: ask-topic-issue-001
+name: Asking someone about a topic or putting a question to them
+pattern: ask + addressee NP + (about + topic NP, finite interrogative clause or infinitival interrogative clause)
+type: mixed
+meanings:
+  '1':
+    definition: Reports a question by naming the topic or spelling out what the asker wants to find out.
+    details: A topic alone can leave the issue open. A finite question can identify its own subject. In <i>ask
+      Jo how to leave</i>, Jo may give directions for the asker to follow. Compare <i>ask Jo to leave</i>,
+      a request for Jo to act.
+    examples:
+      - form: '[ask you about the form of this book]'
+        note: The speaker names the subject of the inquiry.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3708.txt
+            relation: attests
+            bears-on: attestation
+      - form: Another person [asked me how we can make our schools safer]
+        note: The question has an overt subject distinct in form from the addressee.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4003.txt
+            relation: attests
+            bears-on: attestation
+      - form: She [asked the panel how to balance this need with the many important scientific questions that
+          still need to be answered]
+        note: The panel is asked for a solution.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Alcohol_Problems/Session3-PDF.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [asked Jo about the gate].
+        note: Constructed illustration.
+      - form: I [asked Jo how to open the gate].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: quotation-with-addressee-001
+    relationship: related-to
+    notes: The reporter can alternatively name the listener alongside a direct quotation.
+  - id: ask-person-question-clause-001
+    relationship: related-to
+    notes: The finite option identifies an issue put to an addressee.
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: The actor in a question about what to do can be understood from context.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: Compare the request without an interrogative word. The person asked is then the one expected to
+      act.
+grounds:
+  - source: cobuild-f12-ask
+    locator: V n about n; V n wh; V n wh-to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: An addressee can answer an infinitival question with instructions without personally performing
+      the action.
+    evidence: COBUILD includes the three options. The excerpts establish distinct ways of reporting inquiries.
+      The proposed response tests the interpretation of the infinitival.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

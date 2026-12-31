@@ -1,0 +1,43 @@
+id: it-common-practice-to-001
+name: Reporting a custom with <i>it is common practice to</i>
+pattern: Introductory <i>it</i> + finite <i>be</i> + <i>common practice</i> + <i>to</i>-infinitival clause.
+type: mixed
+meanings:
+  '1':
+    definition: Reports an action as customary in some community or setting.
+    details: The infinitival clause describes the action. A time or place phrase can narrow the report. A claim
+      about how people usually proceed leaves open whether anyone recommends the custom.
+    examples:
+      - form: '[It is common practice to add fat back into hamburger]'
+        note: The report concerns food preparation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2471.txt
+            relation: attests
+            bears-on: attestation
+      - form: During disease outbreaks, [it was common practice to investigate every case]
+        note: The custom is restricted to particular circumstances.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2458-2-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Here [it’s common practice to leave shoes at the door].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The custom is described in a clause following the evaluation.
+  - id: it-mistake-to-001
+    relationship: related-to
+    notes: A common practice can itself be a mistake.
+kind:
+  provisional: true
+  projection:
+    target: Substituting <i>good</i> can shift the claim from prevalence to merit.
+    evidence: Both examples report conventions. Neither tests how widely the adjective can vary.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,50 @@
+id: begin-event-by-001
+name: Opening an event with <i>begin by</i>
+pattern: <i>Begin</i> + optional event NP + <i>by</i> + gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Picks out the first step of an activity which can itself be named as object.
+    details: The subject typically performs the opening action. An event object tells us what larger occasion
+      that action opens. The by phrase can give a first step even when the rest of the activity uses quite different
+      means.
+    examples:
+      - form: Participants [began the conference by setting goals].
+        note: Setting goals is the opening step of a named event.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/About_LSC/diversity_priorities.txt
+            relation: attests
+            bears-on: attestation
+      - form: he [began by reading aloud from a dust jacket blurb]
+        note: The larger activity is implicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3672.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [began the lesson by singing].
+        note: Constructed illustration.
+      - form: We [began by singing].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: means-by-gerund-001
+    relationship: related-to
+    notes: A by phrase can also specify how a result is achieved.
+grounds:
+  - source: cobuild-f11-3099
+    locator: Opening pair with begin
+    relation: discusses
+    bears-on: projection
+    note: The longer form identifies the occasion.
+kind:
+  provisional: true
+  projection:
+    target: Naming a meeting after begin leaves the subject responsible for the opening action.
+    evidence: Both orders occur in the corpus. The proposed contrast with instrumental by is clearest when the
+      first step differs from the main activity.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

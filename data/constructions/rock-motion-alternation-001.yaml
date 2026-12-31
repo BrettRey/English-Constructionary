@@ -1,0 +1,61 @@
+id: rock-motion-alternation-001
+name: Rocking and setting something rocking
+pattern: NPᵢ + rock + direction phrase ↔ cause + rock + NPᵢ (+ direction phrase).
+type: mixed
+meanings:
+  '1':
+    definition: Presents a repeated swaying movement or names what sets or keeps something swaying.
+    details: An expression like <i>back and forth</i> can describe the movement of the subject or object. The motion
+      can repeat in place without reaching a destination. With an object, <i>rock</i> alone can specify enough about
+      the movement. The examples leave open when an objectless use can stand alone.
+    examples:
+      - form: my chair, which [rocked back and forth] next to an end table.
+        note: The chair moves repeatedly while remaining beside the table.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/CH4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[rocking the cultures]'
+        note: The laboratory procedure names what is moved without a direction phrase.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/ar130.txt
+            relation: attests
+            bears-on: attestation
+      - form: He [rocks back and forth]
+        note: The same description is available with a person moving.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3594.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The cradle rocked back and forth].'
+        note: Constructed illustration.
+      - form: '[Jo rocked the cradle].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: caused-motion-001
+    relationship: related-to
+    notes: A causer can set something moving even when the movement has no endpoint.
+  - id: path-complement-001
+    relationship: related-to
+    notes: The direction of swaying can change repeatedly while the object stays in one place.
+grounds:
+  - source: cobuild-f10-rock
+    locator: Chapter 7, pattern combination 7, rock
+    relation: discusses
+    bears-on: projection
+    note: The source gives both transitive variants. The necessity of a direction in every intransitive use is left
+      open.
+kind:
+  provisional: true
+  projection:
+    target: An oscillating motion available with and without an external cause expressed as subject.
+    evidence: OANC supplies the intransitive with a direction and a transitive without one. Adding the direction
+      to the transitive is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,29 @@
+id: take-bullet-for-protect-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who faced the criticism?
+  summary: Accepts serious harm or blame to protect someone or something.
+  body: Imagine the director accepting blame at the inquiry to shield her team from criticism. In the second example, she answers for her own mistake.
+  examples:
+    - text: The director [took a bullet for her team] at the inquiry.
+      from: entry
+    - text: The director took the blame for her own error.
+      from: constructed
+teacher:
+  summary: Accepts serious harm or blame to protect someone or something.
+  explain: A person may literally intercept a shot. The same wording can describe personal sacrifice for an organization,
+    especially when reputation or position is at risk.
+  examples:
+    - text: The director [took a bullet for her team] at the inquiry.
+      from: entry
+  contrasts:
+    - text: The director took the blame for her own error.
+      from: constructed
+  activity: Write a version that explicitly names the cost to the director and the benefit to her team.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

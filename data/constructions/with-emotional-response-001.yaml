@@ -1,0 +1,51 @@
+id: with-emotional-response-001
+name: Naming a feeling with <i>with delight</i> or <i>with horror</i>
+pattern: Event description with <i>with</i> + NP naming the emotion of a participant.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a feeling experienced in the course of an event or expressed in a reaction.
+    details: The feeling can accompany a quiet activity such as reading or show in a response to news. The phrase
+      can appear before the clause. Causation and manner can be hard to separate, especially with cries or trembling.
+    examples:
+      - form: read his matchless prose [with delight].
+        note: The reader’s enjoyment accompanies the reading.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[With horror], Stoat realized that this was worse!'
+        note: The emotion is given before the realization.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: Republicans reacted [with anger].
+        note: The feeling characterizes the reaction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_10966.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo read the note [with delight].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: with-accompanying-gesture-001
+    relationship: related-to
+    notes: A smile can suggest delight without naming the feeling.
+  - id: with-manner-quality-001
+    relationship: related-to
+    notes: Reading with care concerns attention to the task. Delight describes how the reader feels.
+kind:
+  provisional: true
+  projection:
+    target: A reader can feel delight without any visible smile. Adding a gesture supplies further information.
+    evidence: The reading and realization examples name emotions without specifying any bodily display. The reaction
+      example may also characterize manner.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

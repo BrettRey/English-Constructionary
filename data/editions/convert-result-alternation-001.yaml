@@ -1,0 +1,40 @@
+id: convert-result-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What became a museum?
+  summary: You can describe a change of use with <i>to</i> or <i>into</i>.
+  body: The old mill has a new use. Both <i>to a museum</i> and <i>into a museum</i> tell you what the building became.
+  examples:
+    - text: They [converted the mill to a museum].
+      from: entry
+    - text: They [converted the mill into a museum].
+      from: entry
+teacher:
+  summary: Identifies what an existing thing becomes when its use or form changes.
+  explain: Ask students to identify the building before and after the work. Change to <i>The mill was converted into
+    a museum</i> and identify the same building again.
+  examples:
+    - text: They [converted the mill to a museum].
+      from: entry
+  contrasts:
+    - text: They [converted the mill into a museum].
+      from: entry
+  activity: Draw a street before and after a renovation. Describe a change with each preposition, then give directions
+    to the new building.
+child:
+  hook: What did the mill become?
+  explain: The old mill is now a museum. Both sentences tell you what changed.
+  examples:
+    - text: They [converted the mill to a museum].
+      from: entry
+    - text: They [converted the mill into a museum].
+      from: entry
+  play: Draw a building and give it a new job. Try telling the story with <i>to</i> and with <i>into</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

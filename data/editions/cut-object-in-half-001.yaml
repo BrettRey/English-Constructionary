@@ -1,0 +1,38 @@
+id: cut-object-in-half-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Cut something in half
+  summary: Divides a whole into halves or reduces an amount to half its previous size.
+  body: If you keep both pieces of the cake you still have a whole cake’s worth. A shorter wait leaves no second
+    half to sit through.
+  examples:
+    - text: Jo [cut the cake in half].
+      from: constructed
+    - text: A new bus route cut the waiting time in half.
+      from: constructed
+teacher:
+  summary: Divides a whole into halves or reduces an amount to half its previous size.
+  explain: Draw the two cake pieces. Ask what the corresponding drawing should look like for a ten-minute wait
+    reduced by half.
+  examples:
+    - text: Jo [cut the cake in half].
+      from: constructed
+  contrasts:
+    - text: A new bus route cut the waiting time in half.
+      from: constructed
+  activity: Sort a list of objects and quantities into things that can be divided and amounts that can be reduced.
+    Try <i>cut in half</i> with both.
+child:
+  hook: Where is the other half?
+  explain: Jo can put both pieces of cake on the table. Together they make a whole cake.
+  examples:
+    - text: Jo [cut the cake in half].
+      from: constructed
+  play: Draw a cake cut in half. Can you make a different cut that still gives equal shares?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

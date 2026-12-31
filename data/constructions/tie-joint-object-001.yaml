@@ -1,0 +1,65 @@
+id: tie-joint-object-001
+name: Tying X to Y or tying X and Y together
+pattern: tie + object NP + to + anchor NP or tie + joint object NP + together
+type: mixed
+meanings:
+  '1':
+    definition: Describes a fastening by singling out an anchor or grouping the things fastened as a single
+      object.
+    details: The object in <i>tie the rope to the post</i> is the rope. The post serves as the anchor. A joint
+      object can present the two ends of a rope on equal terms. The possibilities depend on what can actually
+      be fastened together.
+    examples:
+      - form: '[tie him to the cowcatcher]'
+        note: The cowcatcher is the anchor.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31246.txt
+            relation: attests
+            bears-on: attestation
+      - form: she [tied their tails together]
+        note: The tails are grouped in the object.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/LowranceSally.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[tie the entries together]'
+        note: The relation extends to a connection among entries in a text.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3582.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [tied the red ribbon to the blue one].
+        note: Constructed illustration.
+      - form: Jo [tied the ribbons together].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: join-objects-together-001
+    relationship: related-to
+    notes: The joint variant can be contrasted with a pair in which one item is the anchor.
+  - id: compare-joint-object-001
+    relationship: related-to
+    notes: A single object can collect participants related to each other.
+  - id: reciprocal-verb-alternation-001
+    relationship: related-to
+    notes: For the fastening pair the linked participants can form a joint object while the person doing the
+      work stays subject.
+grounds:
+  - source: cobuild-f12-tie
+    locator: V n to n; V n with together, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With two matching pieces the joint version can avoid choosing one as anchor. Naming one piece after
+      to singles it out as the point of attachment.
+    evidence: COBUILD includes tie in the comparison. OANC illustrates an anchor and two joint objects. The
+      matched example uses ribbons of equal status.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

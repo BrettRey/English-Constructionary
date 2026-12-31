@@ -1,0 +1,39 @@
+id: end-day-flat-001
+name: Market reports with <i>end the day flat</i>
+pattern: Market indicator + <i>end</i> + period NP + adjective giving the closing position.
+type: mixed
+meanings:
+  '1':
+    definition: Reports the subject’s position at the close of a period relative to a reference level.
+    details: In <i>The index ended the day flat</i>, the position belongs to the index. The day supplies the period.
+      In <i>Jo pressed the paper flat</i>, the paper is what ends up flat. A flat close is compatible with substantial
+      movement earlier in the day.
+    examples:
+      - form: The FTSE 100 [ended the day flat]
+        grounds:
+          - source: business-recorder-ftse
+            locator: FTSE 100 closing figures
+            relation: attests
+            bears-on: attestation
+      - form: Prudential, which [ended the day flat]
+        grounds:
+          - source: irish-times-european-stocks
+            locator: Discussion of Prudential
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: Compare a physical object made flat by pressing it.
+kind:
+  provisional: true
+  projection:
+    target: The noun immediately before the adjective need not name what the adjective describes. A chart can show
+      an early fall followed by recovery to the reference level.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

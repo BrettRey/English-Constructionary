@@ -1,0 +1,43 @@
+id: abstention-from-001
+name: Holding back with <i>refrain</i> or <i>abstain from</i>
+pattern: <i>Refrain</i> or <i>abstain</i> + <i>from</i> + NP or gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies an activity or consumption that the subject forgoes.
+    details: An activity can be named directly. A substance such as alcohol stands for its consumption. With <i>refrain</i>
+      the person holding back is also the understood participant in the withheld action.
+    examples:
+      - form: '[abstain from yuletide celebrations]'
+        note: An NP supplies the activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_10802.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[refrain from taking unilateral action]'
+        note: A clause supplies the activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3548.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [refrained from clapping].
+        note: Constructed illustration.
+      - form: The conductor prevented us from clapping.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: prevent-from-ing-001
+    relationship: related-to
+    notes: With <i>prevent</i> a separate object identifies who is kept from acting.
+kind:
+  provisional: true
+  projection:
+    target: An activity can be named directly.
+    evidence: The OANC excerpts illustrate the frame. An NP supplies the activity. A clause supplies the activity.
+      The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

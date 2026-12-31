@@ -1,0 +1,39 @@
+id: lend-hand-help-001
+name: Helping with <i>lend a hand</i>
+pattern: <i>Lend a hand</i>, optionally with <i>to</i> + recipient NP.
+type: mixed
+meanings:
+  '1':
+    definition: Offers or supplies practical help with an activity.
+    details: The task can be understood from the situation. A phrase with <i>to</i> can identify who benefits.
+      A loan of an ordinary object carries an expectation of return that the help need not carry.
+    examples:
+      - form: '[lend a hand] by the time we get there'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/29/sw2933-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[lend a hand to those delving into the past],'
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToIsrael.txt
+            relation: attests
+            bears-on: attestation
+      - form: Could you [lend a hand to the stage crew]?
+        note: Constructed illustration.
+relatedConstructions:
+  - id: help-plain-complement-001
+    relationship: related-to
+    notes: Compare naming the contribution directly in <i>help move the scenery</i>.
+kind:
+  provisional: true
+  projection:
+    target: A person who stays to help can fulfil the request without transferring an object.
+    evidence: Compare the constructed illustration with <i>Could you lend a ladder to the stage crew?</i> A loan
+      of an ordinary object carries an expectation of return that the help need not carry.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

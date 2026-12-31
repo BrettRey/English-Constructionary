@@ -1,0 +1,37 @@
+id: call-person-by-name-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Call someone by their first name
+  summary: Identifies the kind of name used to address or refer to someone.
+  body: The first sentence tells us how Jo speaks to the teacher. The second gives us the name Jo uses.
+  examples:
+    - text: Jo [called the teacher by her first name].
+      from: constructed
+    - text: Jo called the teacher Mia.
+      from: constructed
+teacher:
+  summary: Identifies the kind of name used to address or refer to someone.
+  explain: Ask which sentence gives the name itself. Compare <i>Call me by my first name</i> with <i>Call us by our
+    first names</i>.
+  examples:
+    - text: Jo [called the teacher by her first name].
+      from: constructed
+  contrasts:
+    - text: Jo called the teacher Mia.
+      from: constructed
+  activity: Give pairs a set of name cards. Have them request a form of address without saying the name aloud.
+child:
+  hook: Can you guess the teacher’s name?
+  explain: We know Jo uses the teacher’s first name. It could be Mia or it could be something else.
+  examples:
+    - text: Jo [called the teacher by her first name].
+      from: constructed
+  play: Invent a full name and a nickname for a puppet. Have it ask to be called by its nickname.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

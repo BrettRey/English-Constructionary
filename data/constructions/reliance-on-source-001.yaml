@@ -1,0 +1,43 @@
+id: reliance-on-source-001
+name: A source of help with <i>rely on</i>
+pattern: <i>Rely on</i> + NP identifying a source of support, optionally followed by <i>for</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Names someone or something a person counts on for help, information or resources.
+    details: The source can be unreliable. An optional phrase with <i>for</i> can separate the resource needed from
+      the person or thing expected to supply it.
+    examples:
+      - form: he [relied on sports bars for refueling during long runs]
+        note: The purpose of the reliance is stated.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3888.txt
+            relation: attests
+            bears-on: attestation
+      - form: may have [relied on false testimony or evidence].
+        note: The information relied on may be false.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3670.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [relied on Pat for directions].
+        note: Constructed illustration.
+      - form: Pat gave me the wrong directions.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The general entry illustrates why <i>on</i> stays before the name of the source here.
+kind:
+  provisional: true
+  projection:
+    target: The source can be unreliable.
+    evidence: The OANC excerpts illustrate the frame. The purpose of the reliance is stated. The information relied
+      on may be false. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

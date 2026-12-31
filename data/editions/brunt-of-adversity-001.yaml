@@ -1,0 +1,39 @@
+id: brunt-of-adversity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who bore the brunt?
+  summary: Someone who bears the brunt gets hit especially hard.
+  body: >-
+    A storm can reach every street. If the houses by the river suffer the worst damage, you can say they bore
+    the brunt. The number of houses makes no difference to <i>the brunt</i>.
+  examples:
+    - text: The riverside houses [bore the brunt of the storm].
+      from: constructed
+    - text: Our house [bore the brunt of the storm].
+      from: constructed
+teacher:
+  summary: Someone who bears the brunt gets hit especially hard.
+  explain: >-
+    Separate the source of the damage from the people or buildings worst affected. Compare the singular and
+    plural subjects.
+  examples:
+    - text: The riverside houses [bore the brunt of the storm].
+      from: constructed
+  contrasts:
+    - text: Our house [bore the brunt of the storm].
+      from: constructed
+  activity: Describe a storm on a map. Ask which neighbourhood bore the brunt and what makes a listener think so.
+child:
+  hook: Where was the storm worst?
+  explain: Rain fell everywhere. The houses by the river got the worst of it. They bore the brunt of the storm.
+  examples:
+    - text: The riverside houses [bore the brunt of the storm].
+      from: constructed
+  play: Draw clouds over a town. Make one part extra rainy and say which part bore the brunt.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

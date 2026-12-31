@@ -1,0 +1,40 @@
+id: full-activity-intensity-001
+name: Peak activity with <i>in full swing</i> and <i>at full throttle</i>
+pattern: Activity, event or operating system + <i>be in full swing</i> or <i>be at full throttle</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents activity as fully underway or running at a high level.
+    details: A fair in full swing has got well beyond preparations. An economy at full throttle is operating intensely.
+      The image of the throttle highlights intensity while the swing expression can mark the stage of an event.
+    examples:
+      - form: the weekly market is [in full swing]
+        note: The event is fully underway.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: With the economy [at full throttle]
+        note: The assessment concerns economic activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4290.txt
+            relation: attests
+            bears-on: attestation
+      - form: The fair was [in full swing].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-the-trend-001
+    relationship: related-to
+    notes: A rising level may still be well short of full activity.
+kind:
+  provisional: true
+  projection:
+    target: The relation between stage of development and intensity.
+    evidence: Distinct hosts motivate comparison without licensing free exchange of the two prepositions.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

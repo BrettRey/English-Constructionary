@@ -1,0 +1,37 @@
+id: this-is-it-ending-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is there more?
+  summary: Marks the present point as the end of an activity or series.
+  body: The presenter is about to sign off. With the bag, the speaker simply points out what someone wanted.
+  examples:
+    - text: '[This is it] for tonight’s show.'
+      from: entry
+    - text: You wanted the red bag? This is it.
+      from: constructed
+teacher:
+  summary: Marks the present point as the end of an activity or series.
+  explain: A following phrase can name the last event. Compare identifying an object someone was looking for.
+    Both readings depend on context, but only the closing use implies no more in the series.
+  examples:
+    - text: '[This is it] for tonight’s show.'
+      from: entry
+  contrasts:
+    - text: You wanted the red bag? This is it.
+      from: constructed
+  activity: Act out a closing broadcast and a search for a bag. Explain how listeners know what <i>it</i> picks
+    out.
+child:
+  hook: Is there more?
+  explain: The show is over for tonight. It can be back tomorrow.
+  examples:
+    - text: '[This is it] for tonight’s show.'
+      from: entry
+  play: Pretend to finish your own radio show.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

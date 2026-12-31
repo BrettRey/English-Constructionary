@@ -1,0 +1,37 @@
+id: get-off-ground-start-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the festival happen?
+  summary: Marks the start of a viable undertaking or someone’s success in launching it.
+  body: The first year took months of planning. The festival finally ran. Next year is still an open question.
+  examples:
+    - text: We finally [got the festival off the ground].
+      from: entry
+    - text: The festival finally got off the ground.
+      from: constructed
+teacher:
+  summary: Marks the start of a viable undertaking or someone’s success in launching it.
+  explain: An idea may already have attracted planning or funding. What matters is whether the undertaking begins
+    to function. With a vehicle the same sequence can refer to actual flight.
+  examples:
+    - text: We finally [got the festival off the ground].
+      from: entry
+  contrasts:
+    - text: The festival finally got off the ground.
+      from: constructed
+  activity: Tell the story with the organizers as subject and then with the festival as subject. Ask whether a
+    second year is guaranteed.
+child:
+  hook: Did the festival happen?
+  explain: We finally managed to start the festival.
+  examples:
+    - text: We finally [got the festival off the ground].
+      from: entry
+  play: Make a poster telling people when the first show starts.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

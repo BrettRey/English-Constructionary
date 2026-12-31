@@ -1,0 +1,60 @@
+id: point-target-evidence-001
+name: Pointing at a target and pointing to a conclusion
+pattern: <i>Point</i> + <i>at</i> or <i>to</i> + target NP, or evidential subject + <i>point to</i> + inferred
+  conclusion.
+type: mixed
+meanings:
+  '1':
+    definition: Directs attention by a gesture or presents evidence as supporting an inference.
+    details: In a gesture both prepositions can introduce a target. With an inanimate subject such as <i>the
+      results</i>, <i>to</i> readily introduces a conclusion. The subject can also be a person citing evidence.
+      No hard ban on figurative <i>at</i> is proposed.
+    examples:
+      - form: '[pointed at Bauer]'
+        note: A person is the target of a gesture.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4478.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[pointing to a chart].'
+        note: A physical gesture can use to.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2447.txt
+            relation: attests
+            bears-on: attestation
+      - form: Results in this communication [point to the existence of a number of potential cellular and viral
+          interactive pathways]
+        note: Scientific findings support an inference.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2180-3-9.txt
+            relation: attests
+            bears-on: attestation
+      - form: The plumber [pointed at a leak].
+        note: Constructed illustration.
+      - form: The readings [pointed to a leak].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The choice of preposition depends partly on the reading of point.
+grounds:
+  - source: cobuild-f11-3091
+    locator: Verb list including point
+    relation: discusses
+    bears-on: projection
+    note: The inventory licenses a comparison of at and to. The evidential reading comes from the corpus.
+kind:
+  provisional: true
+  projection:
+    target: Replacing to by at should be easier for a person gesturing towards a leak than for readings suggesting
+      one.
+    evidence: OANC supports both markers for gestures and to for inference. A matched preference study is needed
+      to assess the asymmetry.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

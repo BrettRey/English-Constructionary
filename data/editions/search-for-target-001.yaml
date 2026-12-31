@@ -1,0 +1,39 @@
+id: search-for-target-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Looked for the key
+  summary: Did we find the key?
+  body: Looking for a key tells you what we wanted to find. We could still be locked out. The second sentence tells
+    us we found the key.
+  examples:
+    - text: We [looked for the key] in the shed.
+      from: entry
+    - text: We found the key in the shed.
+      from: entry
+teacher:
+  summary: Did we find the key?
+  explain: A search can fail. Even a successful search may take place somewhere quite different from what the target
+    phrase names. Compare the place in <i>search the shed</i> with the target in <i>search for the shed</i>.
+  examples:
+    - text: We [looked for the key] in the shed.
+      from: entry
+  contrasts:
+    - text: We found the key in the shed.
+      from: entry
+  activity: Ask pairs to use <i>search the bag</i> and <i>search for the bag</i> in a lost-property story. Have them
+    identify what is missing each time.
+child:
+  hook: Did we find the key?
+  explain: We wanted to find the key. Maybe it was still hiding in a pocket.
+  examples:
+    - text: We [looked for the key] in the shed.
+      from: entry
+  play: Hide a toy and have a friend say what they are looking for and where they are looking.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

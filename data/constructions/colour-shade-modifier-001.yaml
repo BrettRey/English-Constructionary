@@ -1,0 +1,52 @@
+id: colour-shade-modifier-001
+name: Specifying a shade with <i>dark red</i>
+pattern: Shade modifier such as dark + colour word, in a predicative description or a colour name
+type: mixed
+meanings:
+  '1':
+    definition: Narrows a colour to a particular part of its range.
+    details: In <i>The paint was dark red</i>, the words together describe the paint. In <i>We chose two dark reds</i>,
+      the plural noun names shades. Compare <i>dark and red</i>, which allows the two properties to be assessed separately.
+      The predicative use alone does not settle whether the two words form a compound.
+    examples:
+      - form: my father's shirt was [dark pink]
+        note: The colour description follows <i>was</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3384.txt
+            relation: attests
+            bears-on: attestation
+      - form: malarial spleen is [dark red]
+        note: The colour describes an organ.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/cc713.txt
+            relation: attests
+            bears-on: attestation
+      - form: subtle [dark reds]
+        note: The plural on <i>reds</i> marks a noun.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: The door was [dark red].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: nom-adjp-mod-001
+    relationship: related-to
+    notes: The plural example allows a nominal analysis.
+  - id: approximate-adjective-ish-001
+    relationship: related-to
+    notes: Compare specifying a shade with giving an approximate colour in <i>reddish</i>.
+kind:
+  provisional: true
+  projection:
+    target: Naming multiple shades can put a plural ending on the colour word, leaving the shade modifier unchanged.
+    evidence: The plural example contrasts with two predicative descriptions. An analysis of all three as identical
+      internally would require further evidence.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

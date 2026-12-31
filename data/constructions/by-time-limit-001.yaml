@@ -1,0 +1,52 @@
+id: by-time-limit-001
+name: Setting a time limit with <i>by noon</i> or <i>by age four</i>
+pattern: Temporal <i>by</i> + NP naming a time, date or stage reached.
+type: mixed
+meanings:
+  '1':
+    definition: Sets a point by which an event has happened or a state holds.
+    details: A requirement can turn the point into a deadline. A report can instead describe what someone could
+      already do at a particular age. Neither use fixes the exact moment of completion or onset. Context can matter
+      for how much of a named day counts.
+    examples:
+      - form: must sign [by Friday].
+        note: The signing has a deadline.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/6/Article247_759.txt
+            relation: attests
+            bears-on: attestation
+      - form: could recite her ABCs and count from 1 to 20 [by age 2 1/2].
+        note: The ability is already present at this age.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch1.txt
+            relation: attests
+            bears-on: attestation
+      - form: Replies due [by noon ET Thursday].
+        note: A clock time makes the limit more precise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32198.txt
+            relation: attests
+            bears-on: attestation
+      - form: Please collect the parcel [by noon].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: by-the-time-boundary-001
+    relationship: related-to
+    notes: A clause can identify the boundary through another event.
+  - id: until-time-boundary-001
+    relationship: related-to
+    notes: Waiting until noon extends over time. Arriving by noon can happen well before then.
+kind:
+  provisional: true
+  projection:
+    target: A completion at eleven can satisfy a noon deadline even when nothing happens at noon.
+    evidence: The examples combine limits with an obligation, an attained ability and a due time. They leave conventions
+      about dates open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

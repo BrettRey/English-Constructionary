@@ -1,0 +1,39 @@
+id: abstention-from-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Refrained from clapping
+  summary: Who held back the applause?
+  body: The first sentence describes our restraint. Perhaps we had agreed to stay quiet. The second gives the conductor
+    a role in stopping us.
+  examples:
+    - text: We [refrained from clapping].
+      from: entry
+    - text: The conductor prevented us from clapping.
+      from: entry
+teacher:
+  summary: Who held back the applause?
+  explain: An activity can be named directly. A substance such as alcohol stands for its consumption. With <i>refrain</i>
+    the person holding back is also the understood participant in the withheld action.
+  examples:
+    - text: We [refrained from clapping].
+      from: entry
+  contrasts:
+    - text: The conductor prevented us from clapping.
+      from: entry
+  activity: Compare <i>We refrained from clapping</i> with <i>We prevented them from clapping</i>. Who would have
+    done the clapping in each case?
+child:
+  hook: Who held back the applause?
+  explain: We held back instead of clapping. Perhaps the music had a quiet part left to come.
+  examples:
+    - text: We [refrained from clapping].
+      from: entry
+  play: Try to refrain from laughing while a friend pulls funny faces.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

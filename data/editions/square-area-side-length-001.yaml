@@ -1,0 +1,43 @@
+id: square-area-side-length-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Four square feet or four feet square?
+  summary: The position of <i>square</i> tells you whether to measure the whole surface or one side.
+  body: >-
+    Imagine tiles a foot long on each side. Four tiles cover four square feet. To make a board four feet
+    square, you need four rows of four tiles.
+  examples:
+    - text: The mat covers [four square feet].
+      from: constructed
+    - text: The mat is [four feet square].
+      from: constructed
+teacher:
+  summary: The position of <i>square</i> tells you whether to measure the whole surface or one side.
+  explain: >-
+    Draw four unit squares in a line and then a square with four units on each edge. The area expression alone
+    leaves the shape open.
+  examples:
+    - text: The mat covers [four square feet].
+      from: constructed
+  contrasts:
+    - text: The mat is [four feet square].
+      from: constructed
+  activity: >-
+    Have learners sketch a surface of four square feet in different shapes. Then draw a surface four feet
+    square and count its tiles.
+child:
+  hook: What shape do the tiles make?
+  explain: >-
+    Four square feet takes four tiles if each tile is a foot square. A mat four feet square takes four rows of
+    four tiles.
+  examples:
+    - text: The mat covers [four square feet].
+      from: constructed
+  play: Use squares of paper as tiles. Make the two mats and count the pieces.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

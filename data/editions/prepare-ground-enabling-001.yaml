@@ -1,0 +1,37 @@
+id: prepare-ground-enabling-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did anyone sign?
+  summary: Describes preliminary steps that make a later development easier.
+  body: People may now trust each other enough to work on a deal. They might still disagree on the price.
+  examples:
+    - text: The talks [prepared the ground for an agreement].
+      from: entry
+    - text: The talks produced an agreement.
+      from: constructed
+teacher:
+  summary: Describes preliminary steps that make a later development easier.
+  explain: The preparation can concern attitudes, institutions or practical arrangements. It can be complete even
+    if the planned activity never starts.
+  examples:
+    - text: The talks [prepared the ground for an agreement].
+      from: entry
+  contrasts:
+    - text: The talks produced an agreement.
+      from: constructed
+  activity: Retell the first sentence with <i>laid the groundwork</i>. Add a disagreement that stopped the deal.
+child:
+  hook: Did anyone sign?
+  explain: Talking made it easier to agree. Did they end up agreeing? The sentence leaves that open.
+  examples:
+    - text: The talks [prepared the ground for an agreement].
+      from: entry
+  play: Name a job that gets you ready for a party.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

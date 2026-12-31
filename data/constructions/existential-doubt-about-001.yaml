@@ -1,0 +1,54 @@
+id: existential-doubt-about-001
+name: Identifying an issue with <i>there’s doubt about</i> or <i>there’s debate about</i>
+pattern: Existential <i>there</i> + finite form of <i>be</i> + NP headed by <i>doubt</i>, <i>debate</i> or <i>uncertainty</i>
+  + <i>about</i> + NP or subordinate interrogative clause.
+type: mixed
+meanings:
+  '1':
+    definition: Reports the extent of uncertainty or discussion surrounding an issue.
+    details: The expression after <i>about</i> can name a topic or spell out the question. No one who feels the
+      doubt or takes part in the debate need be named. A lack of debate alone gives little indication of how certain
+      people are.
+    examples:
+      - form: '[there is no doubt about the nature of reality].'
+        note: The topic is expressed by an NP.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[there was a debate about whether there would be a Department of Education]'
+        note: The disputed issue is presented as a yes-or-no question.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2263.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[there is much debate about where to draw the borderline]'
+        note: An infinitival interrogative identifies a choice.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1472-684X-2-2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s some doubt about the date].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-quality-to-about-001
+    relationship: related-to
+    notes: The issue is what people debate. A charm about a town characterizes the town.
+  - id: noun-as-to-question-001
+    relationship: related-to
+    notes: A similar interrogative can follow <i>as to</i> after a noun of uncertainty.
+kind:
+  provisional: true
+  projection:
+    target: The same topic can support distinct questions. A report about the topic can leave the choice between
+      them unresolved.
+    evidence: Both an NP and explicit questions occur after <i>about</i>. The examples do not establish a special
+      attachment for the PP.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

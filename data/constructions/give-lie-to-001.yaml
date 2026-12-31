@@ -1,0 +1,42 @@
+id: give-lie-to-001
+name: Contradiction with <i>give the lie to</i>
+pattern: VP[give the lie to + NP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as evidence against a claim or an impression.
+    details: The phrase after <i>to</i> identifies the disputed position. Despite <i>lie</i>, the construction need
+      imply no deliberate deception. The subject can be an inanimate fact.
+    examples:
+      - form: '[gives the lie to both these defenses].'
+        note: Two defences are challenged.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4419.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[give the lie to the critic Clement Greenberg''s influential claim]'
+        note: The target is a claim associated with a person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2923.txt
+            relation: attests
+            bears-on: attestation
+      - form: The tracks [give the lie to the claim] that no one came.
+        note: Constructed illustration.
+      - form: The guide [told a lie to the visitors].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: ditransitive-vp-001
+    relationship: related-to
+    notes: The phrase after <i>to</i> here names a disputed view in place of a recipient.
+kind:
+  provisional: true
+  projection:
+    target: A fresh piece of counterevidence can give the lie to a sincere belief.
+    evidence: Two defences are challenged. The target is a claim associated with a person.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

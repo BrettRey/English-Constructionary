@@ -1,0 +1,48 @@
+id: degree-adverb-scale-001
+name: Locating a property on a scale with <i>fairly</i>, <i>very</i> and <i>extremely</i>
+pattern: AdjP[degree adverb + gradable adjective]
+type: mixed
+meanings:
+  '1':
+    definition: A speaker locates the degree of a property relative to a contextual standard.
+    details: With the same standard, <i>fairly common</i> can sound moderate where <i>very common</i> sounds high
+      and <i>extremely common</i> picks out the high end. The modifier supplies no fixed percentage.
+    examples:
+      - form: Interlocking boards are also [fairly common].
+        note: The moderate modifier occurs with frequency.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/Paper_Walker11-2002_acpro122.txt
+            relation: attests
+            bears-on: attestation
+      - form: In fact, such behavior is [extremely common].
+        note: The same adjective admits an extreme assessment in another context.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_8104.txt
+            relation: attests
+            bears-on: attestation
+      - form: Blue shells are fairly common here.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: gradation-001
+    relationship: related-to
+    notes: The adverb locates a degree without requiring a comparison with a named rival.
+kind:
+  provisional: true
+  projection:
+    target: Test degree substitutions while keeping the property and reference class constant. Allow variation in
+      the force of <i>fairly</i>.
+    evidence: The moderate modifier occurs with frequency. The same adjective admits an extreme assessment in another
+      context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-grading
+    locator: 'Graded and ungraded adjectives / Part 2: Grading adverbs'
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

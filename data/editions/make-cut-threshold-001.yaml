@@ -1,0 +1,35 @@
+id: make-cut-threshold-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who chose the song?
+  summary: A song can pass a test someone else sets.
+  body: The first song qualified for inclusion. The second gives judges something to measure other songs against.
+  examples:
+    - text: Our song [made the cut].
+      from: entry
+    - text: Our song [set the standard].
+      from: entry
+teacher:
+  summary: Presents a candidate as meeting a standard for inclusion or success.
+  explain: The first song qualified for inclusion. The second gives judges something to measure other songs against.
+  examples:
+    - text: Our song [made the cut].
+      from: entry
+  contrasts:
+    - text: Our song [set the standard].
+      from: entry
+  activity: Choose songs for a short concert. Explain why one song made the cut.
+child:
+  hook: Who chose the song?
+  explain: Our song got picked for the show.
+  examples:
+    - text: Our song [made the cut].
+      from: entry
+  play: Choose songs for a short concert. Explain why one song made the cut.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: in-all-likelihood-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How sure is the speaker?
+  summary: Presents a conclusion as very likely while allowing for error.
+  body: The word <i>all</i> strengthens the assessment. The speaker can still admit there is a chance of being
+    wrong. The phrase can precede the whole claim or interrupt it.
+  examples:
+    - text: '[In all likelihood], the keys are upstairs.'
+      from: constructed
+    - text: The keys are certainly upstairs.
+      from: constructed
+      note: The first speaker has left room for another possibility.
+teacher:
+  summary: Presents a conclusion as very likely while allowing for error.
+  explain: <i>In all</i> + <i>likelihood</i> or <i>probability</i>, assessing a proposition. An assertion with
+    <i>without a doubt</i> presents the speaker as certain.
+  examples:
+    - text: '[In all likelihood], the keys are upstairs.'
+      from: constructed
+  contrasts:
+    - text: The keys are certainly upstairs.
+      from: constructed
+      note: The first speaker has left room for another possibility.
+  activity: Put the phrase after <i>are</i>. Discuss whether moving it changes the estimate.
+child:
+  hook: Must we take an umbrella?
+  explain: Rain looks very likely. The clouds could still blow away.
+  examples:
+    - text: '[In all probability], it will rain.'
+      from: constructed
+  play: Give a forecast you feel nearly sure about.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: on-pain-of-penalty-001
+name: Threatened penalty with <i>on/under pain of</i>
+pattern: <i>On</i> or <i>under pain of</i> + NP naming a sanction, alongside a requirement or prohibition.
+type: mixed
+meanings:
+  '1':
+    definition: Specifies what a person risks by disobeying.
+    details: The sanction can be legal, financial or even playful. Its imposition remains conditional on a breach.
+      Compare a phrase naming the cause of a physical sensation.
+    examples:
+      - form: '[on pain of a suit for slander]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: exiled from Virginia [under pain of imprisonment].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35817.txt
+            relation: attests
+            bears-on: attestation
+      - form: No phones were allowed [on pain of expulsion].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-case-contingency-001
+    relationship: related-to
+    notes: Compare preparation for a possible event with specifying the consequence of a breach.
+kind:
+  provisional: true
+  projection:
+    target: The penalty can remain entirely hypothetical.
+    evidence: Compare the constructed illustration with <i>She remembered the pain of expulsion.</i> Compare a
+      phrase naming the cause of a physical sensation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

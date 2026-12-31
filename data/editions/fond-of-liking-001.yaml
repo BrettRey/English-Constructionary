@@ -1,0 +1,36 @@
+id: fond-of-liking-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A favourite line
+  summary: You can be fond of a song or fond of singing it.
+  body: When you are fond of singing a song, someone might hear you sing it again and again. Liking the song alone
+    tells us little about whether you sing.
+  examples:
+    - text: I’m fond of singing that song.
+      from: entry
+    - text: I’m fond of that song.
+      from: constructed
+teacher:
+  summary: You can be fond of a song or fond of singing it.
+  explain: Identify who sings and who likes the song. Discuss whether both sentences suit a listener who never sings.
+  examples:
+    - text: I’m fond of singing that song.
+      from: entry
+  contrasts:
+    - text: I’m fond of that song.
+      from: constructed
+  activity: Give a character a favourite remark and introduce it with <i>fond of saying</i>.
+child:
+  hook: Do you sing along?
+  explain: You enjoy singing that song and may sing it lots of times.
+  examples:
+    - text: I’m fond of singing that song.
+      from: entry
+  play: Tell a friend what you’re fond of doing after school.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

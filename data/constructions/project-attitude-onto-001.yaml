@@ -1,0 +1,43 @@
+id: project-attitude-onto-001
+name: Attribution with <i>project X onto Y</i>
+pattern: VP[project + NP naming attitude or experience + onto-PP naming target]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as reading their own concerns or views into another person or situation.
+    details: In <i>Jo projected her fears onto Lee</i>, Jo supplies the fears. The sentence can challenge Jo’s
+      understanding of Lee. Whether Lee actually shares any of those fears is a separate question.
+    examples:
+      - form: '[project their problems onto others]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1628.txt
+            relation: attests
+            bears-on: attestation
+      - form: We all [project our own views and experiences onto the First Marriage].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2303.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [projected her fears onto Lee].
+        note: Constructed illustration.
+      - form: Lee told Jo about his fears.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: locative-theme-variant-001
+    relationship: related-to
+    notes: Projecting a picture onto a wall identifies a physical display surface. Here the target is interpreted
+      through someone’s assumptions.
+kind:
+  provisional: true
+  projection:
+    target: The target can be a person or a situation. The attribution leaves open whether the resulting interpretation
+      happens to be correct.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

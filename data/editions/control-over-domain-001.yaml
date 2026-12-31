@@ -1,0 +1,37 @@
+id: control-over-domain-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Control over spending
+  summary: The words after <i>over</i> name the area someone controls.
+  body: A club can let Jo choose what to buy and let Lee choose whom to hire. One person can have both jobs, too.
+  examples:
+    - text: Jo has [control over spending].
+      from: constructed
+    - text: Jo has [control over hiring].
+      from: constructed
+teacher:
+  summary: The words after <i>over</i> name the area someone controls.
+  explain: Find who has the power to decide and what that power covers. Does either sentence say Jo has used it? Try
+    replacing <i>control</i> with <i>authority</i>.
+  examples:
+    - text: Jo has [control over spending].
+      from: constructed
+  contrasts:
+    - text: Jo has [control over hiring].
+      from: constructed
+  activity: Draw a club chart. Assign spending and hiring powers to people and describe each assignment.
+child:
+  hook: Who decides what to buy?
+  explain: Jo can choose how the money gets spent. Someone else might choose the team’s name.
+  examples:
+    - text: Jo has [control over spending].
+      from: constructed
+  play: Give a friend control over one part of a pretend party.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

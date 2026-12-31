@@ -1,0 +1,38 @@
+id: enrol-participant-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who joined the class?
+  summary: Mina gets a place in both tellings. The second tells us who arranged it.
+  body: The first sentence could appear on a school record even if Mina was too young to sign her name. The second
+    would also fit that record.
+  examples:
+    - text: '[Mina enrolled in the class].'
+      from: entry
+    - text: '[Her father enrolled Mina in the class].'
+      from: entry
+  try: Begin with <i>The school enrolled</i>. Keep Mina in the same class.
+teacher:
+  summary: Separate participation in the class from responsibility for registration.
+  explain: Underline the entrant and circle the course in both versions. Only the entrant switches between subject
+    and object.
+  examples:
+    - text: '[Mina enrolled in the class].'
+      from: entry
+  contrasts:
+    - text: '[Her father enrolled Mina in the class].'
+      from: entry
+  activity: Ask whether the father also takes the class. What would <i>Mina and her father enrolled</i> tell us?
+child:
+  hook: Who needs a desk?
+  explain: Mina is in the class. Her dad can sign her up and go home.
+  examples:
+    - text: '[Mina enrolled in the class].'
+      from: entry
+  play: Name a friend and a class. Tell how your friend joined, then say who signed them up.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: consist-of-composition-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Consists of two singers and a drummer
+  summary: Is there room for a guitarist too?
+  body: The first sentence sounds like a complete list of band members. After the second, a guitarist could walk on
+    stage without surprising us.
+  examples:
+    - text: Our band [consists of two singers and a drummer].
+      from: entry
+    - text: Our band includes two singers and a drummer.
+      from: entry
+teacher:
+  summary: Is there room for a guitarist too?
+  explain: The description can give a count without naming each member. A list after <i>consist of</i> invites an
+    exhaustive reading at the level described. <i>Include</i> can leave other members unmentioned.
+  examples:
+    - text: Our band [consists of two singers and a drummer].
+      from: entry
+  contrasts:
+    - text: Our band includes two singers and a drummer.
+      from: entry
+  activity: Show a picture of four band members. Ask for an accurate sentence naming only three members. Then ask
+    how the sentence would change if those three were the whole band.
+child:
+  hook: Is there room for a guitarist too?
+  explain: Two people sing and one plays drums. That sounds like the whole band.
+  examples:
+    - text: Our band [consists of two singers and a drummer].
+      from: entry
+  play: Make a team of toys and tell someone what your team consists of.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

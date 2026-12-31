@@ -1,0 +1,37 @@
+id: close-near-at-hand-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How near is near?
+  summary: Presents something as within easy reach or likely to arrive soon.
+  body: The map is where I can reach it easily. The holidays are coming soon. Only one of those distances could
+    be measured with a ruler.
+  examples:
+    - text: I keep a map [close at hand].
+      from: entry
+    - text: The holidays are near at hand.
+      from: constructed
+teacher:
+  summary: Presents something as within easy reach or likely to arrive soon.
+  explain: A document can be kept ready for use and a café can be nearby. With an anticipated development, the
+    distance can be one of time.
+  examples:
+    - text: I keep a map [close at hand].
+      from: entry
+  contrasts:
+    - text: The holidays are near at hand.
+      from: constructed
+  activity: Ask for a suitable unit of distance in each example. Change the map to a dictionary.
+child:
+  hook: How near is near?
+  explain: The map is easy to reach. The holidays are almost here.
+  examples:
+    - text: I keep a map [close at hand].
+      from: entry
+  play: Put a pencil close at hand. Then name a day that’s nearly here.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

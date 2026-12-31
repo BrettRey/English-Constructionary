@@ -1,0 +1,37 @@
+id: set-stage-for-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the team win?
+  summary: Rain can give a team a chance to catch up.
+  body: A slippery field might help the trailing team. You can still add <i>but they never caught up</i> to the
+    first report.
+  examples:
+    - text: The rain [set the stage for a comeback].
+      from: entry
+    - text: The rain [sealed our victory].
+      from: entry
+teacher:
+  summary: Presents an earlier development as creating conditions for a later one.
+  explain: A slippery field might help the trailing team. You can still add <i>but they never caught up</i> to the
+    first report.
+  examples:
+    - text: The rain [set the stage for a comeback].
+      from: entry
+  contrasts:
+    - text: The rain [sealed our victory].
+      from: entry
+  activity: Replace <i>a comeback</i> with <i>us to catch up</i>. Make up two different endings.
+child:
+  hook: Did the team win?
+  explain: The rain gave our team a chance to catch up.
+  examples:
+    - text: The rain [set the stage for a comeback].
+      from: entry
+  play: Replace <i>a comeback</i> with <i>us to catch up</i>. Make up two different endings.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

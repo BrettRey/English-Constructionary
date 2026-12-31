@@ -1,0 +1,38 @@
+id: behave-reflexive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did Jo behave herself?
+  summary: You can ask whether someone acted as expected without saying what the rules were.
+  body: At the library Jo might need to be quiet. At a football match she might cheer as loudly as she likes. The
+    question can stay the same.
+  examples:
+    - text: Did Jo [behave herself]?
+      from: constructed
+    - text: How did Jo behave?
+      from: constructed
+teacher:
+  summary: You can ask whether someone acted as expected without saying what the rules were.
+  explain: The first question invites a yes or no about a standard. The second invites a description. Try <i>Did Jo
+    behave?</i> too.
+  examples:
+    - text: Did Jo [behave herself]?
+      from: constructed
+  contrasts:
+    - text: How did Jo behave?
+      from: constructed
+  activity: Give pairs two settings and ask what conduct would count as a yes in each.
+child:
+  hook: Can you cheer and still behave yourself?
+  explain: At the library Jo might need to be quiet. At a football match she might cheer as loudly as she likes. The
+    question can stay the same.
+  examples:
+    - text: Did Jo [behave herself]?
+      from: constructed
+  play: Pick a place where cheering is welcome and one where it might bother someone.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

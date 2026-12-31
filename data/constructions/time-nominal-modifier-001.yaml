@@ -1,0 +1,43 @@
+id: time-nominal-modifier-001
+name: Time in <i>the morning train</i>
+pattern: Pre-head time nominal + noun denoting an event or a scheduled service
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an occasion or scheduled service by the period associated with it.
+    details: >-
+      The train in <i>the morning train</i> can be a particular scheduled departure. The same physical train
+      may run again in the evening. In <i>an evening meal</i> the modifier places the meal within the day
+      without specifying a precise hour.
+    examples:
+      - form: Board the [morning train] in North Vancouver
+        note: The period identifies a service.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Canada-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: their [evening meal].
+        note: The period identifies an occasion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22081.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: nom-n-mod-001
+    relationship: related-to
+  - id: bare-set-meal-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      The statement <i>We booked the morning train yesterday evening</i> allows distinct times for booking and
+      travelling.
+    evidence: OANC gives two kinds of time-associated head noun. The booking-time test is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

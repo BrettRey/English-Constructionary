@@ -1,0 +1,40 @@
+id: let-it-be-known-001
+name: Making news public with <i>let it be known that</i>
+pattern: <i>Let it be known</i> + declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Makes a message available to others, often without naming how it was conveyed.
+    details: The following clause supplies the message. A subject before <i>let</i> can identify who chose to
+      spread it while leaving the audience and intermediary implicit.
+    examples:
+      - form: '[let it be known that Ingraham would no longer be welcome at those Wednesday morning sessions].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2280.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[lets it be known that he drives one of these sublime sedans]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_25365.txt
+            relation: attests
+            bears-on: attestation
+      - form: The club [let it be known that places were available].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: inform-person-of-content-001
+    relationship: related-to
+    notes: An explicit addressee in <i>inform someone of X</i> contrasts with the implicit audience here.
+kind:
+  provisional: true
+  projection:
+    target: The following clause supplies content for the announcement while a referential object can identify
+      something already mentioned.
+    evidence: Compare the constructed illustration with <i>The club let the result be printed.</i> A subject before
+      <i>let</i> can identify who chose to spread it while leaving the audience and intermediary implicit.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

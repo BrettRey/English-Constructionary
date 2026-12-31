@@ -1,0 +1,39 @@
+id: lay-set-eyes-on-001
+name: Seeing firsthand with <i>lay/set eyes on</i>
+pattern: Person + <i>lay/set eyes on</i> + NP naming what comes into view.
+type: mixed
+meanings:
+  '1':
+    definition: Emphasizes actual sight of someone or something, often on a first encounter.
+    details: Bare plural <i>eyes</i> belongs by implication to the person seeing. <i>Never</i> and <i>before</i>
+      can bring out the contrast between knowing about something and actually seeing it.
+    examples:
+      - form: Lehman had personally [laid eyes on the "Sensation" show]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4131.txt
+            relation: attests
+            bears-on: attestation
+      - form: long before they [set eyes on it].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’d never [laid eyes on the island].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: keep-eye-watch-001
+    relationship: related-to
+    notes: A single encounter can suffice here, while keeping an eye on someone suggests continued attention.
+kind:
+  provisional: true
+  projection:
+    target: A person who knows the name and history of a place can deny having seen it.
+    evidence: Compare the constructed illustration with <i>I’d never heard of the island.</i> <i>Never</i> and
+      <i>before</i> can bring out the contrast between knowing about something and actually seeing it.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

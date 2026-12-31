@@ -1,0 +1,36 @@
+id: cant-be-bothered-reluctance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why leave the shirt wrinkled?
+  summary: Presents a task as more trouble than someone is willing to take.
+  body: The iron works. I know how to use it. The problem is that ironing seems like too much effort today.
+  examples:
+    - text: I [can’t be bothered to iron this shirt].
+      from: entry
+    - text: I can’t iron this shirt without an iron.
+      from: constructed
+teacher:
+  summary: Presents a task as more trouble than someone is willing to take.
+  explain: The subject may be quite capable of the task. About another person this can sound critical. With <i>with</i>
+    the activity involved in dealing with the named person or thing is inferred.
+  examples:
+    - text: I [can’t be bothered to iron this shirt].
+      from: entry
+  contrasts:
+    - text: I can’t iron this shirt without an iron.
+      from: constructed
+  activity: Offer the speaker an iron. Which reply might change? Replace <i>to iron</i> with <i>ironing</i>.
+child:
+  hook: Why leave the shirt wrinkled?
+  explain: I could do it. It just feels like too much work today.
+  examples:
+    - text: I [can’t be bothered to iron this shirt].
+      from: entry
+  play: Name a job you can do but sometimes don’t feel like doing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

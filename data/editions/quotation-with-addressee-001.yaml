@@ -1,0 +1,38 @@
+id: quotation-with-addressee-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: “Are you ready?” Jo asked Lee
+  summary: Shows who was spoken to alongside the words presented as speech.
+  body: The name after <i>asked</i> tells us who the question was for. Reading just the words inside the quotation
+    marks leaves that open.
+  examples:
+    - text: '[“Are you ready?” Jo asked Lee.]'
+      from: constructed
+    - text: “Are you ready?” Jo asked.
+      from: constructed
+teacher:
+  summary: Shows who was spoken to alongside the words presented as speech.
+  explain: Have learners mark the edges of Jo’s words. The name Lee is outside the question even though Lee is the
+    intended listener.
+  examples:
+    - text: '[“Are you ready?” Jo asked Lee.]'
+      from: constructed
+  contrasts:
+    - text: “Are you ready?” Jo asked.
+      from: constructed
+  activity: Move the reporting clause to the front, then change the listener without changing Jo’s words.
+child:
+  hook: Who is “you”?
+  explain: Jo is asking the question. Lee is the person Jo wants an answer from.
+  examples:
+    - text: '[“Are you ready?” Jo asked Lee.]'
+      from: constructed
+  play: Ask the same question of two toys. Tell a friend the exact words and name the toy you asked each time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

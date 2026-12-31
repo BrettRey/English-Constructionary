@@ -1,0 +1,39 @@
+id: get-off-ground-start-001
+name: Starting successfully with <i>get off the ground</i>
+pattern: Venture + <i>get off the ground</i> or agent + <i>get</i> + venture NP + <i>off the ground</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Marks the start of a viable undertaking or someone’s success in launching it.
+    details: An idea may already have attracted planning or funding. What matters is whether the undertaking begins
+      to function. With a vehicle the same sequence can refer to actual flight.
+    examples:
+      - form: campaign never [got off the ground]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33741.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[get my career off the ground],'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3814.txt
+            relation: attests
+            bears-on: attestation
+      - form: We finally [got the festival off the ground].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The state attained by the object can also be predicated directly of the venture.
+kind:
+  provisional: true
+  projection:
+    target: Omitting the organizers can preserve the launch while leaving its cause implicit.
+    evidence: Compare the constructed illustration with <i>The festival finally got off the ground.</i> With a
+      vehicle the same sequence can refer to actual flight.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

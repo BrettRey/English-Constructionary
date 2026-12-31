@@ -1,0 +1,60 @@
+id: deny-action-content-001
+name: Denying an action or disputing a claim
+pattern: <i>Deny</i> + gerund-participial clause without an overt subject or declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Rejects an allegation about the subject’s own conduct or disputes a proposition that can have
+      a separately named subject.
+    details: In <i>Kim denied signing</i>, Kim is the alleged signer. A finite clause can explicitly keep Kim
+      in that role or name someone else. A denial alone leaves the truth of the allegation open.
+    examples:
+      - form: KSM has [denied knowing Bayoumi].
+        note: The alleged knowledge is attributed to the person making the denial.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.4.txt
+            relation: attests
+            bears-on: attestation
+      - form: She just [denies that he was trying to change her recollection]
+        note: The disputed claim is about someone else's actions.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_78.txt
+            relation: attests
+            bears-on: attestation
+      - form: Clinton may have [denied that he committed perjury in the Jones deposition]
+        note: The pronoun can refer back to the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1808.txt
+            relation: attests
+            bears-on: attestation
+      - form: Kim [denied signing the letter].
+        note: Constructed illustration.
+      - form: Kim [denied that Lee signed the letter].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The finite form permits an independent subject.
+  - id: factive-content-complement-001
+    relationship: related-to
+    notes: Unlike regret, deny contests the content.
+grounds:
+  - source: cobuild-f11-3118
+    locator: First pair with deny
+    relation: discusses
+    bears-on: projection
+    note: Shows the two clause forms.
+kind:
+  provisional: true
+  projection:
+    target: Changing the alleged actor while keeping the denier fixed is straightforward in the finite form.
+    evidence: OANC shows both coreference and a different subject in the finite clause. Overt subjects in gerund-participials
+      fall outside the proposed pairing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

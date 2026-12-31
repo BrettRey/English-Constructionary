@@ -1,0 +1,52 @@
+id: from-perspective-frame-001
+name: Framing an assessment with <i>from my perspective</i> or <i>from a technical standpoint</i>
+pattern: <i>From</i> + NP headed by <i>perspective</i>, <i>standpoint</i> or <i>point of view</i>, framing a judgment.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person or the basis of assessment relative to which a judgment holds.
+    details: A genitive can supply the judge. A modifier such as <i>genetic</i> can supply a discipline or criterion
+      without attributing the judgment to anyone in particular. Literal views from a lookout fall outside this
+      use.
+    examples:
+      - form: Not wise, [from my point of view].
+        note: The speaker takes responsibility for an assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4465.txt
+            relation: attests
+            bears-on: attestation
+      - form: We are extraordinarily unified, [from a genetic standpoint].
+        note: The dimension of comparison is restricted.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020262.txt
+            relation: attests
+            bears-on: attestation
+      - form: This is also relevant [from an agronomic perspective].
+        note: A field of inquiry supplies the standard of relevance.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2148-2-2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[From my perspective], the tunnel is ideal.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-genitive-viewpoint-001
+    relationship: related-to
+    notes: A judgment in <i>my opinion</i> is attributed to an individual.
+  - id: in-terms-of-dimension-001
+    relationship: related-to
+    notes: A technical perspective can pick out a dimension of comparison.
+kind:
+  provisional: true
+  projection:
+    target: Two evaluations can differ when their perspectives differ, even with agreement about the facts.
+    evidence: The corpus attests personal and disciplinary frames. It leaves open which phrases can substitute
+      for one another.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

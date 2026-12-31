@@ -1,0 +1,37 @@
+id: it-cost-amount-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How much did it cost?
+  summary: A price goes with an action. The person paying can come just before the price.
+  body: In the first example the money came from us. The second leaves the payer open. In either case a repair shop
+    could have done the work.
+  examples:
+    - text: '[It cost us ten dollars to fix the bell].'
+      from: constructed
+    - text: '[It cost ten dollars to fix the bell].'
+      from: constructed
+teacher:
+  summary: A price goes with an action. The person paying can come just before the price.
+  explain: Separate the payer, the price and the repair.
+  examples:
+    - text: '[It cost us ten dollars to fix the bell].'
+      from: constructed
+  contrasts:
+    - text: '[It cost ten dollars to fix the bell].'
+      from: constructed
+  activity: Replace <i>ten dollars</i> with <i>more than last year</i>. What information disappears?
+child:
+  hook: Who paid to fix the bell?
+  explain: The word <i>us</i> tells you who paid.
+  examples:
+    - text: '[It cost us ten dollars to fix the bell].'
+      from: constructed
+  play: Change the price and let a friend pay instead.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,45 @@
+id: problem-with-locus-001
+name: <i>A problem with the lock</i>
+pattern: Nom[problem + PP[with + NP identifying a possible source or locus of difficulty]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what presents a difficulty without necessarily explaining the fault.
+    details: >-
+      In <i>a problem with the lock</i>, the lock is where the difficulty shows up. The key might be the
+      cause. In <i>I have a problem with that decision</i>, the speaker can express an objection instead. The
+      noun and preposition alone leave this distinction open.
+    examples:
+      - form: a [problem with the warranty]
+        note: The speaker considers whether the warranty presents a difficulty.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2172-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: the [problems with the Lotus database]
+        note: The system is named before the nature of the difficulty is explained.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2012-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: there-one-problem-001
+    relationship: related-to
+  - id: have-trouble-ing-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      The question <i>What exactly is wrong?</i> remains appropriate after someone reports <i>a problem with
+      the printer</i>.
+    evidence: >-
+      OANC supplies two subjects of concern. Separating a defect from a speaker’s objection requires wider
+      context.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

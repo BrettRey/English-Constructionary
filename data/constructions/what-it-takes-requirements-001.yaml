@@ -1,0 +1,40 @@
+id: what-it-takes-requirements-001
+name: Requirements with <i>what it takes</i>
+pattern: <i>Have</i> or <i>do</i> + fused relative <i>what it takes</i> with optional <i>to</i>-infinitival goal.
+type: mixed
+meanings:
+  '1':
+    definition: Picks out what achieving a goal requires.
+    details: With <i>have</i> the focus falls on qualities or resources. With <i>do</i> the focus falls on necessary
+      actions. Context can supply the goal. Compare an ordinary relative in which <i>it</i> refers to a machine
+      that accepts particular coins.
+    examples:
+      - form: Huatulco [has what it takes to attract visitors]
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Vallarta-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[do what it takes to achieve racial unity]?'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34592.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [has what it takes to win].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: fused-relative-np-001
+    relationship: related-to
+    notes: The whole relative fills the object position. Its requirement reading narrows the interpretation.
+kind:
+  provisional: true
+  projection:
+    target: Having the resources leaves open whether the subject will act on them.
+    evidence: Compare the constructed illustration with <i>The meter takes quarters. I have what it takes.</i>
+      Compare an ordinary relative in which <i>it</i> refers to a machine that accepts particular coins.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

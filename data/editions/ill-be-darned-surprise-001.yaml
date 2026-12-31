@@ -1,0 +1,38 @@
+id: ill-be-darned-surprise-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Well, I’ll be darned!
+  summary: Registers surprise at something just learned or noticed.
+  body: Imagine hearing that your old clock works again. You can accept the news and show your surprise in the same breath. Add <i>if</i> as in the second example and you can turn the words into a refusal.
+  examples:
+    - text: “The clock works again.” “Well, [I’ll be darned!]”
+      from: entry
+    - text: I’ll be darned if I pay that much.
+      from: constructed
+teacher:
+  summary: Registers surprise at something just learned or noticed.
+  explain: A speaker can accept news with this exclamation. A continuation with <i>if</i> can change the act to
+    a forceful refusal, as in the contrast.
+  examples:
+    - text: “The clock works again.” “Well, [I’ll be darned!]”
+      from: entry
+  contrasts:
+    - text: I’ll be darned if I pay that much.
+      from: constructed
+  activity: Give the clock owner unexpected news and then an outrageous repair bill. Pair each response with its
+    trigger.
+child:
+  hook: Well, I’ll be darned!
+  explain: Someone tells you the clock works again. You can say this to show your surprise.
+  examples:
+    - text: “The clock works again.” “Well, [I’ll be darned!]”
+      from: entry
+  play: Try it when a toy you thought was lost falls out of a shoe.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,44 @@
+id: ill-poorly-participle-001
+name: Inadequacy in <i>ill-prepared</i>
+pattern: Adj[ill + past participle]
+type: morphological
+meanings:
+  '1':
+    definition: Presents the preparation, equipment or other provision as poor or inadequate.
+    details: An <i>ill-equipped team</i> may have plenty of gear of the wrong kind. The assessment depends on what
+      the team needs to do. A following phrase can name the task.
+    examples:
+      - form: were [ill-prepared] for a mission
+        note: The mission sets the standard for preparation.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-7.txt
+            relation: attests
+            bears-on: attestation
+      - form: the brave but [ill-equipped] Guanche side
+        note: Courage is contrasted with inadequate equipment.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/CanaryIslands-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our team was [ill-prepared] for snow.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: past-participle-compound-adjective-001
+    relationship: related-to
+    notes: Here the first element evaluates adequacy. A noun can instead identify who did the preparing.
+  - id: adjective-001
+    relationship: related-to
+    notes: The resulting expression can describe a referent as a modifier in a nominal.
+kind:
+  provisional: true
+  projection:
+    target: A phrase with <i>for</i> can identify a task for which the provision falls short while allowing adequate
+      provision for something else.
+    evidence: The mission is explicit in the first extract. The second leaves the relevant activity to context.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

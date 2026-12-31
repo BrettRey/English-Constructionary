@@ -1,0 +1,35 @@
+id: contrast-against-background-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What makes the sail stand out?
+  summary: A backdrop can change how bright something looks.
+  body: In the first view you see the sail with dark clouds behind it. Imagine replacing the clouds with white mist.
+  examples:
+    - text: The sail looked white against the dark clouds.
+      from: entry
+    - text: The sail looked white in the sunlight.
+      from: constructed
+teacher:
+  summary: A backdrop can change how bright something looks.
+  explain: Distinguish the visual background from the light falling on the sail.
+  examples:
+    - text: The sail looked white against the dark clouds.
+      from: entry
+  contrasts:
+    - text: The sail looked white in the sunlight.
+      from: constructed
+  activity: Cut out a paper shape and move it between different backgrounds. Describe what changes with <i>against</i>.
+child:
+  hook: Can you spot the sail?
+  explain: Dark clouds behind a white sail make it easy to see.
+  examples:
+    - text: The sail looked white against the dark clouds.
+      from: entry
+  play: Try a white paper boat against a white page and then against a blue one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

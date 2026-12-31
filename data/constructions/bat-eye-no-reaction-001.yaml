@@ -1,0 +1,39 @@
+id: bat-eye-no-reaction-001
+name: No visible reaction with <i>bat an eye</i> or <i>bat an eyelash</i>
+pattern: <i>Bat an eye/eyelash</i> under negation or in a <i>without</i> phrase.
+type: mixed
+meanings:
+  '1':
+    definition: Stresses the absence of even a small outward reaction to something striking.
+    details: The observer may expect surprise, hesitation or objection. The expression leaves private feelings
+      open. Compare deliberate eyelash fluttering.
+    examples:
+      - form: Her interviewer [didn't bat an eye].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[no one bats an eyelash] when Barbour offers himself'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2265.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [didn’t bat an eye] at the price.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: related-to
+    notes: A tiny movement supplies the low end of a scale of visible reactions.
+kind:
+  provisional: true
+  projection:
+    target: A negative subject can license the expression without a negative auxiliary.
+    evidence: Compare the constructed illustration with <i>Lee batted her eyelashes at the camera.</i> Compare
+      deliberate eyelash fluttering.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

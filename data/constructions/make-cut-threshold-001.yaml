@@ -1,0 +1,43 @@
+id: make-cut-threshold-001
+name: Qualification with <i>make the cut</i> or <i>make the grade</i>
+pattern: VP[make the cut / grade]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a candidate as meeting a standard for inclusion or success.
+    details: The subject is evaluated. <i>Cut</i> suggests selection from alternatives, while <i>grade</i> emphasizes
+      adequacy. The person who decides can remain unnamed.
+    examples:
+      - form: Answers 1, 2, 5, and 11 [made the cut].
+        note: Answers are selected.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68239.txt
+            relation: attests
+            bears-on: attestation
+      - form: example of an autocatalytic peptide doesn’t [make the grade]
+        note: A proposed example fails a test.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our song [made the cut].
+        note: Constructed illustration.
+      - form: Our song [set the standard].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: get-foot-in-door-001
+    relationship: related-to
+    notes: A first opportunity can come before the test for selection.
+kind:
+  provisional: true
+  projection:
+    target: For a new candidate, expect <i>cut</i> to suggest inclusion and <i>grade</i> to permit a judgement of
+      adequacy alone.
+    evidence: Answers are selected. A proposed example fails a test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,46 @@
+id: the-other-pair-001
+name: Picking out the remaining member with <i>the other</i>
+pattern: NP[<i>the other</i> + singular nominal] in a salient pair
+type: mixed
+meanings:
+  '1':
+    definition: Once a member of a pair is singled out, the phrase directs attention to its counterpart.
+    details: A noun like <i>half</i> can supply the pair itself. Elsewhere the context must make the remaining choice
+      identifiable. Compare <i>another</i>, which can add a member to an open set.
+    examples:
+      - form: '[The other half] is to increase the calories one burns.'
+        note: A second part completes a programme.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3564.txt
+            relation: attests
+            bears-on: attestation
+      - form: on [the other side] of the spectrum.
+        note: The ends of a range supply the opposition.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4460.txt
+            relation: attests
+            bears-on: attestation
+      - form: Try the other door.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: comparative-of-two-001
+    relationship: related-to
+    notes: Here the counterpart is identified by elimination rather than by degree.
+kind:
+  provisional: true
+  projection:
+    target: Test contexts with two salient alternatives against contexts with several unspecified choices.
+    evidence: A second part completes a programme. The ends of a range supply the opposition.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-other
+    locator: det ADJ n / The 'other' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

@@ -1,0 +1,45 @@
+id: control-over-domain-001
+name: <i>Control over spending</i>
+pattern: Nom[control or authority + PP[over + NP naming a domain]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person, activity or resource subject to someone’s power.
+    details: >-
+      In <i>the council’s authority over spending</i>, the council has the authority and spending falls within
+      its scope. Having authority need not mean exercising it. Practical control can also be exercised without
+      formal authority.
+    examples:
+      - form: good [control over the class]
+        note: The class is the group being managed.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2050-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: shares [authority over the budget allocation].
+        note: The decision lies within the scope of authority.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3685.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: dispute-noun-over-issue-001
+    relationship: related-to
+  - id: nom-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Changing <i>over spending</i> to <i>over hiring</i> changes the range of decisions covered while leaving
+      the person in charge open.
+    evidence: >-
+      OANC supplies a group and a financial decision. A single paraphrase may obscure the distinction between
+      formal and practical power.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

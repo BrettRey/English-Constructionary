@@ -1,0 +1,38 @@
+id: have-genitive-fill-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who wants another puzzle?
+  summary: A little word can change whether you reach your limit.
+  body: The first speaker may want to put the puzzles away. The second wants more because even a whole stack seems
+    insufficient.
+  examples:
+    - text: I’ve [had my fill of puzzles].
+      from: entry
+    - text: I can’t [get my fill of puzzles].
+      from: entry
+teacher:
+  summary: Presents the subject as reaching a personal limit of satisfaction or tolerance.
+  explain: The first speaker may want to put the puzzles away. The second wants more because even a whole stack
+    seems insufficient.
+  examples:
+    - text: I’ve [had my fill of puzzles].
+      from: entry
+  contrasts:
+    - text: I can’t [get my fill of puzzles].
+      from: entry
+  activity: Offer another puzzle to each speaker. Act out the two replies.
+child:
+  hook: Would I like another puzzle?
+  explain: I’ve done enough puzzles for now.
+  examples:
+    - text: I’ve [had my fill of puzzles].
+      from: entry
+  play: Pretend a friend offers you one more puzzle. Tell them you’ve had your fill and suggest a different game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

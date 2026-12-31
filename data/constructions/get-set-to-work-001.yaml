@@ -1,0 +1,40 @@
+id: get-set-to-work-001
+name: Beginning with <i>get/set to work</i>
+pattern: <i>Get/set to work</i> with an optional task description, including <i>on</i> + NP or a gerund-participial
+  clause.
+type: mixed
+meanings:
+  '1':
+    definition: Marks the point when someone turns to a task.
+    details: The task can be named or understood. With <i>get</i>, a journey to a workplace is also possible.
+      Setting to work on a task can happen at home.
+    examples:
+      - form: I [got to work on that] a little bit
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/CerdaAdam.txt
+            relation: attests
+            bears-on: attestation
+      - form: the US quickly [set to work reconstructing the economy]
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryJapan.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [got to work on the costumes].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: Compare the association of a place with its customary activity. Here <i>work</i> is bare.
+kind:
+  provisional: true
+  projection:
+    target: Replacing <i>got</i> with <i>set</i> favours the start of activity over arrival.
+    evidence: Compare the constructed illustration with <i>We got to work by bus.</i> Setting to work on a task
+      can happen at home.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

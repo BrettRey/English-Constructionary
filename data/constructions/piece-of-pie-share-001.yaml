@@ -1,0 +1,39 @@
+id: piece-of-pie-share-001
+name: A share with <i>a piece of the pie/action</i>
+pattern: Possessive or indefinite determiner + <i>piece of the pie/action</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a share of available benefits or participation in a rewarding enterprise.
+    details: The pie suggests benefits that others may also claim. The action emphasizes getting involved in a
+      promising venture. A piece of the puzzle instead helps explain something.
+    examples:
+      - form: suing for [his piece of the pie].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3683.txt
+            relation: attests
+            bears-on: attestation
+      - form: grab [a piece of the action].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_877.txt
+            relation: attests
+            bears-on: attestation
+      - form: Each club wants [a piece of the pie].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: piece-of-item-001
+    relationship: related-to
+    notes: Compare identifying a unit with claiming a portion of a benefit.
+kind:
+  provisional: true
+  projection:
+    target: Several claimants can seek a share of the same opportunity.
+    evidence: Compare the constructed illustration with <i>Each clue supplies a piece of the puzzle.</i> A piece
+      of the puzzle instead helps explain something.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: interest-in-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An interest in music
+  summary: You can name a subject you like or an activity that appeals to you.
+  body: >-
+    Music might mean listening to records. Playing the piano gives us a more specific idea of what appeals to
+    Jo.
+  examples:
+    - text: Jo has [an interest in music].
+      from: constructed
+    - text: Jo has [an interest in playing the piano].
+      from: constructed
+teacher:
+  summary: You can name a subject you like or an activity that appeals to you.
+  explain: >-
+    Compare the noun after <i>in</i> with a verb that has its own object. Ask whether either sentence says
+    that Jo plays well.
+  examples:
+    - text: Jo has [an interest in music].
+      from: constructed
+  contrasts:
+    - text: Jo has [an interest in playing the piano].
+      from: constructed
+  activity: Pick an interest and name a related activity. Ask which might appeal to someone who only watches.
+child:
+  hook: Does Jo play the piano?
+  explain: Jo might love listening to music. We need another clue to know if Jo plays it too.
+  examples:
+    - text: Jo has [an interest in music].
+      from: constructed
+  play: Name a subject you like and something you like doing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

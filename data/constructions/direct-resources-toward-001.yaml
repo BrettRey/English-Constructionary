@@ -1,0 +1,41 @@
+id: direct-resources-toward-001
+name: Directing Resources <i>toward</i> a Priority
+pattern: VP[direct or redirect + resource NP + toward-PP naming intended use or beneficiary]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies where someone wants resources to go.
+    details: The object can name capital, public resources or money. The target can be a group, place or purpose.
+      A proposal to direct funds toward a project leaves payment and success open.
+    examples:
+      - form: '[direct capital toward companies that will make productive use of it]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2635.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[redirect federal resources toward inner cities and the underclass]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28145.txt
+            relation: attests
+            bears-on: attestation
+      - form: The committee hopes to [direct funds toward roof repairs].
+        note: Constructed illustration.
+      - form: The committee paid the roofer.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The intended use of funds can be specified without identifying a physical destination.
+kind:
+  provisional: true
+  projection:
+    target: A purpose can fill the target position in a plan even before any money has changed hands.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

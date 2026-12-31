@@ -1,0 +1,40 @@
+id: residence-location-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Live in York
+  summary: Which sentence gives our home town?
+  body: Both sentences locate us in York. We might have gone there for just one night of dancing.
+  examples:
+    - &id001
+      text: We [live in York].
+      from: entry
+    - &id002
+      text: We danced in York.
+      from: entry
+teacher:
+  summary: Which sentence gives our home town?
+  explain: The place helps select the residence sense of <i>live</i>. In <i>She lived to be ninety</i> the issue is
+    length of life. A place can also give the setting for an activity without saying where someone lives.
+  examples:
+    - text: We [live in York].
+      from: entry
+  contrasts:
+    - text: We danced in York.
+      from: entry
+  activity: Give learners a list of visitors and residents. Have them use the same place phrase to report a visit
+    and identify a home.
+child:
+  hook: Which sentence gives our home town?
+  explain: York is where we live. We could have travelled a long way to dance there.
+  examples:
+    - *id001
+    - *id002
+  play: Invent a home for a travelling bear and a place where it dances.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

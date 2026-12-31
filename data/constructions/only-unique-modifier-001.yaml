@@ -1,0 +1,47 @@
+id: only-unique-modifier-001
+name: Excluding alternatives with <i>the only</i> or <i>my only</i>
+pattern: NP[definite determiner + <i>only</i> + nominal]
+type: mixed
+meanings:
+  '1':
+    definition: The description identifies the entire set of relevant possibilities and excludes additional ones.
+    details: Singular <i>the only seat</i> leaves a single possibility. Plural <i>the only seats</i> excludes further
+      seats. Negating exclusiveness can leave membership intact.
+    examples:
+      - form: '[The only way] to enjoy Maó is by foot.'
+        note: The writer excludes other means.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMallorca.txt
+            relation: attests
+            bears-on: attestation
+      - form: That was by no means [his only problem].
+        note: The denial suggests additional problems.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2460.txt
+            relation: attests
+            bears-on: attestation
+      - form: These are the only seats left.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: nom-adjp-mod-001
+    relationship: related-to
+    notes: The restriction comes before the noun and can follow a genitive determiner.
+kind:
+  provisional: true
+  projection:
+    target: Test a genitive as well as the article, keeping the restriction inside the noun phrase. The focus use
+      before a verb requires separate treatment.
+    evidence: The writer excludes other means. The denial suggests additional problems.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-only
+    locator: det ADJ n / The 'only' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

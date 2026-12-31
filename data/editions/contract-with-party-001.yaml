@@ -1,0 +1,38 @@
+id: contract-with-party-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A contract with the council
+  summary: After <i>with</i> you can name the other person or group in a deal.
+  body: "In both examples the repairs tell us what the agreement covers. The words after <i>with</i> tell us who made the deal with Jo."
+  examples:
+    - text: Jo signed [a contract with the council] for repairs.
+      from: constructed
+    - text: Jo signed [a contract with the school] for repairs.
+      from: constructed
+teacher:
+  summary: After <i>with</i> you can name the other person or group in a deal.
+  explain: >-
+    Identify both sides in each example. Ask which phrase names the work. The sentence alone need not assign
+    the payment roles.
+  examples:
+    - text: Jo signed [a contract with the council] for repairs.
+      from: constructed
+  contrasts:
+    - text: Jo signed [a contract with the school] for repairs.
+      from: constructed
+  activity: Write a sample contract title. Have a partner replace the other party while keeping the same job.
+child:
+  hook: Who made the deal with Jo?
+  explain: A contract is an agreement. Jo is on one side. The group after <i>with</i> is on the other side.
+  examples:
+    - text: Jo signed [a contract with the council] for repairs.
+      from: constructed
+  play: Pretend two clubs make a deal. Name one club and say who it has a contract with.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

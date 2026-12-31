@@ -1,0 +1,67 @@
+id: develop-origin-result-001
+name: Origins and results with <i>develop from</i>, <i>out of</i> and <i>into</i>
+pattern: <i>Develop</i> + source PP headed by <i>from</i> or beginning <i>out of</i>, or result PP headed by
+  <i>into</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Traces an earlier form forward to what it becomes or a later form back to its origin.
+    details: When the phrases identify stages of one history, the later form can be subject with <i>out of</i>
+      or follow <i>into</i>. A source can also be a cause such as a need. A cause need not itself turn into
+      the result.
+    examples:
+      - form: the new states that would eventually [develop out of these territories].
+        note: The later entities are traced back to their origins.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Fletcher/ch2.txt
+            relation: attests
+            bears-on: attestation
+      - form: This has [developed into a language in its own right].
+        note: The later form follows into.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: The nicknames [developed from the need to distinguish between people in the same village]
+        note: A need motivates the development.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: A reading club [developed into a festival].
+        note: Constructed illustration.
+      - form: A festival [developed out of a reading club].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: change-into-result-001
+    relationship: related-to
+    notes: The result pattern follows the earlier form forward.
+  - id: transformation-into-alternation-001
+    relationship: related-to
+    notes: An external causer can become subject in a separate transitive pattern.
+grounds:
+  - source: cobuild-f11-3130
+    locator: Opening examples of develop
+    relation: discusses
+    bears-on: projection
+    note: Pairs an origin with a result.
+  - source: cobuild-f11-3110
+    locator: Opening distinction between change verbs and the evolve examples
+    relation: discusses
+    bears-on: projection
+    note: The source and result distinction motivates a test with develop. The specific from use is attested
+      in OANC.
+kind:
+  provisional: true
+  projection:
+    target: A club can develop into a league and the league can develop out of that club. A need for company
+      need not itself develop into the club it motivated.
+    evidence: Corpus examples support both directions and a motivating source. The paired club history is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

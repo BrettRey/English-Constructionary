@@ -1,0 +1,38 @@
+id: it-gives-pleasure-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: It gives me great pleasure to welcome you
+  summary: You can welcome guests while telling them how pleased you are.
+  body: The first speaker welcomes the guests. The second speaker says how glad they are to be there.
+  examples:
+    - &id001
+      text: '[It gives me great pleasure to welcome you].'
+      from: constructed
+    - &id002
+      text: It gives me great pleasure to be here.
+      from: constructed
+teacher:
+  summary: You can welcome guests while telling them how pleased you are.
+  explain: Ask which sentence could open a host’s speech and which might be a guest’s reply. What changes if the host
+    says <i>us</i>?
+  examples:
+    - text: '[It gives me great pleasure to welcome you].'
+      from: constructed
+  contrasts:
+    - text: It gives me great pleasure to be here.
+      from: constructed
+  activity: Role-play the two speakers at a school concert. Give one of them a group to speak for.
+child:
+  hook: Who is welcoming whom?
+  explain: The first speaker welcomes the guests. The second speaker says how glad they are to be there.
+  examples:
+    - *id001
+    - *id002
+  play: Try a welcome from one friend and then from the whole class.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

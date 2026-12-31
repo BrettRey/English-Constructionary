@@ -1,0 +1,39 @@
+id: attitude-toward-target-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An attitude towards change
+  summary: The topic of someone’s attitude can stay the same even when their feelings change.
+  body: >-
+    Finding out that Lee’s attitude changed tells you something happened. You need another clue to tell
+    whether Lee is happier now.
+  examples:
+    - text: Lee’s [attitude towards change] improved.
+      from: constructed
+    - text: Lee’s [attitude towards change] grew more negative.
+      from: constructed
+teacher:
+  summary: The topic of someone’s attitude can stay the same even when their feelings change.
+  explain: >-
+    Identify the target before asking whether the attitude is favourable. Compare <i>toward</i> with
+    <i>towards</i> without changing the topic.
+  examples:
+    - text: Lee’s [attitude towards change] improved.
+      from: constructed
+  contrasts:
+    - text: Lee’s [attitude towards change] grew more negative.
+      from: constructed
+  activity: Choose a school activity. Describe a positive and a negative attitude towards it.
+child:
+  hook: What does Lee think about change?
+  explain: An attitude is a way of thinking or feeling about something. Lee might like change more now than before.
+  examples:
+    - text: Lee’s [attitude towards change] improved.
+      from: constructed
+  play: Tell a friend how your attitude towards a game changed as you learned to play.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

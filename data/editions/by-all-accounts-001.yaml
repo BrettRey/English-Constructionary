@@ -1,0 +1,41 @@
+id: by-all-accounts-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did you see it yourself?
+  summary: Presents a judgement as supported by what others say.
+  body: The speaker can pass along an assessment without personal experience or a list of sources. The wording
+    suggests agreement among the reports that matter here. It leaves open how many people the speaker actually
+    consulted.
+  examples:
+    - text: '[By all accounts], the performance was excellent.'
+      from: constructed
+    - text: In my view, the performance was excellent.
+      from: constructed
+      note: The second speaker owns the assessment directly.
+teacher:
+  summary: Presents a judgement as supported by what others say.
+  explain: <i>By all</i> + plural <i>accounts</i> or <i>reports</i> accompanying a claim. A phrase like <i>in
+    Jo’s view</i> can identify a single holder of an opinion.
+  examples:
+    - text: '[By all accounts], the performance was excellent.'
+      from: constructed
+  contrasts:
+    - text: In my view, the performance was excellent.
+      from: constructed
+      note: The second speaker owns the assessment directly.
+  activity: Imagine hearing three friends praise a concert you missed. Relay their verdict and identify its source.
+child:
+  hook: Who told you?
+  explain: "The stories we’ve heard agree that our dog was good."
+  examples:
+    - text: '[By all accounts], our dog behaved well.'
+      from: constructed
+  play: Tell us about a party you heard about from friends.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

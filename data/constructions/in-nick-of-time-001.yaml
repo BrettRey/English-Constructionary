@@ -1,0 +1,40 @@
+id: in-nick-of-time-001
+name: Narrowly meeting a deadline with <i>in the nick of time</i>
+pattern: <i>In the nick of time</i> with an event, optionally followed by a <i>to</i>-infinitival clause.
+type: mixed
+meanings:
+  '1':
+    definition: Places an event just before delay would have spoiled a chance or caused harm.
+    details: An arrival can take hours and still be in the nick of time. What matters is the tiny interval remaining
+      when someone arrives. A following infinitive can tell us what the arrival makes possible.
+    examples:
+      - form: he came back [in the nick of time] to fight Sir Mador for the queen.
+        note: The following clause identifies an opportunity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: back to his family [in the nick of time]
+        note: The phrase locates a timely return.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: After six hours we arrived [in the nick of time].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-blink-of-eye-001
+    relationship: related-to
+    notes: The blink phrase assesses elapsed time. The nick phrase assesses time left.
+kind:
+  provisional: true
+  projection:
+    target: How the relevant deadline is supplied.
+    evidence: Both returns are timely. Only one example names a following action explicitly.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

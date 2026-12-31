@@ -1,0 +1,56 @@
+id: order-actor-outcome-001
+name: Ordering someone <i>to</i> act or ordering <i>that</i> something be done
+pattern: order + object NP + to-infinitival or order + mandative content clause
+type: mixed
+meanings:
+  '1':
+    definition: Reports a directive by naming the party instructed or by specifying what is required in a clause.
+    details: In <i>ordered Jo to close the gate</i>, Jo receives the instruction and is the intended closer.
+      A passive mandative such as <i>ordered that the gate be closed</i> can leave the closer open. An active
+      mandative can name Jo too. Neither version by itself guarantees compliance.
+    examples:
+      - form: the flight leader [ordered pilots to update their computers]
+        note: The pilots are identified as the people to act.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2669.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[ordered that a defensive wall be built from coast to coast]'
+        note: The required result is given. The builders go unnamed.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt
+            relation: attests
+            bears-on: attestation
+      - form: The captain [ordered Jo to close the gate].
+        note: Constructed illustration.
+      - form: The captain [ordered that the gate be closed].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: The person ordered to act supplies the infinitival subject.
+  - id: subjunctive-mandative-001
+    relationship: related-to
+    notes: The passive mandative places the affected entity before plain be.
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: A quoted order can instead preserve imperative wording.
+grounds:
+  - source: cobuild-f12-order
+    locator: V n to-inf; V that, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Switching to a passive mandative can leave the acting party unexpressed while keeping the required
+      outcome. An active mandative need not have that effect.
+    evidence: COBUILD lists order with both forms. The corpus examples vary in voice as well as complementation.
+      The constructed gate comparison makes both changes visible.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

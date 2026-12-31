@@ -1,0 +1,35 @@
+id: compatible-with-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Will they work together?
+  summary: A new part can work with the old machine even if it looks quite different.
+  body: Matching the old part and working with the machine are different tests. Check which test each sentence reports.
+  examples:
+    - text: This wheel is compatible with my bike.
+      from: entry
+    - text: This wheel looks like my old wheel.
+      from: constructed
+teacher:
+  summary: A new part can work with the old machine even if it looks quite different.
+  explain: Identify the reference item and the test of fit. Compare a resemblance judgement.
+  examples:
+    - text: This wheel is compatible with my bike.
+      from: entry
+  contrasts:
+    - text: This wheel looks like my old wheel.
+      from: constructed
+  activity: Invent two wheels that look alike but fit different bikes. Describe each from the rider’s point of view.
+child:
+  hook: Will the wheel fit?
+  explain: A wheel that works with your bike might look different from the old one.
+  examples:
+    - text: This wheel is compatible with my bike.
+      from: entry
+  play: Find a lid that fits a box. Call the lid compatible with that box.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,36 @@
+id: colour-shade-modifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which red?
+  summary: The word <i>dark</i> narrows down the shade.
+  body: If you paint a second door a slightly different dark red, you now have two shades to compare.
+  examples:
+    - text: The door was [dark red].
+      from: entry
+    - text: We tried two dark reds.
+      from: constructed
+teacher:
+  summary: The word <i>dark</i> narrows down the shade.
+  explain: Ask what a person buying paint could point to when saying <i>these two reds</i>.
+  examples:
+    - text: The door was [dark red].
+      from: entry
+  contrasts:
+    - text: We tried two dark reds.
+      from: constructed
+      note: The plural names two shades. It tells us nothing about how many doors there are.
+  activity: Describe one wall and then name three shades you tried on it.
+child:
+  hook: Can two reds be different?
+  explain: One could look like a tomato and the other like a cherry.
+  examples:
+    - text: The door was [dark red].
+      from: entry
+  play: Find two dark reds in a picture.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

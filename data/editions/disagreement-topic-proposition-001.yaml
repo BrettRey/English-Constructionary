@@ -1,0 +1,36 @@
+id: disagreement-topic-proposition-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can the judges be on the same side?
+  summary: A topic tells you where the dispute lies. A clause can tell you which claim the judges reject.
+  body: The first sentence invites us to imagine two judges arguing. In the second, both could be arguing with
+    the referee.
+  examples:
+    - text: The judges [disagree about the goal].
+      from: entry
+    - text: The judges [disagree that the goal was fair].
+      from: entry
+teacher:
+  summary: A topic tells you where the dispute lies. A clause can tell you which claim the judges reject.
+  explain: Distinguish the parties to a dispute from its topic and the rejected proposition.
+  examples:
+    - text: The judges [disagree about the goal].
+      from: entry
+  contrasts:
+    - text: The judges [disagree that the goal was fair].
+      from: entry
+  activity: Have two judges give the same answer to the referee. Which report still fits?
+child:
+  hook: One goal, two judges
+  explain: Both judges might say the goal was unfair. They can disagree with the referee together.
+  examples:
+    - text: The judges [disagree about the goal].
+      from: entry
+  play: Make the judges give opposite answers. Say what they disagree about.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

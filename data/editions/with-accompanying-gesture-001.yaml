@@ -1,0 +1,36 @@
+id: with-accompanying-gesture-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What else was happening?
+  summary: You learn what someone did as they spoke.
+  body: The same words can sound quite different with a smile and with a sigh. Even a smile leaves you room to
+    guess how the speaker feels.
+  examples:
+    - text: “All right,” Jo said [with a smile].
+      from: constructed
+    - text: “All right,” Jo said [with a sigh].
+      from: constructed
+teacher:
+  summary: You learn what someone did as they spoke.
+  explain: Keep the reported words fixed and vary the extra action.
+  examples:
+    - text: “All right,” Jo said [with a smile].
+      from: constructed
+  contrasts:
+    - text: “All right,” Jo said [with a sigh].
+      from: constructed
+  activity: Read each line aloud. Ask listeners what Jo might be feeling and what they actually observed.
+child:
+  hook: Can you hear the smile?
+  explain: Jo smiled while speaking.
+  examples:
+    - text: “All right,” Jo said [with a smile].
+      from: constructed
+  play: Say the same words with a shrug. Let someone guess what you meant.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

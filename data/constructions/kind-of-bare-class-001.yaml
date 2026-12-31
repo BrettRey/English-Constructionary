@@ -1,0 +1,47 @@
+id: kind-of-bare-class-001
+name: Bare class noun in <i>what kind of dog</i>
+pattern: kind, sort or type + of + bare singular count nominal
+type: mixed
+meanings:
+  '1':
+    definition: Names a class by identifying the larger class being divided up.
+    details: >-
+      In <i>this kind of bicycle</i>, <i>this</i> goes with <i>kind</i>. The singular <i>bicycle</i> follows
+      <i>of</i> without its own article. The question <i>What kind of bicycle?</i> invites a description such
+      as <i>a folding one</i>. The hedge in <i>kind of tired</i> has a different distribution.
+    examples:
+      - form: what [kind of dog] it was
+        note: The question concerns a type of dog.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ChapmanDebbie.txt
+            relation: attests
+            bears-on: attestation
+      - form: the [sort of book] only a grateful child of immigrants could write
+        note: A relative clause helps characterize the type.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3600.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: np-bare-001
+    relationship: related-to
+  - id: determination-001
+    relationship: related-to
+  - id: of-sorts-qualified-label-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      With a new count noun such as <i>ladder</i>, expect <i>a ladder</i> in an ordinary indefinite NP and
+      <i>this kind of ladder</i> when classifying it.
+    evidence: >-
+      OANC has bare singulars after both <i>kind of</i> and <i>sort of</i>. The entry leaves plural variants
+      open.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

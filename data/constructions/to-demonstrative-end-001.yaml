@@ -1,0 +1,41 @@
+id: to-demonstrative-end-001
+name: Returning to a goal with <i>to this end</i> or <i>to that end</i>
+pattern: <i>To this end</i> or <i>to that end</i> introducing or accompanying a step towards an established goal.
+type: mixed
+meanings:
+  '1':
+    definition: Points back to an aim and connects it to a means of pursuing it.
+    details: The listener must recover the aim from the discussion. The new information tells us what someone
+      proposes or has done. The goal may still be a long way off.
+    examples:
+      - form: '[To that end], we have 1) made The Fray free of charge'
+        note: A list of measures begins.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33340.txt
+            relation: attests
+            bears-on: attestation
+      - form: And [to this end], the spot proffers a lobbyist-disclosure form
+        note: An advertisement uses a particular device.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1614.txt
+            relation: attests
+            bears-on: attestation
+      - form: We need shade. [To that end], we planted trees.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-order-purpose-001
+    relationship: related-to
+    notes: An explicit purpose clause can state the goal directly.
+kind:
+  provisional: true
+  projection:
+    target: Whether the choice of demonstrative depends on distance in the discourse.
+    evidence: Both forms introduce measures. The examples cannot establish a rigid division between near and distant
+      aims.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,42 @@
+id: cross-item-off-list-001
+name: Removing an Item from Consideration with <i>cross X off a list</i>
+pattern: VP[cross or take + item NP + off-PP identifying list]
+type: mixed
+meanings:
+  '1':
+    definition: Removes an item from the set still being considered or dealt with.
+    details: Crossing someone off a guest list can withdraw an invitation. Crossing a task off a list can record
+      completion. Neither reading requires the item to become illegible. The purpose of the list guides the inference.
+    examples:
+      - form: I [cross people off my list]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4285.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[took the Sudanese tannery off the target list]'
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [crossed milk off the list].
+        note: Constructed illustration.
+      - form: Jo bought the milk.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: A task taken off a list can lose its pending status without moving in space.
+kind:
+  provisional: true
+  projection:
+    target: The consequences of removing a listing can change with the purpose of the list. The wording alone
+      cannot guarantee completion.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

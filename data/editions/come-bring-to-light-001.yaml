@@ -1,0 +1,38 @@
+id: come-bring-to-light-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What revealed the mistake?
+  summary: Two reports can tell us about the same discovery.
+  body: The first leaves the discovery unexplained. The second names the check that uncovered it. Follow <i>a
+    mistake</i> as it changes position.
+  examples:
+    - text: A mistake [came to light] last week.
+      from: entry
+    - text: The audit [brought a mistake to light] last week.
+      from: entry
+teacher:
+  summary: Presents information as becoming known, optionally naming what revealed it.
+  explain: The first leaves the discovery unexplained. The second names the check that uncovered it. Follow <i>a
+    mistake</i> as it changes position.
+  examples:
+    - text: A mistake [came to light] last week.
+      from: entry
+  contrasts:
+    - text: The audit [brought a mistake to light] last week.
+      from: entry
+  activity: Tell both versions about a missing page and a careful reader.
+child:
+  hook: What did someone find last week?
+  explain: Someone found a mistake last week.
+  examples:
+    - text: A mistake [came to light] last week.
+      from: entry
+  play: Imagine a page is missing from a book. Tell a story about how the mistake came to light.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

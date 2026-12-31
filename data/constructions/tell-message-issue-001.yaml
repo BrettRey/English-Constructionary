@@ -1,0 +1,61 @@
+id: tell-message-issue-001
+name: Telling someone <i>that</i> something happened or <i>how</i> it happened
+pattern: tell + addressee NP + (declarative content clause or finite interrogative clause)
+type: mixed
+meanings:
+  '1':
+    definition: Reports either a message or the issue the message addresses.
+    details: A report with <i>that</i> can give the very fact communicated. With <i>how</i>, a reporter can
+      indicate what the listener found out without giving the explanation. Compare <i>asked Jo how it happened</i>,
+      where Jo is approached for an answer.
+    examples:
+      - form: He [told me that there was a ghost in it].
+        note: The report gives the content of the claim.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/BorelRaymondHydeIII.txt
+            relation: attests
+            bears-on: attestation
+      - form: could have [told him how this is evaded]
+        note: The issue is the method. The words here do not reveal it.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_27420.txt
+            relation: attests
+            bears-on: attestation
+      - form: He [told me what exactly he needed and that he did need it by today].
+        note: The speaker reports a question resolved and a claim about timing in the same turn.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/FeberAngelina.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [told Lee that the gate opened].
+        note: Constructed illustration.
+      - form: Jo [told Lee how the gate opened].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: tell-addressee-that-001
+    relationship: related-to
+    notes: The recipient precedes a statement of content.
+  - id: ask-person-question-clause-001
+    relationship: related-to
+    notes: Asking someone a question and telling someone the answer put the addressee on different sides of
+      the information exchange.
+grounds:
+  - source: cobuild-f12-tell
+    locator: V n that; V n wh, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A report with how can specify the issue without supplying its answer to the reader. The person
+      after tell can have that answer all the same.
+    evidence: COBUILD gives tell with both clause types. The coordinated OANC example brings the two options
+      together.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

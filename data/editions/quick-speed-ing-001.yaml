@@ -1,0 +1,36 @@
+id: quick-speed-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who thinks fast?
+  summary: A quick-thinking driver can make a decision in a flash.
+  body: The driver might be sitting in a traffic jam. The speed is in the thinking.
+  examples:
+    - text: A [quick-thinking] driver spotted the gap.
+      from: entry
+    - text: A quick-moving driver spotted the gap.
+      from: constructed
+teacher:
+  summary: A quick-thinking driver can make a decision in a flash.
+  explain: Identify what happens quickly in each description.
+  examples:
+    - text: A [quick-thinking] driver spotted the gap.
+      from: entry
+  contrasts:
+    - text: A quick-moving driver spotted the gap.
+      from: constructed
+      note: Now it is movement that is quick.
+  activity: Rewrite both descriptions using <i>who</i> and <i>quickly</i>.
+child:
+  hook: Can you think fast while sitting still?
+  explain: The driver can spot a way out before the car even moves.
+  examples:
+    - text: A [quick-thinking] driver spotted the gap.
+      from: entry
+  play: Make up a story about a quick-thinking snail.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

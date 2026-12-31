@@ -1,0 +1,44 @@
+id: together-joint-action-001
+name: Joint effort with <i>work together</i>
+pattern: Subject identifying multiple participants + <i>work together</i>, optionally with a shared task.
+type: mixed
+meanings:
+  '1':
+    definition: Presents participants as combining their efforts on a task.
+    details: Contributors can work in different places or at different times. A shared location alone gives no guarantee
+      of collaboration. An <i>on</i> phrase can name the task.
+    examples:
+      - form: The FBI and militia leaders [worked together]
+        note: The subject names two sets of participants.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1178.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mitchell and Dole [worked together on a provision of the budget deal]
+        note: The shared task follows <i>on</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2281.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo and Lee [worked together] on a book.
+        note: Constructed illustration.
+      - form: Jo and Lee worked in the same room.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: reciprocal-verb-alternation-001
+    relationship: related-to
+    notes: Colliding with each other involves reciprocal contact. Collaborators can contribute different things to
+      one task.
+kind:
+  provisional: true
+  projection:
+    target: Contributors can work in different places or at different times.
+    evidence: The OANC excerpts illustrate the frame. The subject names two sets of participants. The shared task
+      follows <i>on</i>. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,41 @@
+id: by-all-accounts-001
+name: Attributing a judgement with <i>by all accounts</i> or <i>by all reports</i>
+pattern: <i>By all</i> + plural <i>accounts</i> or <i>reports</i> accompanying a claim.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a judgement as supported by what others say.
+    details: The speaker can pass along an assessment without personal experience or a list of sources. The wording
+      suggests agreement among the reports that matter here. It leaves open how many people the speaker actually
+      consulted.
+    examples:
+      - form: '[by all accounts] she handles them with extraordinary skill'
+        note: Reports support praise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28568.txt
+            relation: attests
+            bears-on: attestation
+      - form: is [by all reports] a humane, thoughtful, and decent man
+        note: The phrase interrupts a description.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2316.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[By all accounts], the performance was excellent.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-genitive-viewpoint-001
+    relationship: related-to
+    notes: A phrase like <i>in Jo’s view</i> can identify a single holder of an opinion.
+kind:
+  provisional: true
+  projection:
+    target: Whether the report nouns have equivalent distribution.
+    evidence: Both appear with assessments of people. Their occurrence does not guarantee independent sources.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

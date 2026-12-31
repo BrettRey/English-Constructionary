@@ -1,0 +1,60 @@
+id: it-cost-amount-to-001
+name: Pricing an action with <i>it costs someone X to</i>
+pattern: Introductory <i>it</i> + finite <i>cost</i> + optional NP identifying the payer + amount expression +
+  <i>to</i>-infinitival clause.
+type: mixed
+meanings:
+  '1':
+    definition: States the expense involved in doing something.
+    details: The amount can give a total, a rate or a comparison. A payer can precede it. In <i>It cost us a fortune
+      to fix the roof</i> the builders may have done all the work. The entry excludes <i>It cost us the game</i>
+      reporting a loss.
+    examples:
+      - form: '[It costs $225 to send one child to camp].'
+        note: No payer is specified.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/113CWL017.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It cost $7 a minute to use the phones].'
+        note: The price is a rate.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3454.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It cost me $450 to license my 1996 Honda Accord] this year.'
+        note: The payer precedes the amount.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_64662.txt
+            relation: attests
+            bears-on: attestation
+      - form: Why does [it cost me more to call Long Island from my home in Brooklyn]
+        note: A comparative supplies the amount in a question.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3780.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It cost us ten dollars to fix the bell].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: it-take-duration-001
+    relationship: related-to
+    notes: The quantity in <i>It took me two hours to get there</i> measures time.
+  - id: it-take-resource-001
+    relationship: related-to
+    notes: A quality needed for an action differs from the price of doing it.
+kind:
+  provisional: true
+  projection:
+    target: The amount can be questioned separately from who pays.
+    evidence: The corpus has both an explicit payer and a comparison in place of a fixed sum. It does not settle
+      who performs the action.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

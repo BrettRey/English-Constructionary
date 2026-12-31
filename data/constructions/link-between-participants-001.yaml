@@ -1,0 +1,43 @@
+id: link-between-participants-001
+name: Creating a Link between Participants
+pattern: VP[create, establish or forge + relational NP containing or followed by between-PP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a connection as linking the participants named after <i>between</i>.
+    details: In <i>The project created a link between the schools</i>, the schools are the endpoints. The project
+      can be distinct from both. The same relation survives in <i>a link between the schools</i>, which suggests
+      that the PP may belong inside the NP.
+    examples:
+      - form: '[creates a deep bond between parent and child]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/52/ArticleIP_44158.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[establish a link between the two people]'
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2105-3-16.txt
+            relation: attests
+            bears-on: attestation
+      - form: The railway [created a link between the towns].
+        note: Constructed illustration.
+      - form: The council divided the money between the towns.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: divide-among-between-001
+    relationship: related-to
+    notes: A link relates the parties while a divided fund gives them shares.
+kind:
+  provisional: true
+  projection:
+    target: The endpoints can remain identifiable if the verb is removed. This leaves open how much of the pattern
+      belongs to the relational noun.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

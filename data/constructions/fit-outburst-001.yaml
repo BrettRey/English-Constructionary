@@ -1,0 +1,57 @@
+id: fit-outburst-001
+name: An outburst with <i>have, throw</i> or <i>pitch a fit</i> and <i>throw a tantrum</i>
+pattern: Personal subject + <i>have/throw/pitch a fit</i> or <i>throw a tantrum</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Describes a conspicuous burst of anger or protest.
+    details: With <i>have</i>, context distinguishes an angry response from a medical episode. Choosing <i>throw</i>
+      or <i>pitch</i> favours the protest reading and can convey disapproval. With <i>throw</i> the object can also
+      be <i>a tantrum</i>. In <i>Ben threw a ball</i> the object names the thing sent through the air. A fit or a
+      tantrum names the outburst.
+    examples:
+      - form: the parents found out and then they [had a fit]
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/WhiteChristine.txt
+            relation: attests
+            bears-on: attestation
+      - form: people are gonna [throw a fit]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2461-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: not [pitching a fit] to try to prevent Congress
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2988.txt
+            relation: attests
+            bears-on: attestation
+      - form: His response is to [throw a tantrum]
+        note: The noun identifies the reaction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3653.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam [threw a fit] over the bill.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: body-part-intensity-001
+    relationship: related-to
+    notes: Compare the expressive force of a bodily image used to describe an extreme response.
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The object supplies the event. A physical object can restore a throwing action.
+kind:
+  provisional: true
+  projection:
+    target: Changing the verb can retain the angry reaction even when nothing moves through the air.
+    evidence: Compare the constructed illustration with <i>Sam threw the bill away.</i> Choosing <i>throw</i> or <i>pitch</i>
+      favours the protest reading and can convey disapproval.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

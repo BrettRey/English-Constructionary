@@ -1,0 +1,42 @@
+id: interest-in-activity-001
+name: <i>An interest in music</i>
+pattern: Nom[interest + PP[in + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a subject that attracts attention or an activity someone is inclined to pursue.
+    details: >-
+      An interest in music can involve listening, studying or performing. An interest in playing the piano
+      names an activity more precisely. A financial interest in a company belongs to a separate reading.
+    examples:
+      - form: an [interest in language]
+        note: The topic is a field of study.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/GregoryAvis.txt
+            relation: attests
+            bears-on: attestation
+      - form: no [interest in going outside]
+        note: The negation denies an inclination to do something.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2408-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: existential-point-in-activity-001
+    relationship: related-to
+  - id: objection-to-activity-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: Someone with an interest in music can consistently deny any interest in playing an instrument.
+    evidence: >-
+      OANC supports both a topic and an activity. Attaching a particular intention to the topic reading would
+      go beyond the examples.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

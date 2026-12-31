@@ -1,0 +1,36 @@
+id: join-objects-together-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Tie things together
+  summary: Describes a connection made between the parts named by the object.
+  body: Jo can do the whole job alone. The ropes end up joined. In the second sentence Jo could tie each rope
+    to its own post.
+  examples:
+    - text: Jo [tied the ropes together].
+      from: constructed
+    - text: Jo tied the ropes to separate posts.
+      from: constructed
+teacher:
+  summary: Describes a connection made between the parts named by the object.
+  explain: Identify which things end up connected. Compare the joint action in <i>We worked together</i>.
+  examples:
+    - text: Jo [tied the ropes together].
+      from: constructed
+  contrasts:
+    - text: Jo tied the ropes to separate posts.
+      from: constructed
+  activity: Give a group a picture of a chain. Ask them to describe what a single maker did to the links.
+child:
+  hook: Can Jo do this alone?
+  explain: Yes. The ropes are joined to each other. Jo can make the knot without a helper.
+  examples:
+    - text: Jo [tied the ropes together].
+      from: constructed
+  play: Draw two ribbons joined by a knot. Now draw each ribbon tied to a different box.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

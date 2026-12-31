@@ -1,0 +1,42 @@
+id: get-a-rebuke-001
+name: Rebukes with <i>get a grip</i> and <i>get a life</i>
+pattern: Directive or recommendation containing VP[get a grip / a life]
+type: mixed
+meanings:
+  '1':
+    definition: Rebukes someone for a reaction or preoccupation the speaker considers unreasonable.
+    details: The noun helps identify the criticism. A grip suggests regaining perspective or control. A life suggests
+      finding something better to do. The rebuke can occur inside a recommendation.
+    examples:
+      - form: Honey, [get a grip].
+        note: The imperative directly addresses the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_26393.txt
+            relation: attests
+            bears-on: attestation
+      - form: Time for you to [get a life], Bob.
+        note: The rebuke takes the form of an overdue recommendation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33580.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Get a grip]! It’s only a game.'
+        note: Constructed illustration.
+      - form: '[Get a life]! You talk about that game all day.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: pull-reflexive-together-001
+    relationship: related-to
+    notes: Regaining composure can be the goal of an order to get a grip.
+kind:
+  provisional: true
+  projection:
+    target: A new excessive reaction should permit the grip rebuke even with nothing to grasp.
+    evidence: The imperative directly addresses the target. The rebuke takes the form of an overdue recommendation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

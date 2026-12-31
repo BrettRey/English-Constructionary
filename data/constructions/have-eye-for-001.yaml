@@ -1,0 +1,43 @@
+id: have-eye-for-001
+name: Discernment with <i>have an eye for</i>
+pattern: VP[have an (modifier) eye for + NP]
+type: mixed
+meanings:
+  '1':
+    definition: Credits someone with skill in noticing or choosing things of a certain kind.
+    details: The noun phrase after <i>for</i> can identify a quality or type of detail. A particular person in this
+      position may instead suggest attraction.
+    examples:
+      - form: '[has an excellent eye for the telling anecdote]'
+        note: A modifier evaluates skill in selection.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2986.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[has an eye for grotesque detail]'
+        note: The phrase identifies what gets noticed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3077.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mae [has an eye for colour].
+        note: Constructed illustration.
+      - form: Mae [kept an eye out for blue paint].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: keep-eye-watch-001
+    relationship: related-to
+    notes: Keeping an eye out describes attention on an occasion. Having an eye describes an ability.
+kind:
+  provisional: true
+  projection:
+    target: With a new kind of detail after <i>for</i>, expect an ability reading even in the absence of a current
+      search.
+    evidence: A modifier evaluates skill in selection. The phrase identifies what gets noticed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

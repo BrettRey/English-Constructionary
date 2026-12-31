@@ -1,0 +1,36 @@
+id: invest-resource-in-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the garden cost money?
+  summary: You can invest hours of work in a garden. You can also invest money.
+  body: The longer sentence tells us that the garden took time. The shorter one might make us think of spending
+    money on seeds or tools.
+  examples:
+    - text: We [invested time in the garden].
+      from: entry
+    - text: We [invested in the garden].
+      from: entry
+teacher:
+  summary: You can invest hours of work in a garden. You can also invest money.
+  explain: Test the roles with <i>what did we invest?</i> and <i>what did we invest in?</i>
+  examples:
+    - text: We [invested time in the garden].
+      from: entry
+  contrasts:
+    - text: We [invested in the garden].
+      from: entry
+  activity: Give one project two budgets, one in hours and one in dollars. Describe both investments.
+child:
+  hook: Growing a garden
+  explain: We spent time helping the garden grow.
+  examples:
+    - text: We [invested time in the garden].
+      from: entry
+  play: Say how many hours you might invest in a garden.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

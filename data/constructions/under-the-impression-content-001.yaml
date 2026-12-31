@@ -1,0 +1,42 @@
+id: under-the-impression-content-001
+name: Reporting a belief with <i>under the impression</i>
+pattern: <i>Be under the impression</i> + declarative content clause, optionally introduced by <i>that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Reports what someone understands or understood to be the case.
+    details: A past belief can prepare the listener for a correction. The words alone leave its truth open. A
+      present belief can invite confirmation, as when you check what time a meeting starts.
+    examples:
+      - form: I was [under the impression] it was based on Webster's Ninth
+        note: The belief follows directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was not [under the impression] that horses worried much
+        note: The writer denies holding the belief.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was [under the impression that we started at ten].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: attributed-noun-be-that-001
+    relationship: related-to
+    notes: Compare <i>My impression is that we start at ten</i>, with the holder of the belief identified by a
+      genitive.
+kind:
+  provisional: true
+  projection:
+    target: The relation between reporting a belief and implying an error.
+    evidence: The content appears with and without <i>that</i>. Extension to nouns that imply error, such as <i>illusion</i>,
+      needs separate evidence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,36 @@
+id: bat-eye-no-reaction-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did Lee mind the price?
+  summary: Stresses the absence of even a small outward reaction to something striking.
+  body: Lee might have been shocked. Anyone watching her face would have had a hard time telling.
+  examples:
+    - text: Lee [didn’t bat an eye] at the price.
+      from: entry
+    - text: Lee batted her eyelashes at the camera.
+      from: constructed
+teacher:
+  summary: Stresses the absence of even a small outward reaction to something striking.
+  explain: The observer may expect surprise, hesitation or objection. The expression leaves private feelings open.
+    Compare deliberate eyelash fluttering.
+  examples:
+    - text: Lee [didn’t bat an eye] at the price.
+      from: entry
+  contrasts:
+    - text: Lee batted her eyelashes at the camera.
+      from: constructed
+  activity: Rewrite the first sentence with <i>without</i> and a purchase. Discuss what a bystander could know.
+child:
+  hook: Did Lee mind the price?
+  explain: Lee saw the huge price and kept a straight face.
+  examples:
+    - text: Lee [didn’t bat an eye] at the price.
+      from: entry
+  play: Pretend a pencil costs a million dollars. Can you hear that without batting an eye?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,43 @@
+id: direct-words-at-target-001
+name: Questions and Insults as Projectiles with <i>hurl</i> or <i>lob X at Y</i>
+pattern: VP[hurl or lob + verbal material NP + at-PP naming target]
+type: mixed
+meanings:
+  '1':
+    definition: Pictures a question, accusation or insult as something thrown at its target.
+    details: In <i>Jo hurled questions at the coach</i>, the verb suggests a forceful delivery. The words can
+      also be written. A charge can be hurled at someone in a newspaper without the person being present. <i>Lob</i>
+      can suggest a more casual delivery.
+    examples:
+      - form: '[hurling his questions at his listeners]'
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIndia.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[lobbing insults at colleagues]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1089.txt
+            relation: attests
+            bears-on: attestation
+      - form: Reporters [hurled questions at the coach].
+        note: Constructed illustration.
+      - form: Reporters asked the coach questions.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: shout-message-target-001
+    relationship: related-to
+    notes: Shouting suggests a raised voice. A writer can hurl accusations in print.
+kind:
+  provisional: true
+  projection:
+    target: An utterance in object position can support the throwing image without physical movement or any particular
+      volume.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

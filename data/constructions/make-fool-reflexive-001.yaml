@@ -1,0 +1,42 @@
+id: make-fool-reflexive-001
+name: Self-presentation with <i>make a fool of oneself</i>
+pattern: VP[make + a/an + evaluative nominal + of + reflexive NP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone’s behaviour as making that person look foolish, conspicuous or troublesome.
+    details: The reflexive identifies the person judged with the actor. The noun supplies the type of criticism.
+      Only a restricted set of descriptions works in this reading.
+    examples:
+      - form: let him [make a fool of himself]
+        note: The actor risks looking foolish.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_79.txt
+            relation: attests
+            bears-on: attestation
+      - form: without [making a spectacle of himself]
+        note: The criticism concerns conspicuous behaviour.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2321.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [made a fool of myself] on stage.
+        note: Constructed illustration.
+      - form: I [made a fool of the host] on stage.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: np-pron-reflexive-001
+    relationship: related-to
+    notes: The reflexive picks out the person responsible for the conduct.
+kind:
+  provisional: true
+  projection:
+    target: A plural actor can be picked up by <i>themselves</i> even with singular <i>a spectacle</i>.
+    evidence: The actor risks looking foolish. The criticism concerns conspicuous behaviour.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

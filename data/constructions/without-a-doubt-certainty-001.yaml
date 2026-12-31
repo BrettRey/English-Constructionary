@@ -1,0 +1,41 @@
+id: without-a-doubt-certainty-001
+name: Claiming certainty with <i>without a doubt</i>
+pattern: <i>Without a doubt</i> modifying a claim or assessment.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the speaker as completely sure of an assessment.
+    details: The speaker may be making a personal judgement, even a bold ranking like <i>the best</i>. The phrase
+      tells us how firmly the speaker stands behind the judgement. It supplies no independent proof.
+    examples:
+      - form: is [without a doubt] the most famous
+        note: The phrase reinforces a ranking.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToEgypt.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[without a doubt], peers contribute greatly to socialization'
+        note: The confidence extends to a whole claim.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch1.txt
+            relation: attests
+            bears-on: attestation
+      - form: This is [without a doubt] our best song.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-all-likelihood-001
+    relationship: related-to
+    notes: A probability judgement can explicitly leave room for error.
+kind:
+  provisional: true
+  projection:
+    target: The range of assessments strengthened by a denial of doubt.
+    evidence: Both rankings and ordinary assertions occur. With a verb of knowing the phrase can instead characterize
+      someone else’s certainty.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

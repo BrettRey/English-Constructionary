@@ -1,0 +1,42 @@
+id: confer-status-on-001
+name: Granting Status with <i>confer</i> or <i>bestow X on Y</i>
+pattern: VP[confer or bestow + honour, status or power NP + on-PP identifying recipient]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an honour, power or status and the party receiving it.
+    details: The object is what is granted. The recipient follows <i>on</i>. In <i>The charter conferred new powers
+      on the council</i>, the subject can name the instrument that authorizes the grant.
+    examples:
+      - form: it [bestows new emergency powers on the Indonesian military]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3673.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[confer a knighthood on the chairman of the peace talks]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1734.txt
+            relation: attests
+            bears-on: attestation
+      - form: The charter [conferred new powers on the council].
+        note: Constructed illustration.
+      - form: The council used its new powers.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: impose-burden-on-001
+    relationship: related-to
+    notes: An authority can confer powers on a council and impose restrictions on the same council.
+kind:
+  provisional: true
+  projection:
+    target: The subject can be an authority or a document. Describing a grant of power leaves open whether the
+      power is exercised.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

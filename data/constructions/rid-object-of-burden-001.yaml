@@ -1,0 +1,43 @@
+id: rid-object-of-burden-001
+name: Removal of a Burden with <i>rid</i> or <i>relieve X of Y</i>
+pattern: VP[rid or relieve + affected NP + of-PP naming unwanted element or obligation]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what someone or something is freed from.
+    details: In <i>The pump rid the cellar of water</i>, the cellar stays in place and the unwanted water goes.
+      In <i>Lee relieved Jo of the duty</i>, Jo no longer has the obligation. This reading leaves open whether
+      anyone is pleased with the result.
+    examples:
+      - form: '[rid their body of excess iron]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1192.txt
+            relation: attests
+            bears-on: attestation
+      - form: it [relieved them of the burden]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/45/sw4522-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: The fan [rid the room of smoke].
+        note: Constructed illustration.
+      - form: Jo left the smoky room.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: deprivation-of-001
+    relationship: related-to
+    notes: The loss of an opportunity can be harmful. Here what is removed is presented as a burden.
+kind:
+  provisional: true
+  projection:
+    target: The object identifies what remains after the removal. The unwanted element can be a physical substance
+      or a responsibility.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,38 @@
+id: hit-snag-obstacle-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can the trip still happen?
+  summary: Some problems are easier to get around than others.
+  body: A replacement bus might solve the first problem. The closed bridge leaves the group with no obvious route.
+    The images suggest different expectations about a solution.
+  examples:
+    - text: Our plans [hit a snag] when the bus broke down.
+      from: entry
+    - text: Our plans [hit a brick wall] when the only bridge closed.
+      from: entry
+teacher:
+  summary: Describes progress being interrupted by a difficulty.
+  explain: A replacement bus might solve the first problem. The closed bridge leaves the group with no obvious
+    route. The images suggest different expectations about a solution.
+  examples:
+    - text: Our plans [hit a snag] when the bus broke down.
+      from: entry
+  contrasts:
+    - text: Our plans [hit a brick wall] when the only bridge closed.
+      from: entry
+  activity: Imagine a second bridge opens. Retell the story with <i>snag</i>. Does the setback sound smaller?
+child:
+  hook: Can the trip still happen?
+  explain: Our trip ran into trouble when the bus broke down.
+  examples:
+    - text: Our plans [hit a snag] when the bus broke down.
+      from: entry
+  play: Imagine another bus comes to pick you up. Tell the story of the snag and how you got past it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

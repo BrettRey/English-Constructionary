@@ -1,0 +1,37 @@
+id: decide-against-action-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did they buy train tickets?
+  summary: You can rule out driving without saying what you chose instead.
+  body: The second sentence gives a plan. It still leaves open whether we bought tickets. In <i>we decided that the
+    train was too expensive</i>, the decision is a judgment about the fare.
+  examples:
+    - text: We [decided against driving].
+      from: entry
+    - text: We [decided to take the train].
+      from: entry
+teacher:
+  summary: You can rule out driving without saying what you chose instead.
+  explain: Separate rejecting an option from making a positive choice and carrying it out.
+  examples:
+    - text: We [decided against driving].
+      from: entry
+  contrasts:
+    - text: We [decided to take the train].
+      from: entry
+  activity: Give three travel options. Cross one off and ask which decisions can now be reported.
+child:
+  hook: How will we get there?
+  explain: We crossed the car off our list. We still have other ways to go.
+  examples:
+    - text: We [decided against driving].
+      from: entry
+  play: Pick a way to travel and say what you decided to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

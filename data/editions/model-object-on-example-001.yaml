@@ -1,0 +1,37 @@
+id: model-object-on-example-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Model a game on chess
+  summary: Identifies an example that guides the creation of something else.
+  body: Chess gives Jo ideas for a new game. Which game came first? Which details did Jo keep? Only the first
+    question has an answer here.
+  examples:
+    - text: Jo [modelled the game on chess].
+      from: constructed
+    - text: Jo compared the game with chess.
+      from: constructed
+teacher:
+  summary: Identifies an example that guides the creation of something else.
+  explain: Ask which example implies that chess guided the design. A later comparison can be made even if the
+    designer had never seen chess.
+  examples:
+    - text: Jo [modelled the game on chess].
+      from: constructed
+  contrasts:
+    - text: Jo compared the game with chess.
+      from: constructed
+  activity: Choose a familiar game. Invent a new one modelled on it and name a rule that differs.
+child:
+  hook: Did Jo keep all the rules?
+  explain: Jo used chess as a guide. Some rules could be different.
+  examples:
+    - text: Jo [modelled the game on chess].
+      from: constructed
+  play: Make up a game modelled on tag. Tell a friend one rule you changed.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

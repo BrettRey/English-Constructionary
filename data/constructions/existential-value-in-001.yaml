@@ -1,0 +1,51 @@
+id: existential-value-in-001
+name: Finding merit with <i>there is value in</i>
+pattern: Existential <i>there</i> + <i>be</i>, sometimes with a modal + NP headed by <i>value</i> or <i>merit</i>
+  + <i>in</i> + NP or gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Credits a proposal or activity with some worth.
+    details: An acknowledgment of merit can be quite limited. A person can find value in an idea without accepting
+      it or in a course of action without judging it worth the expense. The entry concerns an assessment of worth
+      rather than financial holdings.
+    examples:
+      - form: '[there is some merit in Kunstler''s complaints about the ills of sprawl].'
+        note: The concession concerns a set of complaints.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3901.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There''s a certain value in being overly courteous]'
+        note: The writer qualifies the endorsement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22080.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[there may be value in studying patients from multiple centers]'
+        note: The modal leaves the benefit uncertain.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0010013.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s value in checking the map again].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-point-in-activity-001
+    relationship: related-to
+    notes: Denying any point in an action can discourage it. Acknowledging value leaves the final recommendation
+      open.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can follow the positive assessment with an objection on other grounds.
+    evidence: The examples qualify the assessment by amount or modality. They do not establish how widely <i>merit</i>
+      and <i>value</i> interchange.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

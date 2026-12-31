@@ -1,0 +1,37 @@
+id: get-house-in-order-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What did the club tidy up?
+  summary: A club can get its house in order even if it owns no building.
+  body: An audit makes us think of missing receipts. A party suggests moving chairs or clearing tables. The object
+    gives us a clue to which sort of work is needed.
+  examples:
+    - text: The club [got its house in order] before the audit.
+      from: entry
+    - text: The club [got its clubhouse in order] before the party.
+      from: entry
+teacher:
+  summary: Describes bringing responsibilities or arrangements under control.
+  explain: An audit makes us think of missing receipts. A party suggests moving chairs or clearing tables. The object
+    gives us a clue to which sort of work is needed.
+  examples:
+    - text: The club [got its house in order] before the audit.
+      from: entry
+  contrasts:
+    - text: The club [got its clubhouse in order] before the party.
+      from: entry
+  activity: Imagine a club that meets outside. How could it get its house in order?
+child:
+  hook: What did the club tidy up?
+  explain: The club sorted out its records before someone checked them.
+  examples:
+    - text: The club [got its house in order] before the audit.
+      from: entry
+  play: Imagine a club that meets outside. How could it get its house in order?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

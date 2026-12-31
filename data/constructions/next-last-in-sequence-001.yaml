@@ -1,0 +1,45 @@
+id: next-last-in-sequence-001
+name: Order in <i>the next paragraph</i> and <i>the last paragraph</i>
+pattern: the + next or last + noun identifying a member of an ordered series
+type: mixed
+meanings:
+  '1':
+    definition: Locates a member relative to a current point or to the end of a sequence.
+    details: >-
+      Wherever you are in a text, <i>the next paragraph</i> directs you one place forward. In an instruction
+      to skip ahead, <i>the last paragraph</i> can point to the end. In a backward reference, <i>the last
+      paragraph</i> can also mean the one just read.
+    examples:
+      - form: he cut straight to [the next paragraph]
+        note: The current position supplies the reference point.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3698.txt
+            relation: attests
+            bears-on: attestation
+      - form: waits until [the last paragraph] to reveal
+        note: The endpoint matters.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/2/Article247_341.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: relational-calendar-001
+    relationship: related-to
+  - id: numerative-ordinal-adjective-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Advance the reader by one paragraph in the same article. The referent of <i>the next paragraph</i>
+      advances too, while the final paragraph stays put.
+    evidence: >-
+      The corpus illustrates forward movement and a final position. A context distinguishing the two readings
+      of <i>last</i> is still needed in the corpus.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

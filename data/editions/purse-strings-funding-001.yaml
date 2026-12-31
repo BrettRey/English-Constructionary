@@ -1,0 +1,38 @@
+id: purse-strings-funding-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who controls the money?
+  summary: Represents power over spending as control of access to a purse.
+  body: The council decides which teams get travel money. It could allow a bigger budget next year and still be
+    in charge.
+  examples:
+    - text: The council [holds the purse strings].
+      from: entry
+    - text: The council loosened the purse strings.
+      from: constructed
+teacher:
+  summary: Represents power over spending as control of access to a purse.
+  explain: Holding the strings gives someone a say in what gets funded. Loosening them allows more to be spent.
+    The person making the decision can be managing someone else’s money.
+  examples:
+    - text: The council [holds the purse strings].
+      from: entry
+  contrasts:
+    - text: The council loosened the purse strings.
+      from: constructed
+  activity: Give the council two requests. Write a headline about authority and another about permission to spend
+    more.
+child:
+  hook: Who controls the money?
+  explain: The council gets to decide how much money the teams can spend.
+  examples:
+    - text: The council [holds the purse strings].
+      from: entry
+  play: Pretend you hold the purse strings for a class party. What will you buy?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

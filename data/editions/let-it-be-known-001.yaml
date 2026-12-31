@@ -1,0 +1,37 @@
+id: let-it-be-known-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who told everyone?
+  summary: Makes a message available to others, often without naming how it was conveyed.
+  body: The club wanted people to hear about the places. A notice or a quiet word to a few members could do the
+    job.
+  examples:
+    - text: The club [let it be known that places were available].
+      from: entry
+    - text: The club let the result be printed.
+      from: constructed
+teacher:
+  summary: Makes a message available to others, often without naming how it was conveyed.
+  explain: The following clause supplies the message. A subject before <i>let</i> can identify who chose to spread
+    it while leaving the audience and intermediary implicit.
+  examples:
+    - text: The club [let it be known that places were available].
+      from: entry
+  contrasts:
+    - text: The club let the result be printed.
+      from: constructed
+  activity: Invent two ways of spreading the news. Check which details the original sentence commits you to.
+child:
+  hook: Who told everyone?
+  explain: The club wanted people to know they could join.
+  examples:
+    - text: The club [let it be known that places were available].
+      from: entry
+  play: Make a small sign that gives the club’s message.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

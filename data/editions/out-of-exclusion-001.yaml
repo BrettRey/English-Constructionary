@@ -1,0 +1,39 @@
+id: out-of-exclusion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What has been ruled out?
+  summary: Rules out a course of action or removes a candidate from consideration.
+  body: The question expression can convey impossibility or refusal. The running expression presupposes some selection
+    or competition. A speaker who rules out an entire trip need have no particular rival option in mind.
+  examples:
+    - text: A holiday abroad is [out of the question].
+      from: constructed
+    - text: Paris is [out of the running].
+      from: constructed
+      note: Paris is one candidate. The first statement rules out a whole class of trips.
+teacher:
+  summary: Rules out a course of action or removes a candidate from consideration.
+  explain: Option + <i>be out of the question</i>, or contender + <i>be out of the running</i>. Exhaustion of
+    a supply allows different complements from these fixed definite NPs.
+  examples:
+    - text: A holiday abroad is [out of the question].
+      from: constructed
+  contrasts:
+    - text: Paris is [out of the running].
+      from: constructed
+      note: Paris is one candidate. The first statement rules out a whole class of trips.
+  activity: Give a reason one destination is eliminated and then a reason no trip abroad is possible.
+child:
+  hook: Can we pitch a tent?
+  explain: The answer is a firm no. There may be a storm coming.
+  examples:
+    - text: Camping is [out of the question] tonight.
+      from: constructed
+  play: Suggest something you could do indoors instead.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

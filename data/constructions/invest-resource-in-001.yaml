@@ -1,0 +1,60 @@
+id: invest-resource-in-001
+name: Resources and destinations with <i>invest in</i>
+pattern: <i>Invest</i> + optional resource NP + <i>in</i> + NP or gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what receives an investment and optionally what the investor commits.
+    details: An investment in a company commonly suggests money. The object can specify a sum or identify a
+      different resource such as time. The in phrase retains its role even when the resource is explicit.
+    examples:
+      - form: It [invests in companies].
+        note: The companies are identified and the resource is implicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4376.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[invest their money in Russian markets]'
+        note: The object names funds.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1552.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[investing time in doing investigative stories].'
+        note: Time is the resource and the following activity takes it up.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2399.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [invested time in the garden].
+        note: Constructed illustration.
+      - form: We [invested in the garden].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: implicit-object-use-001
+    relationship: related-to
+    notes: The resource can be implicit.
+  - id: join-in-partner-001
+    relationship: related-to
+    notes: With join the object before in can name a fellow participant.
+grounds:
+  - source: cobuild-f11-3124
+    locator: Initial pair with invest
+    relation: discusses
+    bears-on: projection
+    note: Shows an implicit and an explicit resource.
+kind:
+  provisional: true
+  projection:
+    target: The same project can receive money or time. The object can disambiguate the resource without changing
+      the project.
+    evidence: The corpus supports financial and time uses. The default interpretation with a project depends
+      on the investor and context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,68 @@
+id: attach-reflexive-alternation-001
+name: An association that attaches or attaches itself
+pattern: Abstract NPᵢ + attach (+ reflexive NPᵢ) + to + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Links a meaning, feeling or reputation to something it comes to be associated with.
+    details: The reflexive picks up the subject and can make the association sound like a development. The version
+      without an object readily describes a standing connection. These are tendencies to test. Even with a reflexive,
+      a feeling need have no intention. A person attaching themselves to a project can make a deliberate choice.
+    examples:
+      - form: no meaning [attaches to the term]
+        note: The writer denies a standing connection.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: no scandal [attaches to the name Jean Baptiste Camille Corot]
+        note: A reputation is at issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2906.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[attach themselves to the sensations]'
+        note: The plural reflexive refers back to a list of experiences.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[attach itself to this country''s most famous woman].'
+        note: The reflexive refers back to a feeling of affection in a discussion of a possible association.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2461.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[A stigma attached to the job].'
+        note: Constructed illustration.
+      - form: '[A stigma attached itself to the job].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: np-pron-reflexive-001
+    relationship: related-to
+    notes: The reflexive object depends for its interpretation on the subject.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The to-phrase identifies the other end of the association in both versions.
+grounds:
+  - source: cobuild-f10-reflexive
+    locator: Chapter 7, patterns with reflexive pronouns
+    relation: discusses
+    bears-on: projection
+    note: The discussion includes attach among verbs with reflexive and objectless uses. The proposed focus on abstract
+      association is narrower.
+kind:
+  provisional: true
+  projection:
+    target: Alternation in the expression of an abstract association, with agency left open.
+    evidence: Two denials of a connection lack a reflexive. The examples with a reflexive concern feelings or experiences.
+      This small sample cannot settle a difference in aspect.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

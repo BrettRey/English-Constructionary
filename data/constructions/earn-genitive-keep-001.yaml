@@ -1,0 +1,42 @@
+id: earn-genitive-keep-001
+name: Justifying upkeep with <i>earn one’s keep</i>
+pattern: VP[earn + subject-linked genitive + keep (by + gerund-participial clause)]
+type: mixed
+meanings:
+  '1':
+    definition: Credits a person or thing with doing enough to justify the cost or trouble of keeping it.
+    details: With an inanimate subject the return can be informational or practical. A <i>by</i> phrase can supply
+      the test the subject must pass.
+    examples:
+      - form: The Lonely Planet [earns its keep], particularly with its clear, compact maps.
+        note: Maps are a benefit of retaining the guide.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3568.txt
+            relation: attests
+            bears-on: attestation
+      - form: the new theory must [earn its keep by producing significant new biology]
+        note: The writer sets a test for a theory.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020147.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our tiny printer [earns its keep] every morning.
+        note: Constructed illustration.
+      - form: Our tiny printer [costs very little to run].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: pay-price-consequence-001
+    relationship: related-to
+    notes: Both extend the language of money to an assessment of costs or benefits.
+kind:
+  provisional: true
+  projection:
+    target: A new tool as subject should allow a following account of how it justifies its cost.
+    evidence: Maps are a benefit of retaining the guide. The writer sets a test for a theory.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

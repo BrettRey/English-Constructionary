@@ -1,0 +1,39 @@
+id: throw-down-toilet-loss-001
+name: Waste with <i>throw X down the toilet</i> or <i>X down the toilet</i>
+pattern: Resource NP + <i>down the toilet</i>, sometimes after <i>throw</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something valuable as utterly wasted.
+    details: An explicit subject of <i>throw</i> can be blamed for the waste. A bare amount followed by the directional
+      phrase can sum up a loss. The judgement is blunt and informal.
+    examples:
+      - form: '[two or three years wages down the toilet]'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/38/sw3836-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: don't [throw it down the toilet].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_999.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [threw a year’s work down the toilet].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: go-down-drain-loss-001
+    relationship: related-to
+    notes: Compare a resource going down the drain with an agent throwing it away.
+kind:
+  provisional: true
+  projection:
+    target: The shorter assessment can leave responsibility unresolved.
+    evidence: Compare the constructed illustration with <i>A year’s work down the toilet!</i> The judgement is
+      blunt and informal.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

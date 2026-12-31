@@ -1,0 +1,37 @@
+id: complaint-topic-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What was wrong with the lift?
+  summary: You can name what bothered you or say what you thought was wrong with it.
+  body: The first report could introduce an argument about noise. The second tells us that speed was the issue.
+    Neither report needs the speaker’s exact words.
+  examples:
+    - text: We [complained about the lift].
+      from: entry
+    - text: We [complained that the lift was too slow].
+      from: entry
+teacher:
+  summary: You can name what bothered you or say what you thought was wrong with it.
+  explain: Compare a short topic with a detailed one like <i>the noise from the lift</i> before introducing
+    the finite clause.
+  examples:
+    - text: We [complained about the lift].
+      from: entry
+  contrasts:
+    - text: We [complained that the lift was too slow].
+      from: entry
+  activity: Give three possible complaints about a playground and turn each into a report with <i>that</i>.
+child:
+  hook: Trouble in the lift
+  explain: We told someone we were unhappy about the lift. Can you guess why?
+  examples:
+    - text: We [complained about the lift].
+      from: entry
+  play: Make up a different complaint about the same lift.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

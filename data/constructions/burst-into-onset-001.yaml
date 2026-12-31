@@ -1,0 +1,51 @@
+id: burst-into-onset-001
+name: Sudden starts with <i>burst into tears</i> or <i>break into song</i>
+pattern: Subject + intransitive <i>burst</i> or <i>break</i> + <i>into</i> + NP naming an outward response.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the abrupt start of crying, singing, clapping or another conventional response.
+    details: With <i>tears</i> the noun names a sign of crying. With <i>applause</i> it names the response itself.
+      Particular verbs and nouns form familiar combinations. The pattern offers little guidance about less familiar
+      pairings.
+    examples:
+      - form: he [burst into tears].
+        note: The subject began to cry.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/39/ArticleIP_2725.txt
+            relation: attests
+            bears-on: attestation
+      - form: they've [burst into song].
+        note: The subject began to sing.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68018.txt
+            relation: attests
+            bears-on: attestation
+      - form: a live audience that repeatedly [broke into applause]
+        note: Several starts are reported.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2565.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [burst into tears].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: change-into-result-001
+    relationship: related-to
+    notes: The people do not become the applause. They produce it.
+  - id: into-causative-001
+    relationship: related-to
+    notes: The subject here performs the response without an intervening object naming someone induced to act.
+kind:
+  provisional: true
+  projection:
+    target: An expression counting repetitions can count starts without counting individual claps.
+    evidence: Repeated applause illustrates the distinction. The examples leave the duration of each bout open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

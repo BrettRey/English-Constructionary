@@ -1,0 +1,31 @@
+id: bet-farm-confidence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How sure are you?
+  summary: Measures confidence by willingness to risk an exceptionally valuable asset.
+  body: A fan can say this without owning any land. A more cautious fan might expect the same result and risk
+    only a sandwich.
+  examples:
+    - text: I’d [bet the farm on a win].
+      from: entry
+    - text: I wouldn’t bet the farm on a win.
+      from: constructed
+teacher:
+  summary: Measures confidence by willingness to risk an exceptionally valuable asset.
+  explain: A speaker can endorse a prediction by offering the imagined wager. Refusing that size of wager leaves
+    room for cautious belief. A real business decision can also expose nearly everything to loss.
+  examples:
+    - text: I’d [bet the farm on a win].
+      from: entry
+  contrasts:
+    - text: I wouldn’t bet the farm on a win.
+      from: constructed
+  activity: Have two fans predict a win with different levels of confidence. Ask whether both predictions could
+    come true.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

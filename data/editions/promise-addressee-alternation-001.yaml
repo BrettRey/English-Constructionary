@@ -1,0 +1,40 @@
+id: promise-addressee-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who heard Jo’s promise?
+  summary: You can report a promise without saying who received it.
+  body: The bus will wait. That’s what Jo promises. In one version you also learn that Jo gave Lee this assurance.
+    Lee doesn’t have to be the driver.
+  examples:
+    - text: Jo [promised Lee that the bus would wait].
+      from: entry
+    - text: Jo [promised that the bus would wait].
+      from: entry
+teacher:
+  summary: Reports what a person commits to and optionally identifies the person or group given the assurance.
+  explain: Ask who makes the promise, who receives it and what is promised. Cover <i>Lee</i> and check which
+    answer is lost.
+  examples:
+    - text: Jo [promised Lee that the bus would wait].
+      from: entry
+  contrasts:
+    - text: Jo [promised that the bus would wait].
+      from: entry
+  activity: Give learners a promise and the name of a listener. Have one learner report it to the class without
+    the name and the next learner restore it.
+child:
+  hook: Did Jo make a promise to Lee?
+  explain: Jo promises that the bus will wait. Listen for Lee’s name to find out who gets the promise.
+  examples:
+    - text: Jo [promised Lee that the bus would wait].
+      from: entry
+    - text: Jo [promised that the bus would wait].
+      from: entry
+  play: Promise a friend that a game will start soon. Report it with and without your friend’s name.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

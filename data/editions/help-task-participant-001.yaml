@@ -1,0 +1,39 @@
+id: help-task-participant-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who did Jo help?
+  summary: When you say what work you helped with, you can add who got the help.
+  body: Jo joins in the packing in both versions. Add Lee’s name and you also tell us who needed a hand.
+  examples:
+    - text: Jo [helped Lee with the packing].
+      from: entry
+    - text: Jo [helped with the packing].
+      from: entry
+teacher:
+  summary: Names a job or problem that receives attention and optionally the person getting help.
+  explain: Ask who helps, who benefits and what needs doing. Compare <i>with the packing</i> with <i>with a
+    trolley</i> when a trolley is a useful tool.
+  examples:
+    - text: Jo [helped Lee with the packing].
+      from: entry
+  contrasts:
+    - text: Jo [helped with the packing].
+      from: entry
+  activity: Write a list of jobs and a list of people. Describe a helper’s day once naming the people and once
+    naming only the jobs.
+child:
+  hook: What job needs doing?
+  explain: The packing needs doing. If you say Lee’s name too, we find out who gets help.
+  examples:
+    - text: Jo [helped Lee with the packing].
+      from: entry
+    - text: Jo [helped with the packing].
+      from: entry
+  play: Name a chore you can help with. Add the name of a person you could help.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,38 @@
+id: fold-flat-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The seat folds flat
+  summary: A seat can have this useful feature while you’re still sitting on it.
+  body: The first sentence can tell a shopper what the seat can do. The second tells us what Jo did to it.
+  examples:
+    - &id001
+      text: The seat [folds flat].
+      from: constructed
+    - &id002
+      text: Jo folded the seat flat.
+      from: constructed
+teacher:
+  summary: A seat can have this useful feature while you’re still sitting on it.
+  explain: Which thing ends up flat in each description? Try leaving out <i>flat</i> in the second and ask what shape
+    is guaranteed.
+  examples:
+    - text: The seat [folds flat].
+      from: constructed
+  contrasts:
+    - text: Jo folded the seat flat.
+      from: constructed
+  activity: Write an advertisement for a folding chair and a report of someone packing it away.
+child:
+  hook: Is the seat flat right now?
+  explain: The first sentence can tell a shopper what the seat can do. The second tells us what Jo did to it.
+  examples:
+    - *id001
+    - *id002
+  play: Show how a box folds flat. Stand it back up. Does it still fold flat?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

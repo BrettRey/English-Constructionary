@@ -1,0 +1,38 @@
+id: sad-about-situation-001
+name: Shared news with <i>it’s sad about</i>
+pattern: <i>It</i> + <i>be</i> + <i>sad</i> or <i>too bad</i> + <i>about</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Offers a judgement on a situation associated with a topic the listener can identify.
+    details: <i>It’s sad about the library</i> can work when both speakers know the library is closing. Nothing in
+      <i>the library</i> specifies a closure. In <i>I’m sad about the library</i>, the subject names the person experiencing
+      the feeling. The first version can also spell out the news, as in <i>It’s sad about the closure</i>.
+    examples:
+      - form: '[It’s sad about the demise of The Richter Collective], isn’t it?'
+        grounds:
+          - source: jape-interview
+            locator: Question about The Richter Collective
+            relation: attests
+            bears-on: attestation
+      - form: '[It''s too bad about the weather we''ve had the last two days]'
+        grounds:
+          - source: langer-interview
+            locator: Opening answer on course conditions
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: Compare <i>It’s sad that the library is closing</i>, which explicitly states the event.
+kind:
+  provisional: true
+  projection:
+    target: A listener who recognizes the place but lacks the relevant news can ask what happened.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

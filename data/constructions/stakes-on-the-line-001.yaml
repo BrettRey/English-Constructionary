@@ -1,0 +1,39 @@
+id: stakes-on-the-line-001
+name: At risk with <i>on the line</i>
+pattern: Valued NP + <i>be on the line</i> or <i>put</i> + valued NP + <i>on the line</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something valuable as liable to be lost.
+    details: With <i>put</i>, the subject brings about the exposure to risk. With <i>be</i>, the cause can remain
+      unspecified. A caller waiting on the line supplies a distinct telephone reading.
+    examples:
+      - form: '[Putting your personal safety on the line]'
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/SheltonMichael.txt
+            relation: attests
+            bears-on: attestation
+      - form: it's their [job on the line]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2201-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our captain [put her reputation on the line].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: draw-cross-line-limit-001
+    relationship: related-to
+    notes: The stakes reading identifies a possible loss. Crossing a line identifies a breach.
+kind:
+  provisional: true
+  projection:
+    target: The resource can survive the risk intact.
+    evidence: Compare the constructed illustration with <i>Our captain put the caller on the line.</i> A caller
+      waiting on the line supplies a distinct telephone reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

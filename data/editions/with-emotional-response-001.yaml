@@ -1,0 +1,37 @@
+id: with-emotional-response-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How did the reader feel?
+  summary: A feeling can accompany something as quiet as reading.
+  body: You can be delighted and keep a straight face. You can also smile to be polite. The two descriptions give
+    different clues.
+  examples:
+    - text: Jo read the note [with delight].
+      from: constructed
+    - text: Jo read the note [with a smile].
+      from: constructed
+teacher:
+  summary: A feeling can accompany something as quiet as reading.
+  explain: Ask which version identifies a feeling and which reports something a bystander could see.
+  examples:
+    - text: Jo read the note [with delight].
+      from: constructed
+  contrasts:
+    - text: Jo read the note [with a smile].
+      from: constructed
+  activity: Write a reason for a polite smile even when the news is disappointing.
+child:
+  hook: Did Jo like the news?
+  explain: Jo felt happy while reading the note. We don’t know if Jo smiled.
+  examples:
+    - text: Jo read the note [with delight].
+      from: constructed
+  play: Invent a message that would delight you.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

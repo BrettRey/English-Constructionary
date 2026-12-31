@@ -1,0 +1,51 @@
+id: bathroom-activity-001
+name: Bodily functions with <i>go to the bathroom</i> and <i>use the bathroom</i>
+pattern: VP[go to the bathroom] or VP[use the bathroom / restroom / toilet]
+type: mixed
+meanings:
+  '1':
+    definition: Refers indirectly to passing urine or stool.
+    details: The activity reading of <i>go</i> can dispense with the room entirely. With <i>use</i>, a facility
+      may be present and the purpose left implicit. Adding another purpose can restore a literal reading.
+    examples:
+      - form: he [went to the bathroom] in the bathroom
+        note: The speaker gives the activity and its actual location separately.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2806-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Those who leave a social gathering to [use the toilet]
+        note: The purpose of leaving is expressed with <i>use</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: a dog can [go to the bathroom] under a tree
+        note: A printed discussion illustrates the activity with an outdoor location.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: The puppy [went to the bathroom] on the rug.
+        note: Constructed illustration.
+      - form: I [went to the bathroom] to get a towel.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: A conventional activity can be understood without picking out a particular facility.
+kind:
+  provisional: true
+  projection:
+    target: With an animal subject and an outdoor location, expect the bodily activity reading even without a room.
+    evidence: The speaker gives the activity and its actual location separately. The purpose of leaving is expressed
+      with <i>use</i>. A printed discussion illustrates the activity with an outdoor location. The range of substitutions
+      beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

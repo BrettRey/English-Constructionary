@@ -1,0 +1,36 @@
+id: clear-to-judge-that-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Clear to whom?
+  summary: The words after <i>to</i> tell us who can see the answer.
+  body: Jo might see the result from the stands while Lee is still waiting for the official time.
+  examples:
+    - text: '[It was clear to Jo that Lee had won.]'
+      from: entry
+    - text: It was clear from the replay that Lee had won.
+      from: constructed
+teacher:
+  summary: The words after <i>to</i> tell us who can see the answer.
+  explain: Ask separately who recognized the result and what helped them recognize it.
+  examples:
+    - text: '[It was clear to Jo that Lee had won.]'
+      from: entry
+  contrasts:
+    - text: It was clear from the replay that Lee had won.
+      from: constructed
+      note: The replay supplies evidence. We still have to guess who watched it.
+  activity: Combine the two clues in a single sentence.
+child:
+  hook: Who knows who won?
+  explain: Jo knows. Lee might still be guessing.
+  examples:
+    - text: '[It was clear to Jo that Lee had won.]'
+      from: entry
+  play: Tell the story with the coach spotting the winner first.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

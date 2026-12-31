@@ -1,0 +1,46 @@
+id: behave-reflexive-001
+name: Meeting a standard with <i>behave yourself</i>
+pattern: <i>behave</i> + reflexive pronoun matching the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone’s conduct as meeting a contextually understood standard, or calls on them to meet
+      it.
+    details: <i>How did Jo behave?</i> leaves the quality of the conduct open. <i>Did Jo behave herself?</i> asks
+      whether it was acceptable. The shorter <i>Did Jo behave?</i> can also carry that expectation. In <i>Jo behaved
+      badly</i> the manner is explicit.
+    examples:
+      - form: The Llorona is coming, [behave yourself]
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chL.txt
+            relation: attests
+            bears-on: attestation
+      - form: if he had [behaved himself]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/48/sw4879-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: enjoy-reflexive-001
+    relationship: related-to
+    notes: The reflexive follows the subject in person and number in both patterns. Having a good time and meeting
+      a standard can come apart.
+grounds:
+  - source: cobuild-s0-v-pron-refl
+    locator: V pron-refl pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: A negative answer to the reflexive question can amount to a complaint without specifying the offending
+      behaviour.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

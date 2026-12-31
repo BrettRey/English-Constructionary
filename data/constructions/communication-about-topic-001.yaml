@@ -1,0 +1,43 @@
+id: communication-about-topic-001
+name: A topic with <i>talk</i>, <i>speak</i> or <i>write about</i>
+pattern: Communication verb + <i>about</i> + NP naming a topic.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the subject matter of a conversation, speech or piece of writing.
+    details: A person after <i>about</i> can be absent. A separate <i>to</i> phrase can identify an addressee. Neither
+      phrase supplies the words used.
+    examples:
+      - form: None of the pundits [spoke about the flowers]
+        note: The topic is excluded.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1666.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[writing about Marx]'
+        note: A person supplies the subject matter.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3377.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [talked about Sam].
+        note: Constructed illustration.
+      - form: We talked to Sam.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: talk-about-exclamation-001
+    relationship: related-to
+    notes: The exclamation <i>Talk about luck!</i> can express an assessment without reporting any discussion.
+kind:
+  provisional: true
+  projection:
+    target: A person after <i>about</i> can be absent.
+    evidence: The OANC excerpts illustrate the frame. The topic is excluded. A person supplies the subject matter.
+      The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

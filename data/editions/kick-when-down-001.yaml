@@ -1,0 +1,37 @@
+id: kick-when-down-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who had a bad day?
+  summary: A cruel joke can hurt most when someone already feels awful.
+  body: The first warning could be about teasing Jo after a defeat. The second tells you to watch your own behaviour
+    when you feel low.
+  examples:
+    - text: Don’t [kick Jo when she’s down].
+      from: entry
+    - text: Don’t [kick Jo when you’re down].
+      from: entry
+teacher:
+  summary: Criticizes an attack on someone already in difficulty.
+  explain: The first warning could be about teasing Jo after a defeat. The second tells you to watch your own behaviour
+    when you feel low.
+  examples:
+    - text: Don’t [kick Jo when she’s down].
+      from: entry
+  contrasts:
+    - text: Don’t [kick Jo when you’re down].
+      from: entry
+  activity: Change Jo to the whole team. Which pronoun goes after <i>when</i> now?
+child:
+  hook: Who had a bad day?
+  explain: Jo already feels bad. Don’t make things worse for her.
+  examples:
+    - text: Don’t [kick Jo when she’s down].
+      from: entry
+  play: Change Jo to the whole team. Which pronoun goes after <i>when</i> now?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

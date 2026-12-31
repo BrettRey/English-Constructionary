@@ -1,0 +1,39 @@
+id: at-any-rate-qualification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What can we still say?
+  summary: Picks out a point the speaker is prepared to maintain despite uncertainty or distraction.
+  body: After a broad claim, the speaker can retreat to safer ground with <i>not yet, at any rate</i>. At the
+    beginning of a sentence the same expression can bring the discussion back to a point that still stands.
+  examples:
+    - text: Nobody heard it. Nobody here, [at any rate].
+      from: constructed
+    - text: '[At this rate], everybody will hear it by noon.'
+      from: constructed
+      note: The prediction relies on a continuing trend. The first speaker narrows a claim.
+teacher:
+  summary: Picks out a point the speaker is prepared to maintain despite uncertainty or distraction.
+  explain: Supplementary <i>at any rate</i> before, inside or after a claim. <i>At this rate</i> projects a trend
+    forward.
+  examples:
+    - text: Nobody heard it. Nobody here, [at any rate].
+      from: constructed
+  contrasts:
+    - text: '[At this rate], everybody will hear it by noon.'
+      from: constructed
+      note: The prediction relies on a continuing trend. The first speaker narrows a claim.
+  activity: Make a broad statement and add a safer version about your own experience.
+child:
+  hook: Can I speak for everyone?
+  explain: I know what I liked. I may have to ask the others.
+  examples:
+    - text: Everyone liked the cake. I did, [at any rate].
+      from: constructed
+  play: Make a claim about your friends and narrow it to yourself.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

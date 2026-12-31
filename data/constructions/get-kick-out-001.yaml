@@ -1,0 +1,43 @@
+id: get-kick-out-001
+name: Enjoyment with <i>get a kick</i> or <i>a charge out of</i>
+pattern: VP[get a (modifier) kick / charge out of + NP or gerund-participial clause]
+type: mixed
+meanings:
+  '1':
+    definition: Attributes pleasure or excitement to the subject and names its source.
+    details: The source can be a person or an activity. Substituting <i>rise</i> can reverse the direction of the
+      reaction, with the person after <i>of</i> being provoked.
+    examples:
+      - form: My sisters seemed to [get a good kick out of it].
+        note: The sisters enjoy the experience.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/CaseCullen.txt
+            relation: attests
+            bears-on: attestation
+      - form: i [get a charge out of uh Texas highway]
+        note: A speaker describes reading pleasure, with a hesitation before the source.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2024-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [get a kick out of my brother].
+        note: Constructed illustration.
+      - form: I [get a rise out of my brother].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: catch-genitive-fancy-001
+    relationship: related-to
+    notes: Here the person who enjoys something is the subject.
+kind:
+  provisional: true
+  projection:
+    target: A new hobby after <i>out of</i> should permit the subject to be understood as enjoying it.
+    evidence: The sisters enjoy the experience. A speaker describes reading pleasure, with a hesitation before the
+      source. The range of substitutions beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

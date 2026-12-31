@@ -1,0 +1,42 @@
+id: throw-to-wind-001
+name: Disregard with <i>throw something to the wind</i>
+pattern: VP[throw + NP + to the wind]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a person as deliberately disregarding something that could guide or restrain them.
+    details: <i>Caution</i> gives the familiar reading. The object can also name experience or knowledge that the
+      person sets aside. A change to <i>the wolves</i> can instead present an exposed victim.
+    examples:
+      - form: '[Throwing caution to the wind]'
+        note: The object names restraint.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_55913.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[throw all my experience to the wind]'
+        note: The speaker substitutes experience.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/30/sw3014-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [threw caution to the wind] and entered the race.
+        note: Constructed illustration.
+      - form: We [threw confetti into the wind] after the race.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: caused-motion-001
+    relationship: related-to
+    notes: A destination phrase occurs even when what is discarded is abstract.
+kind:
+  provisional: true
+  projection:
+    target: Another source of restraint such as prudence should permit the disregard interpretation.
+    evidence: The object names restraint. The speaker substitutes experience.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

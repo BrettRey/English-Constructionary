@@ -1,0 +1,43 @@
+id: opposition-against-001
+name: Opposition with <i>campaign</i> or <i>fight against</i>
+pattern: <i>Campaign</i> or <i>fight</i> + <i>against</i> + NP identifying a target of opposition.
+type: mixed
+meanings:
+  '1':
+    definition: Names the person, policy or practice someone actively opposes.
+    details: Changing <i>against</i> to <i>for</i> can reverse the position taken while leaving the proposal unchanged.
+      A campaign can oppose an idea without confronting anyone physically.
+    examples:
+      - form: '[campaigned against the commitment of ground troops to Kosovo]'
+        note: The campaign opposed a proposed action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_29870.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[fighting against his country''s diplomacy]'
+        note: The resistance concerns a policy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1747.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [campaigned against the closure].
+        note: Constructed illustration.
+      - form: We campaigned for the closure.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: vote-for-against-001
+    relationship: related-to
+    notes: Someone can campaign against a proposal without having a vote on it.
+kind:
+  provisional: true
+  projection:
+    target: Changing <i>against</i> to <i>for</i> can reverse the position taken while leaving the proposal unchanged.
+    evidence: The OANC excerpts illustrate the frame. The campaign opposed a proposed action. The resistance concerns
+      a policy. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

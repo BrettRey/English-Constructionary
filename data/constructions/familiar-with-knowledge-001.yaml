@@ -1,0 +1,46 @@
+id: familiar-with-knowledge-001
+name: The knower in <i>familiar with</i>
+pattern: Experiencer + <i>be</i> / <i>become</i> + <i>(un)familiar with</i> + NP
+type: mixed
+meanings:
+  '1':
+    definition: The subject has or lacks acquaintance with the thing named after <i>with</i>.
+    details: In <i>Jo is familiar with the tune</i>, Jo knows the tune. In <i>the tune is familiar to Jo</i>, the
+      tune prompts recognition. The extent of knowledge may differ across these descriptions.
+    examples:
+      - form: Auditors should become [familiar with the standard format for an RFP].
+        note: A procedure can be learned.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/im814.txt
+            relation: attests
+            bears-on: attestation
+      - form: Apparently Carlson is [unfamiliar with the old saying about apples and oranges].
+        note: The negative adjective denies acquaintance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3881.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee is familiar with this tune.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: aware-how-degree-001
+    relationship: related-to
+    notes: Awareness of a particular extent can be more specific than familiarity with the topic.
+kind:
+  provisional: true
+  projection:
+    target: Test knowledge of a procedure alongside recognition of a saying. Neither use requires expertise.
+    evidence: A procedure can be learned. The negative adjective denies acquaintance.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-familiar
+    locator: ADJ with n / The 'familiar' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

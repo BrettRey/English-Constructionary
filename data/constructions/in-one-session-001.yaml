@@ -1,0 +1,53 @@
+id: in-one-session-001
+name: Completing a task with <i>in one go</i> or <i>in one sitting</i>
+pattern: Activity or accomplishment + <i>in one go</i> or <i>in one sitting</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Groups the work or consumption into a single occasion.
+    details: A sitting can last hours. A go can be a single operation, such as downloading several files together.
+      The phrase counts occasions while the object can tell us how much was accomplished. Compare <i>on the first
+      go</i>, which counts attempts. After several failed attempts, you could still finish the task in one go.
+    examples:
+      - form: download the full weekly text of Slate [in one go]
+        note: One operation covers a collection.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_27741.txt
+            relation: attests
+            bears-on: attestation
+      - form: eating several scoops [in one sitting]
+        note: Several portions belong to one occasion.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cuba-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: entire bodies of work [in one go]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21996.txt
+            relation: attests
+            bears-on: attestation
+      - form: I read the book [in one sitting].
+        note: Constructed illustration.
+      - form: I read the book [in one go].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: in-duration-completion-001
+    relationship: related-to
+    notes: An expression like <i>in an hour</i> measures elapsed time.
+  - id: time-away-001
+    relationship: related-to
+    notes: Compare describing a stretch spent on an activity with presenting the task as one unit.
+kind:
+  provisional: true
+  projection:
+    target: The range of units that count a whole occasion.
+    evidence: The examples support reading the activity as a unit. They leave open how long a break would make two
+      occasions.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

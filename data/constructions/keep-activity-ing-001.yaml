@@ -1,0 +1,43 @@
+id: keep-activity-ing-001
+name: Continuing or repeating with <i>keep doing</i>
+pattern: <i>keep</i> + gerund-participial clause sharing the understood participant with the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an activity as continuing or an event as recurring.
+    details: <i>The bell kept ringing</i> can describe one prolonged noise or a series of rings. <i>Jo kept dropping
+      the key</i> favours separate drops. World knowledge about the event helps distinguish the readings.
+    examples:
+      - form: Let's [keep talking about money and risk]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3326.txt
+            relation: attests
+            bears-on: attestation
+      - form: Fortunately, we [keep getting distracted].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2677.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: stop-activity-ing-001
+    relationship: related-to
+    notes: The activity after <i>stop</i> ends. After <i>keep</i> it persists or recurs.
+grounds:
+  - source: cobuild-s0-v-ing
+    locator: V -ing pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: A continuation such as <i>every few minutes</i> can favour repetition even with a verb that also permits
+      a continuous reading.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

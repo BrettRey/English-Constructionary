@@ -1,0 +1,39 @@
+id: on-terms-relationship-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Are they friends again?
+  summary: Characterizes how well two parties get along or whether they communicate.
+  body: A plural subject can supply both parties. With one party as subject, <i>with</i> can introduce the other.
+    People who are back on speaking terms may still have serious disagreements.
+  examples:
+    - text: Jo is [on good terms with Sam].
+      from: constructed
+    - text: Jo and Sam are back on speaking terms.
+      from: constructed
+      note: The second sentence suggests communication has resumed. Friendship remains open.
+teacher:
+  summary: Characterizes how well two parties get along or whether they communicate.
+  explain: <i>On</i> + modifier + <i>terms</i>, describing a relationship, optionally followed by <i>with</i>
+    + NP. <i>In terms of</i> introduces a respect in which to judge something.
+  examples:
+    - text: Jo is [on good terms with Sam].
+      from: constructed
+  contrasts:
+    - text: Jo and Sam are back on speaking terms.
+      from: constructed
+      note: The second sentence suggests communication has resumed. Friendship remains open.
+  activity: Express each relation once with a paired subject and once with <i>with</i>.
+child:
+  hook: Is the quarrel over?
+  explain: They are talking again, even if they still disagree.
+  examples:
+    - text: The twins are [on speaking terms] again.
+      from: constructed
+  play: Imagine the first thing one twin says.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

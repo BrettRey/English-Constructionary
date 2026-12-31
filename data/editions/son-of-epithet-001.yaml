@@ -1,0 +1,30 @@
+id: son-of-epithet-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who got the ticket?
+  summary: Expresses an attitude to a person, ranging from abuse to teasing familiarity.
+  body: The speaker may be amused or envious. The description gives away more about the speaker’s feelings than
+    about the lucky winner’s family.
+  examples:
+    - text: That lucky [son of a gun] got the last ticket.
+      from: entry
+    - text: The son of a neighbour got the last ticket.
+      from: constructed
+teacher:
+  summary: Expresses an attitude to a person, ranging from abuse to teasing familiarity.
+  explain: In the ticket example, <i>son of a gun</i> can be teasing. The literal contrast tells us about parentage. The related expression <i>son of a bitch</i> is vulgar and can be deeply insulting.
+  examples:
+    - text: That lucky [son of a gun] got the last ticket.
+      from: entry
+  contrasts:
+    - text: The son of a neighbour got the last ticket.
+      from: constructed
+  activity: Compare a joking description among friends with a hostile form of address in a novel. Keep the discussion
+    in reported speech.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

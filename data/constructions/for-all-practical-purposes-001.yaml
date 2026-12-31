@@ -1,0 +1,43 @@
+id: for-all-practical-purposes-001
+name: Effective equivalence with <i>for all practical purposes</i>
+pattern: <i>For all practical purposes</i> accompanying a description or classification.
+type: mixed
+meanings:
+  '1':
+    definition: Treats a description as accurate enough for what matters in practice.
+    details: A road can be open by law yet impassable to ordinary traffic. Calling it closed for all practical
+      purposes acknowledges that a technical distinction might survive while making clear what travellers can
+      expect.
+    examples:
+      - form: there was still [for all practical purposes] one network
+        note: A practical count allows complications.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3063.txt
+            relation: attests
+            bears-on: attestation
+      - form: even burglary was [for all practical purposes] decriminalized
+        note: The claim concerns enforcement in practice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3728.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[For all practical purposes], the road is closed.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-a-way-qualification-001
+    relationship: related-to
+    notes: <i>In a way</i> can restrict a claim to just one respect. The practical qualification sets aside distinctions
+      deemed irrelevant.
+kind:
+  provisional: true
+  projection:
+    target: The range of descriptions compatible with effective equivalence.
+    evidence: Both quantity and legal status occur. Similar-sounding substitutions for <i>practical</i> lack support
+      in the sample.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

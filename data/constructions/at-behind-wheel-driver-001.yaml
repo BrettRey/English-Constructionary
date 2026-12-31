@@ -1,0 +1,39 @@
+id: at-behind-wheel-driver-001
+name: Driving with <i>at/behind the wheel</i>
+pattern: Person + predicative or supplementary <i>at/behind the wheel</i>, optionally <i>of</i> + vehicle NP.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person in the driver’s position or in control of a vehicle.
+    details: The wheel is understood as the steering wheel. The phrase can assign responsibility for a journey
+      even when the vehicle is stationary. A location behind a rear wheel has a different interpretation.
+    examples:
+      - form: '[behind the wheel] of a car'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2736-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: if i'd been [at the wheel]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/48/sw4890-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: With Jo [behind the wheel], we set off.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: Compare the association between an ordinary definite NP and a familiar activity.
+kind:
+  provisional: true
+  projection:
+    target: Switching to <i>at</i> can preserve the driver reading despite the different spatial relations.
+    evidence: Compare the constructed illustration with <i>With a stone behind the wheel, the cart stayed put.</i>
+      A location behind a rear wheel has a different interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

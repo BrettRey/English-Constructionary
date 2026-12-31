@@ -1,0 +1,42 @@
+id: confuse-object-with-001
+name: Mistaken Identification with <i>confuse X with Y</i>
+pattern: VP[confuse + NP identifying one item + with-PP identifying another]
+type: mixed
+meanings:
+  '1':
+    definition: Reports a failure to keep two people, things or ideas distinct.
+    details: In <i>Jo confused Lee with Sam</i>, Jo makes the mistake. In <i>Jo confused Lee with a riddle</i>,
+      Lee is puzzled and the riddle supplies the means. The same word order supports both readings.
+    examples:
+      - form: the French don't [confuse bourgeois morality with public morality]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1776.txt
+            relation: attests
+            bears-on: attestation
+      - form: no one has ever [confused me with Charles Bronson].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2023.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [confused Lee with Sam].
+        note: Constructed illustration.
+      - form: Jo confused Lee with a riddle.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: An instrument helps cause puzzlement. The second item in a mix-up is a potential mistaken identity.
+kind:
+  provisional: true
+  projection:
+    target: The object can remain entirely unaware of a mistake. An instrumental reading instead presents the
+      object referent as experiencing confusion.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,45 @@
+id: bet-farm-confidence-001
+name: Confidence with <i>bet the farm, house</i> or <i>ranch</i>
+pattern: <i>Bet the farm/house/ranch</i> with <i>on</i> + NP or a declarative content clause specifying the prospect.
+type: mixed
+meanings:
+  '1':
+    definition: Measures confidence by willingness to risk an exceptionally valuable asset.
+    details: A speaker can endorse a prediction by offering the imagined wager. Refusing that size of wager leaves
+      room for cautious belief. A real business decision can also expose nearly everything to loss.
+    examples:
+      - form: I wouldn't [bet the farm on that],
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32420.txt
+            relation: attests
+            bears-on: attestation
+      - form: I'd [bet the ranch that Forbes didn't write that himself].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4111.txt
+            relation: attests
+            bears-on: attestation
+      - form: you should [bet the house on it]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2620.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’d [bet the farm on a win].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: stakes-on-the-line-001
+    relationship: related-to
+    notes: The hypothetical stake can serve as a measure of certainty.
+kind:
+  provisional: true
+  projection:
+    target: Declining the imagined stake need not commit a speaker to the opposite prediction.
+    evidence: Compare the constructed illustration with <i>I wouldn’t bet the farm on a win.</i> A real business
+      decision can also expose nearly everything to loss.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

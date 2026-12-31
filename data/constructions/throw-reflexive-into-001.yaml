@@ -1,0 +1,42 @@
+id: throw-reflexive-into-001
+name: Commitment with <i>throw oneself into</i>
+pattern: VP[throw + reflexive NP + into + NP]
+type: mixed
+meanings:
+  '1':
+    definition: Describes entering an activity with great energy and commitment.
+    details: The reflexive object tracks the subject. A project or pursuit occupies the position that a physical
+      destination can take in a movement description.
+    examples:
+      - form: '[throwing themselves into foreign affairs]'
+        note: A field of activity follows <i>into</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1711.txt
+            relation: attests
+            bears-on: attestation
+      - form: the father [threw himself into public service]
+        note: The subject and reflexive identify the same participant.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31470.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [threw ourselves into the rescue effort].
+        note: Constructed illustration.
+      - form: We [threw ourselves into the pool].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: caused-motion-001
+    relationship: related-to
+    notes: With a physical destination the same wording can describe movement.
+kind:
+  provisional: true
+  projection:
+    target: A new undertaking after <i>into</i> should favour the commitment reading even for a seated participant.
+    evidence: A field of activity follows <i>into</i>. The subject and reflexive identify the same participant.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

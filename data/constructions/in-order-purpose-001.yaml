@@ -1,0 +1,52 @@
+id: in-order-purpose-001
+name: Marking a goal with <i>in order to</i>, <i>in order for</i> or <i>in order that</i>
+pattern: <i>In order</i> + a <i>to</i>-infinitival clause, optionally with <i>for</i> and an overt subject, or
+  <i>that</i> + finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Marks the following situation as a goal that motivates an action.
+    details: In <i>We moved in order to see</i>, we want the view. Add <i>for Jo</i> before <i>to see</i> and
+      Jo gets the intended view. A finite version can include a modal, as in <i>in order that Jo could see</i>.
+      None guarantees success.
+    examples:
+      - form: tasks that Finch must accomplish [in order for] the love-fest to take place.
+        note: The infinitive has an overt subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_931.txt
+            relation: attests
+            bears-on: attestation
+      - form: have been recited [in order to] appease you
+        note: The intended effect motivates the recitation.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: put him in a radically different environment, [in order that] the innate superiority of his breed
+          may be demonstrated.
+        note: The goal is presented in a finite clause with a modal.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31081.txt
+            relation: attests
+            bears-on: attestation
+      - form: We moved [in order for Jo to see the stage].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: infinitival-purpose-adjunct-001
+    relationship: related-to
+    notes: A bare purpose adjunct can leave the goal less explicitly signalled. Compare <i>I opened the door to
+      find a queue</i> on its discovery reading.
+kind:
+  provisional: true
+  projection:
+    target: Which clause types mark goals after <i>in order</i>.
+    evidence: The examples illustrate alternative ways of identifying the intended participant. They do not establish
+      free interchangeability or decide the internal structure of <i>in order</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

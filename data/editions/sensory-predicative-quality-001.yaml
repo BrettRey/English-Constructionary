@@ -1,0 +1,40 @@
+id: sensory-predicative-quality-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The soup tastes sweet
+  summary: The soup can come first even though someone else does the tasting.
+  body: The soup has the sweet taste. In the second sentence the cook tries the soup. We still don’t know what the
+    cook thinks of the soup.
+  examples:
+    - text: The soup [tastes sweet].
+      from: constructed
+    - text: The cook tastes the soup.
+      from: constructed
+teacher:
+  summary: The soup can come first even though someone else does the tasting.
+  explain: Identify the role of the subject in each sentence. The adjective describes a quality of the soup.
+  examples:
+    - text: The soup [tastes sweet].
+      from: constructed
+  contrasts:
+    - text: The cook tastes the soup.
+      from: constructed
+  activity: Try the same contrast with a flower and <i>smell</i>.
+child:
+  hook: Can soup taste anything?
+  explain: The soup has the sweet taste. In the second sentence the cook tries the soup. We still don’t know what
+    the cook thinks of the soup.
+  examples:
+    - text: The soup [tastes sweet].
+      from: constructed
+    - text: The cook tastes the soup.
+      from: constructed
+  play: Pretend to try some soup. Tell a friend what you do and then how the soup tastes.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

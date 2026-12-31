@@ -1,0 +1,42 @@
+id: get-act-together-001
+name: Organization with <i>get one’s act together</i>
+pattern: VP[get + subject-linked genitive + act + together]
+type: mixed
+meanings:
+  '1':
+    definition: Describes reaching a level of organization that allows effective action.
+    details: A person or institution can be the subject. The genitive tracks that subject and <i>act</i> stays singular
+      even for a group tackling many tasks.
+    examples:
+      - form: Motorola [gets its act together]
+        note: A company occupies the subject position.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3658.txt
+            relation: attests
+            bears-on: attestation
+      - form: They say we need to [get our act together].
+        note: A group shares a singular <i>act</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56021.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [got our act together] and opened on time.
+        note: Constructed illustration.
+      - form: We [got our tools together] and opened on time.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The endpoint involves how well the subject functions, even though <i>act</i> occupies the object position.
+kind:
+  provisional: true
+  projection:
+    target: With several people acting jointly, expect <i>their act</i> to retain the singular noun.
+    evidence: A company occupies the subject position. A group shares a singular <i>act</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

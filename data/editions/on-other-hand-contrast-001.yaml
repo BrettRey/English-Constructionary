@@ -1,0 +1,39 @@
+id: on-other-hand-contrast-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Do I need both hands?
+  summary: Invites the listener to weigh two sides of a comparison or decision.
+  body: The first side may already be obvious. The second marker can then appear alone. Neither side has to win,
+    and the two claims can both be true.
+  examples:
+    - text: The rent is low. [On the other hand], the commute is long.
+      from: constructed
+    - text: '[On the one hand], it’s cheap. [On the other], it’s far away.'
+      from: constructed
+      note: Explicit pairing allows the shorter second phrase.
+teacher:
+  summary: Invites the listener to weigh two sides of a comparison or decision.
+  explain: Optional <i>on the one hand</i> with one consideration, then <i>on the other hand</i> or paired <i>on
+    the other</i> with a contrasting one. <i>That said</i> acknowledges a previous point before qualifying it.
+  examples:
+    - text: The rent is low. [On the other hand], the commute is long.
+      from: constructed
+  contrasts:
+    - text: '[On the one hand], it’s cheap. [On the other], it’s far away.'
+      from: constructed
+      note: Explicit pairing allows the shorter second phrase.
+  activity: List two true things about a choice. Try both versions without deciding which matters more.
+child:
+  hook: Should we go?
+  explain: You have a reason to stay and a reason to go.
+  examples:
+    - text: The park is far away. [On the other hand], it has swings.
+      from: constructed
+  play: Give two sides of a choice about lunch.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

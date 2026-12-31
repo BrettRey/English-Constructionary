@@ -1,0 +1,64 @@
+id: warn-action-quotation-001
+name: Reporting a warning with <i>to</i> or quoting the warning
+pattern: warn + addressee NP + to-infinitival, optionally negative, or warn + quoted words
+type: mixed
+meanings:
+  '1':
+    definition: Presents a warning by naming the action recommended to someone or by giving the words used.
+    details: The infinitival can identify a precaution or an action to avoid. A quotation can do that too,
+      but it can also present a danger or consequence and leave the precaution unstated. The addressee can
+      be named outside the quotation.
+    examples:
+      - form: my mom had always [warned us to be very careful about what we put on paper]
+        note: The precaution is explicit.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/GregoryAvis.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[warned Americans not to travel to Indonesia]'
+        note: The negative infinitival gives the action to avoid.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/4/Article247_585.txt
+            relation: attests
+            bears-on: attestation
+      - form: President Clinton [warned, "I will not allow a risky plan to become law."]
+        note: The quotation is a declaration. The reporter does not give a separate direction to an addressee.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32209.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam [warned Jo to stay off the ice].
+        note: Constructed illustration.
+      - form: Sam [warned, “The ice is thin.”]
+        note: Constructed comparison.
+relatedConstructions:
+  - id: warning-addressee-alternation-001
+    relationship: related-to
+    notes: Compare warning someone against an action. A positive precaution can be expressed directly with
+      to.
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: The wording quoted need not be an imperative.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: The person warned supplies the understood subject in the infinitival example.
+grounds:
+  - source: cobuild-f12-warn
+    locator: V n to-inf; V with quote, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A quoted warning can leave the recommended response for the listener to infer. A directive report
+      with a to-infinitival specifies the action or restraint.
+    evidence: COBUILD pairs these patterns. The OANC quotation has declarative form. The constructed examples
+      illustrate a possible inference from a danger to a precaution, not a necessary equivalence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

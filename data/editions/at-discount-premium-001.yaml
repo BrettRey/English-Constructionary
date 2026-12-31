@@ -1,0 +1,39 @@
+id: at-discount-premium-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: More or less than the ticket says?
+  summary: Places a transaction price below or above an understood reference price.
+  body: The benchmark might be a ticket’s face value or the usual shop price. The difference can be specified,
+    as in <i>at a discount of ten per cent</i>. Space being at a premium can instead signal scarcity.
+  examples:
+    - text: We sold tickets [at a discount].
+      from: constructed
+    - text: We sold tickets [at a premium].
+      from: constructed
+      note: The benchmark stays fixed while the direction changes.
+teacher:
+  summary: Places a transaction price below or above an understood reference price.
+  explain: Transaction expression + <i>at a discount</i> or <i>at a premium</i>. A change measured with <i>by</i>
+    need not compare a sale with a benchmark.
+  examples:
+    - text: We sold tickets [at a discount].
+      from: constructed
+  contrasts:
+    - text: We sold tickets [at a premium].
+      from: constructed
+      note: The benchmark stays fixed while the direction changes.
+  activity: Write a face value and two sale prices. Have a partner match them to the phrases.
+child:
+  hook: Did we pay the whole price?
+  explain: The tag said ten dollars. We only paid eight.
+  examples:
+    - text: We bought the kite [at a discount].
+      from: constructed
+  play: Make up a new tag and a lower price.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

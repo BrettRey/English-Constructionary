@@ -1,0 +1,42 @@
+id: model-object-on-example-001
+name: Imitation with <i>model X on Y</i>
+pattern: VP[model + new design or practice NP + on-PP identifying example]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an example that guides the creation of something else.
+    details: In <i>Jo modelled the game on chess</i>, chess provides the example. The new game may borrow a board
+      or a rule without reproducing all of chess. The phrase does not identify the shared features.
+    examples:
+      - form: '[modeling it on Gandhi''s and King''s nonviolent campaigns]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1087.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[model the colony on Singapore]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1178.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [modelled the game on chess].
+        note: Constructed illustration.
+      - form: Jo compared the game with chess.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: base-work-on-001
+    relationship: related-to
+    notes: Evidence can support an argument without serving as a model to imitate.
+kind:
+  provisional: true
+  projection:
+    target: The example is available as a guide to the new design. A difference between the two is compatible
+      with the imitation reading.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

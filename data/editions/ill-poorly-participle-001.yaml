@@ -1,0 +1,36 @@
+id: ill-poorly-participle-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Ready for snow?
+  summary: The team had done too little or the wrong kind of preparation.
+  body: They might have packed for rain and left the warm boots at home.
+  examples:
+    - text: Our team was [ill-prepared] for snow.
+      from: entry
+    - text: Our team was well prepared for rain.
+      from: constructed
+teacher:
+  summary: The team had done too little or the wrong kind of preparation.
+  explain: Ask whether both statements can be true together.
+  examples:
+    - text: Our team was [ill-prepared] for snow.
+      from: entry
+  contrasts:
+    - text: Our team was well prepared for rain.
+      from: constructed
+      note: The standard changes with the weather.
+  activity: Keep the weather fixed and change just the assessment.
+child:
+  hook: Did they bring their snow boots?
+  explain: They were hardly ready for snow. Maybe they only had sandals.
+  examples:
+    - text: Our team was [ill-prepared] for snow.
+      from: entry
+  play: Pack a bag for a team going somewhere cold.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

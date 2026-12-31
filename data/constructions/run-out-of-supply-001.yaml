@@ -1,0 +1,43 @@
+id: run-out-of-supply-001
+name: An exhausted supply with <i>run out of</i>
+pattern: <i>Run out of</i> + NP giving a resource that is no longer available to the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Reports that someone or something has no more of a resource left for the purpose at hand.
+    details: The supply can be fuel, time or space. In the supply reading the subject need not move. A place after
+      <i>out of</i> can instead give the starting point of a run.
+    examples:
+      - form: his balloon [ran out of fuel] over Russia
+        note: The balloon can no longer draw on its fuel supply.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1847.txt
+            relation: attests
+            bears-on: attestation
+      - form: I've [run out of space]
+        note: The writer has no room left for further material.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3750.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [ran out of room] on the page.
+        note: Constructed illustration.
+      - form: We ran out of the room.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: Running out of a building involves a place of departure. Running out of fuel involves a depleted supply.
+kind:
+  provisional: true
+  projection:
+    target: The supply can be fuel, time or space.
+    evidence: The OANC excerpts illustrate the frame. The balloon can no longer draw on its fuel supply. The writer
+      has no room left for further material. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

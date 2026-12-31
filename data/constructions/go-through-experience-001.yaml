@@ -1,0 +1,43 @@
+id: go-through-experience-001
+name: An experience with <i>go through</i>
+pattern: <i>Go through</i> + NP identifying a process, event or period experienced by the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a person or group as undergoing something over time.
+    details: The event may be difficult, but the wording can also describe a routine process. Compare going through
+      a tunnel, where the NP identifies a path, or going through a file, where it can identify material examined.
+    examples:
+      - form: Clark [went through a severe-sounding depression].
+        note: The experience is a period of distress.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3885.txt
+            relation: attests
+            bears-on: attestation
+      - form: who have [gone through the initiation]
+        note: An initiation is a process someone undergoes.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [went through a difficult winter].
+        note: Constructed illustration.
+      - form: We went through a tunnel.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: path-complement-001
+    relationship: related-to
+    notes: A tunnel supplies a physical route. A difficult period supplies an experience.
+kind:
+  provisional: true
+  projection:
+    target: The event may be difficult, but the wording can also describe a routine process.
+    evidence: The OANC excerpts illustrate the frame. The experience is a period of distress. An initiation is a
+      process someone undergoes. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

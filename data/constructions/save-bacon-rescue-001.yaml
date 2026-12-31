@@ -1,0 +1,43 @@
+id: save-bacon-rescue-001
+name: Rescue with <i>save someone’s bacon</i> or <i>save someone’s skin</i>
+pattern: VP[save + genitive NP + bacon / skin]
+type: mixed
+meanings:
+  '1':
+    definition: Credits someone or something with getting a person out of serious difficulty.
+    details: The genitive identifies the beneficiary and can refer back to the subject. <i>Skin</i> can suggest
+      danger to life, but everyday predicaments also license rescue language.
+    examples:
+      - form: you [saved my bacon]
+        note: The speaker credits the addressee.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/26/ArticleIP_1448.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[save his skin and their skin at the same time]'
+        note: Two genitives distinguish beneficiaries.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_25666.txt
+            relation: attests
+            bears-on: attestation
+      - form: Your spare key [saved my bacon].
+        note: Constructed illustration.
+      - form: Your spare key [saved me a long walk].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: take-fall-blame-001
+    relationship: related-to
+    notes: Taking the blame can be a way of saving another person’s skin.
+kind:
+  provisional: true
+  projection:
+    target: A fresh warning about a missed deadline should allow a helper to save someone’s bacon without danger
+      to life.
+    evidence: The speaker credits the addressee. Two genitives distinguish beneficiaries.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

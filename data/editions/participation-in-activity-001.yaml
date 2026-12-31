@@ -1,0 +1,38 @@
+id: participation-in-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Participated in a race
+  summary: Were we runners or spectators?
+  body: The first <i>in</i> in the first sentence introduces what we took part in. The second gives the place. Someone
+    could be in Leeds for the race and only watch.
+  examples:
+    - text: We [participated in a race] in Leeds.
+      from: entry
+    - text: We watched a race in Leeds.
+      from: entry
+teacher:
+  summary: Were we runners or spectators?
+  explain: The activity and its location can both follow <i>in</i>. A place alone does not establish which activity
+    the subject took part in.
+  examples:
+    - text: We [participated in a race] in Leeds.
+      from: entry
+  contrasts:
+    - text: We watched a race in Leeds.
+      from: entry
+  activity: Ask learners to turn each <i>in</i> phrase into an answer. Which question asks where? Which asks what
+    they took part in?
+child:
+  hook: Were we runners or spectators?
+  explain: We were in the race. Other people came to cheer us on.
+  examples:
+    - text: We [participated in a race] in Leeds.
+      from: entry
+  play: Name a game you play and the place you play it. Can you use <i>in</i> twice?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

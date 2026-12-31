@@ -1,0 +1,42 @@
+id: get-foot-in-door-001
+name: Initial access with <i>get one’s foot in the door</i>
+pattern: VP[get + subject-linked genitive + foot in the door (at + NP)]
+type: mixed
+meanings:
+  '1':
+    definition: Describes securing an initial opportunity in a field or organization.
+    details: The opening can be small and temporary. An <i>at</i> phrase can identify the institution. Becoming
+      established there is a separate achievement.
+    examples:
+      - form: '[get your foot in the door at the various companies]'
+        note: The companies are prospective employers.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2443-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[gotten your foot in the door] for several years substituting'
+        note: Substitute work gives an initial opening.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2872-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [got my foot in the door] at the paper.
+        note: Constructed illustration.
+      - form: I [got a permanent job] at the paper.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: set-stage-for-001
+    relationship: related-to
+    notes: Setting the stage creates conditions. Getting a foot in the door secures some access.
+kind:
+  provisional: true
+  projection:
+    target: A new profession should allow a first temporary role to count as getting a foot in the door.
+    evidence: The companies are prospective employers. Substitute work gives an initial opening.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

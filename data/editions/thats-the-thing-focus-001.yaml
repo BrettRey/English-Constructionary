@@ -1,0 +1,37 @@
+id: thats-the-thing-focus-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: That’s exactly the problem
+  summary: Picks out a point already raised as central to the issue.
+  body: One person asks about the key. The other agrees that the question matters, even without an answer.
+  examples:
+    - text: “But who has the key?” “[That’s the thing.] Nobody knows.”
+      from: entry
+    - text: That’s the thing I found under the door.
+      from: constructed
+teacher:
+  summary: Picks out a point already raised as central to the issue.
+  explain: The speaker can repeat the point for emphasis or add a reservation. Compare a longer NP with a relative
+    clause identifying a particular object.
+  examples:
+    - text: “But who has the key?” “[That’s the thing.] Nobody knows.”
+      from: entry
+  contrasts:
+    - text: That’s the thing I found under the door.
+      from: constructed
+  activity: Give a partner a problem to restate. Respond first with <i>That’s the thing</i> and then offer a possible
+    solution.
+child:
+  hook: That’s exactly the problem
+  explain: Your friend has spotted the big problem. You can say this to agree.
+  examples:
+    - text: “But who has the key?” “[That’s the thing.] Nobody knows.”
+      from: entry
+  play: Ask about a missing key and let a friend agree.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

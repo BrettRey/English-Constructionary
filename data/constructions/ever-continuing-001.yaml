@@ -1,0 +1,45 @@
+id: ever-continuing-001
+name: Continuing change with <i>ever-growing</i>
+pattern: Adj[ever + gerund-participle expressing change]
+type: morphological
+meanings:
+  '1':
+    definition: Presents change as continuing over the period in view.
+    details: An <i>ever-growing crowd</i> keeps getting bigger. An <i>ever-changing crowd</i> might stay exactly the
+      same size while people come and go. The type of change comes from the verb.
+    examples:
+      - form: '[ever-growing] herds of sheep'
+        note: The herds keep growing.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryLakeDistrict.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[ever-changing] society'
+        note: No particular direction of change is specified.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/105CWL061.txt
+            relation: attests
+            bears-on: attestation
+      - form: We joined an [ever-growing] queue.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: gerund-participle-compound-adjective-001
+    relationship: related-to
+    notes: The first element here marks continuation. A noun in <i>winter-flowering</i> specifies the season.
+  - id: adjective-001
+    relationship: related-to
+    notes: The resulting expression can describe a referent as a modifier in a nominal.
+kind:
+  provisional: true
+  projection:
+    target: Replacing <i>growing</i> with <i>changing</i> can preserve continuation while removing the implication
+      of increase.
+    evidence: The two extracts contrast growth with change in general. No claim about uninterrupted change at every
+      instant is intended.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

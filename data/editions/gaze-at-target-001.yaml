@@ -1,0 +1,38 @@
+id: gaze-at-target-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Stared at the page
+  summary: Can you stare at a mistake and miss it?
+  body: Your eyes can be on the right line while your thoughts are somewhere else. Spotting the mistake means you
+    noticed it.
+  examples:
+    - text: I [stared at the page].
+      from: entry
+    - text: I spotted the mistake.
+      from: entry
+teacher:
+  summary: Can you stare at a mistake and miss it?
+  explain: Looking at a page does not guarantee noticing a mistake on it. The verb can specify the manner of looking
+    while the PP fixes the target.
+  examples:
+    - text: I [stared at the page].
+      from: entry
+  contrasts:
+    - text: I spotted the mistake.
+      from: entry
+  activity: Ask learners to complete <i>I looked at the map but failed to see…</i> and explain why the two parts
+    can both be true.
+child:
+  hook: Can you stare at a mistake and miss it?
+  explain: Your eyes were on the page. You might have been thinking about lunch.
+  examples:
+    - text: I [stared at the page].
+      from: entry
+  play: Look at a picture for two seconds. Cover it and ask a friend what you missed.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

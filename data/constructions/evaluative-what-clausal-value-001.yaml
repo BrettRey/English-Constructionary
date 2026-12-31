@@ -1,0 +1,62 @@
+id: evaluative-what-clausal-value-001
+name: An assessment followed by its explanation in <i>what’s hard is…</i>
+pattern: What + be + evaluative AdjP, followed by specifying be + clause
+type: mixed
+meanings:
+  '1':
+    definition: Gives an assessment first and then identifies the activity, issue or fact being assessed.
+    details: In <i>What’s hard is picking a date</i>, the first part invites us to look for a difficulty. The second
+      names the difficult activity. A clause beginning with <i>how</i> can instead draw attention to a degree, as
+      in <i>What’s odd is how quiet it is</i>. The two occurrences of <i>be</i> serve different purposes. The first
+      attributes the property and the second identifies what has it.
+    examples:
+      - form: '[What''s hard is figuring out how best to achieve these ends]'
+        note: The difficulty lies in planning how to reach a goal.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3570.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What is wrong is surrendering control of that copy to such persons.]'
+        note: The action is judged wrong.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4385.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What is extraordinary is how scantily this is written about in the American press.]'
+        note: The small amount of coverage is striking.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4166.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What''s important is who you are today, what you''re going to do.]'
+        note: The speaker names two issues that matter.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20866.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What’s hard is picking a date.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: pseudo-cleft-001
+    relationship: related-to
+    notes: The fused relative sets up a description and the following clause supplies its value.
+  - id: evaluative-what-about-cleft-001
+    relationship: related-to
+    notes: An explicit topic can also occur inside the first part, as in <i>What’s hard about the trip is picking
+      a date</i>.
+kind:
+  provisional: true
+  projection:
+    target: An activity or an issue can be specified without <i>do</i> in the fused relative. A bare verb cannot simply
+      replace <i>picking</i> in the example.
+    evidence: The extracts include two gerund-participial clauses, a degree expression and a pair of issues. The exact
+      analysis of each wh-clause needs separate testing.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

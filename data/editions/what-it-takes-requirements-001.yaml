@@ -1,0 +1,38 @@
+id: what-it-takes-requirements-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can Jo win?
+  summary: Picks out what achieving a goal requires.
+  body: What would help Jo win? With <i>has</i>, think of qualities or resources Jo brings to the contest. With <i>does</i>, think of the steps Jo takes.
+  examples:
+    - text: Jo [has what it takes to win].
+      from: entry
+    - text: The meter takes quarters. I have what it takes.
+      from: constructed
+teacher:
+  summary: Picks out what achieving a goal requires.
+  explain: With <i>have</i> the focus falls on qualities or resources. With <i>do</i> the focus falls on necessary
+    actions. Context can supply the goal. Compare an ordinary relative in which <i>it</i> refers to a machine
+    that accepts particular coins.
+  examples:
+    - text: Jo [has what it takes to win].
+      from: entry
+  contrasts:
+    - text: The meter takes quarters. I have what it takes.
+      from: constructed
+  activity: Switch from <i>has</i> to <i>does</i>. List talents in one column and steps towards victory in another.
+child:
+  hook: Can Jo win?
+  explain: Imagine Jo in a swimming race. Swimming fast might be part of what it takes to win.
+  examples:
+    - text: Jo [has what it takes to win].
+      from: entry
+  play: Name something you have and something you do to win a race.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

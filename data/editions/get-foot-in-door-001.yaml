@@ -1,0 +1,37 @@
+id: get-foot-in-door-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How big was the chance?
+  summary: Even one small assignment can be a start.
+  body: The first reporter might have written one short review. The second has a lasting position. A first chance
+    leaves the future open.
+  examples:
+    - text: I [got my foot in the door] at the paper.
+      from: entry
+    - text: I [got a permanent job] at the paper.
+      from: entry
+teacher:
+  summary: Describes securing an initial opportunity in a field or organization.
+  explain: The first reporter might have written one short review. The second has a lasting position. A first chance
+    leaves the future open.
+  examples:
+    - text: I [got my foot in the door] at the paper.
+      from: entry
+  contrasts:
+    - text: I [got a permanent job] at the paper.
+      from: entry
+  activity: Invent a small first job at a zoo. How could it help you get your foot in the door?
+child:
+  hook: How big was the chance?
+  explain: I got my first chance to work at the newspaper.
+  examples:
+    - text: I [got my foot in the door] at the paper.
+      from: entry
+  play: Invent a small first job at a zoo. How could it help you get your foot in the door?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

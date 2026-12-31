@@ -1,0 +1,60 @@
+id: attitude-toward-001
+name: The target of an attitude with <i>toward</i> or <i>towards</i>
+pattern: Adjective of attitude + PP[<i>toward(s)</i> + NP]
+type: mixed
+meanings:
+  '1':
+    definition: The phrase directs a feeling, assessment or way of behaving towards its target.
+    details: Friendliness can show in treatment of people. Ambivalence can remain private, and hostility can be directed
+      at an idea. The preposition by itself determines neither conduct nor feeling.
+    examples:
+      - form: John and Tom become [hostile toward him].
+        note: An individual is the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36040.txt
+            relation: attests
+            bears-on: attestation
+      - form: feel [ambivalent toward it]
+        note: Mixed feeling need prompt no overt action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3465.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[friendly towards foreigners].'
+        note: A group can be the recipient of friendliness.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/IntroItaly.txt
+            relation: attests
+            bears-on: attestation
+      - form: Kim was friendly toward the new team.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: angry-with-target-001
+    relationship: related-to
+    notes: With a personal target, anger can also be expressed using <i>with</i>.
+kind:
+  provisional: true
+  projection:
+    target: Check whether actual interaction is entailed. Keep both spellings available pending a separate distributional
+      study.
+    evidence: An individual is the target. Mixed feeling need prompt no overt action. A group can be the recipient
+      of friendliness.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-hostile
+    locator: ADJ towards/toward n / The 'aggressive' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection
+  - source: cobuild-f2-mixed
+    locator: ADJ towards/toward n / The 'ambivalent' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

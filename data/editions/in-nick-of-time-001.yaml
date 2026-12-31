@@ -1,0 +1,40 @@
+id: in-nick-of-time-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the trip take a long time?
+  summary: Places an event just before delay would have spoiled a chance or caused harm.
+  body: An arrival can take hours and still be in the nick of time. What matters is the tiny interval remaining
+    when someone arrives. A following infinitive can tell us what the arrival makes possible.
+  examples:
+    - text: After six hours we arrived [in the nick of time].
+      from: constructed
+    - text: "We arrived in the blink of an eye."
+      from: constructed
+      note: The second statement makes the journey sound brief. The first gives a very narrow margin.
+teacher:
+  summary: Places an event just before delay would have spoiled a chance or caused harm.
+  explain: <i>In the nick of time</i> with an event, optionally followed by a <i>to</i>-infinitival clause. The
+    blink phrase assesses elapsed time. The nick phrase assesses time left.
+  examples:
+    - text: After six hours we arrived [in the nick of time].
+      from: constructed
+  contrasts:
+    - text: "We arrived in the blink of an eye."
+      from: constructed
+      note: The second statement makes the journey sound brief. The first gives a very narrow margin.
+  activity: Give a departure time, an arrival time and a deadline. Make the trip long and the margin short.
+child:
+  hook: Did the bus wait?
+  explain: We got there just before it left.
+  examples:
+    - text: We got there [in the nick of time] to catch the bus.
+      from: constructed
+  play: Act out arriving a little too late instead.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

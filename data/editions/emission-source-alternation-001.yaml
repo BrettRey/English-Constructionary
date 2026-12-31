@@ -1,0 +1,39 @@
+id: emission-source-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is the fountain doing anything new?
+  summary: Both sentences describe the same spray. One starts with the water and the other with the fountain.
+  body: Look for the fountain after <i>from</i> in the first sentence. It moves right to the front in the second.
+    We still have just two things to draw.
+  examples:
+    - text: '[Water spouted from the fountain].'
+      from: entry
+    - text: '[The fountain spouted water].'
+      from: entry
+  try: Add <i>into the pool</i> to both sentences. Which words tell you where the water ends up?
+teacher:
+  summary: Track the source as it moves from a preposition’s complement to subject.
+  explain: Compare <i>Lava poured from the volcano</i> and <i>The volcano poured lava down its slopes</i>. Have
+    learners point to the moving material in each.
+  examples:
+    - text: '[Water spouted from the fountain].'
+      from: entry
+  contrasts:
+    - text: '[The fountain spouted water].'
+      from: entry
+  activity: Try <i>Jo poured water from a jug</i>. Count the participants. Ask which one now occupies the subject
+    position and which still names the source.
+child:
+  hook: What came out of the fountain?
+  explain: Water shot out. You can tell the story starting with the water or with the fountain.
+  examples:
+    - text: '[Water spouted from the fountain].'
+      from: entry
+  play: Draw one fountain. Point to the water and start there. Now point to the fountain and tell it again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,38 @@
+id: get-kick-out-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who reacts?
+  summary: Your brother might make you laugh, or you might tease him.
+  body: With <i>kick</i> the pleasure is mine. With <i>rise</i> the reaction is his. The two people have kept their
+    places in the sentence.
+  examples:
+    - text: I [get a kick out of my brother].
+      from: entry
+    - text: I [get a rise out of my brother].
+      from: entry
+teacher:
+  summary: Attributes pleasure or excitement to the subject and names its source.
+  explain: With <i>kick</i> the pleasure is mine. With <i>rise</i> the reaction is his. The two people have kept their
+    places in the sentence.
+  examples:
+    - text: I [get a kick out of my brother].
+      from: entry
+  contrasts:
+    - text: I [get a rise out of my brother].
+      from: entry
+  activity: Who feels the pleasure in the first example? Who reacts in the second?
+child:
+  hook: Who reacts?
+  explain: My brother makes me laugh.
+  examples:
+    - text: I [get a kick out of my brother].
+      from: entry
+  play: Name a game that makes you laugh. Finish <i>I get a kick out of…</i> with the name of that game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

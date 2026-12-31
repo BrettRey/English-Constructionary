@@ -1,0 +1,41 @@
+id: genitive-own-emphasis-001
+name: Highlighting an association with <i>my own</i> and its relatives
+pattern: NP[genitive determiner + <i>own</i> + nominal]
+type: mixed
+meanings:
+  '1':
+    definition: The speaker draws attention to the particular association between someone or something and the referent
+      of the noun.
+    details: The contrast can concern separate provision, as with equipment, or closeness, as with family. Legal ownership
+      need play no part.
+    examples:
+      - form: British television has [its own rules].
+        note: Rules distinguish an institution.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Even [my own family] has not escaped.
+        note: Closeness gives force to the surprise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: Bring your own brush.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: of-genitive-own-001
+    relationship: related-to
+    notes: Compare the phrase after a noun in <i>a room of my own</i>.
+kind:
+  provisional: true
+  projection:
+    target: Test both personal and institutional associations. The genitive identifies whose association matters.
+    evidence: Rules distinguish an institution. Closeness gives force to the surprise.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: discovery-across-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Came across a bridge
+  summary: Did anyone cross the bridge?
+  body: In the book we found a drawing of a bridge. To get to the island we actually travelled over one.
+  examples:
+    - text: We [came across a bridge] in an old map book.
+      from: entry
+    - text: We came across a bridge to reach the island.
+      from: entry
+teacher:
+  summary: Did anyone cross the bridge?
+  explain: The discovery can be an object or an opportunity. A route after the same words instead identifies the
+    space traversed. Context can resolve an ambiguous case such as <i>came across a bridge</i>.
+  examples:
+    - text: We [came across a bridge] in an old map book.
+      from: entry
+  contrasts:
+    - text: We came across a bridge to reach the island.
+      from: entry
+  activity: Give pairs the fragment <i>came across a bridge</i>. Ask each pair to supply two endings that favour
+    different interpretations.
+child:
+  hook: Did anyone cross the bridge?
+  explain: We found a bridge on a page. We didn’t even have to leave our chairs.
+  examples:
+    - text: We [came across a bridge] in an old map book.
+      from: entry
+  play: Hide a drawing in a book. Tell someone what you came across when you opened it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,37 @@
+id: it-fun-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is it any fun?
+  summary: The words after <i>to</i> name the activity being judged.
+  body: In the first sentence we find out at the very end what gets carried. In the second, the sentence starts with
+    it.
+  examples:
+    - text: '[It’s no fun to carry a wet tent].'
+      from: constructed
+    - text: '[A wet tent] is no fun to carry.'
+      from: constructed
+teacher:
+  summary: The words after <i>to</i> name the activity being judged.
+  explain: Ask what fills the role of the thing carried in each sentence.
+  examples:
+    - text: '[It’s no fun to carry a wet tent].'
+      from: constructed
+  contrasts:
+    - text: '[A wet tent] is no fun to carry.'
+      from: constructed
+  activity: Try both versions with <i>pack a muddy bag</i>.
+child:
+  hook: Which job is no fun?
+  explain: The speaker says carrying a wet tent is no fun.
+  examples:
+    - text: '[It’s no fun to carry a wet tent].'
+      from: constructed
+  play: Name a camping job you enjoy instead.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

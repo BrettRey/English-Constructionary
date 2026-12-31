@@ -1,0 +1,39 @@
+id: in-the-cards-prospect-001
+name: An unlikely prospect with <i>not in the cards</i>
+pattern: Prospective event or plan + negative <i>be</i> + <i>in the cards</i>, optionally with <i>for</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as unlikely to happen in the circumstances.
+    details: A <i>for</i> phrase can identify the person affected. A time limit can restrict the prediction. The
+      speaker may still want the event to happen.
+    examples:
+      - form: it's just [not in the cards for me right now]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2788-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: sanctions against China are [not in the cards].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2436.txt
+            relation: attests
+            bears-on: attestation
+      - form: A trip [isn’t in the cards for us this year].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: modal-well-possibility-001
+    relationship: related-to
+    notes: Compare <i>may well</i> as a way to treat a prospect as quite possible.
+kind:
+  provisional: true
+  projection:
+    target: A statement of low expectation can go together with a strong wish.
+    evidence: Compare the constructed illustration with <i>We don’t want to travel this year.</i> The speaker
+      may still want the event to happen.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

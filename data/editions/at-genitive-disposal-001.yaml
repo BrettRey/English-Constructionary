@@ -1,0 +1,40 @@
+id: at-genitive-disposal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who gets to use the tools?
+  summary: Identifies who can draw on a resource or call for assistance.
+  body: The genitive identifies the potential user. <i>The records at my disposal</i> are records I can consult.
+    Someone saying <i>I’m at your service</i> offers to help. The expressions differ in how naturally they describe
+    voluntary assistance.
+  examples:
+    - text: The workshop is [at your disposal].
+      from: constructed
+    - text: I’m [at your service].
+      from: constructed
+      note: The first offers access. The second offers help from the speaker.
+teacher:
+  summary: Identifies who can draw on a resource or call for assistance.
+  explain: <i>At</i> + genitive determiner + <i>disposal</i> or <i>service</i>, characterizing a resource or helper.
+    <i>On request</i> specifies a condition for getting access.
+  examples:
+    - text: The workshop is [at your disposal].
+      from: constructed
+  contrasts:
+    - text: I’m [at your service].
+      from: constructed
+      note: The first offers access. The second offers help from the speaker.
+  activity: Offer someone a room and assistance setting it up. Ask who can use the room and who will help.
+child:
+  hook: Whose turn is it?
+  explain: You can use the crayons whenever you need them.
+  examples:
+    - text: The crayons are [at your disposal].
+      from: constructed
+  play: Offer a friend the use of your paints.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

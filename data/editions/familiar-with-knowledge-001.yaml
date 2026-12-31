@@ -1,0 +1,35 @@
+id: familiar-with-knowledge-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who knows the tune?
+  summary: Put the listener first with <i>familiar with</i>.
+  body: You can start with the tune instead. With <i>to</i>, the listener comes at the end and recognition is in focus.
+  examples:
+    - text: Lee is familiar with this tune.
+      from: entry
+    - text: This tune is familiar to Lee.
+      from: constructed
+teacher:
+  summary: Put the listener first with <i>familiar with</i>.
+  explain: Underline the person who recognizes the tune in each version. Neither sentence promises a perfect performance.
+  examples:
+    - text: Lee is familiar with this tune.
+      from: entry
+  contrasts:
+    - text: This tune is familiar to Lee.
+      from: constructed
+  activity: Replace the tune with a route to school. Ask whether recognizing it and knowing it well are the same.
+child:
+  hook: Have you heard it before?
+  explain: Lee knows how this tune goes.
+  examples:
+    - text: Lee is familiar with this tune.
+      from: entry
+  play: Hum a tune a friend is familiar with.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

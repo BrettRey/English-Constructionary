@@ -1,0 +1,42 @@
+id: let-go-dismissal-001
+name: Dismissal with <i>let someone go</i>
+pattern: VP[let + person NP + go] in an employment context
+type: mixed
+meanings:
+  '1':
+    definition: Presents the ending of someone’s employment as a release.
+    details: The employer can initiate the departure against the employee’s wishes. A time or destination can favour
+      the ordinary permission reading when the speaker is discussing a shift.
+    examples:
+      - form: to layoff an active person and we'd just [let you go]
+        note: The speaker explicitly mentions a layoff.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2382-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: when Yeltsin [let him go]
+        note: The discussion concerns a change of personnel.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_668.txt
+            relation: attests
+            bears-on: attestation
+      - form: The store [let me go] when it cut jobs.
+        note: Constructed illustration.
+      - form: The store [let me go] early for my appointment.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: let-permissive-001
+    relationship: related-to
+    notes: Permission to leave a workplace can leave the employment relationship intact.
+kind:
+  provisional: true
+  projection:
+    target: A new employer as subject should permit an involuntary departure reading in a discussion of cuts.
+    evidence: The speaker explicitly mentions a layoff. The discussion concerns a change of personnel.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

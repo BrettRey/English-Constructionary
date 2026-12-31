@@ -1,0 +1,41 @@
+id: on-evaluative-side-001
+name: Weighing advantages with <i>on the plus side</i> and <i>on the minus side</i>
+pattern: <i>On the</i> + evaluative modifier such as <i>plus</i>, <i>minus</i>, <i>positive</i> or <i>negative</i>
+  + <i>side</i> accompanying a statement.
+type: mixed
+meanings:
+  '1':
+    definition: Labels a consideration as favourable or unfavourable.
+    details: The label can tell us how the writer wants a neutral fact to count. A small class might mean more
+      help for each pupil or fewer possible teammates. The phrase can introduce just one side of the assessment.
+    examples:
+      - form: '[On the plus side], it''s ravishingly well directed'
+        note: Praise counts in favour of the film.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22064.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[On the minus side], these male people can''t seem to get it together'
+        note: The writer introduces a drawback.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28195.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[On the plus side], the class is small.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-other-hand-contrast-001
+    relationship: related-to
+    notes: The other hand signals contrast without necessarily assigning a positive or negative value.
+kind:
+  provisional: true
+  projection:
+    target: Which modifiers explicitly assign a value.
+    evidence: The two signs supply opposite assessments. The flip side need only mark another perspective.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

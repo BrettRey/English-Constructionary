@@ -1,0 +1,39 @@
+id: how-mean-clarification-001
+name: Asking for clarification with <i>How do you mean?</i>
+pattern: Responsive <i>how do you mean</i> optionally followed by <i>that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Invites someone to unpack a preceding remark or question.
+    details: The speaker can ask in what respect a description applies or which interpretation of a question was
+      intended. The earlier words can remain entirely implicit.
+    examples:
+      - form: a disturbing movie [how do you mean] well it was
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/30/sw3041-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[how do you mean that] well i mean okay'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2834-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The room feels wrong.” “[How do you mean?]”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-do-you-mean-clarification-001
+    relationship: related-to
+    notes: Compare a request with <i>what</i> that can single out particular words.
+kind:
+  provisional: true
+  projection:
+    target: A more specific description can resolve the first question even without independent evidence.
+    evidence: Compare the constructed illustration with <i>“The room feels wrong.” “How do you know?”</i> The
+      earlier words can remain entirely implicit.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: estimate-object-at-value-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Estimate a value or a count
+  summary: Gives someone’s assessment of a quantity or value.
+  body: Jo is trying to work out the size of the crowd. The number after <i>at</i> is a guess. A later count can
+    tell a different story.
+  examples:
+    - text: Jo [estimated the crowd at fifty].
+      from: constructed
+    - text: Lee counted sixty people.
+      from: constructed
+teacher:
+  summary: Gives someone’s assessment of a quantity or value.
+  explain: Ask what the figure measures. Compare a crowd estimate with a valuation of a painting. Which figure
+    needs a currency unit?
+  examples:
+    - text: Jo [estimated the crowd at fifty].
+      from: constructed
+  contrasts:
+    - text: Lee counted sixty people.
+      from: constructed
+  activity: Display a jar of beads. Have pairs report their estimates with <i>at</i> before counting the beads.
+child:
+  hook: Was Jo exactly right?
+  explain: Jo thinks about fifty people came. A careful count might give a different answer.
+  examples:
+    - text: Jo [estimated the crowd at fifty].
+      from: constructed
+  play: Guess the number of pencils in a box. Say <i>I estimated the number at…</i> before you count.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

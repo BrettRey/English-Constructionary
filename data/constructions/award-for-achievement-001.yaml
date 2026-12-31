@@ -1,0 +1,43 @@
+id: award-for-achievement-001
+name: <i>An award for helping</i>
+pattern: Nom[award + PP[for + gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Gives the achievement or activity recognized by an award.
+    details: >-
+      In <i>an award for helping the team</i>, the phrase reports what earned the recognition. In <i>an award
+      for the team</i>, the team can be the intended recipient. A recipient need not be named in the first
+      phrase.
+    examples:
+      - form: an [award for doing that outstanding job]
+        note: The activity is the basis for recognition.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/FrancisClem.txt
+            relation: attests
+            bears-on: attestation
+      - form: the [award for writing the greatest number of articles]
+        note: An achievement supplies the criterion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13514.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: request-for-desired-001
+    relationship: related-to
+  - id: competition-rival-prize-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Substitute <i>designing the poster</i> for <i>helping the team</i>. The basis of the award changes even
+      if the recipient stays the same.
+    evidence: OANC supplies two activity clauses. Other head nouns may admit related uses but need separate checks.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

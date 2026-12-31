@@ -1,0 +1,62 @@
+id: abstract-act-count-001
+name: Counting individual acts with <i>a kindness</i>
+pattern: Abstract noun in count use with an indefinite article or plural marking
+type: mixed
+meanings:
+  '1':
+    definition: Presents one or more occurrences of a quality or condition as separate acts or incidents.
+    details: >-
+      The bare noun in <i>They showed kindness</i> describes how people behaved. In <i>They did me a
+      kindness</i>, the speaker singles out a helpful act. In <i>these kindnesses</i> several acts are
+      available for reference. The contrast is lexically restricted. The plural need not mean different
+      varieties of the quality.
+    examples:
+      - form: doing [a kindness].
+        note: A single helpful deed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22709.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was touched by [these kindnesses]
+        note: The plural points back to particular deeds.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3059.txt
+            relation: attests
+            bears-on: attestation
+      - form: victims of [an injustice].
+        note: A separate wrong is identified.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3687.txt
+            relation: attests
+            bears-on: attestation
+      - form: abounding in [kindness]
+        note: Contrast with the quality reading.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/30/sw3012-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: n-non-count-001
+    relationship: related-to
+  - id: grammatical-number-001
+    relationship: related-to
+  - id: portion-variety-count-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      If a speaker counts <i>three kindnesses</i>, possible answers to <i>Which ones?</i> can be three
+      favours, even if all involve doing the same thing.
+    evidence: >-
+      The corpus gives both readings of <i>kindness</i> and a count use of <i>injustice</i>. Generalization to
+      other abstract nouns needs lexical evidence.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

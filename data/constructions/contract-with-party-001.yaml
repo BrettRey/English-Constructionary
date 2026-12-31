@@ -1,0 +1,43 @@
+id: contract-with-party-001
+name: <i>A contract with the council</i>
+pattern: Nom[contract + PP[with + NP denoting another party]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies another participant in a contractual relationship.
+    details: >-
+      In <i>the builder’s contract with the council</i>, both the builder and the council are parties. A
+      phrase beginning with <i>for</i> can specify the work instead. The words after <i>with</i> do not by
+      themselves identify who pays.
+    examples:
+      - form: '[contract with the Rangers]'
+        note: The team is a contracting party.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/34/sw3403-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: a [contract with the unionized workers]
+        note: The workers are a party to the contract.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/2/Article247_384.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: reciprocal-noun-with-001
+    relationship: related-to
+  - id: reciprocal-agreement-alternation-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>Jo’s contract with Lee for repairs</i>, replacing Lee changes a party while replacing repairs
+      changes the work.
+    evidence: OANC gives two parties of different kinds. The additional work phrase is a constructed contrast.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: help-object-plain-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Help someone pack
+  summary: Names someone who gets help with an activity and says what they do or try to do.
+  body: Jo might pack boxes alongside Lee. Or Jo could bring boxes and leave the packing to Lee. Either way Lee
+    has help.
+  examples:
+    - text: Jo [helped Lee pack].
+      from: constructed
+    - text: Jo packed for Lee.
+      from: constructed
+teacher:
+  summary: Names someone who gets help with an activity and says what they do or try to do.
+  explain: Ask who does the packing in each story. After <i>helped Lee</i>, the plain form <i>pack</i> describes
+    Lee’s task.
+  examples:
+    - text: Jo [helped Lee pack].
+      from: constructed
+  contrasts:
+    - text: Jo packed for Lee.
+      from: constructed
+  activity: List ways to help classmates prepare a display without preparing it for them. Report each using <i>helped</i>.
+child:
+  hook: Can you help without packing a box?
+  explain: Jo could bring Lee tape or find a box. That would help Lee pack.
+  examples:
+    - text: Jo [helped Lee pack].
+      from: constructed
+  play: Think of a job you could help with. Start your sentence with <i>I helped my friend…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

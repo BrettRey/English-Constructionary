@@ -1,0 +1,36 @@
+id: anxiety-about-over-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s on your mind?
+  summary: The words after <i>nervous</i> can tell us which prospect brings on the nerves.
+  body: You might dread a performance or worry about the price of tickets. The words after <i>about</i> or <i>over</i>
+    tell us where the worry lies.
+  examples:
+    - text: I’m nervous about singing on stage.
+      from: entry
+    - text: I’m concerned over the ticket price.
+      from: constructed
+teacher:
+  summary: The words after <i>nervous</i> can tell us which prospect brings on the nerves.
+  explain: Identify the worried person, then the source of concern. Try <i>about</i> in the second example.
+  examples:
+    - text: I’m nervous about singing on stage.
+      from: entry
+  contrasts:
+    - text: I’m concerned over the ticket price.
+      from: constructed
+  activity: Keep the concert fixed and give the singer and the organiser different worries.
+child:
+  hook: Butterflies before the show?
+  explain: Singing on stage is the part that makes the speaker nervous.
+  examples:
+    - text: I’m nervous about singing on stage.
+      from: entry
+  play: Finish <i>I’m nervous about</i> for a character in a play.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

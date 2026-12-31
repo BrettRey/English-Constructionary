@@ -1,0 +1,40 @@
+id: at-all-hours-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Every hour on the hour?
+  summary: Suggests that something may happen even outside expected or convenient times.
+  body: The phrase can advertise availability or convey irritation. A neighbour who calls at all hours need never
+    call exactly on the hour. The annoyance can come from the lack of predictable limits.
+  examples:
+    - text: People call [at all hours].
+      from: constructed
+    - text: People call every hour.
+      from: constructed
+      note: "The second version says there is a call in each hour. The first could describe calls at odd times with long gaps between them."
+teacher:
+  summary: Suggests that something may happen even outside expected or convenient times.
+  explain: <i>At all hours</i>, optionally followed by <i>of</i> + time span, with an activity or continuing state.
+    <i>For hours on end</i> describes how long an episode lasts.
+  examples:
+    - text: People call [at all hours].
+      from: constructed
+  contrasts:
+    - text: People call every hour.
+      from: constructed
+      note: "The second version says there is a call in each hour. The first could describe calls at odd times with long gaps between them."
+  activity: Write a service advertisement and a complaint about telephone calls. Use the same phrase for timing.
+child:
+  hook: Does the cat have a clock?
+  explain: Sometimes it wakes me at midnight and sometimes before breakfast.
+  examples:
+    - text: The cat wakes me [at all hours].
+      from: constructed
+  play: Make up a more convenient time for the cat to visit.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

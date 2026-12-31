@@ -1,0 +1,39 @@
+id: prepare-ground-enabling-001
+name: Preparation with <i>prepare the ground</i> or <i>lay the groundwork</i>
+pattern: <i>Prepare the ground</i> or <i>lay the groundwork</i> + optional <i>for</i> phrase naming a development.
+type: mixed
+meanings:
+  '1':
+    definition: Describes preliminary steps that make a later development easier.
+    details: The preparation can concern attitudes, institutions or practical arrangements. It can be complete
+      even if the planned activity never starts.
+    examples:
+      - form: '[preparing the ground for a new U.S. diplomatic effort],'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1736.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[laying the groundwork for a greater sense of national identity]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1059.txt
+            relation: attests
+            bears-on: attestation
+      - form: The talks [prepared the ground for an agreement].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: get-off-ground-start-001
+    relationship: related-to
+    notes: Compare laying foundations for a project with actually launching it.
+kind:
+  provisional: true
+  projection:
+    target: Later failure to reach agreement is compatible with successful preparation.
+    evidence: Compare the constructed illustration with <i>The talks produced an agreement.</i> It can be complete
+      even if the planned activity never starts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

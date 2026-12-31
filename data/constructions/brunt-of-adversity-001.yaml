@@ -1,0 +1,45 @@
+id: brunt-of-adversity-001
+name: Taking <i>the brunt of</i> something
+pattern: bear, take or carry + the brunt of + NP
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as experiencing a large or especially severe share of an adverse effect.
+    details: >-
+      The definite singular <i>the brunt</i> singles out the heaviest impact. The phrase after <i>of</i>
+      identifies its source. A subject can include several people while <i>brunt</i> stays singular. The
+      selection of <i>the</i> here is a local observation about this expression.
+    examples:
+      - form: '[carry the brunt of the load]'
+        note: A large share of a burden.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2461-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[bear the brunt of a currency collapse].'
+        note: An economic event supplies the adverse impact.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1097.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: np-def-001
+    relationship: related-to
+  - id: n-sg-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Switching from <i>Jo bore the brunt of the criticism</i> to <i>the coaches bore the brunt of the
+      criticism</i> changes the people affected while preserving <i>the brunt</i>.
+    evidence: >-
+      The two OANC examples vary the verb and source of adversity. They do not establish the impossibility of
+      other forms.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: at-all-hours-001
+name: Unrestricted timing with <i>at all hours</i>
+pattern: <i>At all hours</i>, optionally followed by <i>of</i> + time span, with an activity or continuing state.
+type: mixed
+meanings:
+  '1':
+    definition: Suggests that something may happen even outside expected or convenient times.
+    details: The phrase can advertise availability or convey irritation. A neighbour who calls at all hours need
+      never call exactly on the hour. The annoyance can come from the lack of predictable limits.
+    examples:
+      - form: We now post new material [at all hours], seven days a week.
+        note: The timing is presented as a benefit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2240.txt
+            relation: attests
+            bears-on: attestation
+      - form: pull up in front of my house [at all hours] and blast their car horns
+        note: The timing adds to a complaint.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3554.txt
+            relation: attests
+            bears-on: attestation
+      - form: People call [at all hours].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: duration-on-end-001
+    relationship: related-to
+    notes: <i>For hours on end</i> describes how long an episode lasts.
+kind:
+  provisional: true
+  projection:
+    target: The relation between unrestricted timing and inconvenience.
+    evidence: The contrasting contexts suggest that a complaint depends on what happens at those hours.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

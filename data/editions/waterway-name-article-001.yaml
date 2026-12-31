@@ -1,0 +1,39 @@
+id: waterway-name-article-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Lake Ontario and the Hudson River
+  summary: A map label can leave you wondering whether to say <i>the</i>.
+  body: >-
+    Say you went boating. Compare what follows <i>on</i>. In the lake name the word <i>Lake</i> comes first.
+    In the river name the word <i>River</i> comes last and the name takes <i>the</i>.
+  examples:
+    - text: We went boating on [Lake Ontario].
+      from: constructed
+    - text: We went boating on [the Hudson River].
+      from: constructed
+teacher:
+  summary: A map label can leave you wondering whether to say <i>the</i>.
+  explain: >-
+    Keep the preposition constant. Have students mark where the word naming the feature occurs. Check local
+    place names individually.
+  examples:
+    - text: We went boating on [Lake Ontario].
+      from: constructed
+  contrasts:
+    - text: We went boating on [the Hudson River].
+      from: constructed
+  activity: Write postcards with <i>on</i> and <i>near</i> using each name. Check which postcards need <i>the</i>.
+child:
+  hook: Where did we go boating?
+  explain: Say <i>on Lake Ontario</i>. Now say <i>on the Hudson River</i>. Can you hear the little extra word?
+  examples:
+    - text: We went boating on [Lake Ontario].
+      from: constructed
+  play: Draw a lake and a river. Use the names in the examples to tell a friend where your boat is.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

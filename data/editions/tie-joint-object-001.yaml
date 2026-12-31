@@ -1,0 +1,41 @@
+id: tie-joint-object-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How did Jo join the ribbons?
+  summary: Name the things you tie together or pick one to fasten the other to.
+  body: The blue ribbon gives Jo something to tie the red one to. The second sentence groups the ribbons together
+    without picking out either one as the anchor.
+  examples:
+    - text: Jo [tied the red ribbon to the blue one].
+      from: entry
+    - text: Jo [tied the ribbons together].
+      from: entry
+teacher:
+  summary: Describes a fastening by singling out an anchor or grouping the things fastened as a single object.
+  explain: Identify who does the tying and which things end up linked. Compare the ribbons with a boat tied to
+    a dock, where the anchor is more obvious.
+  examples:
+    - text: Jo [tied the red ribbon to the blue one].
+      from: entry
+  contrasts:
+    - text: Jo [tied the ribbons together].
+      from: entry
+  activity: Draw linked pairs. Describe each pair with <i>to</i> and with <i>together</i>. Ask which objects make
+    equally good anchors.
+child:
+  hook: Which ribbon comes first?
+  explain: Jo makes a knot to join the ribbons. Say <i>together</i> and you can talk about both ribbons at once.
+  examples:
+    - text: Jo [tied the red ribbon to the blue one].
+      from: entry
+    - text: Jo [tied the ribbons together].
+      from: entry
+  play: Draw two ribbons in different colours. Say how you could tie them together.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

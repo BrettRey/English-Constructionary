@@ -1,0 +1,39 @@
+id: in-view-visibility-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How can you hide in plain view?
+  summary: Presents something as openly visible to an actual or potential observer.
+  body: The observer may be named after <i>of</i> or left for the listener to infer. A key lying in plain view
+    can still go unnoticed. Visibility and successful noticing come apart.
+  examples:
+    - text: He switched cards [in full view of the audience].
+      from: constructed
+    - text: In the audience’s view, he cheated.
+      from: constructed
+      note: The second statement attributes a judgement to the audience.
+teacher:
+  summary: Presents something as openly visible to an actual or potential observer.
+  explain: <i>In full view</i> or <i>in plain view</i>, optionally followed by <i>of</i> + observer NP. <i>In
+    my view</i> gives an opinion holder instead of identifying who can see.
+  examples:
+    - text: He switched cards [in full view of the audience].
+      from: constructed
+  contrasts:
+    - text: In the audience’s view, he cheated.
+      from: constructed
+      note: The second statement attributes a judgement to the audience.
+  activity: Invent a trick everyone could see but nobody noticed. Identify whose opinion you would ask for afterwards.
+child:
+  hook: Why did I miss it?
+  explain: Nothing covered the hat. I still walked right past it.
+  examples:
+    - text: My hat was [in plain view] on the chair.
+      from: constructed
+  play: Choose a toy you could leave where everyone could see it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

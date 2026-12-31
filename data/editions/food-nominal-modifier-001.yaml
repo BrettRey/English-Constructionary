@@ -1,0 +1,39 @@
+id: food-nominal-modifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Chicken soup and vanilla ice cream
+  summary: A food name can give a clue about a recipe or tell you which flavour to expect.
+  body: >-
+    Who is going to eat the soup? The word <i>chicken</i> leaves that open. In <i>baby food</i> the first word
+    gives you the intended eater. Compare <i>vanilla ice cream</i>, where you learn the flavour.
+  examples:
+    - text: Jo ordered [chicken soup].
+      from: constructed
+    - text: Jo bought [baby food].
+      from: constructed
+teacher:
+  summary: A food name can give a clue about a recipe or tell you which flavour to expect.
+  explain: >-
+    Ask whether the first word points to a possible ingredient, a flavour or the person the food is for. A
+    menu label alone may leave some of this open.
+  examples:
+    - text: Jo ordered [chicken soup].
+      from: constructed
+  contrasts:
+    - text: Jo bought [baby food].
+      from: constructed
+  activity: Invent a menu. Have partners explain what the first word in each dish name tells a customer.
+child:
+  hook: Is chicken soup for chickens?
+  explain: The name tells you something about the soup. A bowl of chicken soup can be for anyone at the table.
+  examples:
+    - text: Jo ordered [chicken soup].
+      from: constructed
+  play: Invent an ice cream flavour and put its name before <i>ice cream</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,45 @@
+id: dont-ask-me-ignorance-001
+name: Disclaiming knowledge with <i>don’t ask me why</i>
+pattern: <i>Don’t ask me</i> + subordinate open interrogative, sometimes just <i>why</i>, commenting on a report.
+type: mixed
+meanings:
+  '1':
+    definition: Signals that the speaker cannot readily supply a reason or detail.
+    details: A speaker can volunteer this aside before anyone has asked. The report itself can be quite confident.
+      A literal instruction about whom to consult can instead redirect the listener to someone else.
+    examples:
+      - form: i just took on another mortgage [don't ask me why]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/32/sw3299-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Delaware and North Dakota ([don't ask me why!])
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/530C-L218.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Don''t ask me what draws me to him.]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4000.txt
+            relation: attests
+            bears-on: attestation
+      - form: The shop shuts on Tuesdays. [Don’t ask me why.]
+        note: Constructed illustration.
+relatedConstructions:
+  - id: interrogative-sluicing-001
+    relationship: related-to
+    notes: Context supplies the rest of the question after <i>why</i>.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can assert the schedule and disclaim knowledge of its cause in the same turn.
+    evidence: Compare the constructed illustration with <i>Don’t ask me about deliveries. Ask the driver.</i>
+      A literal instruction about whom to consult can instead redirect the listener to someone else.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

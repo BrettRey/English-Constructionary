@@ -1,0 +1,61 @@
+id: rule-outcome-content-001
+name: Court decisions with <i>rule against</i>, <i>rule in favour of</i> and <i>rule that</i>
+pattern: Judicial subject + <i>rule</i> + PP headed by <i>against</i> or beginning <i>in favour of</i>, or a
+  declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Reports which side or request a ruling favours or states what the court decided.
+    details: A party can lose on one point and win on another. The clause can identify a particular finding
+      without telling us who benefits. American <i>favor</i> and British <i>favour</i> occur in the same pattern.
+    examples:
+      - form: Judge Denny Chin [ruled against Klayman's client]
+        note: The client is the losing party on the issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2317.txt
+            relation: attests
+            bears-on: attestation
+      - form: the court [ruled in favor of the tribe].
+        note: The tribe benefits.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1081.txt
+            relation: attests
+            bears-on: attestation
+      - form: the Supreme Court [ruled that "Webster" was generic as far back as 1911]
+        note: The clause reports a finding.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3858.txt
+            relation: attests
+            bears-on: attestation
+      - form: The judge [ruled against the club].
+        note: Constructed illustration.
+      - form: The judge [ruled that the gate must stay open].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: vote-for-against-001
+    relationship: related-to
+    notes: An individual vote can favour one side even when the final ruling favours the other.
+grounds:
+  - source: cobuild-f11-3070
+    locator: Paired examples of rule
+    relation: discusses
+    bears-on: projection
+    note: The outcome phrases can also name requests.
+  - source: cobuild-f11-3074
+    locator: List including rule after the testify examples
+    relation: discusses
+    bears-on: projection
+    note: The declarative alternative is illustrated here with corpus evidence.
+kind:
+  provisional: true
+  projection:
+    target: A finding about a deadline can be reported without specifying the winning party.
+    evidence: OANC supplies a case for each form. Recovering the beneficiary from a clause requires context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

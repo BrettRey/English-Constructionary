@@ -1,0 +1,43 @@
+id: prospect-of-event-001
+name: <i>The prospect of moving</i>
+pattern: Nom[prospect or possibility + PP[of + gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a possible situation as something to consider.
+    details: >-
+      In <i>the prospect of moving house</i>, a move is under consideration. In <i>the possibility of Jo
+      moving house</i>, the clause names the person who might move. Neither expression on its own reports a
+      completed move.
+    examples:
+      - form: '[the possibility of Puerto Rico becoming a state]'
+        note: Puerto Rico is the overt subject within the clause.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2186-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the prospect of going without health insurance]'
+        note: Context supplies the people who may have to go without insurance.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/46/sw4667-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: content-clause-in-np-001
+    relationship: related-to
+  - id: oblique-ing-subject-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: It is coherent to say that <i>the prospect of moving worried Jo</i> and then explain that Jo stayed.
+    evidence: >-
+      The two corpus examples show different choices of embedded subject. The examples do not show free
+      interchange between <i>prospect</i> and <i>possibility</i> in all contexts.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

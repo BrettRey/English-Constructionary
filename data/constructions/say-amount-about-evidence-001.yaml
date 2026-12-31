@@ -1,0 +1,43 @@
+id: say-amount-about-evidence-001
+name: Evidence with <i>X says a lot about Y</i>
+pattern: Subject naming a clue + say or reveal + amount NP + about-PP
+type: mixed
+meanings:
+  '1':
+    definition: Presents one thing as a clue to something else and assesses how much it shows.
+    details: In <i>That pause says a lot about the plan</i>, no words need be spoken. The amount expression concerns
+      how revealing the clue is. It leaves the particular inference open.
+    examples:
+      - form: the way they dress [says a lot about their attitude]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/46/sw4612-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: they [reveal something about people's instinctive sense of justice]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2031.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo’s desk [says a lot about her work].
+        note: Constructed illustration.
+      - form: Jo said a lot about her work.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: knowledge-amount-about-001
+    relationship: related-to
+    notes: Knowing a lot about a topic describes the knower. A clue can say a lot about a topic even if nobody
+      notices it.
+kind:
+  provisional: true
+  projection:
+    target: A sign or action can be the subject of <i>say</i>. Changing the amount expression can alter the assessed
+      strength of the clue without changing the topic.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

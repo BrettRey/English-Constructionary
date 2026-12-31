@@ -1,0 +1,43 @@
+id: fall-under-classification-001
+name: Classification with <i>fall under</i>
+pattern: <i>Fall under</i> + NP identifying a category or heading.
+type: mixed
+meanings:
+  '1':
+    definition: Assigns something to a class in a system of organization.
+    details: A label can make the classification explicit, as in <i>under the heading of games</i>. Falling under
+      someone’s authority instead concerns who has power over something.
+    examples:
+      - form: it apparently [falls under the heading of gamesmanship].
+        note: A heading identifies the class.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32039.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[falls under some other rubric we have yet to define].'
+        note: The class need not have a settled name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3450.txt
+            relation: attests
+            bears-on: attestation
+      - form: Chess [falls under indoor games].
+        note: Constructed illustration.
+      - form: The chess set fell under the table.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: count-as-standard-001
+    relationship: related-to
+    notes: A category can sort items while a standard determines whether an adjective applies.
+kind:
+  provisional: true
+  projection:
+    target: A label can make the classification explicit, as in <i>under the heading of games</i>.
+    evidence: The OANC excerpts illustrate the frame. A heading identifies the class. The class need not have a settled
+      name. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

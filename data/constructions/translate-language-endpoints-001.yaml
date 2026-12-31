@@ -1,0 +1,62 @@
+id: translate-language-endpoints-001
+name: Translating <i>from</i> one language <i>into</i> another
+pattern: translate + text NP + optional from + source language and optional into or to + target language
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the language a text starts in, the language it ends up in, or both.
+    details: A language after <i>from</i> is the starting point. A language after <i>into</i> or <i>to</i>
+      is the destination. The text can become the subject in a passive while the language roles stay put.
+    examples:
+      - form: '[translate the last News Quiz from English to German]'
+        note: English is the source and German the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35741.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[translated his native expression into English]'
+        note: English is the destination. The source language goes unnamed in this phrase.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[translated from the Spanish] by Edith Grossman'
+        note: The text is described through its source language. The by phrase names the translator.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1286.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [translated the story from French].
+        note: Constructed illustration.
+      - form: Jo [translated the story into French].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: The original language can be named by a from phrase.
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The resulting language resembles a goal, though there need be no physical journey.
+  - id: transformation-into-alternation-001
+    relationship: related-to
+    notes: A change of language retains a text as object here. Neither language is a moving participant.
+grounds:
+  - source: cobuild-f12-translate
+    locator: V n from n or V n from n into n; V n into n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Replacing <i>from</i> with <i>into</i> before a single language reverses its role without changing
+      the translator or the text.
+    evidence: The full translation in OANC names both languages. The other passages illustrate single endpoints,
+      including a passive use. COBUILD supplies the comparison with into.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

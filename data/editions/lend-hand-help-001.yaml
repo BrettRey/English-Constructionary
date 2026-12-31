@@ -1,0 +1,37 @@
+id: lend-hand-help-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What does the crew need?
+  summary: Offers or supplies practical help with an activity.
+  body: They have enough ladders. They need someone to help paint a wall.
+  examples:
+    - text: Could you [lend a hand to the stage crew]?
+      from: entry
+    - text: Could you lend a ladder to the stage crew?
+      from: constructed
+teacher:
+  summary: Offers or supplies practical help with an activity.
+  explain: The task can be understood from the situation. A phrase with <i>to</i> can identify who benefits. A
+    loan of an ordinary object carries an expectation of return that the help need not carry.
+  examples:
+    - text: Could you [lend a hand to the stage crew]?
+      from: entry
+  contrasts:
+    - text: Could you lend a ladder to the stage crew?
+      from: constructed
+  activity: Answer each request with a practical action. Which lender would expect to get something back?
+child:
+  hook: What does the crew need?
+  explain: The crew needs help painting the stage. You can lend a hand by holding a brush.
+  examples:
+    - text: Could you [lend a hand to the stage crew]?
+      from: entry
+  play: Mime a way to help a friend move a box.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,39 @@
+id: top-of-line-quality-001
+name: High quality with <i>top of the line</i>
+pattern: <i>Top of the line</i> in predicative position or as an attributive modifier, including hyphenated <i>top-of-the-line</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Ranks something among the best of its kind or at the premium end of a range.
+    details: A manufacturer’s range supplies one natural scale. A service can also be rated this way without anyone
+      listing alternatives. Compare the literal top of a line on a page.
+    examples:
+      - form: a [top-of-the-line] machine that retails for $5,000.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_6694.txt
+            relation: attests
+            bears-on: attestation
+      - form: their care is [top of the line].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3557.txt
+            relation: attests
+            bears-on: attestation
+      - form: We bought a [top-of-the-line] printer.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: standard-the-bar-001
+    relationship: related-to
+    notes: Compare setting a performance threshold with ranking a product near the top of a scale.
+kind:
+  provisional: true
+  projection:
+    target: The high rating survives a change from a modifier inside the NP to a predicative complement.
+    evidence: Compare the constructed illustration with <i>Our printer is top of the line.</i> Compare the literal
+      top of a line on a page.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

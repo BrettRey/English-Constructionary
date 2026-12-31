@@ -1,0 +1,37 @@
+id: happen-to-coincidence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Jo happened to have a key
+  summary: The lucky part can be having the right thing at the right moment.
+  body: Maybe Jo carries the key every day. Today we were locked out, and there was Jo with the key. The timing was
+    lucky.
+  examples:
+    - text: Jo [happened to have a key].
+      from: constructed
+    - text: Jo had a key.
+      from: constructed
+teacher:
+  summary: The lucky part can be having the right thing at the right moment.
+  explain: Ask whether Jo must have picked up the key by accident. The coincidence can lie in the circumstances.
+  examples:
+    - text: Jo [happened to have a key].
+      from: constructed
+  contrasts:
+    - text: Jo had a key.
+      from: constructed
+  activity: Invent a reason why an everyday fact suddenly matters. Tell the story both ways.
+child:
+  hook: Did Jo find the key by accident?
+  explain: Maybe Jo carries the key every day. Today we were locked out, and there was Jo with the key. The timing
+    was lucky.
+  examples:
+    - text: Jo [happened to have a key].
+      from: constructed
+  play: Imagine a flat tyre. Who happened to have a pump?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

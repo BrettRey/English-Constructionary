@@ -1,0 +1,41 @@
+id: compatible-with-001
+name: Working together in <i>compatible with</i>
+pattern: AdjP[<i>compatible</i> / <i>incompatible</i> + PP[<i>with</i> + NP]]
+type: mixed
+meanings:
+  '1':
+    definition: The speaker assesses whether one thing can work alongside another under the relevant conditions.
+    details: Compatibility of devices or systems can depend on an intended use. It implies neither identity nor equal
+      quality. Which thing supplies the reference point can depend on the user’s task.
+    examples:
+      - form: But the Mac was [incompatible with its predecessor].
+        note: An earlier model supplies the reference.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2616.txt
+            relation: attests
+            bears-on: attestation
+      - form: is [compatible with Netscape running on another system].
+        note: The context specifies a second system.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3889.txt
+            relation: attests
+            bears-on: attestation
+      - form: This wheel is compatible with my bike.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: good-with-skill-001
+    relationship: related-to
+    notes: A relation between systems differs from a person’s ability to handle a system.
+kind:
+  provisional: true
+  projection:
+    target: Vary the reference system while keeping the item under test fixed. Broader uses concerning beliefs or
+      rules need separate support.
+    evidence: An earlier model supplies the reference. The context specifies a second system.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

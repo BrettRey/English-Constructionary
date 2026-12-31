@@ -1,0 +1,49 @@
+id: adjective-category-scope-001
+name: Restricting a description to a domain with <i>purely</i> or <i>largely</i>
+pattern: AdjP[<i>purely</i> / <i>largely</i> + adjective of classification]
+type: mixed
+meanings:
+  '1':
+    definition: The modifier says how much of what is under discussion belongs to a particular category.
+    details: A purely economic explanation excludes other kinds of explanation. A largely historical account can include
+      other material. Counting aspects covered differs from grading expense or age. A modifier alone gives weak evidence
+      for the adjective’s ordinary gradability.
+    examples:
+      - form: the rights and wrongs of the Microsoft case are [purely economic].
+        note: The writer restricts the kinds of consideration that count.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56526.txt
+            relation: attests
+            bears-on: attestation
+      - form: certain aspects of dialect geography will be [largely historical].
+        note: The classification leaves room for other material.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: The reasons were purely economic.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: degree-adverb-scale-001
+    relationship: related-to
+    notes: Compare measuring the intensity of a property with limiting which categories apply.
+kind:
+  provisional: true
+  projection:
+    target: Test whether <i>only in this respect</i> or <i>for the most part</i> fits. Some contexts also admit a
+      degree reading.
+    evidence: The writer restricts the kinds of consideration that count. The classification leaves room for other
+      material.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-categorical
+    locator: Graded and ungraded adjectives / Adverbs that do not grade
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

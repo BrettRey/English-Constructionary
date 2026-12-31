@@ -1,0 +1,41 @@
+id: force-outcome-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why are the cats hiding?
+  summary: You can name the situation someone is forced into or say what they have to do.
+  body: The noise drives the cats to hide. Compare <i>forced the cats into the shed</i>. That tells you where
+    the cats went. You can know they hid without knowing where.
+  examples:
+    - text: The noise [forced the cats into hiding].
+      from: entry
+    - text: The noise [forced the cats to hide].
+      from: entry
+teacher:
+  summary: Presents pressure as bringing about a situation or an action by the affected participant.
+  explain: Compare <i>into retirement</i>, <i>into retiring early</i> and <i>to retire early</i> with a worker
+    as object. The first names a state. The other two tell us what the worker does.
+  examples:
+    - text: The noise [forced the cats into hiding].
+      from: entry
+  contrasts:
+    - text: The noise [forced the cats to hide].
+      from: entry
+  activity: Think of an event that could make a team withdraw. Describe it with <i>forced the team to withdraw</i>
+    and <i>forced the team into withdrawing</i>.
+child:
+  hook: What made the cats hide?
+  explain: The cats hid because of a noise. The words after <i>the cats</i> tell you what happened to them.
+  examples:
+    - text: The noise [forced the cats into hiding].
+      from: entry
+    - text: The noise [forced the cats to hide].
+      from: entry
+  play: Make up a story about a loud noise. Tell a friend what it forced the cats to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

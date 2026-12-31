@@ -1,0 +1,40 @@
+id: pain-in-neck-nuisance-001
+name: A nuisance as <i>a pain in the neck</i>
+pattern: Evaluative NP <i>a pain in the neck</i> or vulgar <i>a pain in the ass</i> applied to a person, thing
+  or activity.
+type: mixed
+meanings:
+  '1':
+    definition: Characterizes someone or something as troublesome or irritating.
+    details: A task can be a pain even when doing it involves no physical discomfort. Changing the body part can
+      make the complaint markedly coarser. Compare a report locating an ache.
+    examples:
+      - form: one thing that's [a pain in the neck] buying automobiles is negotiating
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2733-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Miss Congeniality used to be [a pain in the ass].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3608.txt
+            relation: attests
+            bears-on: attestation
+      - form: Resetting the code is [a pain in the neck].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: have-ailment-001
+    relationship: related-to
+    notes: Compare attributing a symptom to a patient with calling the cause of annoyance a pain.
+kind:
+  provisional: true
+  projection:
+    target: Applying the description to an inanimate task invites the nuisance reading.
+    evidence: Compare the constructed illustration with <i>I felt a pain in the neck.</i> Compare a report locating
+      an ache.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

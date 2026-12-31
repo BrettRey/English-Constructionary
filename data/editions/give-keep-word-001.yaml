@@ -1,0 +1,38 @@
+id: give-keep-word-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Has the letter been written?
+  summary: A promise can come long before the action.
+  body: Giving your word creates an obligation. Keeping it meets that obligation. If you promised to write by
+    Friday and Friday passed without your writing, you’d have broken your word.
+  examples:
+    - text: I [gave my word] that I would write.
+      from: entry
+    - text: I [kept my word] and wrote.
+      from: entry
+teacher:
+  summary: Presents a promise through its making, fulfilment or violation.
+  explain: Giving your word creates an obligation. Keeping it meets that obligation. If you promised to write
+    by Friday and Friday passed without your writing, you’d have broken your word.
+  examples:
+    - text: I [gave my word] that I would write.
+      from: entry
+  contrasts:
+    - text: I [kept my word] and wrote.
+      from: entry
+  activity: Make up a promise about feeding a pet. Show two possible endings with <i>kept</i> and <i>broke</i>.
+child:
+  hook: Has the letter been written?
+  explain: I promised to write.
+  examples:
+    - text: I [gave my word] that I would write.
+      from: entry
+  play: Make up a promise about feeding a pet. Show two possible endings with <i>kept</i> and <i>broke</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,56 @@
+id: competition-rival-prize-001
+name: Rival and prize with <i>compete</i>
+pattern: <i>Compete</i> + <i>against</i> PP identifying a rival, <i>for</i> PP identifying a prize or both.
+type: mixed
+meanings:
+  '1':
+    definition: Describes a contest by naming an opponent or what the contestants seek.
+    details: The rival and the desired outcome occupy distinct roles. The prize can be abstract, as in a contest
+      for attention. Unlike a vote for or against a candidate, competing for a cup and against another team
+      need not identify opposite stances on a single issue.
+    examples:
+      - form: '[compete against one another on equal terms]'
+        note: Reciprocal opponents are explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1240.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[compete for a power base that is all her own].'
+        note: The desired resource is explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20620.txt
+            relation: attests
+            bears-on: attestation
+      - form: Here a feast of contrasting buildings [competes for your attention].
+        note: The prize can be figurative.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Boston-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [competed against East High for the cup].
+        note: Constructed illustration.
+      - form: We [competed for the cup].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: vote-for-against-001
+    relationship: related-to
+    notes: Voting permits a polarity reversal with the same proposal.
+grounds:
+  - source: cobuild-f11-3066
+    locator: Verb list including compete
+    relation: discusses
+    bears-on: projection
+    note: The two markers occur with more than one kind of participant structure.
+kind:
+  provisional: true
+  projection:
+    target: A rival and a prize can both be specified without suggesting that the contestants oppose the prize.
+    evidence: The corpus provides separate rival and prize examples. Their co-occurrence is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

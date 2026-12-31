@@ -1,0 +1,41 @@
+id: of-century-prominence-001
+name: An outstanding example with <i>the trial of the century</i>
+pattern: <i>The</i> + event or occasion noun + <i>of the century</i>, used as an evaluative label.
+type: mixed
+meanings:
+  '1':
+    definition: Singles out an example as exceptionally important or impressive over a long period.
+    details: A headline can make an event sound unrivalled without supplying an explicit superlative. An advertiser
+      can exploit the same effect. Context determines whether anyone seriously compared a hundred years of events.
+    examples:
+      - form: the trial [of the century]
+        note: The writer reports a headline label.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13439.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sale [of the Century]
+        note: An auction promotion uses the label.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/117CWL009.txt
+            relation: attests
+            bears-on: attestation
+      - form: It was the match [of the century].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: to-end-all-superlative-001
+    relationship: related-to
+    notes: Compare <i>the sale to end all sales</i>, which repeats the noun.
+kind:
+  provisional: true
+  projection:
+    target: When a temporal modifier invites a superlative interpretation.
+    evidence: Headline and promotional contexts support the reading. <i>The end of the century</i> simply locates
+      a boundary.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

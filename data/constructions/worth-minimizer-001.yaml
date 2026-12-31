@@ -1,0 +1,39 @@
+id: worth-minimizer-001
+name: Negligible value with <i>not worth a dime</i>
+pattern: <i>Worth</i> + minimal value NP such as <i>a dime</i> or <i>a damn</i> in a negative environment.
+type: mixed
+meanings:
+  '1':
+    definition: Dismisses something as having practically no value by denying even a very low valuation.
+    details: Value may concern usefulness, quality or importance. <i>A damn</i> adds a coarse emphasis. In a discussion
+      of real prices, a dime can simply set a monetary threshold.
+    examples:
+      - form: he wasn't [worth a damn] in the game
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2419-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: the atmosphere isn't [worth a dime]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2659-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: That advice [isn’t worth a dime].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: minimizer-negative-polarity-001
+    relationship: related-to
+    notes: The low point here is an amount of value.
+kind:
+  provisional: true
+  projection:
+    target: A switch to an affirmative price can yield an exact valuation.
+    evidence: Compare the constructed illustration with <i>Each token is worth a dime.</i> In a discussion of
+      real prices, a dime can simply set a monetary threshold.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

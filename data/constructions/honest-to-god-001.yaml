@@ -1,0 +1,42 @@
+id: honest-to-god-001
+name: Insistence on truth with <i>honest to God</i>
+pattern: <i>Honest to God</i> before or within a host clause
+type: mixed
+meanings:
+  '1':
+    definition: Signals that the speaker vouches for a claim the listener may find unlikely.
+    details: The formula can interrupt the clause even between subject and verb. It presents a personal assurance
+      without specifying evidence or describing the subject’s character.
+    examples:
+      - form: i i [honest to God] believe that's what what's been going on
+        note: The formula comes before the speaker’s verb.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/38/sw3894-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Honest to God] I''m Not Making Up This Answer'
+        note: A heading opens with the assurance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21944.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [honest to God] saw a fox on the roof.
+        note: Constructed illustration.
+      - form: I saw [an honest man] on the roof.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: for-what-its-worth-hedge-001
+    relationship: related-to
+    notes: Both frame a remark. This one insists on sincerity while the hedge leaves the value open.
+kind:
+  provisional: true
+  projection:
+    target: Moving the assurance before the subject should preserve the speaker’s insistence.
+    evidence: The formula comes before the speaker’s verb. A heading opens with the assurance.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,38 @@
+id: honest-to-god-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why sound so sure?
+  summary: Someone might doubt that a fox could get up there.
+  body: In the first report the speaker asks to be believed. In the second <i>honest</i> describes a person. Which
+    report could you use if a friend doubted that a fox could get up there?
+  examples:
+    - text: I [honest to God] saw a fox on the roof.
+      from: entry
+    - text: I saw [an honest man] on the roof.
+      from: entry
+teacher:
+  summary: Signals that the speaker vouches for a claim the listener may find unlikely.
+  explain: In the first report the speaker asks to be believed. In the second <i>honest</i> describes a person.
+    Which report could you use if a friend doubted that a fox could get up there?
+  examples:
+    - text: I [honest to God] saw a fox on the roof.
+      from: entry
+  contrasts:
+    - text: I saw [an honest man] on the roof.
+      from: entry
+  activity: Tell an unlikely true story. Try adding <i>I promise</i> at the start. How does your voice change?
+child:
+  hook: Why sound so sure?
+  explain: I really did see that fox. I know it sounds surprising.
+  examples:
+    - text: I [honest to God] saw a fox on the roof.
+      from: entry
+  play: Tell an unlikely true story. Try adding <i>I promise</i> at the start. How does your voice change?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,37 @@
+id: not-chance-rejection-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Any hope of sun?
+  summary: Rejects a possibility outright.
+  body: The speaker sounds sure that the rain will continue. We can still hope the forecast is wrong.
+  examples:
+    - text: “Will the rain stop?” “[Not a chance.]”
+      from: entry
+    - text: “Will the rain stop?” “There’s a small chance.”
+      from: constructed
+teacher:
+  summary: Rejects a possibility outright.
+  explain: The rejected proposition can come from another speaker or from the writer’s own set-up. Compare an
+    expression of low probability that still leaves room for hope.
+  examples:
+    - text: “Will the rain stop?” “[Not a chance.]”
+      from: entry
+  contrasts:
+    - text: “Will the rain stop?” “There’s a small chance.”
+      from: constructed
+  activity: Offer a tentative forecast and a firm rejection in turn. Ask which one might encourage a picnic.
+child:
+  hook: Any hope of sun?
+  explain: The speaker gives a strong “no” to the idea that the rain will stop.
+  examples:
+    - text: “Will the rain stop?” “[Not a chance.]”
+      from: entry
+  play: Ask a friend if a penguin could win a flying race.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

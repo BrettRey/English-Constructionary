@@ -1,0 +1,41 @@
+id: keep-activity-ing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The bell kept ringing
+  summary: One long ring or lots of short ones can fit the same words.
+  body: Try making one long sound. Then make a little sound every few seconds. Both fit the first story. The second
+    suggests separate rings.
+  examples:
+    - &id001
+      text: The bell [kept ringing].
+      from: constructed
+    - &id002
+      text: The bell kept ringing every few minutes.
+      from: constructed
+teacher:
+  summary: One long ring or lots of short ones can fit the same words.
+  explain: Compare continuous ringing with separate rings. Try <i>Jo kept dropping the key</i> to bring out repeated
+    events.
+  examples:
+    - text: The bell [kept ringing].
+      from: constructed
+  contrasts:
+    - text: The bell kept ringing every few minutes.
+      from: constructed
+  activity: Have partners supply two different soundtracks for the first example.
+child:
+  hook: How many rings did you hear?
+  explain: Try making one long sound. Then make a little sound every few seconds. Both fit the first story. The second
+    suggests separate rings.
+  examples:
+    - *id001
+    - *id002
+  play: Make a bell sound that keeps going, then one that keeps coming back.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

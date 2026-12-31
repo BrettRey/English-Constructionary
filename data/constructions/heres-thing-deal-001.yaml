@@ -1,0 +1,39 @@
+id: heres-thing-deal-001
+name: Introducing a key point with <i>Here’s the thing/deal</i>
+pattern: Independent <i>here’s the thing</i> or <i>here’s the deal</i> before an account.
+type: mixed
+meanings:
+  '1':
+    definition: Directs attention to what the speaker regards as essential in the explanation that follows.
+    details: The next sentence can identify an obstacle or explain an arrangement. An actual object handed over
+      or a business offer can support a more literal interpretation.
+    examples:
+      - form: '[Here''s the thing]: They are both heavy smokers'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/52/ArticleIP_44138.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Here''s the deal.] Many educators say it''s absurd'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34278.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Here’s the thing.] We only have one key.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: the-thing-is-001
+    relationship: related-to
+    notes: Compare a preface introducing a clause with a complete announcement followed by an explanation.
+kind:
+  provisional: true
+  projection:
+    target: What follows can explain the issue even without a previously named thing.
+    evidence: Compare the constructed illustration with <i>Here’s the key. Take it.</i> An actual object handed
+      over or a business offer can support a more literal interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

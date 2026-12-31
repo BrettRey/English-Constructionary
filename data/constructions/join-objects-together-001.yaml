@@ -1,0 +1,42 @@
+id: join-objects-together-001
+name: A Joined Result with <i>tie</i> or <i>link X together</i>
+pattern: VP[joining verb + NP identifying multiple parts + together]
+type: mixed
+meanings:
+  '1':
+    definition: Describes a connection made between the parts named by the object.
+    details: In <i>Jo tied the ropes together</i>, the ropes end up joined. A single person can do the work. In
+      <i>Jo and Lee worked together</i>, the cooperation concerns the subject instead.
+    examples:
+      - form: '[tie two strands of leader material together]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[link amino acids together] into a protein enzyme'
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [tied the ropes together].
+        note: Constructed illustration.
+      - form: Jo tied the ropes to separate posts.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: together-joint-action-001
+    relationship: related-to
+    notes: A shared effort and a connection between objects can occur independently.
+kind:
+  provisional: true
+  projection:
+    target: Leaving the agent singular is compatible with several components being joined. The wording leaves
+      the exact arrangement of the connections open.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

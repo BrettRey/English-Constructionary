@@ -1,0 +1,41 @@
+id: go-unnoticed-001
+name: An expected response fails to occur in <i>go unnoticed</i>
+pattern: Subject + <i>go</i> + negative participial expression such as <i>unnoticed</i> or <i>unpunished</i>
+type: mixed
+meanings:
+  '1':
+    definition: Something passes through a relevant period or occasion without receiving a possible or expected response.
+    details: A change can go unnoticed without moving. The relevant absence may last only through the occasion under
+      discussion. The adjective versus participle analysis remains open for individual fillers.
+    examples:
+      - form: How often do these mix-ups [go unnoticed]?
+        note: Someone might notice the errors.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22753.txt
+            relation: attests
+            bears-on: attestation
+      - form: But no good deed [goes unpunished].
+        note: A wry saying denies that good deeds escape punishment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2188.txt
+            relation: attests
+            bears-on: attestation
+      - form: The mistake went unnoticed.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-resultative-001
+    relationship: related-to
+    notes: An omitted response need involve no change of state in the subject.
+kind:
+  provisional: true
+  projection:
+    target: Look for subjects that would be objects of the positive verb. The examples support a restricted cluster
+      of negative forms.
+    evidence: Someone might notice the errors. A wry saying denies that good deeds escape punishment.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

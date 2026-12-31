@@ -1,0 +1,52 @@
+id: brief-topic-alternation-001
+name: Briefing someone <i>on</i> or <i>about</i> something
+pattern: brief + addressee NP + on or about + topic NP
+type: mixed
+meanings:
+  '1':
+    definition: Names the people given an update and the subject they are brought up to date on.
+    details: The object is the audience. Either preposition can introduce the issue. In <i>briefed reporters
+      on Monday</i>, <i>on Monday</i> can instead locate the briefing in time.
+    examples:
+      - form: The Pentagon [briefed President Clinton about these plans]
+        note: The plans supply the topic.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Tenet [briefed the President on the Cole investigation]
+        note: The investigation is the subject of the briefing.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-6.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [briefed the crew on the storm].
+        note: Constructed illustration.
+      - form: Jo [briefed the crew about the storm].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: inform-topic-content-001
+    relationship: related-to
+    notes: The topic after about can leave the details of a message open.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The topic choices depend on the verb. They give no licence to use on everywhere that about occurs.
+grounds:
+  - source: cobuild-f12-brief
+    locator: V n about n; V n on n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Switching <i>on</i> to <i>about</i> can keep the audience and topic constant. The same switch with
+      a day of the week can change a time reading into a topic reading.
+    evidence: COBUILD lists both frames. The OANC examples illustrate the topic use with different senders.
+      The day contrast is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,46 @@
+id: good-with-skill-001
+name: A knack for handling things in <i>good with</i>
+pattern: AdjP[<i>good</i> + PP[<i>with</i> + NP naming a domain of skill]]
+type: mixed
+meanings:
+  '1':
+    definition: The subject has a knack for dealing with whatever the noun identifies.
+    details: A person good with faces may remember them. A person good with words may choose them skilfully. The noun
+      and context suggest the relevant action. Compare <i>good at remembering faces</i>, where it is explicit.
+    examples:
+      - form: He is also [good with faces], particularly male faces.
+        note: Recognizing people is a plausible skill.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3222.txt
+            relation: attests
+            bears-on: attestation
+      - form: he is as [good with words] as he is [with equations].
+        note: Different domains support different activities.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1934.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam is good with words.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: good-at-skill-001
+    relationship: related-to
+    notes: An activity after <i>at</i> can specify what someone does well.
+kind:
+  provisional: true
+  projection:
+    target: Try spelling out the activity. Leave different plausible activities available for the same noun.
+    evidence: Recognizing people is a plausible skill. Different domains support different activities.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-ability
+    locator: ADJ with n / The 'excellent' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

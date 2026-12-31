@@ -1,0 +1,37 @@
+id: rise-to-challenge-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the player do well?
+  summary: Saying yes to a challenge is only the start.
+  body: A coach could report acceptance before kickoff. Praise for rising to the challenge calls for a performance
+    to assess.
+  examples:
+    - text: Our youngest player [rose to the challenge].
+      from: entry
+    - text: Our youngest player [accepted the challenge].
+      from: entry
+teacher:
+  summary: Credits someone with performing as well as a demanding situation requires.
+  explain: A coach could report acceptance before kickoff. Praise for rising to the challenge calls for a performance
+    to assess.
+  examples:
+    - text: Our youngest player [rose to the challenge].
+      from: entry
+  contrasts:
+    - text: Our youngest player [accepted the challenge].
+      from: entry
+  activity: Write two captions for a match, one before play starts and another after a great save.
+child:
+  hook: Did the player do well?
+  explain: Our youngest player did well when the team needed help.
+  examples:
+    - text: Our youngest player [rose to the challenge].
+      from: entry
+  play: Write two captions for a match, one before play starts and another after a great save.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

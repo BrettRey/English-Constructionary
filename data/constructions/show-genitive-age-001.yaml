@@ -1,0 +1,42 @@
+id: show-genitive-age-001
+name: Revealing age with <i>show one’s age</i>
+pattern: VP[show + genitive NP + age]
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as giving away how old a person or thing is.
+    details: The genitive can track the subject, especially with signs of wear. A separate clue can also be the
+      subject when an anecdote dates its teller.
+    examples:
+      - form: which of course [shows my age]
+        note: The speaker treats a recollection as a clue.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/34/sw3433-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: these condominium units are beginning to [show their age]
+        note: The units themselves show signs of age.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HandRHawaii.txt
+            relation: attests
+            bears-on: attestation
+      - form: My bike is [showing its age].
+        note: Constructed illustration.
+      - form: My bike is [showing my age].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: earn-genitive-keep-001
+    relationship: related-to
+    notes: Inanimate subjects can supply a corresponding genitive in both expressions.
+kind:
+  provisional: true
+  projection:
+    target: With a new device as subject, <i>its age</i> should favour signs of wear or obsolescence.
+    evidence: The speaker treats a recollection as a clue. The units themselves show signs of age.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

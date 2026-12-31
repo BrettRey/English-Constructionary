@@ -1,0 +1,40 @@
+id: on-account-of-cause-001
+name: A cause or reason with <i>on account of</i>
+pattern: <i>On account of</i> + NP identifying the circumstance offered as an explanation.
+type: mixed
+meanings:
+  '1':
+    definition: Connects an outcome or decision with its cause or reason.
+    details: The reason can be a condition, an event or a person’s circumstances. In <i>We left early on account
+      of Lee</i>, the listener may need to know that Lee had a train to catch.
+    examples:
+      - form: reduced REM or deep sleep [on account of] sleeping pills.
+        note: A substance is offered as the cause.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[on account of] their sunburned skin.'
+        note: A physical feature explains a name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: We left early [on account of the storm].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: content-because-adjunct-001
+    relationship: related-to
+    notes: A clause with <i>because</i> can spell out what happened.
+kind:
+  provisional: true
+  projection:
+    target: How much causal interpretation is supplied by the surrounding clause.
+    evidence: The examples identify causes with NPs. They do not decide whether the sequence forms a single preposition.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

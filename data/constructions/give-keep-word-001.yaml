@@ -1,0 +1,49 @@
+id: give-keep-word-001
+name: Commitment with <i>give</i>, <i>keep</i> and <i>break one’s word</i>
+pattern: VP[give / keep / break + subject-linked genitive + word]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a promise through its making, fulfilment or violation.
+    details: The singular <i>word</i> can stand for a whole undertaking. With <i>give</i> the recipient can follow
+      <i>to</i> and a content clause can spell out what was promised.
+    examples:
+      - form: I [gave my word to the INS]
+        note: The speaker identifies the recipient.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3777.txt
+            relation: attests
+            bears-on: attestation
+      - form: we must [keep our word]
+        note: The group names its obligation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22397.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[break his word] by giving Jack Kennedy a fight'
+        note: The promise is violated.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3022.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [gave my word] that I would write.
+        note: Constructed illustration.
+      - form: I [kept my word] and wrote.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: ditransitive-vp-001
+    relationship: related-to
+    notes: A recipient can also precede the promise in <i>give me your word</i>.
+kind:
+  provisional: true
+  projection:
+    target: A new promise can be picked up as <i>our word</i> through both undertaking and fulfilment.
+    evidence: The speaker identifies the recipient. The group names its obligation. The promise is violated.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

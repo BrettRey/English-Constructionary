@@ -1,0 +1,37 @@
+id: laugh-target-companion-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was Sam laughing too?
+  summary: Sam can be the person who made you laugh or the person sharing the joke.
+  body: The first sentence might hurt Sam’s feelings. It could also describe Sam performing a comedy routine. The
+    second makes it sound as if both of you were laughing.
+  examples:
+    - text: I [laughed at Sam].
+      from: entry
+    - text: I [laughed with Sam].
+      from: entry
+teacher:
+  summary: Sam can be the person who made you laugh or the person sharing the joke.
+  explain: Contrast <i>with Sam</i> and <i>with relief</i>. Only the person can be a partner.
+  examples:
+    - text: I [laughed at Sam].
+      from: entry
+  contrasts:
+    - text: I [laughed with Sam].
+      from: entry
+  activity: Write one scene in which both descriptions fit and one in which Sam is silent.
+child:
+  hook: Who joined the giggles?
+  explain: Sam was the one they laughed at. We still don’t know whether Sam laughed too.
+  examples:
+    - text: I [laughed at Sam].
+      from: entry
+  play: Tell the story so Sam is in on the joke.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

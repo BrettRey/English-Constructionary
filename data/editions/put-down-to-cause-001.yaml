@@ -1,0 +1,38 @@
+id: put-down-to-cause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why did we arrive late?
+  summary: One report explains a delay. The other records its length.
+  body: Fog could answer <i>Why?</i> Ten minutes could answer <i>How long?</i> The word after <i>down</i> helps
+    us anticipate the answer.
+  examples:
+    - text: I [put the delay down to fog].
+      from: entry
+    - text: I [put the delay down as ten minutes].
+      from: entry
+teacher:
+  summary: Presents the last phrase as a proposed explanation for the object.
+  explain: Fog could answer <i>Why?</i> Ten minutes could answer <i>How long?</i> The word after <i>down</i> helps
+    us anticipate the answer.
+  examples:
+    - text: I [put the delay down to fog].
+      from: entry
+  contrasts:
+    - text: I [put the delay down as ten minutes].
+      from: entry
+  activity: Blame the delay on a flat tire. Now read the report aloud starting with <i>The delay was…</i>
+child:
+  hook: Why did we arrive late?
+  explain: I think fog made us late.
+  examples:
+    - text: I [put the delay down to fog].
+      from: entry
+  play: Imagine a flat tire made the bus late. Finish <i>I put the delay down to…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

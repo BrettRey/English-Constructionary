@@ -1,0 +1,40 @@
+id: in-own-right-001
+name: Independent standing with <i>in its own right</i>
+pattern: <i>In</i> + genitive determiner + <i>own right</i>, linked to the person or thing being assessed.
+type: mixed
+meanings:
+  '1':
+    definition: Says something deserves a description independently of its connection to something else.
+    details: A station can be a destination in its own right. People might visit to see the building even if they
+      have no train to catch. The genitive tracks the entity whose standing is at issue.
+    examples:
+      - form: not considered letters [in their own right].
+        note: Independent letter status is denied.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: trains are a tourist attraction [in their own right].
+        note: The trains themselves draw visitors.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Budapest-WhereoGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The café is a destination [in its own right].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-genitive-own-001
+    relationship: related-to
+    notes: <i>On their own</i> can describe doing something without assistance or company.
+kind:
+  provisional: true
+  projection:
+    target: Whether independence concerns status or practical self-sufficiency.
+    evidence: The examples concern classification and attraction. Neither requires an agent acting alone.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

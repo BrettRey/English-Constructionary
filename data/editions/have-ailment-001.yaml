@@ -1,0 +1,38 @@
+id: have-ailment-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why a headache but asthma?
+  summary: Attributes a health condition or symptom to the subject.
+  body: You can count three separate headaches in a week. When you say someone has asthma, you name the condition
+    without counting attacks.
+  examples:
+    - text: Mina [has a headache].
+      from: entry
+    - text: Mina has a headache tablet.
+      from: constructed
+teacher:
+  summary: Attributes a health condition or symptom to the subject.
+  explain: Choice of article depends on the noun and its use. A headache or a cold can be treated as one episode.
+    Asthma and diabetes can occur as bare disease names even for one patient. Compare having a remedy available.
+  examples:
+    - text: Mina [has a headache].
+      from: entry
+  contrasts:
+    - text: Mina has a headache tablet.
+      from: constructed
+  activity: Sort <i>a headache, asthma, a cold, diabetes</i> into two groups. Then change Mina to <i>I</i> and
+    check what changes.
+child:
+  hook: Why a headache but asthma?
+  explain: Mina’s head hurts. You can say she has a headache.
+  examples:
+    - text: Mina [has a headache].
+      from: entry
+  play: Say it about yourself. Which word needs to change after <i>I</i>?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

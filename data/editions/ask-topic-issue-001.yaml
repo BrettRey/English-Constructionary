@@ -1,0 +1,40 @@
+id: ask-topic-issue-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Asking about the gate
+  summary: You can name the topic of a question or give the question itself.
+  body: Jo might think you want to know who built the gate. Add <i>how to open</i> and Jo can tell you where
+    the latch is. Asking Jo to open it would be a different request.
+  examples:
+    - text: I [asked Jo about the gate].
+      from: entry
+    - text: I [asked Jo how to open the gate].
+      from: entry
+teacher:
+  summary: Reports a question by naming the topic or spelling out what the asker wants to find out.
+  explain: Ask learners to answer each inquiry. Then remove <i>how</i> from the second one and ask who would
+    be expected to open the gate.
+  examples:
+    - text: I [asked Jo about the gate].
+      from: entry
+  contrasts:
+    - text: I [asked Jo how to open the gate].
+      from: entry
+  activity: Choose an object. Make a broad inquiry, a request for instructions and a request for action with
+    <i>ask</i>.
+child:
+  hook: Where is the latch?
+  explain: Jo knows the gate. Asking how to open it gives Jo a clue about the help you need.
+  examples:
+    - text: I [asked Jo about the gate].
+      from: entry
+    - text: I [asked Jo how to open the gate].
+      from: entry
+  play: Choose a toy with a tricky lid. Ask for instructions, then ask a friend to open it for you.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

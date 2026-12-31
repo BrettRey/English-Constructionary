@@ -1,0 +1,36 @@
+id: lay-set-eyes-on-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did you know the island?
+  summary: Emphasizes actual sight of someone or something, often on a first encounter.
+  body: I might have heard stories about it all my life. Seeing it from the deck is a new experience.
+  examples:
+    - text: I’d never [laid eyes on the island].
+      from: entry
+    - text: I’d never heard of the island.
+      from: constructed
+teacher:
+  summary: Emphasizes actual sight of someone or something, often on a first encounter.
+  explain: Bare plural <i>eyes</i> belongs by implication to the person seeing. <i>Never</i> and <i>before</i>
+    can bring out the contrast between knowing about something and actually seeing it.
+  examples:
+    - text: I’d never [laid eyes on the island].
+      from: entry
+  contrasts:
+    - text: I’d never heard of the island.
+      from: constructed
+  activity: Give the speaker a childhood full of stories about the island. Test which denial still fits.
+child:
+  hook: Did you know the island?
+  explain: You know the island from stories. Now you can see it from the boat.
+  examples:
+    - text: I’d never [laid eyes on the island].
+      from: entry
+  play: Pretend to spot the island for the very first time.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

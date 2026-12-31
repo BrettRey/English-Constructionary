@@ -1,0 +1,41 @@
+id: claim-speaker-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose boat does Lee say it is?
+  summary: People can make claims about themselves or about someone else.
+  body: When Lee claims to own the boat, Lee is saying it belongs to Lee. Add <i>that Sam owns the boat</i>
+    and Sam is the owner in Lee’s account. We still might want to see the papers.
+  examples:
+    - text: Lee [claims to own the boat].
+      from: entry
+    - text: Lee [claims that Sam owns the boat].
+      from: entry
+teacher:
+  summary: Reports a claim about the claimant or gives a proposition with its own subject.
+  explain: Keep Lee as the person making the claim. Compare <i>Lee claims that Lee’s sister owns the boat</i>
+    and the infinitival version. Ask whether the speaker has vouched for the ownership.
+  examples:
+    - text: Lee [claims to own the boat].
+      from: entry
+  contrasts:
+    - text: Lee [claims that Sam owns the boat].
+      from: entry
+  activity: Change only the name before <i>claims</i>. Track whose boat is being discussed and who makes the
+    claim.
+child:
+  hook: Who says it’s their boat?
+  explain: Lee can say the boat belongs to Lee or to Sam. The words after <i>claims</i> tell you which story
+    Lee is telling.
+  examples:
+    - text: Lee [claims to own the boat].
+      from: entry
+    - text: Lee [claims that Sam owns the boat].
+      from: entry
+  play: Make up a claim about a lost ball. Change who is supposed to own it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,38 @@
+id: go-through-experience-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Went through a difficult winter
+  summary: What was it like for us?
+  body: The first sentence tells you something about how we fared that winter. The second traces our route and leaves
+    how we felt open.
+  examples:
+    - text: We [went through a difficult winter].
+      from: entry
+    - text: We went through a tunnel.
+      from: entry
+teacher:
+  summary: What was it like for us?
+  explain: The event may be difficult, but the wording can also describe a routine process. Compare going through
+    a tunnel, where the NP identifies a path, or going through a file, where it can identify material examined.
+  examples:
+    - text: We [went through a difficult winter].
+      from: entry
+  contrasts:
+    - text: We went through a tunnel.
+      from: entry
+  activity: Sort <i>a difficult year</i>, <i>a doorway</i> and <i>an interview</i> after <i>went through</i>. Ask
+    which allow a paraphrase with <i>experienced</i> and which describe motion.
+child:
+  hook: What was it like for us?
+  explain: Winter was hard for us. Maybe the snow kept us indoors for weeks.
+  examples:
+    - text: We [went through a difficult winter].
+      from: entry
+  play: Tell a story about a bear going through a hard winter and then going through a cave.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

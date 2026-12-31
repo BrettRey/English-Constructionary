@@ -1,0 +1,42 @@
+id: hit-snag-obstacle-001
+name: Obstacles with <i>hit a snag</i> or <i>hit a brick wall</i>
+pattern: VP[hit a snag / a (brick) wall]
+type: mixed
+meanings:
+  '1':
+    definition: Describes progress being interrupted by a difficulty.
+    details: A person or the undertaking itself can be subject. A snag may allow a quick fix. The wall suggests
+      that the current approach offers little prospect of further progress.
+    examples:
+      - form: the meetings [hit a snag] quickly
+        note: The undertaking is the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4290.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[hit a brick wall in their attempts to muster the votes]'
+        note: The following phrase identifies what was being attempted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_453.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our plans [hit a snag] when the bus broke down.
+        note: Constructed illustration.
+      - form: Our plans [hit a brick wall] when the only bridge closed.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: rise-to-challenge-001
+    relationship: related-to
+    notes: A difficulty can interrupt progress before anyone succeeds in meeting it.
+kind:
+  provisional: true
+  projection:
+    target: A new delayed project should permit <i>snag</i> even if a remedy is already available.
+    evidence: The undertaking is the subject. The following phrase identifies what was being attempted.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

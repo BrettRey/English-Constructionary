@@ -1,0 +1,46 @@
+id: aware-how-degree-001
+name: Recognizing an extent with <i>aware how much</i>
+pattern: AdjP[<i>aware</i> + finite clause introduced by degree <i>how</i>]
+type: mixed
+meanings:
+  '1':
+    definition: Awareness concerns the extent to which something holds or the amount involved.
+    details: A person can know that there is a cost yet fail to appreciate how high it is. The clause can suggest
+      a striking degree or concern the answer to an amount question. The examples leave that distinction open.
+    examples:
+      - form: were at all [aware how much this looks like that famous Super Bowl ad that first introduced the Macintosh]?
+        note: The writer raises the extent of a resemblance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/2/Article247_374.txt
+            relation: attests
+            bears-on: attestation
+      - form: they were [aware how much they need for retirement]
+        note: A practical amount matters for planning.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d01591sp.txt
+            relation: attests
+            bears-on: attestation
+      - form: Are you aware how much the trip costs?
+        note: Constructed illustration.
+relatedConstructions:
+  - id: uncertainty-adjective-question-001
+    relationship: related-to
+    notes: An unresolved question differs from recognizing its answer or appreciating a degree.
+kind:
+  provisional: true
+  projection:
+    target: Check whether knowing the underlying fact would still leave the amount unrecognized.
+    evidence: The writer raises the extent of a resemblance. A practical amount matters for planning.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-aware
+    locator: ADJ wh / The 'aware' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

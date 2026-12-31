@@ -1,0 +1,43 @@
+id: rise-to-challenge-001
+name: Meeting demands with <i>rise to the challenge</i> or <i>rise to the occasion</i>
+pattern: VP[rise to the challenge / occasion]
+type: mixed
+meanings:
+  '1':
+    definition: Credits someone with performing as well as a demanding situation requires.
+    details: The subject meets a standard that comes from the situation. Merely accepting a difficult assignment
+      leaves its outcome open.
+    examples:
+      - form: McCain [rises to the occasion].
+        note: The situation supplies the standard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4161.txt
+            relation: attests
+            bears-on: attestation
+      - form: Nobody has [risen to the challenge].
+        note: The judgement can deny success to everyone.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2050.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our youngest player [rose to the challenge].
+        note: Constructed illustration.
+      - form: Our youngest player [accepted the challenge].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: make-cut-threshold-001
+    relationship: related-to
+    notes: Both involve standards. Rising to an occasion can involve no selection at all.
+kind:
+  provisional: true
+  projection:
+    target: A new speaker can rise to the occasion by handling an unexpected demand well without competing against
+      anyone.
+    evidence: The situation supplies the standard. The judgement can deny success to everyone.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

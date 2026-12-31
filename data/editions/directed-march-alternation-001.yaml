@@ -1,0 +1,38 @@
+id: directed-march-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who walked across the field?
+  summary: The band does the walking in both versions. Jo takes charge in the second.
+  body: Imagine Jo calling directions from the stands. The second sentence can describe that scene. It can also
+    fit a scene where Jo leads from the front.
+  examples:
+    - text: '[The band marched across the field].'
+      from: entry
+    - text: '[Jo marched the band across the field].'
+      from: entry
+  try: Replace <i>marched</i> with <i>carried</i> in the second example. Who supplies the effort now?
+teacher:
+  summary: A direct object can name people performing a directed action.
+  explain: Have learners draw a route for the band. They can add a dot for Jo in several places without changing
+    the band’s route.
+  examples:
+    - text: '[The band marched across the field].'
+      from: entry
+  contrasts:
+    - text: '[Jo marched the band across the field].'
+      from: entry
+  activity: Try <i>Jo marched the band faster</i>. Ask what the director controls when no destination is given.
+child:
+  hook: Can Jo lead from a chair?
+  explain: Jo can call out the beat while the band marches across the grass.
+  examples:
+    - text: '[The band marched across the field].'
+      from: entry
+  play: March your fingers across the table. Say what they did, then start with <i>I marched my fingers</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

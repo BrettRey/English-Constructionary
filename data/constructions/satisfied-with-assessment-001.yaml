@@ -1,0 +1,40 @@
+id: satisfied-with-assessment-001
+name: Assessing a result with <i>satisfied with</i>
+pattern: <i>Satisfied</i> / <i>dissatisfied</i> + PP[<i>with</i> + NP]
+type: mixed
+meanings:
+  '1':
+    definition: The person making an assessment judges how well something meets a relevant expectation.
+    details: A favourable judgement can mean the result is adequate while leaving scope for improvement. Dissatisfaction
+      leaves the precise standard unstated. The form may also invite a participial analysis.
+    examples:
+      - form: Miyares isn't [satisfied with the figures].
+        note: The figures fall short for the evaluator.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/407CQL124.txt
+            relation: attests
+            bears-on: attestation
+      - form: When he was [dissatisfied with official policy], Holbrooke undermined it.
+        note: A policy is assessed adversely.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2312.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m satisfied with my drawing.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: angry-with-target-001
+    relationship: related-to
+    notes: Falling short of a standard can disappoint someone without making them angry at a person.
+kind:
+  provisional: true
+  projection:
+    target: Check whether the object of assessment can be distinguished from a person who caused the feeling.
+    evidence: The figures fall short for the evaluator. A policy is assessed adversely.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

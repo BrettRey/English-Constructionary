@@ -1,0 +1,52 @@
+id: make-build-case-001
+name: Arguing with <i>make/build a case</i>
+pattern: <i>Make/build</i> + <i>a/the case</i> with <i>for</i> or <i>against</i> + NP or a declarative content
+  clause.
+type: mixed
+meanings:
+  '1':
+    definition: Assembles or presents reasons supporting a position.
+    details: <i>Build</i> highlights gathering support and <i>make</i> can highlight presenting it. A phrase with
+      <i>for</i> or <i>against</i> identifies the target and orientation. A clause can give the proposition directly.
+    examples:
+      - form: '[build a case for change in Albany].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2945.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[building a case against him]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21822.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[make the case for Bush].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3397.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[make a case that it''s it''s affecting it in any way]'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/41/sw4133-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [made a case for a later start].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: content-clause-in-np-001
+    relationship: related-to
+    notes: A clause after <i>case</i> can identify the claim at issue.
+kind:
+  provisional: true
+  projection:
+    target: Giving reasons need not bring about a decision.
+    evidence: Compare the constructed illustration with <i>Jo announced a later start.</i> A clause can give the
+      proposition directly.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

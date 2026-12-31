@@ -1,0 +1,36 @@
+id: piece-of-pie-share-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who gets a share?
+  summary: Identifies a share of available benefits or participation in a rewarding enterprise.
+  body: The town has money to give away. The sports clubs and the chess club would all like some.
+  examples:
+    - text: Each club wants [a piece of the pie].
+      from: entry
+    - text: Each clue supplies a piece of the puzzle.
+      from: constructed
+teacher:
+  summary: Identifies a share of available benefits or participation in a rewarding enterprise.
+  explain: The pie suggests benefits that others may also claim. The action emphasizes getting involved in a promising
+    venture. A piece of the puzzle instead helps explain something.
+  examples:
+    - text: Each club wants [a piece of the pie].
+      from: entry
+  contrasts:
+    - text: Each clue supplies a piece of the puzzle.
+      from: constructed
+  activity: Replace the pie with a grant. Ask what happens to one club’s share when another wins more.
+child:
+  hook: Who gets a share?
+  explain: There’s money for new games. Every club would like some.
+  examples:
+    - text: Each club wants [a piece of the pie].
+      from: entry
+  play: Divide ten pretend coins among three clubs.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

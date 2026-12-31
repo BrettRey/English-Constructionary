@@ -1,0 +1,55 @@
+id: continue-with-activity-001
+name: Ongoing work with <i>continue doing</i> and <i>continue with</i>
+pattern: <i>Continue</i> + gerund-participial clause or <i>with</i> + activity NP.
+type: mixed
+meanings:
+  '1':
+    definition: Reports persistence or resumption by naming an action or identifying an ongoing undertaking.
+    details: The gerund-participial clause can say just what the subject does. An activity NP after with can
+      cover several successive tasks. Either pattern can occur after an interruption.
+    examples:
+      - form: The three pilots in Florida [continued with their training].
+        note: Training names an extended undertaking.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-7.txt
+            relation: attests
+            bears-on: attestation
+      - form: She [continued working for government agencies]
+        note: Working names the ongoing activity.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Castro/chO.txt
+            relation: attests
+            bears-on: attestation
+      - form: the two groups [continued working in isolation from each other].
+        note: The manner of continuing is specified.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020067.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [continued with the renovation].
+        note: Constructed illustration.
+      - form: We [continued painting the walls].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: continuative-perfect-001
+    relationship: related-to
+    notes: The perfect can mark duration up to a reference point independently of the verb continue.
+grounds:
+  - source: cobuild-f11-3122
+    locator: Opening pair with continue
+    relation: discusses
+    bears-on: projection
+    note: Pairs an ongoing action and an undertaking.
+kind:
+  provisional: true
+  projection:
+    target: Someone can continue with a renovation after finishing the painting by moving on to the floors.
+    evidence: The corpus supports the two forms. The change of task depends on the scope of the activity description.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

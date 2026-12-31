@@ -1,0 +1,37 @@
+id: existential-something-about-in-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An odd box or an odd thing inside?
+  summary: You can tell someone a box seems odd before you know what bothers you.
+  body: Perhaps the lid has no hinges. The box could be completely empty.
+  examples:
+    - text: '[There’s something odd about this box.]'
+      from: entry
+    - text: There’s something odd in this box.
+      from: constructed
+teacher:
+  summary: You can tell someone a box seems odd before you know what bothers you.
+  explain: Ask which sentence you could use while looking at a sealed box from across the room.
+  examples:
+    - text: '[There’s something odd about this box.]'
+      from: entry
+  contrasts:
+    - text: There’s something odd in this box.
+      from: constructed
+      note: Here we might go looking for an object inside. With a remark in place of the box, <i>in</i> can point
+        to a feature of the remark itself.
+  activity: Replace <i>box</i> with <i>message</i>. Discuss what you might investigate.
+child:
+  hook: Can an empty box seem odd?
+  explain: Yes. Perhaps it has two lids.
+  examples:
+    - text: '[There’s something odd about this box.]'
+      from: entry
+  play: Draw an odd box. Then draw a plain box with something odd inside.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

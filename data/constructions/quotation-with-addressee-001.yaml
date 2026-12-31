@@ -1,0 +1,43 @@
+id: quotation-with-addressee-001
+name: Direct Quotation with an Addressee Object
+pattern: Quoted words with a reporting clause containing <i>ask</i> or <i>tell</i> + addressee NP
+type: mixed
+meanings:
+  '1':
+    definition: Shows who was spoken to alongside the words presented as speech.
+    details: In <i>“Ready?” Jo asked me</i>, Jo is the speaker and the narrator is addressed. In <i>I told Jo,
+      “I’m ready”</i>, the speaker precedes the quotation. The addressee is part of the reporting clause even
+      when the quoted words contain their own pronouns.
+    examples:
+      - form: '["What''s yours?" George asked them.]'
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[I told him, "I''m coming."]'
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ArguetaBertila-ENG.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[“Are you ready?” Jo asked Lee.]'
+        note: Constructed illustration.
+      - form: “Are you ready?” Jo asked.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: An expression such as <i>Jo said</i> can frame a quotation without identifying an addressee.
+kind:
+  provisional: true
+  projection:
+    target: An explicit addressee outside the quotation can identify the person addressed as <i>you</i> inside
+      it. Quoted questions can retain direct question order.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: in-view-visibility-001
+name: Visibility with <i>in full view</i> or <i>in plain view</i>
+pattern: <i>In full view</i> or <i>in plain view</i>, optionally followed by <i>of</i> + observer NP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as openly visible to an actual or potential observer.
+    details: The observer may be named after <i>of</i> or left for the listener to infer. A key lying in plain
+      view can still go unnoticed. Visibility and successful noticing come apart.
+    examples:
+      - form: wind a lot of jack-in-the-boxes [in full view] of the audience
+        note: The audience can see the preparation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33507.txt
+            relation: attests
+            bears-on: attestation
+      - form: Pynchon is hiding [in plain view].
+        note: The contrast exploits the gap between visibility and recognition.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31263.txt
+            relation: attests
+            bears-on: attestation
+      - form: He switched cards [in full view of the audience].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-genitive-viewpoint-001
+    relationship: related-to
+    notes: <i>In my view</i> gives an opinion holder instead of identifying who can see.
+kind:
+  provisional: true
+  projection:
+    target: Which modifiers highlight visibility to an observer.
+    evidence: Both variants occur. Naming an observer does not imply that person actually noticed the event.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

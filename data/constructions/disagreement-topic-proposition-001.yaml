@@ -1,0 +1,73 @@
+id: disagreement-topic-proposition-001
+name: Disputing an issue or rejecting a claim with <i>disagree</i>
+pattern: <i>Disagree</i> + PP headed by <i>about</i>, <i>on</i> or <i>over</i>, or + declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Locates a difference of opinion in a particular issue or identifies a proposition the subject
+      rejects.
+    details: The PP can contain a question whose answer is contested. A plural subject can name parties who
+      differ from one another. In <i>they disagree that the vote was fair</i>, both may take the same side against
+      someone else's claim.
+    examples:
+      - form: Reviewers [disagree about whose fault it is].
+        note: An embedded question gives the issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33692.txt
+            relation: attests
+            bears-on: attestation
+      - form: Pundits [disagree on Bush's sweeping tax-cut proposal].
+        note: The proposal identifies the topic.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4338.txt
+            relation: attests
+            bears-on: attestation
+      - form: I think we [disagree over what constitutes revisionism].
+        note: The disputed definition remains open.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3971.txt
+            relation: attests
+            bears-on: attestation
+      - form: But I [disagree that we should view them with suspicion].
+        note: The speaker rejects a recommendation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4413.txt
+            relation: attests
+            bears-on: attestation
+      - form: The judges [disagree about the goal].
+        note: Constructed illustration.
+      - form: The judges [disagree that the goal was fair].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: reciprocal-agreement-alternation-001
+    relationship: related-to
+    notes: Naming both parties together also occurs with a negotiated agreement.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The clause identifies the proposition at issue.
+grounds:
+  - source: cobuild-f11-3052
+    locator: Opening examples of disagree
+    relation: discusses
+    bears-on: projection
+    note: Illustrates all three topic markers.
+  - source: cobuild-f11-3056
+    locator: Examples of disagree
+    relation: discusses
+    bears-on: projection
+    note: Pairs topic phrases with a declarative clause.
+kind:
+  provisional: true
+  projection:
+    target: Two judges can disagree that a goal was valid while agreeing with each other.
+    evidence: OANC attests all four forms. Whether a plural subject identifies opposing parties depends on context
+      and requires a matched judgment.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

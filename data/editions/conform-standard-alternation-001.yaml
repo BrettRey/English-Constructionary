@@ -1,0 +1,42 @@
+id: conform-standard-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Does the design follow the rules?
+  summary: You can use <i>to</i> or <i>with</i> when you say something fits the rules.
+  body: The rules are the test. In both versions the design passes. The only word that changes is the one between
+    <i>conforms</i> and <i>the rules</i>.
+  examples:
+    - text: The design [conforms to the rules].
+      from: entry
+    - text: The design [conforms with the rules].
+      from: entry
+teacher:
+  summary: Presents a practice, object or proposal as meeting a stated standard.
+  explain: Have students identify the standard in each version. Compare <i>meets the rules</i> and discuss which
+    word makes the choice of preposition relevant.
+  examples:
+    - text: The design [conforms to the rules].
+      from: entry
+  contrasts:
+    - text: The design [conforms with the rules].
+      from: entry
+  activity: Write a design rule for a model boat. Report whether a boat conforms to the rule and try the alternative
+    with <i>with</i>.
+child:
+  hook: Does your model fit the rules?
+  explain: You can say it <i>conforms to</i> the rules or <i>conforms with</i> them when it does what the rules
+    require.
+  examples:
+    - text: The design [conforms to the rules].
+      from: entry
+    - text: The design [conforms with the rules].
+      from: entry
+  play: Make a rule for a model house. Describe a house that fits it and one that doesn’t.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

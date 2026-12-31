@@ -1,0 +1,42 @@
+id: slip-of-medium-001
+name: Unintended errors with <i>slip of the tongue</i> or <i>slip of the pen</i>
+pattern: NP[(determiner) + slip(s) of the tongue / pen]
+type: mixed
+meanings:
+  '1':
+    definition: Attributes a mistake to a momentary lapse in speaking or writing.
+    details: The noun after the definite article identifies a means of expression. The number of errors is marked
+      on <i>slip</i>. Calling something a slip can contest a claim that the wording was deliberate.
+    examples:
+      - form: such a [slip of the pen]
+        note: The pen stands for writing.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[slips of the tongue] that made him famous'
+        note: Several errors share a singular tongue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Calling June July was [a slip of the tongue].
+        note: Constructed illustration.
+      - form: Writing July was [a slip of the pen].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: activity-weak-definite-001
+    relationship: related-to
+    notes: The expression points to an activity without identifying a particular instrument.
+kind:
+  provisional: true
+  projection:
+    target: Several new errors in a written report can be described with plural <i>slips</i> and singular <i>pen</i>.
+    evidence: The pen stands for writing. Several errors share a singular tongue.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

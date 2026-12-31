@@ -1,0 +1,38 @@
+id: adjective-category-scope-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What goes into the explanation?
+  summary: A purely economic explanation sticks to economics.
+  body: With <i>largely</i>, a writer can bring in other factors too. We are asking which kinds of reasons count here.
+  examples:
+    - text: The reasons were purely economic.
+      from: entry
+    - text: The reasons were largely economic.
+      from: constructed
+teacher:
+  summary: A purely economic explanation sticks to economics.
+  explain: Ask whether a political motive could be included. Compare <i>very costly</i>, where the issue is how high
+    the cost goes.
+  examples:
+    - text: The reasons were purely economic.
+      from: entry
+  contrasts:
+    - text: The reasons were largely economic.
+      from: constructed
+  activity: Write a reason about money and another about weather. Which description could cover both if money mattered
+    most?
+child:
+  hook: Was it all about money?
+  explain: "Here <i>purely</i> tells us that money matters were the only reasons."
+  examples:
+    - text: The reasons were purely economic.
+      from: entry
+  play: Change <i>purely</i> to <i>largely</i> and add another reason.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

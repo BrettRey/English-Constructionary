@@ -1,0 +1,38 @@
+id: count-as-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose rule is it?
+  summary: I may accept an answer in pencil even if the official rules require ink.
+  body: The first version sounds like an answer to a question about the rules. The second singles me out as the
+    judge. We may still need to ask what the rules say.
+  examples:
+    - text: '[A pencil mark counts as valid].'
+      from: entry
+    - text: '[I count a pencil mark as valid].'
+      from: entry
+  try: Add <i>but the referee disagrees</i> to each. Who might be arguing with the referee?
+teacher:
+  summary: Distinguish reporting a standard from naming an assessor.
+  explain: Use the same test paper twice. Keep the mark and the description fixed while changing the person who
+    marks the test.
+  examples:
+    - text: '[A pencil mark counts as valid].'
+      from: entry
+  contrasts:
+    - text: '[I count a pencil mark as valid].'
+      from: entry
+  activity: Replace <i>valid</i> with <i>an answer</i>. Ask learners to name what is being classified in each frame.
+child:
+  hook: Does a pencil mark count?
+  explain: The rules might say a pencil mark is fine. A teacher might also decide that for one game.
+  examples:
+    - text: '[A pencil mark counts as valid].'
+      from: entry
+  play: Make a rule about a smudged mark. Tell a friend what counts, then begin again with <i>I count</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

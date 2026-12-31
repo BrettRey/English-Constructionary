@@ -1,0 +1,37 @@
+id: into-state-entry-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A change that leaves a mark
+  summary: The subject ends up in the condition named after <i>into</i>.
+  body: The roof might leak and the paint might peel. The house can stay that way for years. The first sentence describes
+    a change.
+  examples:
+    - text: The house [fell into disrepair].
+      from: constructed
+    - text: The house [remained in disrepair].
+      from: constructed
+teacher:
+  summary: The subject ends up in the condition named after <i>into</i>.
+  explain: Distinguish the period of change from the time spent in the resulting condition.
+  examples:
+    - text: The house [fell into disrepair].
+      from: constructed
+  contrasts:
+    - text: The house [remained in disrepair].
+      from: constructed
+  activity: Draw a timeline showing when repairs stopped and when the building was finally restored.
+child:
+  hook: Did the house fall over?
+  explain: It came to need fixing. It might still be standing.
+  examples:
+    - text: The house [fell into disrepair].
+      from: constructed
+  play: Draw two things on the house that need repair.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

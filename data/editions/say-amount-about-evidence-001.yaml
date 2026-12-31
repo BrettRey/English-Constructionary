@@ -1,0 +1,37 @@
+id: say-amount-about-evidence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A clue that says a lot
+  summary: Presents one thing as a clue to something else and assesses how much it shows.
+  body: A tidy desk might give you a clue to how Jo works. The desk stays silent. The second sentence could be
+    about an actual conversation.
+  examples:
+    - text: Jo’s desk [says a lot about her work].
+      from: constructed
+    - text: Jo said a lot about her work.
+      from: constructed
+teacher:
+  summary: Presents one thing as a clue to something else and assesses how much it shows.
+  explain: Ask which subject could be speaking. Try <i>very little</i> to change the assessment of the evidence.
+  examples:
+    - text: Jo’s desk [says a lot about her work].
+      from: constructed
+  contrasts:
+    - text: Jo said a lot about her work.
+      from: constructed
+  activity: Describe two desks. Ask which details say something about their owners and how sure the class can
+    be.
+child:
+  hook: Can a desk talk?
+  explain: A desk covered in drawings might tell you its owner likes to draw. Nobody has to speak.
+  examples:
+    - text: Jo’s desk [says a lot about her work].
+      from: constructed
+  play: Draw a desk that says something about your hobbies. Ask a friend to guess them.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

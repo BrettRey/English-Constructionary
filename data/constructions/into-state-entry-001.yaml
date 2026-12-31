@@ -1,0 +1,52 @@
+id: into-state-entry-001
+name: Entering a condition with <i>fall into disrepair</i> or <i>go into decline</i>
+pattern: Subject + intransitive <i>fall</i>, <i>go</i> or <i>slide</i> + <i>into</i> + NP naming a condition.
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as coming to be in a particular condition or phase.
+    details: The condition can last after the change. <i>Slide</i> can suggest a gradual transition. The attested
+      states here are adverse, and the particular verb can depend on the noun. No general restriction to bad outcomes
+      is assumed.
+    examples:
+      - form: Hadrian’s Wall [fell into disrepair].
+        note: The wall came to need repairs.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt
+            relation: attests
+            bears-on: attestation
+      - form: the city [went into decline].
+        note: Decline is a phase in the city’s history.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIstanbul.txt
+            relation: attests
+            bears-on: attestation
+      - form: the co-op [will slide into a recession]
+        note: The writer predicts a worsening condition.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1937.txt
+            relation: attests
+            bears-on: attestation
+      - form: The house [fell into disrepair].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: change-into-result-001
+    relationship: related-to
+    notes: The wall comes to be in disrepair. A wall that turns into rubble becomes rubble.
+  - id: burst-into-onset-001
+    relationship: related-to
+    notes: A bout of applause is an outward response. Disrepair can persist for years.
+kind:
+  provisional: true
+  projection:
+    target: With a suitable condition, a following description with <i>remain in</i> can report its continuation.
+    evidence: The wall and the city admit continuing-state paraphrases. The examples cannot establish unrestricted
+      verb choice.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: whats-difference-dismissal-001
+name: Discounting a distinction with <i>What’s the difference?</i>
+pattern: Standalone <i>what’s the difference?</i> after contrasting alternatives, sometimes with <i>so</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Challenges the practical importance of a distinction.
+    details: The speaker may already know exactly how the options differ. A shared outcome makes the challenge
+      intelligible. In a straightforward inquiry the speaker wants the distinction explained.
+    examples:
+      - form: why bother you know [what's the difference] especially when two candidates seem roughly equal
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2230-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: you can't still go fast so [what's the difference]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2401-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Both buses get there at six. [What’s the difference?]
+        note: Constructed illustration.
+relatedConstructions:
+  - id: why-bother-challenge-001
+    relationship: related-to
+    notes: Both questions can imply that further effort would achieve little.
+kind:
+  provisional: true
+  projection:
+    target: Someone can acknowledge a factual difference and still dismiss its relevance.
+    evidence: Compare the constructed illustration with <i>I’ve never used either pass. What’s the difference?</i>
+      In a straightforward inquiry the speaker wants the distinction explained.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

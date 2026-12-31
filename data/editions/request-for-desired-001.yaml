@@ -1,0 +1,41 @@
+id: request-for-desired-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A request for information
+  summary: Look after <i>for</i> to see what someone wants.
+  body: >-
+    One form is asking for information. Another asks for payment. Sending either form is just the start. The
+    person who gets it might still say no.
+  examples:
+    - text: Lee sent [a request for information] to the office.
+      from: constructed
+    - text: Lee sent [a request for payment] to the office.
+      from: constructed
+teacher:
+  summary: Look after <i>for</i> to see what someone wants.
+  explain: >-
+    Underline what Lee wants and circle where the request goes. Keep the addressee fixed while changing the
+    desired outcome.
+  examples:
+    - text: Lee sent [a request for information] to the office.
+      from: constructed
+  contrasts:
+    - text: Lee sent [a request for payment] to the office.
+      from: constructed
+  activity: >-
+    Write a request for help and another for directions. Exchange requests and decide whether you can answer
+    them.
+child:
+  hook: What does Lee want?
+  explain: Lee wants the office to send some information. The word <i>for</i> points to the thing Lee wants.
+  examples:
+    - text: Lee sent [a request for information] to the office.
+      from: constructed
+  play: Send an imaginary request to a librarian. Ask for a map or a book.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

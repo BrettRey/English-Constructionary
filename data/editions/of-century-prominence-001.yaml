@@ -1,0 +1,39 @@
+id: of-century-prominence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did anyone check a hundred years?
+  summary: Singles out an example as exceptionally important or impressive over a long period.
+  body: A headline can make an event sound unrivalled without supplying an explicit superlative. An advertiser
+    can exploit the same effect. Context determines whether anyone seriously compared a hundred years of events.
+  examples:
+    - text: It was the match [of the century].
+      from: constructed
+    - text: It was the first match of the century.
+      from: constructed
+      note: The ordinal places the match in time without claiming it was exceptional.
+teacher:
+  summary: Singles out an example as exceptionally important or impressive over a long period.
+  explain: <i>The</i> + event or occasion noun + <i>of the century</i>, used as an evaluative label. Compare <i>the
+    sale to end all sales</i>, which repeats the noun.
+  examples:
+    - text: It was the match [of the century].
+      from: constructed
+  contrasts:
+    - text: It was the first match of the century.
+      from: constructed
+      note: The ordinal places the match in time without claiming it was exceptional.
+  activity: Write one headline that ranks a match by date and another that hypes it.
+child:
+  hook: Was it really the best ever?
+  explain: The speaker is excited about a wonderful goal.
+  examples:
+    - text: That was the goal [of the century]!
+      from: constructed
+  play: Make up a headline about a spectacular save.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

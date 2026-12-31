@@ -1,0 +1,40 @@
+id: comment-topic-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What did Jo think of the soup?
+  summary: You can tell us what someone spoke about or what they said.
+  body: The first version could fit a compliment or a complaint. The next tells you what Jo noticed. You still
+    have to work out whether Jo likes salty soup.
+  examples:
+    - text: Jo [commented on the soup].
+      from: entry
+    - text: Jo [commented that the soup was salty].
+      from: entry
+teacher:
+  summary: Reports the subject of a remark or gives the point the speaker made.
+  explain: Separate the topic of a comment from the assessment and from the exact words used. Discuss how far
+    the assessment tells us whether Jo approves.
+  examples:
+    - text: Jo [commented on the soup].
+      from: entry
+  contrasts:
+    - text: Jo [commented that the soup was salty].
+      from: entry
+  activity: Write praise and criticism of the same dish. Give each report with <i>that</i> and test whether
+    <i>commented on the soup</i> covers both.
+child:
+  hook: What did Jo notice?
+  explain: You know Jo talked about the soup. Read the longer sentence to find out what Jo said about it.
+  examples:
+    - text: Jo [commented on the soup].
+      from: entry
+    - text: Jo [commented that the soup was salty].
+      from: entry
+  play: Pick a food. Let a friend name the food and then report your comment about it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

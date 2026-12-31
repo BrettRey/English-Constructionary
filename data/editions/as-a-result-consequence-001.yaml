@@ -1,0 +1,39 @@
+id: as-a-result-consequence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which came first?
+  summary: Presents something as a consequence of a stated or recoverable cause.
+  body: When <i>of</i> introduces the cause, both parts can fit into one sentence. Without that phrase the reader
+    usually looks back for the cause. A result may have been entirely unintended.
+  examples:
+    - text: It snowed. [As a result], the game was cancelled.
+      from: constructed
+    - text: They cancelled the game [as a result of the snow].
+      from: constructed
+      note: The second account puts the cause after the outcome.
+teacher:
+  summary: Presents something as a consequence of a stated or recoverable cause.
+  explain: <i>As a result</i>, optionally followed by <i>of</i> + NP naming a cause, accompanying an outcome.
+    A clause with <i>so</i> can present a consequence directly after the cause.
+  examples:
+    - text: It snowed. [As a result], the game was cancelled.
+      from: constructed
+  contrasts:
+    - text: They cancelled the game [as a result of the snow].
+      from: constructed
+      note: The second account puts the cause after the outcome.
+  activity: Turn a two-sentence explanation into one sentence. Keep the same direction of cause and effect.
+child:
+  hook: Why the puddle?
+  explain: The first sentence tells you what caused the wet floor.
+  examples:
+    - text: The pipe broke. [As a result], the floor got wet.
+      from: constructed
+  play: Make up another result of the broken pipe.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

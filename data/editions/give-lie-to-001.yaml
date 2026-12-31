@@ -1,0 +1,37 @@
+id: give-lie-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who was tricked?
+  summary: A clue can count against a story without accusing anyone of lying.
+  body: The tracks challenge a claim. The visitors heard a falsehood. Try asking <i>Who heard it?</i> after each sentence.
+  examples:
+    - text: The tracks [give the lie to the claim] that no one came.
+      from: entry
+    - text: The guide [told a lie to the visitors].
+      from: entry
+teacher:
+  summary: Presents the subject as evidence against a claim or an impression.
+  explain: The tracks challenge a claim. The visitors heard a falsehood. Try asking <i>Who heard it?</i> after each
+    sentence.
+  examples:
+    - text: The tracks [give the lie to the claim] that no one came.
+      from: entry
+  contrasts:
+    - text: The guide [told a lie to the visitors].
+      from: entry
+  activity: Imagine someone thinks the snow is untouched. What would give the lie to that claim?
+child:
+  hook: Who was tricked?
+  explain: The tracks show that someone really did come.
+  examples:
+    - text: The tracks [give the lie to the claim] that no one came.
+      from: entry
+  play: Imagine someone thinks the snow is untouched. What would give the lie to that claim?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

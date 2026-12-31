@@ -1,0 +1,43 @@
+id: make-reflexive-understood-001
+name: Communication with <i>make oneself understood</i> or <i>heard</i>
+pattern: VP[make + subject-linked reflexive NP + understood or heard]
+type: mixed
+meanings:
+  '1':
+    definition: Describes getting other people to understand or hear the speaker.
+    details: In <i>Jo made herself understood</i>, Jo communicates and someone else understands. The reflexive
+      points back to Jo. The audience can remain unstated. Being heard can concern literal audibility or getting
+      a view noticed.
+    examples:
+      - form: she could not [make herself understood]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[make myself understood] in most part of western Europe'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [made herself understood] by pointing.
+        note: Constructed illustration.
+      - form: Jo understood the directions.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: plain-make-causative-001
+    relationship: related-to
+    notes: In <i>Jo made Lee listen</i>, Lee listens. In <i>Jo made herself heard</i>, others hear Jo.
+kind:
+  provisional: true
+  projection:
+    target: A change of speaker calls for a corresponding reflexive. Successful communication can involve signs
+      or gestures as well as speech.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

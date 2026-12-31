@@ -1,0 +1,43 @@
+id: happen-to-coincidence-001
+name: Coincidence with <i>happen to</i>
+pattern: <i>happen</i> + <i>to</i>-infinitival, including with a stative complement.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a circumstance as incidental or coincidental in the situation under discussion.
+    details: In <i>Jo happened to have a key</i>, having a key can be a long-standing arrangement. What is fortuitous
+      may be the fit between that circumstance and the present need. Compare <i>Jo had a key</i>, which leaves that
+      fit unmarked.
+    examples:
+      - form: something she just [happens to know]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13690.txt
+            relation: attests
+            bears-on: attestation
+      - form: I just [happened to have finished] Monster
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68252.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: subject-raising-infinitival-001
+    relationship: related-to
+    notes: Compare <i>There happened to be a key nearby</i>. The pattern permits existential <i>there</i>.
+grounds:
+  - source: cobuild-f0-v-to-inf
+    locator: V to-inf pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: A speaker can mark a coincidence without implying that the person acquired the key by accident.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

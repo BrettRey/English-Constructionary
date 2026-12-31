@@ -1,0 +1,39 @@
+id: by-winning-margin-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can both sides claim the same number?
+  summary: Reports the gap separating contestants or outcomes.
+  body: The gap might be a number of votes, a distance or a rough judgement like a narrow margin. The winning
+    side and the losing side can report the very same difference. Neither has to state the final score.
+  examples:
+    - text: We won [by a narrow margin].
+      from: constructed
+    - text: They lost [by a narrow margin].
+      from: constructed
+      note: The same gap is described from opposite perspectives.
+teacher:
+  summary: Reports the gap separating contestants or outcomes.
+  explain: <i>Win</i> or <i>lose</i> + <i>by</i> + NP expressing the difference between results. A change compares
+    earlier and later values. A victory margin compares competing results.
+  examples:
+    - text: We won [by a narrow margin].
+      from: constructed
+  contrasts:
+    - text: They lost [by a narrow margin].
+      from: constructed
+      note: The same gap is described from opposite perspectives.
+  activity: Give teams nine and seven points. Write two reports using <i>by</i> and omit the final scores.
+child:
+  hook: Was two our score?
+  explain: We had two more points than the other team.
+  examples:
+    - text: We won [by two points].
+      from: constructed
+  play: Invent two scores that fit the report.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

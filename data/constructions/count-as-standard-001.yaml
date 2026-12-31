@@ -1,0 +1,43 @@
+id: count-as-standard-001
+name: Meeting a standard with <i>count</i> or <i>qualify as</i> and an adjective
+pattern: <i>Count</i> or <i>qualify</i> + <i>as</i> + AdjP describing the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a property as applicable under some criterion of judgement.
+    details: The criterion can be an explicit rule or a speaker’s idea of what deserves a description. Something
+      may look healthy and still fall short of a published nutritional standard.
+    examples:
+      - form: barely [qualify as healthy].
+        note: The description applies by a narrow margin.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_17727.txt
+            relation: attests
+            bears-on: attestation
+      - form: that [counts as profound].
+        note: The writer invokes a standard for profundity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3068.txt
+            relation: attests
+            bears-on: attestation
+      - form: A tie [counts as successful] under our rules.
+        note: Constructed illustration.
+      - form: A tie seems successful to me.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: come-across-as-impression-001
+    relationship: related-to
+    notes: A first impression can diverge from what a rule permits us to call something.
+kind:
+  provisional: true
+  projection:
+    target: The criterion can be an explicit rule or a speaker’s idea of what deserves a description.
+    evidence: The OANC excerpts illustrate the frame. The description applies by a narrow margin. The writer invokes
+      a standard for profundity. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,44 @@
+id: find-genitive-way-001
+name: Navigation and arrival with <i>find one’s way</i>
+pattern: VP[find + subject-linked genitive + way + path or goal expression]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as managing to navigate or something as reaching a destination by an unspecified
+      route.
+    details: A person can work out a route without a guide. With an idea or object as subject, the focus can shift
+      to the eventual destination and leave the responsible agent open.
+    examples:
+      - form: They had to [find their way back to camp].
+        note: The travellers need to navigate.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/McCloskeyKevin.txt
+            relation: attests
+            bears-on: attestation
+      - form: the Brooks-Kristol concept [found its way into his speech].
+        note: The concept reaches a new setting.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3817.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [found our way into the library].
+        note: Constructed illustration.
+      - form: Our book [found its way into the library].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: way-motion-001
+    relationship: related-to
+    notes: The path follows a genitive object in both patterns. Here <i>find</i> can suggest navigation or unexpected
+      arrival.
+kind:
+  provisional: true
+  projection:
+    target: A new idea can find its way into a document without any explicit account of who put it there.
+    evidence: The travellers need to navigate. The concept reaches a new setting.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

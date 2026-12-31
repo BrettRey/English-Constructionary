@@ -1,0 +1,43 @@
+id: cope-with-difficulty-001
+name: Handling a difficulty with <i>cope</i> or <i>deal with</i>
+pattern: <i>Cope</i> or <i>deal</i> + <i>with</i> + NP naming a demand or difficulty.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what someone has to manage or respond to.
+    details: The difficulty can persist even if someone copes well. The broader verb <i>deal</i> can also introduce
+      the subject matter of a text, as in <i>The book deals with floods</i>.
+    examples:
+      - form: '[cope with their long-running problems].'
+        note: The difficulties have persisted.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1883.txt
+            relation: attests
+            bears-on: attestation
+      - form: We have to [deal with the burns] now
+        note: An injury requires immediate attention.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [coped with the noise].
+        note: Constructed illustration.
+      - form: We stopped the noise.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: A tool used to manage a problem can occur in a further phrase. Compare <i>deal with the spill with a mop</i>.
+kind:
+  provisional: true
+  projection:
+    target: The difficulty can persist even if someone copes well.
+    evidence: The OANC excerpts illustrate the frame. The difficulties have persisted. An injury requires immediate
+      attention. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

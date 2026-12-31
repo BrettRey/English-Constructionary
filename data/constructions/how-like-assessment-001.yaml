@@ -1,0 +1,39 @@
+id: how-like-assessment-001
+name: Seeking an assessment with <i>How do you like X?</i>
+pattern: <i>How do you like</i> + object NP identifying something the listener has experienced.
+type: mixed
+meanings:
+  '1':
+    definition: Invites the listener to evaluate an experience or item.
+    details: The reply can describe satisfaction, reservations or a preference for something else. With an item
+      still to be prepared, the same question can instead ask for instructions.
+    examples:
+      - form: '[how do you like North Carolina]'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2158-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[how do you like your tread mill] uh-huh i like it'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2386-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[How do you like your new desk?]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-do-you-do-occupation-001
+    relationship: related-to
+    notes: Compare a conventional opening about occupation with an invitation to evaluate a new job.
+kind:
+  provisional: true
+  projection:
+    target: A judgement of quality works for the desk. A cooking method can answer the question about breakfast.
+    evidence: Compare the constructed illustration with <i>How do you like your eggs?</i> With an item still to
+      be prepared, the same question can instead ask for instructions.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,42 @@
+id: set-stage-for-001
+name: Preparing conditions with <i>set the stage for</i>
+pattern: VP[set the stage + for + NP] or VP[set the stage + for-infinitival clause]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an earlier development as creating conditions for a later one.
+    details: The later event need never happen. An infinitival clause allows separate mention of who would carry
+      it out. The subject of <i>set</i> can be an unintended development.
+    examples:
+      - form: These new facilities have [set the stage for growth in our programs].
+        note: A noun phrase names the prospect.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/502C-L083.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[set the stage for us to think about what is needed in the future]'
+        note: The infinitival clause identifies the prospective thinkers.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Alcohol_Problems/Session3-PDF.txt
+            relation: attests
+            bears-on: attestation
+      - form: The rain [set the stage for a comeback].
+        note: Constructed illustration.
+      - form: The rain [sealed our victory].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: for-infinitival-001
+    relationship: related-to
+    notes: The phrase after <i>stage</i> can introduce the subject of an infinitival clause.
+kind:
+  provisional: true
+  projection:
+    target: A new group after <i>for</i> can be the subject of an action that remains unrealized.
+    evidence: A noun phrase names the prospect. The infinitival clause identifies the prospective thinkers.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

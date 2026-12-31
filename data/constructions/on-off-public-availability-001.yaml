@@ -1,0 +1,56 @@
+id: on-off-public-availability-001
+name: Availability with <i>on</i> and <i>off the market</i> or <i>the air</i>
+pattern: <i>On</i> or <i>off</i> + <i>the market</i> or <i>the air</i>, with a product, programme or broadcaster.
+type: mixed
+meanings:
+  '1':
+    definition: Describes whether something is offered for sale or being broadcast.
+    details: The noun selects the kind of access. A television series can go off the air while copies remain on
+      the market. Verbs such as <i>keep</i> and <i>pull</i> let a speaker identify who maintains or changes the
+      situation.
+    examples:
+      - form: A perfume called Poison has appeared [on the market].
+        note: The perfume becomes available.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: was the device pulled [off the market].
+        note: The device was withdrawn.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2663.txt
+            relation: attests
+            bears-on: attestation
+      - form: all the TV anchors came [on the air]
+        note: The presenters start broadcasting.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: which went [off the air] 13 years ago.
+        note: The show stopped being broadcast.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28073.txt
+            relation: attests
+            bears-on: attestation
+      - form: They took the game [off the market].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-off-the-record-001
+    relationship: related-to
+    notes: The contrast with <i>the record</i> concerns permission to report a remark.
+kind:
+  provisional: true
+  projection:
+    target: A shared availability contrast across two conventional pairs.
+    evidence: Both prepositions appear with both nouns. The pairings supply no general rule for naming new channels
+      of access.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

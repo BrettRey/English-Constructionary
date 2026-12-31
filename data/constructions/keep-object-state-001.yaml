@@ -1,0 +1,43 @@
+id: keep-object-state-001
+name: Maintained state with <i>keep</i> and an object
+pattern: VP[keep + object NP + predicative AdjP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as sustaining a condition of the object.
+    details: The adjective phrase is predicated of the object. The subject can name an agent or an impersonal factor.
+      The focus falls on persistence through an interval, leaving the initial change open.
+    examples:
+      - form: my mom always found a way to [keep us busy]
+        note: The children remain occupied.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ReidSandra.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[keep politicians honest]'
+        note: The adjective describes the expected conduct of the politicians.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/39/sw3943-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: This scarf [keeps my neck warm].
+        note: Constructed illustration.
+      - form: This scarf [makes my neck warm].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: persisting-predicative-state-001
+    relationship: related-to
+    notes: What the scarf keeps warm can be the subject of <i>stay warm</i>.
+kind:
+  provisional: true
+  projection:
+    target: With a new adjective naming a sustained condition, expect the same object to serve as subject of a matching
+      <i>stay</i> clause.
+    evidence: The children remain occupied. The adjective describes the expected conduct of the politicians.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

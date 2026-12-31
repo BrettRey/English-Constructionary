@@ -1,0 +1,39 @@
+id: change-of-bare-attribute-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A change of address
+  summary: You can say what changed without giving the old or new details.
+  body: >-
+    If the band moves to another hall, a notice can announce <i>a change of venue</i>. You still have to find
+    out where to go. The word <i>venue</i> follows <i>of</i> without an article.
+  examples:
+    - text: The band announced [a change of venue].
+      from: constructed
+    - text: The band announced [a change to the seating plan].
+      from: constructed
+teacher:
+  summary: You can say what changed without giving the old or new details.
+  explain: >-
+    Compare replacing a venue with editing a particular plan. Ask what the noun after <i>of</i> identifies and
+    which details are missing.
+  examples:
+    - text: The band announced [a change of venue].
+      from: constructed
+  contrasts:
+    - text: The band announced [a change to the seating plan].
+      from: constructed
+  activity: Write short notices about a new name and a new address. Let partners supply the old and new details.
+child:
+  hook: Where is the show now?
+  explain: A venue is a place for a show. A change of venue means the show has a different home.
+  examples:
+    - text: The band announced [a change of venue].
+      from: constructed
+  play: Move a toy show to another room. Announce the change, then tell the audience where to go.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

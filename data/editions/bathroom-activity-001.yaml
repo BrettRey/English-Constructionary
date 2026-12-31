@@ -1,0 +1,39 @@
+id: bathroom-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the puppy leave the room?
+  summary: You can say a puppy went to the bathroom even if it stayed on the rug.
+  body: The rug tells us where the accident happened. The towel gives a reason for walking to a particular room.
+    Try replacing <i>went</i> with <i>walked</i> in both.
+  examples:
+    - text: The puppy [went to the bathroom] on the rug.
+      from: entry
+    - text: I [went to the bathroom] to get a towel.
+      from: entry
+teacher:
+  summary: Refers indirectly to passing urine or stool.
+  explain: The rug tells us where the accident happened. The towel gives a reason for walking to a particular
+    room. Try replacing <i>went</i> with <i>walked</i> in both.
+  examples:
+    - text: The puppy [went to the bathroom] on the rug.
+      from: entry
+  contrasts:
+    - text: I [went to the bathroom] to get a towel.
+      from: entry
+  activity: Tell a story in which someone goes to the bathroom and comes back with a hairbrush. Which meaning
+    fits?
+child:
+  hook: Did the puppy leave the room?
+  explain: The puppy had an accident right there on the rug.
+  examples:
+    - text: The puppy [went to the bathroom] on the rug.
+      from: entry
+  play: Pretend a puppy had an accident in the kitchen. Tell a friend where the puppy went to the bathroom.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

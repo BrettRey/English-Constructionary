@@ -1,0 +1,38 @@
+id: slip-of-medium-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was the mistake spoken or written?
+  summary: The last word gives away how the mistake happened.
+  body: The speaker meant to say June and said July instead. The writer put July on the page by mistake. We don’t
+    know which month the writer meant.
+  examples:
+    - text: Calling June July was [a slip of the tongue].
+      from: entry
+    - text: Writing July was [a slip of the pen].
+      from: entry
+teacher:
+  summary: Attributes a mistake to a momentary lapse in speaking or writing.
+  explain: The speaker meant to say June and said July instead. The writer put July on the page by mistake. We
+    don’t know which month the writer meant.
+  examples:
+    - text: Calling June July was [a slip of the tongue].
+      from: entry
+  contrasts:
+    - text: Writing July was [a slip of the pen].
+      from: entry
+  activity: Say the wrong day by mistake. Now write it. Name each slip.
+child:
+  hook: Was the mistake spoken or written?
+  explain: I meant to say June, but July came out.
+  examples:
+    - text: Calling June July was [a slip of the tongue].
+      from: entry
+  play: Pretend you meant to say Monday but said Tuesday. Tell a friend you had a slip of the tongue.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

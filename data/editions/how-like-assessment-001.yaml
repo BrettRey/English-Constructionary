@@ -1,0 +1,37 @@
+id: how-like-assessment-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What do you think of it?
+  summary: Invites the listener to evaluate an experience or item.
+  body: After a week at the desk you might say it’s comfortable. Before breakfast you might answer the other question
+    with <i>scrambled</i>.
+  examples:
+    - text: '[How do you like your new desk?]'
+      from: entry
+    - text: How do you like your eggs?
+      from: constructed
+teacher:
+  summary: Invites the listener to evaluate an experience or item.
+  explain: The reply can describe satisfaction, reservations or a preference for something else. With an item
+    still to be prepared, the same question can instead ask for instructions.
+  examples:
+    - text: '[How do you like your new desk?]'
+      from: entry
+  contrasts:
+    - text: How do you like your eggs?
+      from: constructed
+  activity: Ask about the eggs before cooking and again after the first bite. Supply different answers.
+child:
+  hook: What do you think of it?
+  explain: Someone wants to know if you enjoy using the new desk.
+  examples:
+    - text: '[How do you like your new desk?]'
+      from: entry
+  play: Answer once as someone very tall and once as someone very short.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

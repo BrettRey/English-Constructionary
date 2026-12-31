@@ -1,0 +1,42 @@
+id: cost-price-measure-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The ticket costs ten dollars
+  summary: You can give the price before anyone buys a ticket.
+  body: You could read the first sentence on a sign before the ticket office opens. The second sentence tells you
+    that Jo has paid.
+  examples:
+    - &id001
+      text: The ticket [costs ten dollars].
+      from: constructed
+    - &id002
+      text: Jo paid ten dollars for the ticket.
+      from: constructed
+teacher:
+  summary: You can give the price before anyone buys a ticket.
+  explain: Track the ticket and the money. The price statement has the ticket as subject. The payment statement has
+    the buyer as subject.
+  examples:
+    - text: The ticket [costs ten dollars].
+      from: constructed
+  contrasts:
+    - text: Jo paid ten dollars for the ticket.
+      from: constructed
+  activity: Set up a shop. Ask for a sentence that is true before it opens and one that becomes true with the first
+    sale.
+child:
+  hook: Has anyone bought a ticket yet?
+  explain: You could read the first sentence on a sign before the ticket office opens. The second sentence tells you
+    that Jo has paid.
+  examples:
+    - *id001
+    - *id002
+  play: Write a price on a ticket. Say how much it costs, then pretend to buy it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

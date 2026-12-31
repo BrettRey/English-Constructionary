@@ -1,0 +1,65 @@
+id: existential-something-about-in-001
+name: An unnamed feature with <i>there’s something odd about it</i>
+pattern: Existential there + be + something, nothing or anything + AdjP + about or in + expression identifying the
+  target
+type: mixed
+meanings:
+  '1':
+    definition: Ascribes, denies or questions a feature without having to say exactly what it is.
+    details: The adjective gives an assessment. The expression after <i>about</i> identifies what is under scrutiny.
+      With <i>in</i>, the feature can be presented as discernible in some detail of a face, remark or work. An ordinary
+      location is also possible in other uses of <i>in</i>. A strange object in a box need say nothing about the box
+      itself.
+    examples:
+      - form: '[There is something unseemly about this excessive security]'
+        note: The judgement concerns the security arrangements.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2323.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There is something awful about pretending you do.]'
+        note: An activity is the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4110.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[there is something fishy in that observation.]'
+        note: The speaker suspects something about the remark.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3082.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[there is nothing modern about sans-serif type]'
+        note: The writer denies any modern quality.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There’s something odd about this box.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: indefinite-posthead-adjective-001
+    relationship: related-to
+    notes: The adjective follows <i>something</i>.
+  - id: existential-quality-to-about-001
+    relationship: related-to
+    notes: Compare a noun naming the quality in <i>There’s a charm about it</i>.
+  - id: evaluative-what-about-cleft-001
+    relationship: related-to
+    notes: A speaker can go on to specify the feature with <i>What’s odd about it is…</i>.
+kind:
+  provisional: true
+  projection:
+    target: A judgement can target a whole activity after <i>about</i>. With <i>in</i> a concrete container may instead
+      invite a location reading.
+    evidence: The examples include an activity, a remark and arrangements. They leave open which adjectives favour
+      each preposition.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

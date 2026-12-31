@@ -1,0 +1,41 @@
+id: for-better-worse-change-001
+name: Direction of change with <i>for the better</i> or <i>for the worse</i>
+pattern: Expression of change + <i>for the better</i> or <i>for the worse</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Evaluates how the outcome compares with the earlier state.
+    details: The phrase can accompany a verb like <i>change</i> or a noun like <i>turn</i>. Even after a change
+      for the better, things can still be bad. The comparison is with where they started.
+    examples:
+      - form: changes people's lives [for the better]
+        note: The object identifies whose circumstances improve.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/407CQL124.txt
+            relation: attests
+            bears-on: attestation
+      - form: things were about to take a turn [for the worse].
+        note: The turn is an anticipated deterioration.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32173.txt
+            relation: attests
+            bears-on: attestation
+      - form: Things changed [for the better].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: at-best-at-worst-001
+    relationship: related-to
+    notes: These give bounds on an assessment rather than the direction of a change.
+kind:
+  provisional: true
+  projection:
+    target: The range of change expressions compatible with the pair.
+    evidence: A verb and a noun support comparison across hosts. <i>For the better part of a year</i> has an overt
+      noun and a different reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

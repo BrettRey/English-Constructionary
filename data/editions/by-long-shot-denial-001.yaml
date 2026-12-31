@@ -1,0 +1,39 @@
+id: by-long-shot-denial-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Are we nearly there?
+  summary: Presents a description or outcome as falling well short of the mark.
+  body: A person who says <i>We haven’t finished by a long shot</i> suggests considerable work remains. The expression
+    can follow the description or come just after <i>not</i>. A reply can leave the disputed description unspoken.
+  examples:
+    - text: We haven’t finished [by a long shot].
+      from: constructed
+    - text: We haven’t finished yet.
+      from: constructed
+      note: The second reply could mean that only one easy step remains.
+teacher:
+  summary: Presents a description or outcome as falling well short of the mark.
+  explain: Try the phrase after a negative such as <i>haven’t</i> or just after <i>not</i> in a short reply. It suggests there is still a long way to go.
+  examples:
+    - text: We haven’t finished [by a long shot].
+      from: constructed
+  contrasts:
+    - text: We haven’t finished yet.
+      from: constructed
+      note: The second reply could mean that only one easy step remains.
+  activity: Ask how close a project is to completion. Compare a plain negative reply with <i>Not by a long shot</i>.
+child:
+  hook: Is it time to get out?
+  explain: There is still a long way to go.
+  examples:
+    - text: We aren’t there [by a long shot].
+      from: constructed
+  play: Ask if a huge puzzle is finished when only two pieces fit together. Answer “Not by a long shot!”
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

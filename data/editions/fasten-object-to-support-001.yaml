@@ -1,0 +1,37 @@
+id: fasten-object-to-support-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Fasten something to a support
+  summary: Names the thing secured and what it is secured to.
+  body: The gate gives the sign a place to hang. Carrying the sign to the gate leaves open whether anyone puts
+    it up.
+  examples:
+    - text: Jo [fastened the sign to the gate].
+      from: constructed
+    - text: Jo carried the sign to the gate.
+      from: constructed
+teacher:
+  summary: Names the thing secured and what it is secured to.
+  explain: Trace what happens to the sign in each example. Ask whether it could already have been at the gate
+    before Jo fastened it.
+  examples:
+    - text: Jo [fastened the sign to the gate].
+      from: constructed
+  contrasts:
+    - text: Jo carried the sign to the gate.
+      from: constructed
+  activity: Give pairs a ribbon and a card. Ask for instructions that leave the card attached to a bag.
+child:
+  hook: Will the sign stay there?
+  explain: Jo has fixed it to the gate. We still have to guess what Jo used.
+  examples:
+    - text: Jo [fastened the sign to the gate].
+      from: constructed
+  play: Draw the sign and add something to hold it in place.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

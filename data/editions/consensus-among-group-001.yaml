@@ -1,0 +1,37 @@
+id: consensus-among-group-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Consensus among the players
+  summary: Look after <i>among</i> to find out whose views match.
+  body: >-
+    A team and its coaches could agree about different things. The phrase after <i>among</i> tells you which
+    group the writer is reporting on.
+  examples:
+    - text: There was [consensus among the players] about practice.
+      from: constructed
+    - text: There was [consensus among the coaches] about practice.
+      from: constructed
+teacher:
+  summary: Look after <i>among</i> to find out whose views match.
+  explain: Ask who agreed and what they agreed about. Distinguish the group from the topic.
+  examples:
+    - text: There was [consensus among the players] about practice.
+      from: constructed
+  contrasts:
+    - text: There was [consensus among the coaches] about practice.
+      from: constructed
+  activity: Poll two groups about a class activity. Write a separate report for each.
+child:
+  hook: Who agrees?
+  explain: Consensus means people have come to a shared view. Here the players agree about practice.
+  examples:
+    - text: There was [consensus among the players] about practice.
+      from: constructed
+  play: Name another group that might agree about practice.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

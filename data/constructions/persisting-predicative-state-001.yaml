@@ -1,0 +1,43 @@
+id: persisting-predicative-state-001
+name: Continuing in a state with <i>stay</i> or <i>remain</i>
+pattern: Subject + <i>stay</i> or <i>remain</i> + predicative AdjP.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a state of the subject as continuing through an interval.
+    details: <i>The gate stayed open</i> gives us an open gate at the outset. <i>The gate swung open</i> describes
+      a change. The same adjective names the state. The first description leaves open what, if anything, kept the
+      gate that way.
+    examples:
+      - form: but [stayed silent on their fate].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1087.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[remained silent until now] out of fear and shame'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_862.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: subject-resultative-001
+    relationship: related-to
+    notes: Compare <i>The gate swung open</i>, where the adjective describes the result.
+grounds:
+  - source: cobuild-f0-v-adj
+    locator: V adj pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: When a time phrase is added, it can locate the interval throughout which the state persists.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

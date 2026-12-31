@@ -1,0 +1,36 @@
+id: burst-into-onset-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: When the clapping starts
+  summary: The words draw attention to the moment a reaction begins.
+  body: Someone who bursts into tears might stop crying very soon. The sentence tells you little about how long
+    it lasted.
+  examples:
+    - text: Jo [burst into tears].
+      from: constructed
+    - text: Jo [cried for ten minutes].
+      from: constructed
+teacher:
+  summary: The words draw attention to the moment a reaction begins.
+  explain: The first sentence locates a sudden start. The second measures the crying.
+  examples:
+    - text: Jo [burst into tears].
+      from: constructed
+  contrasts:
+    - text: Jo [cried for ten minutes].
+      from: constructed
+  activity: Have an audience break into applause twice. Count the starts and then the claps.
+child:
+  hook: What did Jo start doing?
+  explain: Jo suddenly started crying.
+  examples:
+    - text: Jo [burst into tears].
+      from: constructed
+  play: Pretend to burst into song. Ask a friend to say when you began.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

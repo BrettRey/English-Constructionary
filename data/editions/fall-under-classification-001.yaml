@@ -1,0 +1,38 @@
+id: fall-under-classification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Falls under indoor games
+  summary: Which one belongs in a list of games?
+  body: The first sentence tells us where to put chess in a list. The second tells us where to look for the missing
+    pieces.
+  examples:
+    - text: Chess [falls under indoor games].
+      from: entry
+    - text: The chess set fell under the table.
+      from: entry
+teacher:
+  summary: Which one belongs in a list of games?
+  explain: A label can make the classification explicit, as in <i>under the heading of games</i>. Falling under someone’s
+    authority instead concerns who has power over something.
+  examples:
+    - text: Chess [falls under indoor games].
+      from: entry
+  contrasts:
+    - text: The chess set fell under the table.
+      from: entry
+  activity: Have students make two different lists in which chess falls under different headings. Ask whether the
+    game itself changed.
+child:
+  hook: Which one belongs in a list of games?
+  explain: A list can have a heading called Indoor Games. You could write chess underneath it.
+  examples:
+    - text: Chess [falls under indoor games].
+      from: entry
+  play: Make headings for things you wear and things you eat. Where would socks fall?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

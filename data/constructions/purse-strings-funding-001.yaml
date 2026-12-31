@@ -1,0 +1,39 @@
+id: purse-strings-funding-001
+name: Control over spending with <i>the purse strings</i>
+pattern: <i>Hold</i> or <i>loosen</i> + <i>the purse strings</i> in decisions about funding.
+type: mixed
+meanings:
+  '1':
+    definition: Represents power over spending as control of access to a purse.
+    details: Holding the strings gives someone a say in what gets funded. Loosening them allows more to be spent.
+      The person making the decision can be managing someone else’s money.
+    examples:
+      - form: Attorneys [hold the purse strings].
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/IOLTA_INTEREST_RATE.txt
+            relation: attests
+            bears-on: attestation
+      - form: less inclined to [loosen the purse strings]
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-11.txt
+            relation: attests
+            bears-on: attestation
+      - form: The council [holds the purse strings].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: stakes-on-the-line-001
+    relationship: related-to
+    notes: Compare the decision to risk a resource with authority over its use.
+kind:
+  provisional: true
+  projection:
+    target: Control can remain with the same party through a change in generosity.
+    evidence: Compare the constructed illustration with <i>The council loosened the purse strings.</i> The person
+      making the decision can be managing someone else’s money.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

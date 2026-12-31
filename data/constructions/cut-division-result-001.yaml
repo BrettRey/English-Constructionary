@@ -1,0 +1,57 @@
+id: cut-division-result-001
+name: Cutting something <i>in half</i> or <i>into pieces</i>
+pattern: cut + affected object + in half or into + plural NP naming resulting pieces
+type: mixed
+meanings:
+  '1':
+    definition: Gives the result of a cut by naming a division or describing the pieces produced.
+    details: <i>In half</i> suggests equal shares. <i>Into strips</i> gives the shape and leaves the number
+      open. <i>Into halves</i> can express the same division as <i>in half</i>. A different phrase such as
+      <i>in the kitchen</i> gives the location.
+    examples:
+      - form: just take some scissors and [cut them in half]
+        note: Switchboard t10 (B). The fraction specifies the division.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/31/sw3196-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: you [cut it into real small real thin pieces]
+        note: Switchboard t30 (B). The phrase describes the pieces.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2637-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam [cut the apple in half].
+        note: Constructed illustration.
+      - form: Sam [cut the apple into slices].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: cut-object-in-half-001
+    relationship: related-to
+    notes: The entry on halving also covers reducing an amount. Here we compare descriptions of the resulting
+      pieces.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The cut brings about a result. The plural pieces are what remains of the whole.
+  - id: change-into-result-001
+    relationship: related-to
+    notes: Here the person doing the cutting acts on a separately named object.
+grounds:
+  - source: cobuild-f12-cut
+    locator: V n in n; V n into n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A result in the <i>into</i> variant can describe the shape of the pieces without specifying a fraction.
+      A place phrase after cut does neither job.
+    evidence: COBUILD pairs the patterns. The recordings show a fractional expression and a description of
+      the pieces. Variation outside these combinations remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

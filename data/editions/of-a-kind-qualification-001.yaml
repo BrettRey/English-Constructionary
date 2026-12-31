@@ -1,0 +1,40 @@
+id: of-a-kind-qualification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Does that count as lunch?
+  summary: Accepts a label with reservations about how well it fits.
+  body: A meal of a kind might consist of crackers and an apple. The speaker allows the name while suggesting
+    something falls short of expectations. In <i>a kind of meal</i>, the speaker starts by classifying a variety
+    of meal.
+  examples:
+    - text: We had lunch [of a kind].
+      from: constructed
+    - text: We had a kind of soup.
+      from: constructed
+      note: The second account leaves the variety of soup unspecified.
+teacher:
+  summary: Accepts a label with reservations about how well it fits.
+  explain: Noun or NP + supplementary or integrated <i>of a kind</i>. <i>In a way</i> can limit a claim about
+    a whole situation.
+  examples:
+    - text: We had lunch [of a kind].
+      from: constructed
+  contrasts:
+    - text: We had a kind of soup.
+      from: constructed
+      note: The second account leaves the variety of soup unspecified.
+  activity: Invent a lunch that just barely counts. Explain the reservation.
+child:
+  hook: Did it have towers?
+  explain: We called it a castle even though it was only three boxes.
+  examples:
+    - text: We built a castle [of a kind].
+      from: constructed
+  play: Give another big name to a tiny invention.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

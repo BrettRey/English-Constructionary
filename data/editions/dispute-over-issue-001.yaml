@@ -1,0 +1,38 @@
+id: dispute-over-issue-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Argued over the price
+  summary: How much did each person want?
+  body: The price was the sticking point. We still don’t know who wanted it higher. The second sentence tells us
+    who took the other side.
+  examples:
+    - text: We [argued over the price].
+      from: entry
+    - text: We argued with the seller.
+      from: entry
+teacher:
+  summary: How much did each person want?
+  explain: An issue can be named without identifying either side’s position. A separate phrase with <i>with</i> can
+    identify the other party. A duration after <i>over</i> may instead indicate the time span.
+  examples:
+    - text: We [argued over the price].
+      from: entry
+  contrasts:
+    - text: We argued with the seller.
+      from: entry
+  activity: Combine the sentences. Ask pairs to underline the participant and circle the issue, then invent two offers
+    that would explain the argument.
+child:
+  hook: How much did each person want?
+  explain: We couldn’t agree about the price. Maybe one of us thought five pounds was too much.
+  examples:
+    - text: We [argued over the price].
+      from: entry
+  play: Choose a pretend price for a toy. Ask a friend for a different price. What did you disagree over?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

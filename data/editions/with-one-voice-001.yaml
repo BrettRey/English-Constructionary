@@ -1,0 +1,39 @@
+id: with-one-voice-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did everyone speak at once?
+  summary: Presents several people as expressing a shared position or message.
+  body: A group can speak with one voice even when each person gives a separate interview. A crowd chanting the
+    same words together can also sound like a single speaker. The context determines whether the timing matters.
+  examples:
+    - text: The parents spoke [with one voice].
+      from: constructed
+    - text: The parents spoke at the same time.
+      from: constructed
+      note: People speaking simultaneously might disagree completely.
+teacher:
+  summary: Presents several people as expressing a shared position or message.
+  explain: Plural or collective participant + act of speaking or expressing a position, accompanied by <i>with
+    one voice</i>. Agreement among reports need not involve a group making a joint statement.
+  examples:
+    - text: The parents spoke [with one voice].
+      from: constructed
+  contrasts:
+    - text: The parents spoke at the same time.
+      from: constructed
+      note: People speaking simultaneously might disagree completely.
+  activity: Give three parents separate statements supporting the same proposal. Summarize their position.
+child:
+  hook: How many mouths?
+  explain: Everyone called out the same words together.
+  examples:
+    - text: Our team shouted [with one voice].
+      from: constructed
+  play: Pick a cheer your whole team could say.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

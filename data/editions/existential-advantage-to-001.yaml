@@ -1,0 +1,36 @@
+id: existential-advantage-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What would we gain?
+  summary: The words after <i>to</i> give the option you’re weighing.
+  body: Two advantages might be fresh air and room to spread out. There could be a downside too. Both judgments
+    can be true.
+  examples:
+    - text: '[There are two advantages to eating outside].'
+      from: constructed
+    - text: '[There are also risks to eating outside].'
+      from: constructed
+teacher:
+  summary: The words after <i>to</i> give the option you’re weighing.
+  explain: Here <i>to</i> is a preposition. It takes the activity expressed by <i>eating outside</i>.
+  examples:
+    - text: '[There are two advantages to eating outside].'
+      from: constructed
+  contrasts:
+    - text: '[There are also risks to eating outside].'
+      from: constructed
+  activity: Give two benefits and one risk. Check that the activity stays the same.
+child:
+  hook: Picnic or kitchen?
+  explain: Eating outside has two good points.
+  examples:
+    - text: '[There are two advantages to eating outside].'
+      from: constructed
+  play: Name two good things about a picnic and one thing that might go wrong.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

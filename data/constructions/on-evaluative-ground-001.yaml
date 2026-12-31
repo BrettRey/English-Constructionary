@@ -1,0 +1,41 @@
+id: on-evaluative-ground-001
+name: Support for a position with <i>on shaky ground</i> or <i>on solid ground</i>
+pattern: <i>On</i> + evaluative adjective + <i>ground</i>, describing someone or something in an argument.
+type: mixed
+meanings:
+  '1':
+    definition: Evaluates the strength of the basis for a claim or course of action.
+    details: A speaker on solid ground has good support for taking a position. The same speaker may be on shaky
+      ground when moving beyond the evidence. The surface underfoot need never change.
+    examples:
+      - form: We are [on shaky ground].
+        note: The writers express uncertainty about their position.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Kauffman/ch5.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mr. Mohapatra is [on solid ground] in buttressing his argument
+        note: The following activity identifies where the assessment applies.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: We’re [on shaky ground] with that estimate.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-the-basis-of-criterion-001
+    relationship: related-to
+    notes: A phrase with <i>on the basis of</i> can name the evidence directly.
+kind:
+  provisional: true
+  projection:
+    target: Which evaluations of physical ground extend to reasoning.
+    evidence: The contrast concerns strength of support. Familiar ground can instead concern knowledge of the
+      topic.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

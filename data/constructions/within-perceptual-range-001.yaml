@@ -1,0 +1,52 @@
+id: within-perceptual-range-001
+name: Perceptual range with <i>within earshot</i> or <i>within sight of</i>
+pattern: <i>Within</i> + <i>earshot</i> or <i>sight</i>, often with <i>of</i> + NP supplying a reference point.
+type: mixed
+meanings:
+  '1':
+    definition: Places someone or something close enough for hearing or seeing to be possible in the circumstances.
+    details: The observer can be the subject, as in <i>We stayed within sight of land</i>. A phrase after <i>of</i>
+      can also identify a possible listener in <i>within earshot of the guard</i>. The phrase alone gives no fixed
+      distance or guarantee of attention.
+    examples:
+      - form: my aunt happened to be [within earshot].
+        note: The aunt could potentially hear.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: it was no longer necessary to stay [within sight of land].
+        note: Land provides the visible reference point.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Algarve-History.txt
+            relation: attests
+            bears-on: attestation
+      - form: the murders, which happened [within earshot of NATO troops]
+        note: The following NP identifies potential listeners.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32486.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo was [within earshot].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: within-distance-of-001
+    relationship: related-to
+    notes: A length measure specifies a distance limit. The range of hearing changes with conditions.
+  - id: out-of-reach-place-001
+    relationship: related-to
+    notes: A capacity for reaching can also provide a spatial boundary.
+kind:
+  provisional: true
+  projection:
+    target: Something can stay at the same distance while moving out of sight behind a screen.
+    evidence: The examples use the senses to establish possible contact. Neither attention nor measured distances
+      are reported by the phrases themselves.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

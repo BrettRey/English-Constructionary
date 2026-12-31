@@ -1,0 +1,61 @@
+id: show-question-instructions-001
+name: Showing someone <i>what you did</i> or <i>how to do it</i>
+pattern: show + recipient NP + finite or infinitival open interrogative clause
+type: mixed
+meanings:
+  '1':
+    definition: Presents information to someone through an embedded question, with an infinitival option for
+      a way to act.
+    details: The finite clause can name a particular person and time. With <i>show Jo how to mend a tyre</i>,
+      the point can be a method for Jo to use. Jo need never carry out the repair. A finite question can also
+      concern a method.
+    examples:
+      - form: she would [show me what she was doing]
+        note: The activity belongs to the demonstrator.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/MevilleSusan.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[show you how to replace a light bulb]'
+        note: The recipient can put the method to use.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2060.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [showed Lee how she made the kite].
+        note: Constructed illustration.
+      - form: Jo [showed Lee how to make the kite].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: show-person-how-to-001
+    relationship: related-to
+    notes: The instructional variant supplies a method. The finite comparison allows a particular action to
+      be described in full.
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: The method can be given without an explicit subject in the question.
+  - id: decide-interrogative-alternation-001
+    relationship: related-to
+    notes: With show a separate participant is identified as the recipient of the information.
+  - id: teach-fact-action-001
+    relationship: related-to
+    notes: Teaching someone to act can involve more than showing the steps.
+grounds:
+  - source: cobuild-f12-show
+    locator: V n wh; V n wh-to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The finite form can describe a particular past solution. The infinitival version can present a
+      method that the recipient can reuse.
+    evidence: COBUILD compares these clause types. The corpus examples vary in interrogative word as well.
+      Both constructed versions use how to isolate the difference.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,51 @@
+id: support-noun-in-favour-001
+name: <i>A vote in favour of a plan</i>
+pattern: Nom[vote or argument + in favour of or in favor of + NP or gerund-participial clause]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the proposal or position supported by a vote or a line of reasoning.
+    details: >-
+      An argument in favour of building a path supports that proposal even if no vote occurs. A vote in favour
+      records a choice. The proposal can lose despite that vote.
+    examples:
+      - form: the deciding [vote in favor of the first Clinton economic plan].
+        note: The plan receives support.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2266.txt
+            relation: attests
+            bears-on: attestation
+      - form: coherent [argument in favor of free markets].
+        note: The phrase gives the position defended.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1925.txt
+            relation: attests
+            bears-on: attestation
+      - form: a [vote in favor of constructing a highway]
+        note: An activity expresses the proposal.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3690.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: in-favour-of-support-001
+    relationship: related-to
+  - id: vote-for-against-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Changing <i>in favour of</i> to <i>against</i> reverses the reported position while retaining the
+      proposal.
+    evidence: >-
+      OANC gives the spelling <i>favor</i>. The noun-headed pattern extends beyond verbs of advocacy. No
+      voting outcome follows in general.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,43 @@
+id: with-one-voice-001
+name: Unanimity with <i>with one voice</i>
+pattern: Plural or collective participant + act of speaking or expressing a position, accompanied by <i>with one
+  voice</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents several people as expressing a shared position or message.
+    details: A group can speak with one voice even when each person gives a separate interview. A crowd chanting
+      the same words together can also sound like a single speaker. The context determines whether the timing
+      matters.
+    examples:
+      - form: '[With one voice], all the leading political figures are asking'
+        note: The participants make a common demand.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35072.txt
+            relation: attests
+            bears-on: attestation
+      - form: climbed on their rooftops and chanted [with one voice]
+        note: The wording evokes a shared chant.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-13.3.txt
+            relation: attests
+            bears-on: attestation
+      - form: The parents spoke [with one voice].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: by-all-accounts-001
+    relationship: related-to
+    notes: Agreement among reports need not involve a group making a joint statement.
+kind:
+  provisional: true
+  projection:
+    target: The boundary between agreement and simultaneous vocal action.
+    evidence: The political and chanting examples allow comparison. A single quotation with <i>consent</i> gives
+      little basis for an open noun slot.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

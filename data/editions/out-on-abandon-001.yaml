@@ -1,0 +1,37 @@
+id: out-on-abandon-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Where did the singer go?
+  summary: Presents leaving as abandoning a person or failing to honour a commitment.
+  body: The singer quit just before the show. We know who was left in trouble, even if we have no idea where the
+    singer went.
+  examples:
+    - text: Our singer [walked out on the band].
+      from: entry
+    - text: Our singer walked out on the stage.
+      from: constructed
+teacher:
+  summary: Presents leaving as abandoning a person or failing to honour a commitment.
+  explain: The NP after <i>on</i> can name a person relying on the subject or an obligation left unmet. A physical
+    location after <i>on</i> can instead specify the surface traversed.
+  examples:
+    - text: Our singer [walked out on the band].
+      from: entry
+  contrasts:
+    - text: Our singer walked out on the stage.
+      from: constructed
+  activity: Replace <i>the band</i> with a location. Explain how the role of the final NP changes.
+child:
+  hook: Where did the singer go?
+  explain: The singer quit when the band needed help. The others had to find a new singer.
+  examples:
+    - text: Our singer [walked out on the band].
+      from: entry
+  play: Tell the story from the drummer’s point of view.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

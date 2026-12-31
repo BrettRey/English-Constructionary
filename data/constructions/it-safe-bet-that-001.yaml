@@ -1,0 +1,45 @@
+id: it-safe-bet-that-001
+name: Likelihood with <i>it’s a safe bet that</i>
+pattern: Introductory <i>it</i> + finite <i>be</i> + <i>a safe bet</i> or <i>a good bet</i> + declarative content
+  clause with <i>that</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a claim as likely enough to count on.
+    details: The adjective rates the prospect of being right. The clause supplies the claim. The speaker need
+      have no money at stake and can be reasoning about the past.
+    examples:
+      - form: but [it was a safe bet that it wasn't me].
+        note: The writer rules out one candidate with considerable confidence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It is a good bet that more people died last year]'
+        note: The claim concerns an earlier year. The excerpt ends before the details of the comparison.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2471.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s a safe bet that Jo ate the last slice].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The assessment precedes the claim.
+  - id: it-pity-that-001
+    relationship: related-to
+    notes: Regret can take the truth of the claim for granted. A bet rates its likelihood.
+kind:
+  provisional: true
+  projection:
+    target: An admission of uncertainty can follow a safe bet without a retraction.
+    evidence: Both writers use a favourable adjective in reporting an inference. The examples leave the exact
+      degree of confidence open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

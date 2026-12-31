@@ -1,0 +1,38 @@
+id: rock-motion-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can something move and stay in one place?
+  summary: A cradle can rock all night and still be beside the bed.
+  body: The first sentence follows the cradle as it moves. The second tells who keeps it moving. You can put <i>back
+    and forth</i> at the end of that one too.
+  examples:
+    - text: '[The cradle rocked back and forth].'
+      from: entry
+    - text: '[Jo rocked the cradle].'
+      from: entry
+  try: Imagine a boat at its mooring. Start with the boat, then start with the waves.
+teacher:
+  summary: Keep the moving participant separate from the cause of motion.
+  explain: Draw a two-headed arrow over the cradle in each picture. In the second picture add Jo. Ask which part
+    of the scene <i>back and forth</i> describes.
+  examples:
+    - text: '[The cradle rocked back and forth].'
+      from: entry
+  contrasts:
+    - text: '[Jo rocked the cradle].'
+      from: entry
+  activity: Compare <i>Jo pushed the cradle across the room</i>. Have learners mark where the cradle ends up.
+child:
+  hook: Can you move without going anywhere?
+  explain: A cradle tips one way and then the other. You can rock like that too.
+  examples:
+    - text: '[The cradle rocked back and forth].'
+      from: entry
+  play: Rock from side to side. Now rock a toy. Who moved each time?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

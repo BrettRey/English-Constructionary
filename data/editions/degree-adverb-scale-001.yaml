@@ -1,0 +1,38 @@
+id: degree-adverb-scale-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How common is common?
+  summary: A small word can turn a modest claim into a strong one.
+  body: Put <i>very</i> in the middle of the scale between these readings of <i>fairly</i> and <i>extremely</i>. None
+    gives an exact count.
+  examples:
+    - text: Blue shells are fairly common here.
+      from: entry
+    - text: Blue shells are extremely common here.
+      from: constructed
+teacher:
+  summary: A small word can turn a modest claim into a strong one.
+  explain: Keep the beach and time of year fixed. Ask how many shells the speaker expects to see.
+  examples:
+    - text: Blue shells are fairly common here.
+      from: entry
+  contrasts:
+    - text: Blue shells are extremely common here.
+      from: constructed
+  activity: Try <i>very</i>. Which speaker describes blue shells as most common?
+child:
+  hook: Will we find blue shells?
+  explain: <i>Fairly</i> gives us a hint about how common blue shells are here. <i>Extremely</i> would make them sound
+    much more common.
+  examples:
+    - text: Blue shells are fairly common here.
+      from: entry
+  play: Make the shells sound harder to find.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

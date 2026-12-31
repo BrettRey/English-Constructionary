@@ -1,0 +1,43 @@
+id: make-short-work-001
+name: Rapid disposal with <i>make short work of</i>
+pattern: VP[make + short / quick + work + of + NP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a task or opponent as dealt with swiftly and easily.
+    details: The complement can name material to process, a problem to solve or an opponent to beat. Changing the
+      adjective to <i>hard</i> can suggest unnecessary complications.
+    examples:
+      - form: A jock [makes short work of a pile of Jooky cans].
+        note: A pile supplies the task.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1606.txt
+            relation: attests
+            bears-on: attestation
+      - form: Hannah could [make quick work of both these losers].
+        note: The targets are people.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3227.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our team [made short work of the puzzle].
+        note: Constructed illustration.
+      - form: Our team [did a little work on the puzzle].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: take-stab-at-attempt-001
+    relationship: related-to
+    notes: An attempt leaves success open, while making short work presents the task as dispatched.
+kind:
+  provisional: true
+  projection:
+    target: With a new opponent after <i>of</i>, expect swift defeat on either adjective choice.
+    evidence: A pile supplies the task. The targets are people. The range of substitutions beyond the examples remains
+      open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,43 @@
+id: out-of-depth-element-001
+name: Struggling with <i>out of my depth</i> and <i>out of my element</i>
+pattern: <i>Out of</i> + genitive determiner + <i>depth</i> or <i>element</i>, describing the person identified
+  by the genitive.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a situation as exceeding someone’s ability or taking them outside familiar surroundings.
+    details: <i>Depth</i> invites a judgement about what someone can handle. <i>Element</i> highlights a mismatch
+      with the surroundings or activity. A skilled musician at a sports meeting might feel the second without
+      facing any difficult task.
+    examples:
+      - form: Hersh is [out of his depth].
+        note: The writer questions someone’s competence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2292.txt
+            relation: attests
+            bears-on: attestation
+      - form: a naif who was [out of his element] in the Net world.
+        note: The final phrase supplies the unfamiliar domain.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4112.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was [out of my depth] in algebra.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: out-of-reach-place-001
+    relationship: related-to
+    notes: A literal limit on reaching something can also be extended to ability.
+kind:
+  provisional: true
+  projection:
+    target: Whether these two judgements support a limited family.
+    evidence: The examples allow a contrast in emphasis. Neither expression reliably diagnoses the reason for
+      the difficulty.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

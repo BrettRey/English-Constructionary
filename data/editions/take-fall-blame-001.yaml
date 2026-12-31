@@ -1,0 +1,40 @@
+id: take-fall-blame-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who got into trouble?
+  summary: Someone else may have broken the rule even if Lena gets the blame.
+  body: Her brother might be the person she protected. Change <i>her brother</i> to <i>the damage</i> and the same
+    spot now tells us what went wrong.
+  examples:
+    - text: Lena [took the fall for her brother].
+      from: entry
+    - text: Lena [took a fall] on the ice.
+      from: entry
+teacher:
+  summary: Presents someone as bearing the blame or punishment for a failure.
+  explain: Her brother might be the person she protected. Change <i>her brother</i> to <i>the damage</i> and the same
+    spot now tells us what went wrong.
+  examples:
+    - text: Lena [took the fall for her brother].
+      from: entry
+  contrasts:
+    - text: Lena [took a fall] on the ice.
+      from: entry
+  activity: Imagine a broken window. Say who took the blame. Try naming a person after <i>for</i>, then name what
+    went wrong.
+child:
+  hook: Who got into trouble?
+  explain: Lena got the blame. Her brother may have been the one who did it.
+  examples:
+    - text: Lena [took the fall for her brother].
+      from: entry
+  play: Imagine a broken window. Say who took the blame. Try naming a person after <i>for</i>, then name what went
+    wrong.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

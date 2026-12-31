@@ -1,0 +1,40 @@
+id: question-of-whether-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The question of whether to go
+  summary: You can mention a question without stopping to ask it.
+  body: "In the first version, the situation can tell us who might go. The second names Lee. Both tell you what was discussed and leave the answer open."
+  examples:
+    - text: We discussed [the question of whether to go].
+      from: constructed
+    - text: We discussed [the question of whether Lee should go].
+      from: constructed
+teacher:
+  summary: You can mention a question without stopping to ask it.
+  explain: >-
+    Have learners find the subject of <i>should go</i>. Compare the independent question <i>Should Lee go?</i>
+    with the order after <i>whether</i>.
+  examples:
+    - text: We discussed [the question of whether to go].
+      from: constructed
+  contrasts:
+    - text: We discussed [the question of whether Lee should go].
+      from: constructed
+  activity: >-
+    Give pairs a decision. Ask them to report the issue first with <i>whether to</i> and then with a named
+    person.
+child:
+  hook: Did we decide to go?
+  explain: We talked about going. You still have to ask us what we decided.
+  examples:
+    - text: We discussed [the question of whether to go].
+      from: constructed
+  play: Pick a game. Tell a friend you discussed whether to play it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

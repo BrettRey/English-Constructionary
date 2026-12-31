@@ -1,0 +1,43 @@
+id: communication-to-addressee-001
+name: A person addressed with <i>speak</i>, <i>talk</i> or <i>write to</i>
+pattern: Communication verb + <i>to</i> + NP identifying the intended addressee.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies whom a speaker or writer addresses.
+    details: The addressee can be one person or an audience. The wording leaves the response open. Someone can write
+      to a friend who does not receive the letter.
+    examples:
+      - form: Vyvyan [spoke to Achmed]
+        note: The speech is addressed to one person.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: Heymsfield [wrote to St. Luke's general counsel]
+        note: The writing is directed to a named officeholder.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3852.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [spoke to Jo] about Lee.
+        note: Constructed illustration.
+      - form: I spoke to Lee about Jo.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: communication-about-topic-001
+    relationship: related-to
+    notes: The person addressed and the person discussed can have separate phrases in one sentence.
+kind:
+  provisional: true
+  projection:
+    target: The addressee can be one person or an audience.
+    evidence: The OANC excerpts illustrate the frame. The speech is addressed to one person. The writing is directed
+      to a named officeholder. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,49 @@
+id: in-available-variants-001
+name: Listing available versions with <i>comes in two sizes</i>
+pattern: Subject naming an item or kind + <i>come</i> or <i>be available</i> + <i>in</i> + expression naming variants
+  or a set of options.
+type: mixed
+meanings:
+  '1':
+    definition: Presents alternatives in which an item can be obtained or encountered.
+    details: A number with <i>sizes</i> or <i>flavours</i> counts options. A list of colours can name them directly.
+      The description can hold of a product line even when a particular shop stocks only one version.
+    examples:
+      - form: the kitchen [will come in two sizes]
+        note: The design is projected to have two variants.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_11653.txt
+            relation: attests
+            bears-on: attestation
+      - form: which [comes in many flavours]
+        note: One kind of confection has multiple varieties.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToIstanbul.txt
+            relation: attests
+            bears-on: attestation
+      - form: all [available in red, rosé, or white]
+        note: The individual options are named in a supplementary description.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/CostaBlanca-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The drink [comes in three sizes].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-colour-clothing-001
+    relationship: related-to
+    notes: Someone in blue is already wearing the colour. A coat available in blue may also be sold in red.
+kind:
+  provisional: true
+  projection:
+    target: Buying a single item need not give the buyer every option listed.
+    evidence: The examples count sizes and flavours or enumerate distinct wines. The analysis leaves the internal
+      category of colour lists open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

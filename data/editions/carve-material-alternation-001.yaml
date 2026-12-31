@@ -1,0 +1,40 @@
+id: carve-material-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What became a bird?
+  summary: After naming the shape you carved, tell us what you made it from.
+  body: A block of wood goes in and a wooden bird comes out. Both versions tell you the starting material.
+    If you just say <i>Sam carved the wood</i>, the shape is a mystery.
+  examples:
+    - text: Sam [carved a bird from a block of wood].
+      from: entry
+    - text: Sam [carved a bird out of a block of wood].
+      from: entry
+teacher:
+  summary: Names the object made and the material shaped to make it.
+  explain: Ask learners to point to the material and the product. Change to <i>The bird was carved out of wood</i>
+    and track which noun moves to the front.
+  examples:
+    - text: Sam [carved a bird from a block of wood].
+      from: entry
+  contrasts:
+    - text: Sam [carved a bird out of a block of wood].
+      from: entry
+  activity: Give a partner a material and a shape. Make a description with <i>from</i> and then one with <i>out
+    of</i>.
+child:
+  hook: Is it a real bird?
+  explain: Sam made a wooden bird. The words after <i>from</i> or <i>out of</i> tell you what Sam started with.
+  examples:
+    - text: Sam [carved a bird from a block of wood].
+      from: entry
+    - text: Sam [carved a bird out of a block of wood].
+      from: entry
+  play: Pick an animal and something you could carve it from. Tell a friend what you chose.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

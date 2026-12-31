@@ -1,0 +1,37 @@
+id: fit-outburst-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Sam threw a fit
+  summary: Describes a conspicuous burst of anger or protest.
+  body: Sam might shout or bang on the table. Saying Sam <i>threw a fit</i> can suggest the speaker disapproves.
+  examples:
+    - text: Sam [threw a fit] over the bill.
+      from: entry
+    - text: Sam threw the bill away.
+      from: constructed
+teacher:
+  summary: Describes a conspicuous burst of anger or protest.
+  explain: With <i>have</i>, context distinguishes an angry response from a medical episode. Choosing <i>throw</i>
+    or <i>pitch</i> favours the protest reading and can convey disapproval.
+  examples:
+    - text: Sam [threw a fit] over the bill.
+      from: entry
+  contrasts:
+    - text: Sam threw the bill away.
+      from: constructed
+  activity: Retell the scene as Sam, then as the waiter. Ask who would be more likely to use <i>threw a fit</i>.
+child:
+  hook: Sam threw a fit
+  explain: Sam saw the price and started shouting. Someone might say Sam threw a fit.
+  examples:
+    - text: Sam [threw a fit] over the bill.
+      from: entry
+  play: Act out Sam opening the bill with just your face.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

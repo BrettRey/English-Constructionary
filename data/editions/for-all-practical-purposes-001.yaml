@@ -1,0 +1,40 @@
+id: for-all-practical-purposes-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can an open road be closed?
+  summary: Treats a description as accurate enough for what matters in practice.
+  body: A road can be open by law yet impassable to ordinary traffic. Calling it closed for all practical purposes
+    acknowledges that a technical distinction might survive while making clear what travellers can expect.
+  examples:
+    - text: '[For all practical purposes], the road is closed.'
+      from: constructed
+    - text: The road is officially closed.
+      from: constructed
+      note: The second version reports a formal decision.
+teacher:
+  summary: Treats a description as accurate enough for what matters in practice.
+  explain: <i>For all practical purposes</i> accompanying a description or classification. <i>In a way</i> can
+    restrict a claim to just one respect. The practical qualification sets aside distinctions deemed irrelevant.
+  examples:
+    - text: '[For all practical purposes], the road is closed.'
+      from: constructed
+  contrasts:
+    - text: The road is officially closed.
+      from: constructed
+      note: The second version reports a formal decision.
+  activity: Describe a shop that still exists but almost never opens. Discuss which customers might disagree with
+    your description.
+child:
+  hook: What about the last drop?
+  explain: A drop of jam is still there. It will never cover your toast.
+  examples:
+    - text: '[For all practical purposes], the jar is empty.'
+      from: constructed
+  play: Think of something else that is almost used up.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

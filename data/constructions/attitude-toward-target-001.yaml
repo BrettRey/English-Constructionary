@@ -1,0 +1,47 @@
+id: attitude-toward-target-001
+name: <i>An attitude towards change</i>
+pattern: Nom[attitude + PP[toward or towards + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies who or what someone has a view or feeling about.
+    details: >-
+      In <i>Lee’s attitude towards moving</i>, Lee holds the attitude and moving is the topic. The phrase
+      alone leaves open whether Lee welcomes the move. Compare <i>Lee’s hostility towards moving</i>, which
+      supplies a negative evaluation.
+    examples:
+      - form: a different [attitude towards paying it back]
+        note: A proposed action is the topic.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2246-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: his [attitudes toward African Americans]
+        note: A group of people is the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3783.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: objection-to-activity-001
+    relationship: related-to
+  - id: emotion-at-trigger-001
+    relationship: related-to
+  - id: attitude-toward-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Both <i>a positive attitude towards change</i> and <i>a negative attitude towards change</i> keep the
+      target unchanged.
+    evidence: >-
+      OANC supplies both preposition forms. These examples give no basis for assigning different senses to the
+      two spellings.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

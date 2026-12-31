@@ -1,0 +1,46 @@
+id: directional-superlative-most-001
+name: The outer limit in <i>northernmost</i> and <i>southernmost</i>
+pattern: Adjective[directional base + <i>-most</i>]
+type: mixed
+meanings:
+  '1':
+    definition: The adjective places its referent furthest along a direction within the relevant set.
+    details: A northern town can have neighbours further north. A northernmost town cannot have one further north
+      within the comparison set. The ending forms part of the word and has a limited range of bases.
+    examples:
+      - form: The [northernmost point] in Macau is the frontier between two contrasting worlds.
+        note: A place name delimits the region.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToHongKong.txt
+            relation: attests
+            bears-on: attestation
+      - form: it is Europe’s [southernmost ski resort].
+        note: The comparison is among resorts in Europe.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Costa-WhatToDo.txt
+            relation: attests
+            bears-on: attestation
+      - form: We reached the northernmost camp.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: The directional ending specifies a spatial dimension of ranking.
+kind:
+  provisional: true
+  projection:
+    target: Check other conventional directional terms before extending this pattern to new adjectives.
+    evidence: A place name delimits the region. The comparison is among resorts in Europe.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-most
+    locator: 'Superlative adjectives / Part 1: The forms of superlative adjectives'
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

@@ -1,0 +1,47 @@
+id: fond-of-liking-001
+name: Liking and favourite habits with <i>fond of</i>
+pattern: AdjP[<i>fond of</i> + NP or gerund-participial clause]
+type: mixed
+meanings:
+  '1':
+    definition: Someone feels affection for something or shows a liking for a recurring activity.
+    details: A favourite saying can be reported with <i>fond of saying</i>. This can draw attention to repetition
+      while leaving actual enjoyment in the background. A person following <i>of</i> can simply be liked.
+    examples:
+      - form: Francis Bacon was [fond of this quote], and Damien Hirst and Marc Quinn are [fond of Francis Bacon].
+        note: A saying and a person both attract liking.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36127.txt
+            relation: attests
+            bears-on: attestation
+      - form: GE's Jack Welch is [fond of saying that the key to success is changing before you have to].
+        note: A characteristic remark is reported.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2641.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m fond of singing that song.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: afraid-of-source-001
+    relationship: related-to
+    notes: The adjective determines the attitude towards the person or activity.
+kind:
+  provisional: true
+  projection:
+    target: Test whether a tendency to repeat the action is relevant. A noun denoting a person need carry no implication
+      of repetition.
+    evidence: A saying and a person both attract liking. A characteristic remark is reported.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-fond
+    locator: ADJ of n / The 'fond' and 'critical' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

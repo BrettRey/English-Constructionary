@@ -1,0 +1,37 @@
+id: leave-let-alone-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Must everyone go away?
+  summary: You can stop bothering someone and stay in the same room.
+  body: The artist might welcome quiet company. In the second scene we can picture an empty studio apart from the
+    artist.
+  examples:
+    - text: Please [leave me alone] while I draw.
+      from: entry
+    - text: They [left me alone] in the studio.
+      from: entry
+teacher:
+  summary: Asks for or describes freedom from disturbance or intervention.
+  explain: The artist might welcome quiet company. In the second scene we can picture an empty studio apart from
+    the artist.
+  examples:
+    - text: Please [leave me alone] while I draw.
+      from: entry
+  contrasts:
+    - text: They [left me alone] in the studio.
+      from: entry
+  activity: Ask a friend to leave your drawing alone. Can your friend still look at it?
+child:
+  hook: Must everyone go away?
+  explain: Please let me draw in peace.
+  examples:
+    - text: Please [leave me alone] while I draw.
+      from: entry
+  play: Ask a friend to leave your drawing alone. Can your friend still look at it?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

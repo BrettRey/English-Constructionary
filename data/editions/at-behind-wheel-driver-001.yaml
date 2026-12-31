@@ -1,0 +1,37 @@
+id: at-behind-wheel-driver-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who’s driving?
+  summary: Identifies the person in the driver’s position or in control of a vehicle.
+  body: A trip can start with Jo at the wheel and end with Pat behind the wheel. Somewhere along the route the
+    drivers changed.
+  examples:
+    - text: With Jo [behind the wheel], we set off.
+      from: entry
+    - text: With a stone behind the wheel, the cart stayed put.
+      from: constructed
+teacher:
+  summary: Identifies the person in the driver’s position or in control of a vehicle.
+  explain: The wheel is understood as the steering wheel. The phrase can assign responsibility for a journey even
+    when the vehicle is stationary. A location behind a rear wheel has a different interpretation.
+  examples:
+    - text: With Jo [behind the wheel], we set off.
+      from: entry
+  contrasts:
+    - text: With a stone behind the wheel, the cart stayed put.
+      from: constructed
+  activity: Place a driver and a stone in a sketch. Test whether <i>at</i> preserves the reading for each.
+child:
+  hook: Who’s driving?
+  explain: Jo sits where the driver sits and steers the car.
+  examples:
+    - text: With Jo [behind the wheel], we set off.
+      from: entry
+  play: Pretend to swap drivers. Tell us who’s at the wheel now.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

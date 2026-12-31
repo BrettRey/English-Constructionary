@@ -1,0 +1,45 @@
+id: whats-deal-story-001
+name: Seeking an account with <i>What’s the deal/story?</i>
+pattern: <i>What’s the deal/story?</i> alone or with a topic phrase such as <i>with</i> + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Asks someone to explain a situation or give an update.
+    details: The question can suggest puzzlement or suspicion. A speaker may supply the answer in the next sentence.
+      Compare asking about a particular commercial bargain.
+    examples:
+      - form: '[What''s the deal?] Since World War II,'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1062.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[what''s the story with uh your quarterback] though'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/34/sw3462-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[what''s the story on them]'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/25/sw2553-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[What’s the story with the locked gate?]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: whats-with-001
+    relationship: related-to
+    notes: Compare the shorter <i>What’s with the locked gate?</i>
+kind:
+  provisional: true
+  projection:
+    target: An explanation of a changed routine can answer the first question without a narrative.
+    evidence: Compare the constructed illustration with <i>What’s the story you read last night?</i> Compare asking
+      about a particular commercial bargain.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

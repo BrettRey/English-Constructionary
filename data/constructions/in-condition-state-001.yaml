@@ -1,0 +1,54 @@
+id: in-condition-state-001
+name: Condition with <i>in good shape</i> or <i>in good repair</i>
+pattern: <i>In</i> + adjective assessing condition + <i>shape</i>, <i>repair</i> or <i>condition</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Assesses how well something is functioning or has been maintained.
+    details: <i>Repair</i> suits things people maintain, such as buildings. <i>Shape</i> extends to the prospects
+      of a proposal or the health of a market. After <i>keep</i>, the phrase describes the state someone maintains.
+    examples:
+      - form: the chair was [in good shape]
+        note: A physical object is assessed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32298.txt
+            relation: attests
+            bears-on: attestation
+      - form: the local road ([in good condition])
+        note: Road upkeep is assessed.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cancun-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Keswick has kept its park tidy and [in good repair]
+        note: The assessment accompanies <i>keep</i>.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt
+            relation: attests
+            bears-on: attestation
+      - form: Scots Gaelic by comparison is [in poor shape].
+        note: The writer assesses the state of a language.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bridge is [in good shape].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: under-process-001
+    relationship: related-to
+    notes: A bridge <i>under repair</i> is undergoing work. A bridge <i>in good repair</i> is assessed for condition.
+kind:
+  provisional: true
+  projection:
+    target: Which nouns with evaluative modifiers permit the same range of subjects.
+    evidence: The physical and extended cases differ. Free exchange of <i>repair</i> and <i>shape</i> would overpredict.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

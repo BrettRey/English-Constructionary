@@ -1,0 +1,35 @@
+id: graded-typicality-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can a story be very British?
+  summary: Adding <i>very</i> can bring a familiar style to mind.
+  body: A story might remind you of Britain even if someone wrote it elsewhere. Your friend might hear different echoes.
+  examples:
+    - text: It feels like a very British story.
+      from: entry
+    - text: It is a British story.
+      from: constructed
+teacher:
+  summary: Adding <i>very</i> can bring a familiar style to mind.
+  explain: Elicit a context in which the plain adjective identifies origin and the graded one comments on style.
+  examples:
+    - text: It feels like a very British story.
+      from: entry
+  contrasts:
+    - text: It is a British story.
+      from: constructed
+  activity: Invent a tale from an imaginary country. What would make another tale sound typical of that place?
+child:
+  hook: Where did this story come from?
+  explain: A story can remind you of a place even when it comes from far away.
+  examples:
+    - text: It feels like a very British story.
+      from: entry
+  play: Invent a land of singing trees. What would a tale from there sound like?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

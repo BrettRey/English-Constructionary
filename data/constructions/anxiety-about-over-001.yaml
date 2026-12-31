@@ -1,0 +1,60 @@
+id: anxiety-about-over-001
+name: Anxiety about a prospect or over an issue
+pattern: Adjective of anxiety + PP[<i>about</i> / <i>over</i> + NP or activity clause]
+type: mixed
+meanings:
+  '1':
+    definition: The phrase identifies what prompts or occupies someone’s anxious thoughts.
+    details: A person nervous about giving a talk anticipates the activity. Concern over a cost can also arise once
+      it is known. The examples leave open how readily each adjective admits both prepositions.
+    examples:
+      - form: investors felt less [nervous about putting their money in Canada] than anywhere else.
+        note: A possible action prompts unease.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36764.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mailers are, however, understandably [concerned over the cost of litigating these more frequent cases].
+        note: The cost of a process prompts concern.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Post_Rate_Comm/Gleiman_EMASpeech.txt
+            relation: attests
+            bears-on: attestation
+      - form: She was [worried about the danger of retaliation].
+        note: A noun phrase identifies a danger.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-3.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m nervous about singing on stage.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: worried-whether-001
+    relationship: related-to
+    notes: The topic can be identified without presenting an explicit choice of answers.
+kind:
+  provisional: true
+  projection:
+    target: Keep the issue constant when testing the choice of preposition. The cited groups supply related frames,
+      without settling the acceptability of every pairing.
+    evidence: A possible action prompts unease. The cost of a process prompts concern. A noun phrase identifies a
+      danger.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-nervous
+    locator: ADJ about n / The 'nervous' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection
+  - source: cobuild-f2-worried
+    locator: ADJ over n / The 'worried' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

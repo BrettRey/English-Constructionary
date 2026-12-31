@@ -1,0 +1,54 @@
+id: carve-material-alternation-001
+name: Carving something <i>from</i> or <i>out of</i> a material
+pattern: carve + product NP + from or out of + material NP, also in the passive
+type: mixed
+meanings:
+  '1':
+    definition: Names the object made and the material shaped to make it.
+    details: The carved object occupies the object position in an active clause. Compare <i>carve the wood</i>,
+      where the material itself is object and the product need never be mentioned. In the passive, the product
+      can become subject.
+    examples:
+      - form: '[carved from a single tree trunk]'
+        note: The original material is given in a description of a figure.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToJapan.txt
+            relation: attests
+            bears-on: attestation
+      - form: It was [carved in the 1500s out of wood from a miraculous tree]
+        note: Out of introduces the material. From names the source of the wood.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cancun-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Sam [carved a bird from a block of wood].
+        note: Constructed illustration.
+      - form: Sam [carved a bird out of a block of wood].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: The starting material is a source, even when no journey is involved.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The named product is the object of carve in the active version. It is not a second description following
+      a material object.
+grounds:
+  - source: cobuild-f12-carve
+    locator: V n from n; V n out of n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: When a product precedes the material phrase, the material can follow either preposition and need
+      not be the object of carve.
+    evidence: COBUILD pairs the active frames. The two OANC descriptions attest the material phrases in passive
+      uses. The matched active pair is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,43 @@
+id: pay-price-consequence-001
+name: Consequences with <i>pay a price for</i>
+pattern: VP[pay + a/the (modifier) price (+ for + NP or gerund-participial clause)]
+type: mixed
+meanings:
+  '1':
+    definition: Presents harm or loss as the consequence of an action or choice.
+    details: The subject bears the cost even when someone else made the choice. A modifier such as <i>heavy</i>
+      can assess severity without quantifying a sum.
+    examples:
+      - form: We don't make him [pay the price for his dalliances]
+        note: The definite version relates conduct to consequences.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1084.txt
+            relation: attests
+            bears-on: attestation
+      - form: make them [pay a price for their actions]
+        note: The indefinite version also links consequences to behaviour.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1768.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [paid a heavy price for skipping practice].
+        note: Constructed illustration.
+      - form: We [paid the full price for the tickets].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: take-fall-blame-001
+    relationship: related-to
+    notes: Taking the fall highlights blame. Paying a price can amount to losing sleep.
+kind:
+  provisional: true
+  projection:
+    target: With a new account of misconduct after <i>for</i>, expect a consequence reading with either article.
+    evidence: The definite version relates conduct to consequences. The indefinite version also links consequences
+      to behaviour. The range of substitutions beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: make-fool-reflexive-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who looked silly?
+  summary: Sometimes the joke ends up on the person telling it.
+  body: Both scenes have the same performer. Changing the words after <i>of</i> changes whose embarrassment we hear
+    about.
+  examples:
+    - text: I [made a fool of myself] on stage.
+      from: entry
+    - text: I [made a fool of the host] on stage.
+      from: entry
+teacher:
+  summary: Presents someone’s behaviour as making that person look foolish, conspicuous or troublesome.
+  explain: Both scenes have the same performer. Changing the words after <i>of</i> changes whose embarrassment we
+    hear about.
+  examples:
+    - text: I [made a fool of myself] on stage.
+      from: entry
+  contrasts:
+    - text: I [made a fool of the host] on stage.
+      from: entry
+  activity: Retell the first scene with <i>we</i>. What word takes the place of <i>myself</i>?
+child:
+  hook: Who looked silly?
+  explain: I did something that made me look silly.
+  examples:
+    - text: I [made a fool of myself] on stage.
+      from: entry
+  play: Retell the first scene with <i>we</i>. What word takes the place of <i>myself</i>?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

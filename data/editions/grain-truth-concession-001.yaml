@@ -1,0 +1,37 @@
+id: grain-truth-concession-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How much do you believe?
+  summary: Concedes a limited true element in a claim.
+  body: One window broke. The rumour says every window broke. There’s a true detail even though the rumour exaggerates
+    the damage.
+  examples:
+    - text: There’s [a grain of truth] in that story.
+      from: entry
+    - text: That story has a ring of truth.
+      from: constructed
+teacher:
+  summary: Concedes a limited true element in a claim.
+  explain: The rest can be disputed or exaggerated. Compare <i>a ring of truth</i>, which concerns how convincing
+    something sounds even when the facts remain unknown.
+  examples:
+    - text: There’s [a grain of truth] in that story.
+      from: entry
+  contrasts:
+    - text: That story has a ring of truth.
+      from: constructed
+  activity: Give the same story to a witness and to someone judging only how it sounds. Assign the two examples.
+child:
+  hook: How much do you believe?
+  explain: One window broke, but someone said all ten did. A tiny part of the story is true.
+  examples:
+    - text: There’s [a grain of truth] in that story.
+      from: entry
+  play: Make up a tall tale that starts with one true detail.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

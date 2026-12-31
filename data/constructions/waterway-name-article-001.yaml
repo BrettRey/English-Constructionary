@@ -1,0 +1,53 @@
+id: waterway-name-article-001
+name: Articles in <i>Lake Ontario</i> and <i>the Hudson River</i>
+pattern: Lake + identifying name without article, or the + identifying name + River
+type: mixed
+meanings:
+  '1':
+    definition: Uses the type of geographical feature and the naming convention to guide article choice.
+    details: >-
+      In ordinary references to the named lake, <i>Lake</i> comes first without an article. In <i>the Hudson
+      River</i> the geographical noun comes last and the article belongs with the name as a whole. This
+      contrast gives a starting point for readers encountering similar names. Individual names require
+      checking.
+    examples:
+      - form: on [Lake Ontario] every year
+        note: The lake name is bare.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/28/sw2874-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: on the eastern side of [Lake Champlain]
+        note: Another instance of the initial Lake pattern.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-213X-1-6.txt
+            relation: attests
+            bears-on: attestation
+      - form: at [the Hudson River] in the summer dusk
+        note: The river name takes the definite article.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_33225.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: strong-proper-name-001
+    relationship: related-to
+  - id: weak-proper-name-article-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      A change from <i>on</i> to <i>near</i> should leave the article choices in <i>Lake Ontario</i> and
+      <i>the Hudson River</i> intact.
+    evidence: >-
+      OANC illustrates the contrast in PP complements. The name structure and the kind of feature vary
+      together here.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

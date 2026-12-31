@@ -1,0 +1,35 @@
+id: full-of-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can a day be full?
+  summary: A box can hold things. A day can have lots going on.
+  body: A box full of shells might have no room left. A day full of surprises can still bring another surprise.
+  examples:
+    - text: The box was full of shells.
+      from: entry
+    - text: The day was full of surprises.
+      from: constructed
+teacher:
+  summary: A box can hold things. A day can have lots going on.
+  explain: Ask what occupies the space in the first example. Look for a literal capacity limit in the second.
+  examples:
+    - text: The box was full of shells.
+      from: entry
+  contrasts:
+    - text: The day was full of surprises.
+      from: constructed
+  activity: Write a sentence for a crowded room and another for an exciting week.
+child:
+  hook: What’s in the box?
+  explain: There are so many shells inside that another might barely fit.
+  examples:
+    - text: The box was full of shells.
+      from: entry
+  play: Imagine a bag full of something wonderful. Let a friend guess what’s inside.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

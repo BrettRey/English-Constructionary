@@ -1,0 +1,37 @@
+id: shout-message-target-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was the crowd angry?
+  summary: Knowing who the fans shouted at still leaves their words a mystery.
+  body: They might have wanted to know who would play. Without <i>questions</i>, it is easier to imagine an angry
+    crowd, though the fans might just be far away.
+  examples:
+    - text: Fans [shouted questions at the coach].
+      from: entry
+    - text: Fans [shouted at the coach].
+      from: entry
+teacher:
+  summary: Knowing who the fans shouted at still leaves their words a mystery.
+  explain: Ask who the shout is aimed at and what the fans shout. Keep these roles separate from the words of a quotation.
+  examples:
+    - text: Fans [shouted questions at the coach].
+      from: entry
+  contrasts:
+    - text: Fans [shouted at the coach].
+      from: entry
+  activity: Supply a shouted question and add a reporting clause ending in <i>at the coach</i>.
+child:
+  hook: A noisy crowd
+  explain: The fans have questions for the coach. We know they shouted. Did the coach hear?
+  examples:
+    - text: Fans [shouted questions at the coach].
+      from: entry
+  play: Call out a question a fan might ask.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

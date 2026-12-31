@@ -1,0 +1,38 @@
+id: cross-item-off-list-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Cross something off a list
+  summary: Removes an item from the set still being considered or dealt with.
+  body: Perhaps Jo has bought the milk. Perhaps a friend has brought some. Either way, Jo can stop treating milk
+    as something still to buy.
+  examples:
+    - text: Jo [crossed milk off the list].
+      from: constructed
+    - text: Jo bought the milk.
+      from: constructed
+teacher:
+  summary: Removes an item from the set still being considered or dealt with.
+  explain: Compare removal of a shopping item with removal of a guest. Ask what each list is for before deciding
+    what happened.
+  examples:
+    - text: Jo [crossed milk off the list].
+      from: constructed
+  contrasts:
+    - text: Jo bought the milk.
+      from: constructed
+  activity: Write a shopping list. Invent two reasons to cross off the same item and have a partner guess the
+    reason.
+child:
+  hook: Did Jo buy the milk?
+  explain: Maybe someone else bought it. Jo has crossed it off the list.
+  examples:
+    - text: Jo [crossed milk off the list].
+      from: constructed
+  play: Make a list for a picnic. Cross off a food you no longer need and say why.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

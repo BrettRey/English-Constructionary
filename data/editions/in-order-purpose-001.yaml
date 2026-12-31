@@ -1,0 +1,41 @@
+id: in-order-purpose-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who gets to see?
+  summary: Marks the following situation as a goal that motivates an action.
+  body: In <i>We moved in order to see</i>, we want the view. Add <i>for Jo</i> before <i>to see</i> and Jo gets
+    the intended view. A finite version can include a modal, as in <i>in order that Jo could see</i>. None guarantees
+    success.
+  examples:
+    - text: We moved [in order for Jo to see the stage].
+      from: constructed
+    - text: We moved [in order to see the stage].
+      from: constructed
+      note: Without <i>for Jo</i>, the people moving are the intended viewers.
+teacher:
+  summary: Marks the following situation as a goal that motivates an action.
+  explain: <i>In order</i> + a <i>to</i>-infinitival clause, optionally with <i>for</i> and an overt subject,
+    or <i>that</i> + finite clause. A bare purpose adjunct can leave the goal less explicitly signalled. Compare
+    <i>I opened the door to find a queue</i> on its discovery reading.
+  examples:
+    - text: We moved [in order for Jo to see the stage].
+      from: constructed
+  contrasts:
+    - text: We moved [in order to see the stage].
+      from: constructed
+      note: Without <i>for Jo</i>, the people moving are the intended viewers.
+  activity: Rewrite both versions with <i>that</i> and <i>could</i>. Identify the subject of each clause.
+child:
+  hook: Why climb up?
+  explain: The last words tell you what I hoped to do. Someone taller might still be in the way.
+  examples:
+    - text: I stood on a box [in order to see the parade].
+      from: constructed
+  play: Change the ending to give another reason to stand on a box.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

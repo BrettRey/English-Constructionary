@@ -1,0 +1,38 @@
+id: communication-about-topic-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Talked about Sam
+  summary: Was Sam there to hear us?
+  body: In the first sentence Sam is the subject of our conversation. We might have been planning a surprise for him.
+    The second makes him the person we addressed.
+  examples:
+    - text: We [talked about Sam].
+      from: entry
+    - text: We talked to Sam.
+      from: entry
+teacher:
+  summary: Was Sam there to hear us?
+  explain: A person after <i>about</i> can be absent. A separate <i>to</i> phrase can identify an addressee. Neither
+    phrase supplies the words used.
+  examples:
+    - text: We [talked about Sam].
+      from: entry
+  contrasts:
+    - text: We talked to Sam.
+      from: entry
+  activity: Have learners report a surprise party plan using both <i>to</i> and <i>about</i>. Ask who was addressed.
+child:
+  hook: Was Sam there to hear us?
+  explain: You can talk about Sam’s birthday while Sam is miles away.
+  examples:
+    - text: We [talked about Sam].
+      from: entry
+  play: Tell a toy about another toy. Which one did you talk to?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

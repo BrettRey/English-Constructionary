@@ -1,0 +1,37 @@
+id: bundle-of-person-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose feelings are these?
+  summary: Portrays someone through a feeling they display or inspire.
+  body: The performer feels nervous. The sleeping baby could be making the parents happy without even knowing
+    it.
+  examples:
+    - text: I was [a bundle of nerves] before the show.
+      from: entry
+    - text: Our little bundle of joy was asleep.
+      from: constructed
+teacher:
+  summary: Portrays someone through a feeling they display or inspire.
+  explain: A bundle of nerves is visibly anxious. A little bundle of joy can be a baby who brings others pleasure.
+    The person’s role in the feeling therefore varies.
+  examples:
+    - text: I was [a bundle of nerves] before the show.
+      from: entry
+  contrasts:
+    - text: Our little bundle of joy was asleep.
+      from: constructed
+  activity: Ask who feels the emotion in each example. Replace the whole phrase with a person’s name where possible.
+child:
+  hook: Whose feelings are these?
+  explain: I felt so nervous that even my knees wobbled.
+  examples:
+    - text: I was [a bundle of nerves] before the show.
+      from: entry
+  play: Show how a bundle of nerves might wait behind the curtain.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: thats-the-thing-focus-001
+name: Recognizing the key point with <i>That’s the thing</i>
+pattern: Responsive <i>that’s the thing</i> after a salient remark, often followed by elaboration.
+type: mixed
+meanings:
+  '1':
+    definition: Picks out a point already raised as central to the issue.
+    details: The speaker can repeat the point for emphasis or add a reservation. Compare a longer NP with a relative
+      clause identifying a particular object.
+    examples:
+      - form: it's not over see [that's the thing] it's not over
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2456-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: could come up with a device [that's the thing] right
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/21/sw2121-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “But who has the key?” “[That’s the thing.] Nobody knows.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: heres-thing-deal-001
+    relationship: related-to
+    notes: The demonstrative points back to an issue, while <i>here</i> can announce one still to come.
+kind:
+  provisional: true
+  projection:
+    target: An unanswered question can itself be what matters.
+    evidence: Compare the constructed illustration with <i>That’s the thing I found under the door.</i> Compare
+      a longer NP with a relative clause identifying a particular object.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

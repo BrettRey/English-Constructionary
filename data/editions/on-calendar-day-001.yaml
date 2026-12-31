@@ -1,0 +1,35 @@
+id: on-calendar-day-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which day was it?
+  summary: The phrase beginning with <i>on</i> tells you when something happened.
+  body: You could send a letter on Monday and have it arrive on Tuesday. The two days belong to different events.
+  examples:
+    - text: We mailed it [on Monday].
+      from: constructed
+    - text: It arrived [on Tuesday morning].
+      from: constructed
+teacher:
+  summary: The phrase beginning with <i>on</i> tells you when something happened.
+  explain: The second phrase narrows a day to one part.
+  examples:
+    - text: We mailed it [on Monday].
+      from: constructed
+  contrasts:
+    - text: It arrived [on Tuesday morning].
+      from: constructed
+  activity: Keep the arrival day and move the delivery to the afternoon. Rewrite the sentence.
+child:
+  hook: When did the letter leave?
+  explain: It left on Monday. We still need another clue to know when it arrived.
+  examples:
+    - text: We mailed it [on Monday].
+      from: constructed
+  play: Pick an arrival day and tell the rest of the story.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,37 @@
+id: out-of-state-exit-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What came to an end?
+  summary: The phrase names a state someone leaves behind.
+  body: A player coming out of retirement might return to the game. A shop going out of business stops trading. Look
+    after <i>of</i> to see what ended.
+  examples:
+    - text: The goalkeeper [came out of retirement].
+      from: constructed
+    - text: The goalkeeper [came out of the changing room].
+      from: constructed
+teacher:
+  summary: The phrase names a state someone leaves behind.
+  explain: Ask which sentence tells us about the player’s career and which locates a movement.
+  examples:
+    - text: The goalkeeper [came out of retirement].
+      from: constructed
+  contrasts:
+    - text: The goalkeeper [came out of the changing room].
+      from: constructed
+  activity: Describe two changes that could both happen on the day of a match.
+child:
+  hook: Back in goal?
+  explain: The player had retired and may now play again.
+  examples:
+    - text: The goalkeeper [came out of retirement].
+      from: constructed
+  play: Give the returning player a welcome cheer.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

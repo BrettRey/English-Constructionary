@@ -1,0 +1,40 @@
+id: clear-about-topic-001
+name: Pinning down an issue with <i>clear about</i>
+pattern: Personal subject + <i>be clear about</i> + NP or interrogative clause
+type: mixed
+meanings:
+  '1':
+    definition: Someone understands an issue distinctly or states a position on it plainly.
+    details: A speaker asking others to be clear about a point may be checking shared understanding or urging explicit
+      agreement. Compare <i>the instructions are clear</i>, where the material itself is easy to follow.
+    examples:
+      - form: Let's be [clear about one thing].
+        note: A speaker singles out an issue.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/21/Article247_4426.txt
+            relation: attests
+            bears-on: attestation
+      - form: you've been [clear about whose side you're on].
+        note: A position is expressed using a question clause.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2510.txt
+            relation: attests
+            bears-on: attestation
+      - form: Let’s be clear about who goes first.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: adjective-as-to-question-001
+    relationship: related-to
+    notes: Both can narrow down which question is at issue.
+kind:
+  provisional: true
+  projection:
+    target: Test whether the context favours comprehension or communication. A single utterance may leave both available.
+    evidence: A speaker singles out an issue. A position is expressed using a question clause.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

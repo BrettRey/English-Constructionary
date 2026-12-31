@@ -1,0 +1,37 @@
+id: count-as-standard-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Counts as successful
+  summary: Who decides whether a tie is good enough?
+  body: The rules settle the first question for everyone in the game. My own view might differ from the rules.
+  examples:
+    - text: A tie [counts as successful] under our rules.
+      from: entry
+    - text: A tie seems successful to me.
+      from: entry
+teacher:
+  summary: Who decides whether a tie is good enough?
+  explain: The criterion can be an explicit rule or a speaker’s idea of what deserves a description. Something may
+    look healthy and still fall short of a published nutritional standard.
+  examples:
+    - text: A tie [counts as successful] under our rules.
+      from: entry
+  contrasts:
+    - text: A tie seems successful to me.
+      from: entry
+  activity: Give groups different thresholds for what counts as late. Have them classify a single arrival time under
+    each rule.
+child:
+  hook: Who decides whether a tie is good enough?
+  explain: Our game says you did well if you tied. Another game might say you have to win.
+  examples:
+    - text: A tie [counts as successful] under our rules.
+      from: entry
+  play: Make a rule for what counts as late for a teddy bear picnic.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

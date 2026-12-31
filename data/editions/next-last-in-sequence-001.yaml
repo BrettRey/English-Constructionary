@@ -1,0 +1,39 @@
+id: next-last-in-sequence-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The next paragraph
+  summary: The place you start from matters when you ask for the next thing.
+  body: >-
+    Keep your finger on a paragraph. The next one is just below it. Move your finger down a paragraph and the
+    next one changes. The end of the article stays where it was.
+  examples:
+    - text: Read [the next paragraph].
+      from: constructed
+    - text: Skip to [the last paragraph].
+      from: constructed
+teacher:
+  summary: The place you start from matters when you ask for the next thing.
+  explain: >-
+    Compare advancing one place with jumping to the end. Discuss why a reader looking back might understand
+    <i>last</i> differently.
+  examples:
+    - text: Read [the next paragraph].
+      from: constructed
+  contrasts:
+    - text: Skip to [the last paragraph].
+      from: constructed
+  activity: Start pairs at different points on the same page. Check which instruction takes them to the same place.
+child:
+  hook: Which paragraph comes next?
+  explain: A paragraph is a block of writing. Move your finger down the page and the next block changes.
+  examples:
+    - text: Read [the next paragraph].
+      from: constructed
+  play: Take turns pointing to a paragraph and asking someone to find the next one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

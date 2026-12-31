@@ -1,0 +1,42 @@
+id: on-genitive-own-time-001
+name: Personal time with <i>on one’s own time</i>
+pattern: PP[on + genitive NP + own time]
+type: mixed
+meanings:
+  '1':
+    definition: Places an activity in time the person controls or supplies personally.
+    details: The contrast may be with paid hours or with duties imposed by others. <i>Own</i> marks control over
+      time and leaves room for companions.
+    examples:
+      - form: Did you ever read any of these stories [on your own time]?
+        note: The question singles out personal reading.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/MorrisKatie.txt
+            relation: attests
+            bears-on: attestation
+      - form: travel [on their own time] to meet work schedules
+        note: The schedule contrasts with the time supplied.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/ffm.txt
+            relation: attests
+            bears-on: attestation
+      - form: We rehearsed [on our own time].
+        note: Constructed illustration.
+      - form: We rehearsed [on our own].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: on-genitive-own-001
+    relationship: related-to
+    notes: Without <i>time</i> the phrase can describe acting alone.
+kind:
+  provisional: true
+  projection:
+    target: A group can act on its own time even with supervision.
+    evidence: The question singles out personal reading. The schedule contrasts with the time supplied.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

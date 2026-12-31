@@ -1,0 +1,38 @@
+id: together-joint-action-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Worked together
+  summary: Do you need to share a desk to work together?
+  body: Jo could write the story in Leeds while Lee draws the pictures in Perth. Two people sharing a desk might
+    each be writing a different book.
+  examples:
+    - text: Jo and Lee [worked together] on a book.
+      from: entry
+    - text: Jo and Lee worked in the same room.
+      from: entry
+teacher:
+  summary: Do you need to share a desk to work together?
+  explain: Contributors can work in different places or at different times. A shared location alone gives no guarantee
+    of collaboration. An <i>on</i> phrase can name the task.
+  examples:
+    - text: Jo and Lee [worked together] on a book.
+      from: entry
+  contrasts:
+    - text: Jo and Lee worked in the same room.
+      from: entry
+  activity: Ask pairs to arrange people by project and then by location. Which pairs can they describe as working
+    together on a particular book?
+child:
+  hook: Do you need to share a desk to work together?
+  explain: Jo writes and Lee draws. They can send the pages to each other and make one book.
+  examples:
+    - text: Jo and Lee [worked together] on a book.
+      from: entry
+  play: Make a picture together. Take turns adding something.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

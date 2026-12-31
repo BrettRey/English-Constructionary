@@ -1,0 +1,47 @@
+id: as-a-whole-collective-001
+name: Assessing a unit with <i>as a whole</i>
+pattern: NP + <i>as a whole</i>, directing an assessment towards the entire entity or group.
+type: mixed
+meanings:
+  '1':
+    definition: Invites a judgement about the combined unit that may differ from judgements about its parts.
+    details: A choir as a whole can sound good even if a few singers miss notes. The phrase directs attention
+      to the combined effect. It leaves room for different judgements about individuals.
+    examples:
+      - form: benefit the city [as a whole].
+        note: The benefit is assessed across the entire city.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/603CWL191.txt
+            relation: attests
+            bears-on: attestation
+      - form: what the universe [as a whole] is
+        note: The phrase targets the entire universe.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: advancement of the tribe [as a whole].
+        note: The interest of the group is at issue.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: The choir [as a whole] sounded splendid.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-own-right-001
+    relationship: related-to
+    notes: <i>In its own right</i> can single out one component for independent assessment.
+kind:
+  provisional: true
+  projection:
+    target: Which kinds of entities support a contrast between parts and a whole.
+    evidence: A collection and an encompassing entity occur. The contrast may be implicit.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -486,9 +486,11 @@ function landingPage(ed) {
     if (ed === 'child') return editions.get(id).child.hook;
     return editions.get(id).curious.summary;
   };
+  const topics = [];
   const fam = Object.entries(families).map(([key, f]) => {
     const members = (f.members || []).filter((id) => has(id, ed));
     if (!members.length) return '';
+    topics.push({ key, name: human(key), count: members.length });
     return `<details class="family"><summary>${esc(human(key))} <span class="meta">(${members.length})</span></summary><ul>${members.map((id) => `<li><a href="${entryUrl(id, ed)}">${esc(titleFor(id, ed))}</a></li>`).join('')}</ul></details>`;
   }).join('\n');
   const letters = new Map();
@@ -510,6 +512,8 @@ ${ed === 'curious' ? `<p><a href="${BASE}about/#what-is-a-construction">What’s
 <section><h2>Search</h2>
 <form class="search" role="search" action="${landingUrl(ed)}"><label for="q">${ed === 'child' ? 'Find a pattern' : 'Search by name, word or example'}</label>
 <div class="search-row"><input id="q" name="q" type="search" autocomplete="off" placeholder="${ed === 'child' ? 'a word, like room' : 'if anything, let alone, advice'}"><button type="submit">Search</button></div>
+<label class="topic-picker">Topic <select name="topic"><option value="">All topics</option>${topics.sort((a, b) => a.name.localeCompare(b.name)).map(t => `<option value="${esc(t.key)}">${esc(t.name)} (${t.count})</option>`).join('')}</select></label>
+<p class="meta">Missing a word or two? Try <a href="?q=an+%E2%80%A6+and+a+half">an … and a half</a> or <a href="?q=as+%2A+as">as * as</a>. Each gap stands for one or more words in the same example.</p>
 <noscript><p class="meta">Search needs JavaScript; the lists below work without it.</p></noscript></form>
 ${['teacher', 'linguist'].includes(ed) ? `<p class="meta"><a href="${BASE}linguist/patterns/">Browse COBUILD patterns by example</a> or search for <a href="?q=V+n+by+n">V n by n</a>.</p>` : ''}
 <p id="search-word" hidden></p><p id="search-status" class="meta" role="status"></p><ol id="search-results"></ol><button id="search-more" type="button" hidden>Show more</button></section>
@@ -787,7 +791,7 @@ const search = [...entries.keys()].map((id) => {
     }
   }
   if (ed) for (const k of ['curious', 'teacher', 'child']) for (const x of ((ed[k] && ed[k].examples) || [])) ex.push(plainText(x.text));
-  const fams = Object.entries(families).filter(([, f]) => (f.members || []).includes(id)).map(([k]) => human(k));
+  const fams = Object.keys(families).filter(k => (families[k].members || []).includes(id));
   return stripUndefined({
     id,
     name: plain(e.name),
@@ -801,7 +805,8 @@ const search = [...entries.keys()].map((id) => {
     definitions: Object.values(e.meanings).map(m => plain(m.definition || m.specialization)).join(' | '),
     childExamples: ed?.child?.examples.map(x => plain(plainText(x.text))),
     unreviewed: isUnreviewed(id) || undefined,
-    f: fams.join(', '),
+    topics: fams,
+    f: fams.map(k => human(k)).join(', '),
     u: Object.fromEntries(ED_ORDER.filter((k) => has(id, k)).map((k) => [k, entryUrl(id, k)])),
   });
 });

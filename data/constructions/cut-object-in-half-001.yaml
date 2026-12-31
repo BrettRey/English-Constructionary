@@ -1,0 +1,42 @@
+id: cut-object-in-half-001
+name: Halving with <i>cut X in half</i>
+pattern: VP[cut + NP denoting a whole or an amount + in half]
+type: mixed
+meanings:
+  '1':
+    definition: Divides a whole into halves or reduces an amount to half its previous size.
+    details: Cutting a cake in half can leave both portions available. Cutting a waiting time in half shortens
+      the wait. A related division expression, <i>in two</i>, can count the pieces without specifying equal size.
+    examples:
+      - form: '[cut the defense budget in half]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2252.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[cut ferry journey times in half]'
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToGreek.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [cut the cake in half].
+        note: Constructed illustration.
+      - form: A new bus route cut the waiting time in half.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The result is expressed by a PP here. In <i>cut the grass short</i> an adjective specifies the result.
+kind:
+  provisional: true
+  projection:
+    target: A quantity object favours reduction. A concrete object can prompt a partition reading with both parts
+      retained.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

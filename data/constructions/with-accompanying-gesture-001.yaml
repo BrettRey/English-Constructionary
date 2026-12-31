@@ -1,0 +1,53 @@
+id: with-accompanying-gesture-001
+name: An accompanying gesture with <i>with a smile</i> or <i>with a shrug</i>
+pattern: Description of an action + <i>with</i> + NP naming an accompanying gesture or other bodily response.
+type: mixed
+meanings:
+  '1':
+    definition: Adds something a participant does while performing the main action.
+    details: The added behaviour can be a clue to attitude. A smile might be friendly, nervous or mocking. A shrug
+      can itself be the answer to a question. The focus here is on a gesture or sound accompanying an independently
+      described action.
+    examples:
+      - form: Lewinsky recalls [with a smile]
+        note: The smile accompanies recollection in speech.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21234.txt
+            relation: attests
+            bears-on: attestation
+      - form: asked [with a shrug], furrowing his brow
+        note: The question comes with visible behaviour.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Law_Schools.txt
+            relation: attests
+            bears-on: attestation
+      - form: Gates says [with a sigh]
+        note: An audible response accompanies speech.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2187.txt
+            relation: attests
+            bears-on: attestation
+      - form: “All right,” Jo said [with a smile].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: with-manner-quality-001
+    relationship: related-to
+    notes: Care describes how something is done. A smile can be described as an additional event.
+  - id: absolute-with-predication-001
+    relationship: related-to
+    notes: In <i>with her hands shaking</i> a predication follows <i>with</i>. The gesture here can be named by
+      an NP alone.
+kind:
+  provisional: true
+  projection:
+    target: The same words can accompany different gestures without a change in what was said.
+    evidence: The corpus combines speech with several kinds of bodily response. The attitude conveyed depends
+      on context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

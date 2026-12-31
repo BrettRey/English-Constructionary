@@ -1,0 +1,38 @@
+id: play-it-strategy-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Being careful or looking calm?
+  summary: Playing it safe means taking a cautious approach. Playing it cool means appearing calm.
+  body: We thought the train was the safer choice. When the singer sat beside us, we acted calm. We might still
+    have been excited.
+  examples:
+    - text: We [played it safe] and took the train.
+      from: entry
+    - text: We [played it cool] when the singer sat beside us.
+      from: entry
+teacher:
+  summary: Presents a way of handling a situation through caution or apparent composure.
+  explain: We thought the train was the safer choice. When the singer sat beside us, we acted calm. We might still
+    have been excited.
+  examples:
+    - text: We [played it safe] and took the train.
+      from: entry
+  contrasts:
+    - text: We [played it cool] when the singer sat beside us.
+      from: entry
+  activity: Imagine meeting a favourite player. Act out playing it cool. Then show how you really felt.
+child:
+  hook: Why did we take the train?
+  explain: We chose the train because we thought it was the safer way to go.
+  examples:
+    - text: We [played it safe] and took the train.
+      from: entry
+  play: Imagine dark clouds over the park. Tell a friend how you could play it safe by packing a raincoat.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

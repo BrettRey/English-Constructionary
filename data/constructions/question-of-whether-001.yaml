@@ -1,0 +1,47 @@
+id: question-of-whether-001
+name: <i>The question of whether to go</i>
+pattern: Nom[question + PP[of + finite or infinitival closed interrogative introduced by whether]]
+type: mixed
+meanings:
+  '1':
+    definition: Supplies the issue under discussion while leaving the choice of answer open.
+    details: >-
+      In <i>the question of whether to go</i>, context supplies the prospective traveller. A finite clause can
+      name the traveller in <i>the question of whether Lee should go</i>. Either expression can occur as the
+      object of <i>discuss</i>.
+    examples:
+      - form: '[the question of whether to buy here or move to another county]'
+        note: Two possible courses of action.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/25/sw2547-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the question of whether a camel can pass through the eye of a needle]'
+        note: A finite clause with an overt subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/33/ArticleIP_2182.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: noun-as-to-question-001
+    relationship: related-to
+  - id: closed-interrogative-whether-001
+    relationship: related-to
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      An embedded finite clause has <i>whether Jo can come</i> even when the corresponding independent
+      question begins <i>Can Jo</i>.
+    evidence: >-
+      Both clause types occur after <i>question of</i> in OANC. The comparison with an independent question is
+      constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

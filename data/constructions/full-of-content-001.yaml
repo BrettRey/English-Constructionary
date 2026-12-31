@@ -1,0 +1,46 @@
+id: full-of-content-001
+name: Contents or abundance with <i>full of</i>
+pattern: AdjP[<i>full</i> + PP[<i>of</i> + NP]]
+type: mixed
+meanings:
+  '1':
+    definition: The complement names what occupies a space or occurs abundantly in a domain.
+    details: A stand full of spectators suggests little room remains. A life full of surprises need have no capacity
+      limit. Compare <i>the stand is full</i>, where the contents are left implicit.
+    examples:
+      - form: the tiny grandstand is [full of people cheering].
+        note: People occupy the available space.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToLakeDistrict.txt
+            relation: attests
+            bears-on: attestation
+      - form: Life is [full of mysteries].
+        note: An abstract subject supports an abundance reading.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2226.txt
+            relation: attests
+            bears-on: attestation
+      - form: The box was full of shells.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: adjective-category-scope-001
+    relationship: related-to
+    notes: Compare measuring how much space is occupied with saying which kind of description applies.
+kind:
+  provisional: true
+  projection:
+    target: Check whether physical capacity makes sense before inferring that nothing else could fit.
+    evidence: People occupy the available space. An abstract subject supports an abundance reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-full
+    locator: ADJ of n / The 'full' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

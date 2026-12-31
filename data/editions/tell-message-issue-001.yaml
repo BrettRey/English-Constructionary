@@ -1,0 +1,41 @@
+id: tell-message-issue-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What does Lee know about the gate?
+  summary: You can report the news or tell us which question someone got an answer to.
+  body: The first sentence shares Jo’s news with you. In the second, Lee gets an explanation, but you might
+    still be wondering whether the gate slides or swings.
+  examples:
+    - text: Jo [told Lee that the gate opened].
+      from: entry
+    - text: Jo [told Lee how the gate opened].
+      from: entry
+teacher:
+  summary: Reports either a message or the issue the message addresses.
+  explain: Ask what the reader and Lee each know. Replace <i>told</i> with <i>asked</i> in the version with
+    <i>how</i> and track who is expected to supply information.
+  examples:
+    - text: Jo [told Lee that the gate opened].
+      from: entry
+  contrasts:
+    - text: Jo [told Lee how the gate opened].
+      from: entry
+  activity: Write a private explanation of a trick. Have one learner report that the trick worked and another
+    report who was told how it worked.
+child:
+  hook: Do you know how the gate opens?
+  explain: Jo explained it to Lee. You might still need to ask Lee how to open it.
+  examples:
+    - text: Jo [told Lee that the gate opened].
+      from: entry
+    - text: Jo [told Lee how the gate opened].
+      from: entry
+  play: Make up a secret way to open a gate. Tell a friend how, then report your talk without giving away the
+    secret.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

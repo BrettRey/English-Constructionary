@@ -1,0 +1,39 @@
+id: to-the-inner-limit-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How deep does the cold go?
+  summary: Describes a quality or effect as reaching deep or affecting someone completely.
+  body: Cold can seem to penetrate all the way to the bones. A character described as rotten to the core is corrupt
+    throughout. The choice of endpoint depends partly on what is being described.
+  examples:
+    - text: I was chilled [to the bone].
+      from: constructed
+    - text: The cut went to the bone.
+      from: constructed
+      note: The second describes the physical depth of a wound.
+teacher:
+  summary: Describes a quality or effect as reaching deep or affecting someone completely.
+  explain: Description of a state or effect + <i>to the bone</i> or <i>to the core</i>. Intensity alone need not
+    imply that someone has too much of a good quality.
+  examples:
+    - text: I was chilled [to the bone].
+      from: constructed
+  contrasts:
+    - text: The cut went to the bone.
+      from: constructed
+      note: The second describes the physical depth of a wound.
+  activity: Compare a chilly story and a chilly walk. Could both leave someone chilled to the bone?
+child:
+  hook: Did I really turn to ice?
+  explain: I felt terribly cold after waiting outside.
+  examples:
+    - text: I was frozen [to the bone].
+      from: constructed
+  play: Describe a very cold walk home.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

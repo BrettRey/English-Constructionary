@@ -1,0 +1,39 @@
+id: kind-of-bare-class-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What kind of dog?
+  summary: A word that takes an article on its own can go without one after <i>kind of</i>.
+  body: >-
+    You might own <i>a dog</i>. When someone wants to know the breed, listen to what comes right after
+    <i>of</i>. You go straight to <i>dog</i>.
+  examples:
+    - text: What [kind of dog] is Pip?
+      from: constructed
+    - text: Pip is [a dog].
+      from: constructed
+teacher:
+  summary: A word that takes an article on its own can go without one after <i>kind of</i>.
+  explain: >-
+    Contrast identifying the animal with identifying its breed. Circle the article before <i>dog</i> in the
+    statement and compare the question.
+  examples:
+    - text: What [kind of dog] is Pip?
+      from: constructed
+  contrasts:
+    - text: Pip is [a dog].
+      from: constructed
+  activity: Name familiar objects in phrases such as <i>a bike</i>. Ask a partner to find out which type each is.
+child:
+  hook: What sort of pet?
+  explain: Pip is a dog. If you ask what kind of dog Pip is, you might hear <i>a poodle</i>.
+  examples:
+    - text: What [kind of dog] is Pip?
+      from: constructed
+  play: Draw a pet. Let a friend guess what kind of pet it is.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

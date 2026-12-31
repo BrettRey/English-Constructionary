@@ -1,0 +1,35 @@
+id: midway-between-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Where in the middle?
+  summary: Adding <i>halfway</i> gives a more precise clue about where to look.
+  body: With just <i>between</i>, the bench might be very close to the gate. With <i>halfway</i>, aim for the middle.
+  examples:
+    - text: The bench is halfway between the gate and the pond.
+      from: entry
+    - text: The bench is between the gate and the pond.
+      from: constructed
+teacher:
+  summary: Adding <i>halfway</i> gives a more precise clue about where to look.
+  explain: Mark the endpoints first. Ask which sentence allows the bench to sit close to the pond.
+  examples:
+    - text: The bench is halfway between the gate and the pond.
+      from: entry
+  contrasts:
+    - text: The bench is between the gate and the pond.
+      from: constructed
+  activity: Draw three possible bench positions. Label each description that fits.
+child:
+  hook: Can you find the bench?
+  explain: Walk from the gate towards the pond. Stop when you have as far to go as you have already walked.
+  examples:
+    - text: The bench is halfway between the gate and the pond.
+      from: entry
+  play: Put a toy halfway between two books.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

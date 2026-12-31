@@ -1,0 +1,39 @@
+id: play-for-time-delay-001
+name: Seeking delay with <i>play/stall for time</i>
+pattern: <i>Play</i> or <i>stall</i> + <i>for time</i> in a situation requiring action.
+type: mixed
+meanings:
+  '1':
+    definition: Describes delaying action to gain an interval in which circumstances may change.
+    details: An apparent step forward can serve the purpose of delay. The wording attributes a strategy. Someone
+      who is pressed for time may instead try to finish quickly. The evidence for <i>stall</i> here is a headline.
+    examples:
+      - form: government still seems to be [playing for time]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_34918.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Stalling for Time]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_29226.txt
+            relation: attests
+            bears-on: attestation
+      - form: The negotiators [played for time].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: time-away-001
+    relationship: related-to
+    notes: Compare spending an interval on an activity with seeking to gain one.
+kind:
+  provisional: true
+  projection:
+    target: A deliberate delay can occur even when no deadline is close.
+    evidence: Compare the constructed illustration with <i>The negotiators were pressed for time.</i> The evidence
+      for <i>stall</i> here is a headline.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

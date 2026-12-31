@@ -1,0 +1,37 @@
+id: try-method-attempt-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What is the hard part?
+  summary: Restarting might fix the problem. Or getting the tablet to restart might itself be the problem.
+  body: Suppose a game freezes. The first suggestion offers a possible remedy. If the button is jammed, the
+    second invites you to see whether a restart is even possible.
+  examples:
+    - text: '[Try restarting the tablet].'
+      from: entry
+    - text: '[Try to restart the tablet].'
+      from: entry
+teacher:
+  summary: Restarting might fix the problem. Or getting the tablet to restart might itself be the problem.
+  explain: Separate success in performing the action from success in solving the larger problem. Treat the distinction
+    as a tendency.
+  examples:
+    - text: '[Try restarting the tablet].'
+      from: entry
+  contrasts:
+    - text: '[Try to restart the tablet].'
+      from: entry
+  activity: Act out both tablet problems. Ask which sentence fits better and whether the other is possible.
+child:
+  hook: A frozen game
+  explain: Switching the tablet off and on might help. It’s one idea to test.
+  examples:
+    - text: '[Try restarting the tablet].'
+      from: entry
+  play: Think of another trick that might get the game going.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

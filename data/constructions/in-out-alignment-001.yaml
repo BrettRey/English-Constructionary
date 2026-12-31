@@ -1,0 +1,55 @@
+id: in-out-alignment-001
+name: Agreement and mismatch with <i>in step with</i> and <i>out of step with</i>
+pattern: <i>In</i> or <i>out of</i> + <i>step</i>, <i>sync</i> or <i>keeping</i> + <i>with</i> + comparison term.
+type: mixed
+meanings:
+  '1':
+    definition: Assesses how well something fits a standard, setting or group.
+    details: The comparison can concern values, conduct or style. <i>Step</i> can suggest keeping pace with others.
+      <i>Keeping</i> lends itself to judgements of suitability. The people compared need never actually march.
+    examples:
+      - form: stay [in step with] the Zeitgeist
+        note: The standard is the spirit of the times.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3233.txt
+            relation: attests
+            bears-on: attestation
+      - form: am I [out of step with] the world?
+        note: The writer questions conformity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_8050.txt
+            relation: attests
+            bears-on: attestation
+      - form: perfectly [in sync with] old Segovia.
+        note: The phrase assesses fit with a place.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HandRMadrid.txt
+            relation: attests
+            bears-on: attestation
+      - form: a style that is [out of keeping with] the speaker or period.
+        note: Style fails to fit the setting.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our rules are [in step with local practice].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-contrast-to-standard-001
+    relationship: related-to
+    notes: An overt contrast can highlight difference without implying poor fit.
+kind:
+  provisional: true
+  projection:
+    target: How far the three nouns share a contrast between conformity and mismatch.
+    evidence: The comparison term varies from a period to a place. Literal timing and marching require independent
+      interpretation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

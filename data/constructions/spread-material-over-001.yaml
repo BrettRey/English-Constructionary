@@ -1,0 +1,41 @@
+id: spread-material-over-001
+name: Distribution across a Surface with <i>spread X over Y</i>
+pattern: VP[spread + material NP + over-PP naming surface]
+type: mixed
+meanings:
+  '1':
+    definition: Describes applying material across an area of a surface.
+    details: In <i>Jo spread jam over the toast</i>, the jam occupies an area on the toast. The edges may remain
+      bare. The placement of a whole jar over the same toast would allow a different spatial relation.
+    examples:
+      - form: '[spread it over the top]'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/31/sw3167-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[spread beef tallow over the pits]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [spread jam over the toast].
+        note: Constructed illustration.
+      - form: Jo spread jam over every bit of the toast.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: locative-theme-variant-001
+    relationship: related-to
+    notes: The material is the object. This reading adds distribution across a surface to the destination.
+kind:
+  provisional: true
+  projection:
+    target: The material extends across some area. Complete coverage can be specified separately.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

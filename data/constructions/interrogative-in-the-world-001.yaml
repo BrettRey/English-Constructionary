@@ -1,0 +1,40 @@
+id: interrogative-in-the-world-001
+name: Emphatic questions with <i>what in the world</i> or <i>why in the world</i>
+pattern: Interrogative word + <i>in the world</i> in a main or subordinate interrogative.
+type: mixed
+meanings:
+  '1':
+    definition: Expresses surprise or difficulty in imagining a possible answer.
+    details: <i>Why in the world</i> still asks for a reason. The extra words can make the question sound incredulous
+      or challenging. In <i>Where in the world is it warmest?</i> they can instead specify the area under consideration.
+    examples:
+      - form: Why [in the world] would you need to know that?
+        note: The question challenges a motive.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_30545.txt
+            relation: attests
+            bears-on: attestation
+      - form: questions about how [in the world] you could accurately distinguish
+        note: A subordinate question expresses difficulty.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2679.txt
+            relation: attests
+            bears-on: attestation
+      - form: Why [in the world] did you bring a ladder?
+        note: Constructed illustration.
+relatedConstructions:
+  - id: interrogative-emotive-modifier-001
+    relationship: related-to
+    notes: Compare <i>on earth</i> and other emphatic expressions after interrogatives.
+kind:
+  provisional: true
+  projection:
+    target: The boundary between emotive and geographic modification.
+    evidence: Why and how favour an expressive reading. A location question can leave the intended reading unclear.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

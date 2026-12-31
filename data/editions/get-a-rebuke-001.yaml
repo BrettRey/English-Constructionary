@@ -1,0 +1,39 @@
+id: get-a-rebuke-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s wrong with this game?
+  summary: The speaker objects to how someone reacts to the game or how much attention it gets.
+  body: One player might be shouting about a lost point. The other might talk about nothing else. Both replies can
+    sound rude.
+  examples:
+    - text: '[Get a grip]! It’s only a game.'
+      from: entry
+    - text: '[Get a life]! You talk about that game all day.'
+      from: entry
+teacher:
+  summary: Rebukes someone for a reaction or preoccupation the speaker considers unreasonable.
+  explain: One player might be shouting about a lost point. The other might talk about nothing else. Both replies
+    can sound rude.
+  examples:
+    - text: '[Get a grip]! It’s only a game.'
+      from: entry
+  contrasts:
+    - text: '[Get a life]! You talk about that game all day.'
+      from: entry
+  activity: Offer a kinder reply to the upset player. What would you say to the person who talks about one game
+    all day?
+child:
+  hook: What’s wrong with this game?
+  explain: Someone thinks the player needs to calm down. The words sound sharp.
+  examples:
+    - text: '[Get a grip]! It’s only a game.'
+      from: entry
+  play: Offer a kinder reply to the upset player. What would you say to the person who talks about one game all
+    day?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,45 @@
+id: food-nominal-modifier-001
+name: Food names in <i>chicken soup</i> and <i>vanilla ice cream</i>
+pattern: Pre-head food or flavour nominal + noun naming a dish
+type: mixed
+meanings:
+  '1':
+    definition: Classifies a dish by a characteristic ingredient or flavour.
+    details: >-
+      In <i>chicken soup</i>, chicken helps identify the kind of soup. In <i>vanilla ice cream</i>, vanilla
+      specifies the flavour. A name alone leaves open how a flavour was produced. Other relations are
+      possible, as when <i>baby food</i> identifies the intended eater.
+    examples:
+      - form: some [chicken soup] to his room
+        note: A type of soup.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_87.txt
+            relation: attests
+            bears-on: attestation
+      - form: a quart brick of [vanilla ice cream]
+        note: A flavour of ice cream.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2566.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: nom-n-mod-001
+    relationship: related-to
+  - id: material-nominal-modifier-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      A menu can contrast <i>vanilla ice cream</i> with <i>chocolate ice cream</i> before giving any recipe.
+      In <i>baby food</i>, substituting an ingredient for <i>baby</i> changes the relation.
+    evidence: >-
+      OANC supplies menu-like descriptions. The precise ingredients and whether speakers distinguish
+      ingredient from flavour here remain open.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

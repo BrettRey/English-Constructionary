@@ -1,0 +1,56 @@
+id: join-in-partner-001
+name: Fellow participants with <i>join in</i> and <i>join someone in</i>
+pattern: <i>Join</i> + optional participant NP + <i>in</i> + NP or gerund-participial clause naming an activity.
+type: mixed
+meanings:
+  '1':
+    definition: Reports participation in an activity, optionally identifying someone the subject acts alongside.
+    details: A participant before <i>in</i> normally shares the activity. In <i>join me in welcoming</i> both
+      speaker and addressee are prospective welcomers. The person welcomed can be named separately.
+    examples:
+      - form: To [join in the discussion]
+        note: The discussion identifies the activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36943.txt
+            relation: attests
+            bears-on: attestation
+      - form: He and the cleric Azzam had [joined in creating a "Bureau of Services"]
+        note: The participants are named together as subject.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[join me in condemning environmental rollback attempts]'
+        note: The object identifies a participant in the condemnation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2056.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Join us in welcoming Pat].'
+        note: Constructed illustration.
+      - form: '[Join in welcoming Pat].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: together-joint-action-001
+    relationship: related-to
+    notes: A shared activity can also be described with together.
+grounds:
+  - source: cobuild-f11-3124
+    locator: Pair with join following invest
+    relation: discusses
+    bears-on: projection
+    note: The intervening object identifies other participants.
+kind:
+  provisional: true
+  projection:
+    target: The object after join can name another actor even when the following verb takes its own object.
+    evidence: OANC shows joint subjects and an explicit fellow participant. The invitation illustrates a prospective
+      shared action.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

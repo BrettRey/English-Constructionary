@@ -1,0 +1,39 @@
+id: in-own-right-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Would you visit just for that?
+  summary: Says something deserves a description independently of its connection to something else.
+  body: A station can be a destination in its own right. People might visit to see the building even if they have
+    no train to catch. The genitive tracks the entity whose standing is at issue.
+  examples:
+    - text: The café is a destination [in its own right].
+      from: constructed
+    - text: We went to the café on our own.
+      from: constructed
+      note: The second account tells us about the visitors and their company.
+teacher:
+  summary: Says something deserves a description independently of its connection to something else.
+  explain: <i>In</i> + genitive determiner + <i>own right</i>, linked to the person or thing being assessed. <i>On
+    their own</i> can describe doing something without assistance or company.
+  examples:
+    - text: The café is a destination [in its own right].
+      from: constructed
+  contrasts:
+    - text: We went to the café on our own.
+      from: constructed
+      note: The second account tells us about the visitors and their company.
+  activity: Pick a museum café, shop or garden that could attract visitors independently. Give a reason.
+child:
+  hook: Is the empty box fun too?
+  explain: You could turn it into a boat even without the toys.
+  examples:
+    - text: The toy box is a toy [in its own right].
+      from: constructed
+  play: Name another container that makes a good toy.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

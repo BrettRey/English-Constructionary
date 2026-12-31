@@ -1,0 +1,42 @@
+id: keep-it-up-001
+name: Continuation with <i>keep it up</i>
+pattern: VP[keep it up]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an ongoing activity or effort as something to sustain.
+    details: The pronoun can pick up a whole course of action. An imperative can encourage persistence or, with
+      a warning about the consequences, challenge someone to continue.
+    examples:
+      - form: good luck [keep it up]
+        note: The speaker offers encouragement.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2696-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: something that really worked but we didn't [keep it up]
+        note: The speakers stopped a useful practice.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/32/sw3200-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Your reading is improving. [Keep it up]!
+        note: Constructed illustration.
+      - form: The flag is flying. [Keep it up]!
+        note: Constructed comparison.
+relatedConstructions:
+  - id: keep-activity-ing-001
+    relationship: related-to
+    notes: The activity can also be named explicitly after <i>keep</i>.
+kind:
+  provisional: true
+  projection:
+    target: After mention of a new habit, expect the imperative to support encouragement without a physical object.
+    evidence: The speaker offers encouragement. The speakers stopped a useful practice.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

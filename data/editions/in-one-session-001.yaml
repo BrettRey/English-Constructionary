@@ -1,0 +1,41 @@
+id: in-one-session-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How many breaks?
+  summary: Groups the work or consumption into a single occasion.
+  body: A sitting can last hours. A go can be a single operation, such as downloading several files together.
+    The phrase counts occasions while the object can tell us how much was accomplished.
+  examples:
+    - text: I read the book [in one sitting].
+      from: constructed
+    - text: I read the book in one week.
+      from: constructed
+      note: The week could contain many reading sessions.
+teacher:
+  summary: Groups the work or consumption into a single occasion.
+  explain: Activity or accomplishment + <i>in one go</i> or <i>in one sitting</i>. An expression like <i>in an
+    hour</i> measures elapsed time.
+  examples:
+    - text: I read the book [in one sitting].
+      from: constructed
+  contrasts:
+    - text: I read the book in one week.
+      from: constructed
+      note: The week could contain many reading sessions.
+  activity: Describe a long book read in one sitting and a short one read in three. Ask which took more reading
+    time.
+child:
+  hook: Any left for later?
+  explain: "I ate the whole sandwich in one go. I didn’t save any for later."
+  examples:
+    - text: I ate the sandwich [in one go].
+      from: constructed
+  play: Tell the story again with half saved for later.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

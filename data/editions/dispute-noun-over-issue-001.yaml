@@ -1,0 +1,39 @@
+id: dispute-noun-over-issue-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A dispute over money
+  summary: The words after <i>over</i> tell you what the disagreement is about.
+  body: >-
+    Jo and Lee can argue about money. Two different people can have a dispute over the same thing. A longer
+    phrase can tell you the precise question at stake.
+  examples:
+    - text: Jo had [a dispute over money].
+      from: constructed
+    - text: Jo had [a dispute with Lee over money].
+      from: constructed
+teacher:
+  summary: The words after <i>over</i> tell you what the disagreement is about.
+  explain: >-
+    Separate the issue from the other participant. Try a follow-up beginning <i>over whether</i> to spell out
+    the question.
+  examples:
+    - text: Jo had [a dispute over money].
+      from: constructed
+  contrasts:
+    - text: Jo had [a dispute with Lee over money].
+      from: constructed
+  activity: Have students report the same dispute once with names and once without them.
+child:
+  hook: Who disagreed with Jo?
+  explain: We know Jo had a disagreement about money. We need another clue to find out who took the other side.
+  examples:
+    - text: Jo had [a dispute over money].
+      from: constructed
+  play: Make up a dispute over a game and name both players.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,77 @@
+id: admit-content-listener-001
+name: Admitting <i>to</i> something and admitting something <i>to</i> someone
+pattern: admit + to + content NP or gerund-participial clause, alternating with admit + content, optionally
+  naming a listener in a to phrase
+type: mixed
+meanings:
+  '1':
+    definition: Uses <i>to</i> to introduce what someone acknowledges or the person who hears the admission.
+    details: In <i>admitted to the mistake</i>, the mistake is what is acknowledged. In <i>admitted the mistake
+      to the coach</i>, the coach hears it. Before a clause with <i>that</i>, a phrase such as <i>to the coach</i>
+      can also name the listener. This concerns acknowledging something, separate from admitting a visitor
+      to a building.
+    examples:
+      - form: '[admitted to the conversations]'
+        note: The conversations are what the speaker acknowledges.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/5/Article247_697.txt
+            relation: attests
+            bears-on: attestation
+      - form: Democrats have [admitted their mistake]
+        note: An object can name the matter directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2258.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[admitted to a New York Times reporter that it was uncompelling]'
+        note: The reporter is the listener. The clause supplies the admission.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2096.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[admitted to having relied heavily on Fayed and members of his entourage]'
+        note: The activity follows prepositional to.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1718.txt
+            relation: attests
+            bears-on: attestation
+      - form: i wouldn't [admit it to anybody] normally
+        note: Switchboard t40 (B). The object names the content and anybody identifies potential listeners.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/30/sw3010-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [admitted to the mistake].
+        note: Constructed illustration.
+      - form: Jo [admitted the mistake to the coach].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: indirect-report-001
+    relationship: related-to
+    notes: The content can be expressed by a declarative clause.
+  - id: inform-person-of-content-001
+    relationship: related-to
+    notes: Compare the addressee as object in inform a person of a mistake. With admit the object can instead
+      name the mistake.
+grounds:
+  - source: cobuild-f12-admit
+    locator: V that; V to n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Testing what was admitted and who heard it can reveal different roles for the phrase after to.
+      An ing clause after prepositional to can supply the content.
+    evidence: COBUILD compares declarative content with a to phrase. The corpus also shows a listener before
+      a content clause. The matched examples test the listener after a direct object.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

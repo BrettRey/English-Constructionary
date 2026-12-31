@@ -1,0 +1,41 @@
+id: estimate-object-at-value-001
+name: Estimated Value with <i>estimate</i> or <i>value X at Y</i>
+pattern: VP[estimate or value + entity or quantity NP + at-PP naming a value]
+type: mixed
+meanings:
+  '1':
+    definition: Gives someone’s assessment of a quantity or value.
+    details: An appraiser can value a painting at a particular sum without anyone paying it. The figure after
+      <i>at</i> can also be a count or percentage, depending on the quantity assessed.
+    examples:
+      - form: Fortune magazine [valued it at $70 million]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3422.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[estimate membership at 50,000]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/23/ArticleIP_1175.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [estimated the crowd at fifty].
+        note: Constructed illustration.
+      - form: Lee counted sixty people.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: cost-price-measure-001
+    relationship: related-to
+    notes: The amount an item costs a buyer can differ from an expert’s valuation.
+kind:
+  provisional: true
+  projection:
+    target: Different assessments of a single item can assign different figures without any change to the item.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

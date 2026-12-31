@@ -1,0 +1,57 @@
+id: out-of-state-exit-001
+name: Leaving a state with <i>come out of retirement</i> or <i>get out of a recession</i>
+pattern: Subject + motion verb such as <i>come</i>, <i>go</i> or <i>get</i> + <i>out of</i> + NP naming a state
+  or activity.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a change as leaving a condition or ceasing to participate in an activity.
+    details: The NP identifies what is ending. It may take background knowledge to infer what comes next. A player
+      coming out of retirement may play again, while a shop going out of business may close for good. The verb
+      choices are conventional and can vary with the noun.
+    examples:
+      - form: Michael Jordan [coming out of retirement] yet again
+        note: The athlete returns to activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_30725.txt
+            relation: attests
+            bears-on: attestation
+      - form: a shop that [went out of business].
+        note: The shop ceased trading.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4026.txt
+            relation: attests
+            bears-on: attestation
+      - form: the country is trying to [get out of a recession]
+        note: An attempted recovery can still fail.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_13144.txt
+            relation: attests
+            bears-on: attestation
+      - form: The goalkeeper [came out of retirement].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: A physical departure has a place of origin. The starting condition here can end without travel.
+  - id: into-state-entry-001
+    relationship: related-to
+    notes: Entering a recession supplies a starting point for a period that getting out of it brings to an end.
+  - id: out-of-motive-001
+    relationship: related-to
+    notes: Someone who acts out of fear may still be afraid.
+kind:
+  provisional: true
+  projection:
+    target: Reporting a completed exit can conflict with saying the same uninterrupted state continues. Reporting
+      an attempt allows it to continue.
+    evidence: The shop and recession examples distinguish an accomplished change from a goal. No general swapping
+      of verbs is predicted.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

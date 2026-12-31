@@ -1,0 +1,39 @@
+id: fortunate-for-person-that-001
+name: Whose luck with <i>fortunate for Jo that</i>
+pattern: Introductory <i>it</i> + <i>be</i> + evaluative adjective + <i>for</i> + NP + finite <i>that</i>-clause.
+type: mixed
+meanings:
+  '1':
+    definition: Evaluates a situation in relation to the interests of a particular participant.
+    details: In <i>It was fortunate for Jo that Lee had a key</i>, Jo benefits and Lee has the key. Compare <i>It
+      was fortunate for Lee that Jo had a key</i>. The person named after <i>for</i> can differ from the subject of
+      the finite clause. The assessment can also be unfavourable, as with <i>too bad</i>.
+    examples:
+      - form: '[It was fortunate for Philip that Miss McDonald took a liking to him].'
+        grounds:
+          - source: warner-fortune
+            locator: Philip and Miss McDonald
+            relation: attests
+            bears-on: attestation
+      - form: '[It''s too bad for Hollander that the summer people are late].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3869.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The finite clause supplies the situation assessed. The preceding phrase identifies the affected party.
+kind:
+  provisional: true
+  projection:
+    target: Changing only the name after <i>for</i> can change whose interests matter while leaving the reported event
+      intact.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

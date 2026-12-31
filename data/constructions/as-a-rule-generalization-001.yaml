@@ -1,0 +1,41 @@
+id: as-a-rule-generalization-001
+name: Allowing exceptions with <i>as a rule</i>
+pattern: <i>As a rule</i> accompanying a statement of typical behaviour or circumstances.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a regular tendency while leaving room for exceptions.
+    details: A speaker who says <i>As a rule, I walk</i> may take the bus in bad weather. No authority has to
+      have prescribed the habit. The same expression can describe an observed pattern outside anyone’s control.
+    examples:
+      - form: people [as a rule] did not take much care of phonograph records.
+        note: A past habit is generalized.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: their doctors do not, [as a rule], think of patients' problems as word games.
+        note: The phrase interrupts a negative claim.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[As a rule], we walk to school.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-all-likelihood-001
+    relationship: related-to
+    notes: Probability can concern a single occasion. A generalization concerns what typically happens.
+kind:
+  provisional: true
+  projection:
+    target: How habitual and generic statements support qualification.
+    evidence: The examples allow intervening placement even within a negative statement. They give no numerical
+      threshold.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

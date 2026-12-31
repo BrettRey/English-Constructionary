@@ -1,0 +1,37 @@
+id: appearance-looking-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How did the runner look?
+  summary: The runner looked tired. We may have guessed wrong about how the runner felt.
+  body: Perhaps we saw a yawn just before the wave.
+  examples:
+    - text: A [tired-looking] runner waved.
+      from: entry
+    - text: A tired runner waved.
+      from: constructed
+teacher:
+  summary: The runner looked tired. We may have guessed wrong about how the runner felt.
+  explain: Continue each description with <i>but she felt full of energy</i>.
+  examples:
+    - text: A [tired-looking] runner waved.
+      from: entry
+  contrasts:
+    - text: A tired runner waved.
+      from: constructed
+      note: Which description commits the speaker to saying the runner was tired?
+  activity: Describe a fierce-looking animal that turns out to be friendly.
+child:
+  hook: Can a sleepy-looking puppy be wide awake?
+  explain: We say how the puppy looks. It might be ready for a game.
+  examples:
+    - text: A [tired-looking] runner waved.
+      from: entry
+  play: Make a tired face while you jump up and down.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

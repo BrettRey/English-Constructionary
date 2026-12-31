@@ -1,0 +1,39 @@
+id: attempt-at-activity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An attempt at baking bread
+  summary: After <i>an attempt at</i>, you can name the activity with an <i>ing</i> form.
+  body: >-
+    You might get a perfect loaf or a lump of dough. Both sentences tell us what you tried. Listen for the
+    change from <i>at baking</i> to <i>to bake</i>.
+  examples:
+    - text: This was [my first attempt at baking bread].
+      from: constructed
+    - text: This was [my first attempt to bake bread].
+      from: constructed
+teacher:
+  summary: After <i>an attempt at</i>, you can name the activity with an <i>ing</i> form.
+  explain: >-
+    Match <i>at</i> with <i>baking</i> and infinitival <i>to</i> with <i>bake</i>. In both versions the same
+    person tries the same action.
+  examples:
+    - text: This was [my first attempt at baking bread].
+      from: constructed
+  contrasts:
+    - text: This was [my first attempt to bake bread].
+      from: constructed
+  activity: Describe a first try at making something and let a partner supply a possible outcome.
+child:
+  hook: How did the loaf turn out?
+  explain: An attempt is a try. Your first attempt at baking bread might work beautifully or go wrong.
+  examples:
+    - text: This was [my first attempt at baking bread].
+      from: constructed
+  play: Tell a friend about your first attempt at a new game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

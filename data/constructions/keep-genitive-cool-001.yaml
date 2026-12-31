@@ -1,0 +1,43 @@
+id: keep-genitive-cool-001
+name: Composure with <i>keep one’s cool</i> and <i>keep one’s head</i>
+pattern: VP[keep + subject-linked genitive + cool / head]
+type: mixed
+meanings:
+  '1':
+    definition: Credits someone with staying calm enough to cope under pressure.
+    details: The genitive distinguishes <i>keep your cool</i> from the more general <i>keep cool</i>, which can
+      also concern temperature. The head variant can highlight judgement.
+    examples:
+      - form: their candidate [kept his cool under fire]
+        note: The candidate stays composed under attack.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3964.txt
+            relation: attests
+            bears-on: attestation
+      - form: I sought to [keep my head]
+        note: The speaker aims to maintain control.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/WenlyRichard.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [kept my cool] during the delay.
+        note: Constructed illustration.
+      - form: I [kept cool] during the delay.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: pull-reflexive-together-001
+    relationship: related-to
+    notes: Pulling oneself together suggests recovering control after losing it.
+kind:
+  provisional: true
+  projection:
+    target: Both expressions should allow a new emergency as context even without physical danger to the head or
+      actual heat.
+    evidence: The candidate stays composed under attack. The speaker aims to maintain control.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

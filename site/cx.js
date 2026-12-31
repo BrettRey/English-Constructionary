@@ -28,12 +28,37 @@
       return { r, titles, examples, labels, words, context, patterns, tokens };
     });
   }
+  // A gap stands for one or more words in one example. Keep sentence-final
+  // ellipses in ordinary lookups, e.g. "If I were you…".
+  function gapExample(examples, chunks) {
+    for (const { text, value } of examples) {
+      const line = ' ' + value + ' ';
+      let start = 0;
+      if (chunks.every(chunk => {
+        const at = line.indexOf(' ' + chunk + ' ', start);
+        if (at < 0) return false;
+        start = at + chunk.length + 2;
+        return true;
+      })) return text;
+    }
+  }
   function find(rows, q) {
     const phrase = norm(q);
     if (!phrase) return [];
     const terms = [...new Set(phrase.split(' '))];
     const contains = f => (' ' + f.value + ' ').includes(' ' + phrase + ' ');
     const matches = [];
+    const chunks = String(q).split(/…|\.{3,}|\*/).map(norm).filter(Boolean);
+    if (chunks.length > 1) {
+      for (const { r, examples, titles, tokens } of rows) {
+        if (!terms.every(t => tokens.has(t))) continue;
+        const literal = titles.some(t => t.value === phrase && /…|\.{3,}|\*/.test(t.text));
+        const example = gapExample(examples, chunks);
+        if (literal || example) matches.push({ r, example, score: literal ? 1 : 0 });
+      }
+      return matches.sort((a, b) => b.score - a.score ||
+        (a.example || '').length - (b.example || '').length || a.r.name.localeCompare(b.r.name));
+    }
     const sourceQuery = terms[0] === 'cobuild';
     const patternQuery = sourceQuery ? phrase.slice('cobuild'.length).trim() : phrase;
     const searchPatterns = sourceQuery || phrase.includes(' ');
@@ -92,6 +117,7 @@
   const form = document.querySelector('form.search');
   if (!form) return;
   const input = form.querySelector('input[type=search]');
+  const topic = form.elements.topic;
   const status = document.getElementById('search-status');
   const results = document.getElementById('search-results');
   const more = document.getElementById('search-more');
@@ -137,9 +163,11 @@
       }
       shown += batch.length;
       more.hidden = shown >= list.length;
+      const scope = topic.value ? ' in ' + topic.selectedOptions[0].text.replace(/ \(\d+\)$/, '') : '';
       status.textContent = list.length
-        ? 'Showing ' + shown + ' of ' + list.length + ' for “' + q + '”.'
-        : 'Nothing matches “' + q + '”. Try a shorter phrase or a single word.';
+        ? 'Showing ' + shown + ' of ' + list.length + (q ? ' for “' + q + '”' : '') + scope + '.'
+        : 'Nothing matches “' + q + '”' + scope + '. ' +
+          (topic.value ? 'Try All topics.' : 'Try a shorter phrase or a single word.');
       if (shown > batch.length) results.children[shown - batch.length].querySelector('a').focus();
     }
     more.onclick = next;
@@ -151,11 +179,14 @@
     word.replaceChildren();
     more.hidden = word.hidden = true;
     status.textContent = '';
-    if (!q) return;
+    if (!q && !topic.value) return;
     status.textContent = 'Searching…';
     try {
-      const rows = await load();
-      if (current === revision) render(find(rows, q), q);
+      const index = await load();
+      if (current !== revision) return;
+      const rows = topic.value ? index.filter(row => row.r.topics?.includes(topic.value)) : index;
+      render(q ? find(rows, q) : rows.slice().sort((a, b) =>
+        (a.r.t[edition] || a.r.name).localeCompare(b.r.t[edition] || b.r.name)), q);
     } catch {
       if (current === revision) status.textContent = 'Search is unavailable. Try again or browse the lists below.';
     }
@@ -165,9 +196,14 @@
     const q = input.value.trim();
     const url = new URL(location.href);
     if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    if (topic.value) url.searchParams.set('topic', topic.value); else url.searchParams.delete('topic');
     history.replaceState(null, '', url);
     run(q);
   });
-  const q0 = new URL(location.href).searchParams.get('q');
-  if (q0) { input.value = q0; run(q0); }
+  topic.addEventListener('change', () => form.requestSubmit());
+  const params = new URL(location.href).searchParams;
+  topic.value = params.get('topic') || '';
+  if (!topic.value) topic.selectedIndex = 0;
+  input.value = params.get('q') || '';
+  if (input.value || topic.value) run(input.value);
 })();

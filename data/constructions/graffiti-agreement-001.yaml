@@ -1,0 +1,48 @@
+id: graffiti-agreement-001
+name: Agreement with <i>graffiti</i>
+pattern: Subject NP headed by graffiti + singular or plural finite agreement
+type: mixed
+meanings:
+  '1':
+    definition: Allows the same written noun to occur with a singular or plural agreement target.
+    details: >-
+      The corpus contrasts <i>graffiti has</i> and <i>graffiti have</i>. A writer may be thinking of wall
+      writing collectively or of individual markings, but the agreement forms alone do not tell us which
+      interpretation the writer intended. Lexical number variation and agreement with a group are competing
+      analyses.
+    examples:
+      - form: '[Intifada-era graffiti has] been painted over'
+        note: The auxiliary has singular agreement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_26053.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[graffiti have] been eliminated from the New York subway system'
+        note: The auxiliary has plural agreement.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_2.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: grammatical-number-001
+    relationship: related-to
+  - id: collective-agreement-001
+    relationship: related-to
+  - id: n-non-count-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In a search for reports of graffiti being removed, allow both <i>has been</i> and <i>have been</i> after
+      <i>graffiti</i>. The ending of the noun is unchanged.
+    evidence: >-
+      OANC shows both agreement forms in passives. The two writers do not establish a within-speaker
+      alternation or a reliable semantic contrast.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

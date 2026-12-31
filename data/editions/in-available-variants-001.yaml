@@ -1,0 +1,37 @@
+id: in-available-variants-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How many choices?
+  summary: The phrase lists the ways an item comes or counts the options.
+  body: A café can offer three sizes of the same drink. The number of choices can differ from the number of cups on
+    the counter.
+  examples:
+    - text: The drink [comes in three sizes].
+      from: constructed
+    - text: The order [comes with three cups].
+      from: constructed
+teacher:
+  summary: The phrase lists the ways an item comes or counts the options.
+  explain: Ask whether a customer buying one drink has to carry three cups.
+  examples:
+    - text: The drink [comes in three sizes].
+      from: constructed
+  contrasts:
+    - text: The order [comes with three cups].
+      from: constructed
+  activity: Rewrite a menu line with the actual size names.
+child:
+  hook: Do I get three drinks?
+  explain: The cups come in different sizes. You can still buy just one drink.
+  examples:
+    - text: The drink [comes in three sizes].
+      from: constructed
+  play: Invent names for the three sizes.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

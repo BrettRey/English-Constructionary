@@ -1,0 +1,37 @@
+id: stakes-on-the-line-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What could the captain lose?
+  summary: Presents something valuable as liable to be lost.
+  body: Imagine the captain promises a win. If her team loses, people may trust her less next time. Her reputation is at risk.
+  examples:
+    - text: Our captain [put her reputation on the line].
+      from: entry
+    - text: Our captain put the caller on the line.
+      from: constructed
+teacher:
+  summary: Presents something valuable as liable to be lost.
+  explain: With <i>put</i>, the subject brings about the exposure to risk. With <i>be</i>, the cause can remain
+    unspecified. A caller waiting on the line supplies a distinct telephone reading.
+  examples:
+    - text: Our captain [put her reputation on the line].
+      from: entry
+  contrasts:
+    - text: Our captain put the caller on the line.
+      from: constructed
+  activity: Compare <i>Our captain put her reputation on the line</i> with <i>Her reputation was on the line</i>. Which version says who created the risk?
+child:
+  hook: What could the captain lose?
+  explain: Imagine the captain promises a win. People might stop trusting her if the team loses.
+  examples:
+    - text: Our captain [put her reputation on the line].
+      from: entry
+  play: Imagine a game with a prize on the line. What could you lose?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

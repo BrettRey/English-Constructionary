@@ -1,0 +1,43 @@
+id: move-on-to-next-001
+name: A next item with <i>move on to</i>
+pattern: <i>Move on to</i> + NP naming a new topic, task or stage.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as the next focus after leaving an earlier one.
+    details: The subject can remain seated. The earlier item may be complete, or the speaker may simply want to leave
+      it for now. Compare <i>move on</i> without a named next item.
+    examples:
+      - form: Trent Lott quickly tried to [move on to other business]
+        note: A proposed change of business need not succeed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3854.txt
+            relation: attests
+            bears-on: attestation
+      - form: we can [move on to new adventures].
+        note: A prospect follows an earlier stage.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: Let’s [move on to the next question].
+        note: Constructed illustration.
+      - form: Let’s move to the next room.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The next item in a discussion need not be a point in physical space.
+kind:
+  provisional: true
+  projection:
+    target: The subject can remain seated.
+    evidence: The OANC excerpts illustrate the frame. A proposed change of business need not succeed. A prospect
+      follows an earlier stage. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

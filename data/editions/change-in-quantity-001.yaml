@@ -1,0 +1,38 @@
+id: change-in-quantity-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: An increase in prices
+  summary: The noun tells you which way something moved. The words after <i>in</i> tell you what changed.
+  body: >-
+    Prices can rise in April. In <i>an increase in prices in April</i>, the first <i>in</i> leads to what rose
+    and the second to when it happened.
+  examples:
+    - text: We saw [an increase in prices] in April.
+      from: constructed
+    - text: We saw [a decline in prices] in April.
+      from: constructed
+teacher:
+  summary: The noun tells you which way something moved. The words after <i>in</i> tell you what changed.
+  explain: Ask which word supplies the direction. Distinguish the price variable from the date.
+  examples:
+    - text: We saw [an increase in prices] in April.
+      from: constructed
+  contrasts:
+    - text: We saw [a decline in prices] in April.
+      from: constructed
+  activity: Sketch a rising line and a falling line. Write a caption for each using the same month.
+child:
+  hook: Did prices go up or down?
+  explain: An increase means the prices went up. A decline means they went down.
+  examples:
+    - text: We saw [an increase in prices] in April.
+      from: constructed
+  play: "Draw an arrow to show what prices did in April. Which way would it point if you changed <i>increase</i> to <i>decline</i>?"
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

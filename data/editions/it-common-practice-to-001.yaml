@@ -1,0 +1,37 @@
+id: it-common-practice-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What people usually do
+  summary: This tells us how things generally happen in a particular setting.
+  body: A school can describe a routine without asking anyone else to adopt it. A change of one word can turn a report
+    about a custom into a judgement of its value.
+  examples:
+    - text: Here [it’s common practice to leave shoes at the door].
+      from: constructed
+    - text: Here [it’s good practice to leave shoes at the door].
+      from: constructed
+teacher:
+  summary: This tells us how things generally happen in a particular setting.
+  explain: One claim could be checked by watching visitors. The other calls for reasons.
+  examples:
+    - text: Here [it’s common practice to leave shoes at the door].
+      from: constructed
+  contrasts:
+    - text: Here [it’s good practice to leave shoes at the door].
+      from: constructed
+  activity: Choose a local custom and discuss whether you would recommend it.
+child:
+  hook: What happens at this door?
+  explain: Taking off your shoes is a local custom.
+  examples:
+    - text: Here [it’s common practice to leave shoes at the door].
+      from: constructed
+  play: Tell a visitor about a routine at your school.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

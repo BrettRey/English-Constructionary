@@ -1,0 +1,37 @@
+id: evaluative-what-clausal-value-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What’s the hard part?
+  summary: The speaker tells us there is a difficulty and then names it.
+  body: Imagine that finding a place was easy and everyone wanted to come. Now the speaker points to the one thing
+    still holding up the party.
+  examples:
+    - text: '[What’s hard is picking a date.]'
+      from: entry
+    - text: Picking a date is hard.
+      from: constructed
+teacher:
+  summary: The speaker tells us there is a difficulty and then names it.
+  explain: Cover the words after the second <i>is</i>. Ask what the class expects next.
+  examples:
+    - text: '[What’s hard is picking a date.]'
+      from: entry
+  contrasts:
+    - text: Picking a date is hard.
+      from: constructed
+      note: The activity comes first and we wait to learn how the speaker rates it.
+  activity: Start with <i>What’s easy is</i> and supply a different part of the plan.
+child:
+  hook: Which part of the party is hard to plan?
+  explain: First we hear that something is hard. Then we hear what it is.
+  examples:
+    - text: '[What’s hard is picking a date.]'
+      from: entry
+  play: Finish <i>What’s fun is…</i> with your favourite part of a party.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

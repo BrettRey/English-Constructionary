@@ -1,0 +1,38 @@
+id: sad-about-situation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Sad about the library
+  summary: A place name can be enough if you both know the news.
+  body: Maybe the library is closing. A friend who knows the library but hasn’t heard the news could ask what happened.
+  examples:
+    - &id001
+      text: '[It’s sad about the library].'
+      from: constructed
+    - &id002
+      text: It’s sad that the library is closing.
+      from: constructed
+teacher:
+  summary: A place name can be enough if you both know the news.
+  explain: Ask what a listener has to supply in the first version. Then try <i>I’m sad about the library</i>. Who
+    has the feeling?
+  examples:
+    - text: '[It’s sad about the library].'
+      from: constructed
+  contrasts:
+    - text: It’s sad that the library is closing.
+      from: constructed
+  activity: Give half the class a headline. Can the others recover it from the name of the place alone?
+child:
+  hook: What happened to the library?
+  explain: Maybe the library is closing. A friend who knows the library but hasn’t heard the news could ask what happened.
+  examples:
+    - *id001
+    - *id002
+  play: Make up two different stories that could lead to the same sad comment.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

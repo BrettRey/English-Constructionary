@@ -1,0 +1,40 @@
+id: admit-content-listener-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What follows “admitted to”?
+  summary: The words after <i>to</i> can tell you what someone admitted or who heard it.
+  body: The first example gives you the mistake but no listener. In the next you hear about the same mistake
+    and find out that the coach heard about it. The little word <i>to</i> has a different job.
+  examples:
+    - text: Jo [admitted to the mistake].
+      from: entry
+    - text: Jo [admitted the mistake to the coach].
+      from: entry
+teacher:
+  summary: Uses <i>to</i> to introduce what someone acknowledges or the person who hears the admission.
+  explain: Underline the matter acknowledged and circle the person told. Compare <i>Jo admitted to the coach
+    that the score was wrong</i>. The listener can follow <i>to</i> before a whole clause.
+  examples:
+    - text: Jo [admitted to the mistake].
+      from: entry
+  contrasts:
+    - text: Jo [admitted the mistake to the coach].
+      from: entry
+  activity: Write an admission about a missed goal. Report what happened, first without a listener and then
+    with one. Track the position of <i>to</i>.
+child:
+  hook: Who heard about the mistake?
+  explain: Jo says there was a mistake. Only one sentence tells you that Jo told the coach.
+  examples:
+    - text: Jo [admitted to the mistake].
+      from: entry
+    - text: Jo [admitted the mistake to the coach].
+      from: entry
+  play: Name someone else Jo might tell. Place that person after <i>to</i> in the longer story.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

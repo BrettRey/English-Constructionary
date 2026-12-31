@@ -1,0 +1,39 @@
+id: live-off-support-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Live off the land
+  summary: Does the land feed them?
+  body: A family might grow its food there, or sell crops to pay its bills. A family that lives on the land might
+    earn its money in town.
+  examples:
+    - text: They [live off the land].
+      from: entry
+    - text: They live on the land.
+      from: entry
+teacher:
+  summary: Does the land feed them?
+  explain: The resource may be money or something that yields food. Using savings need not attract criticism. An implication
+    of unfair dependence in <i>living off his friends</i> depends on context.
+  examples:
+    - text: They [live off the land].
+      from: entry
+  contrasts:
+    - text: They live on the land.
+      from: entry
+  activity: Ask students to describe someone who lives on an island but lives off savings. Which phrase tells us what
+    they depend on?
+child:
+  hook: Does the land feed them?
+  explain: They get what they need from the land. Maybe they grow potatoes and apples.
+  examples:
+    - text: They [live off the land].
+      from: entry
+  play: Draw a garden that could feed a family. What else might they need?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,46 @@
+id: cannot-be-more-emphasis-001
+name: An extreme assessment with <i>couldn’t be</i> and a comparative
+pattern: Subject + <i>could not</i> + (<i>have</i> + <i>been</i> / <i>be</i>) + comparative AdjP
+type: mixed
+meanings:
+  '1':
+    definition: The speaker presents the actual degree as already at the limit by denying room for any further increase.
+    details: Both favourable and unfavourable assessments work. A practical limit can also be literal, as when rules
+      prevent an increase. Look for an evaluation of the current state.
+    examples:
+      - form: They [could not have been more wrong].
+        note: A past judgement receives extreme criticism.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31074.txt
+            relation: attests
+            bears-on: attestation
+      - form: Traveling around the island [couldn’t be simpler].
+        note: An adjective with a suffix conveys ease in the present.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Cancun-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The puzzle couldn’t be simpler.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: as-adjective-as-it-gets-001
+    relationship: related-to
+    notes: Both invoke a limit. This version denies a further step on the scale.
+kind:
+  provisional: true
+  projection:
+    target: Check for an emphatic paraphrase with <i>extremely</i>, allowing different comparative forms.
+    evidence: A past judgement receives extreme criticism. An adjective with a suffix conveys ease in the present.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-emphasis
+    locator: 'Comparative adjectives / Function 4: Emphasizing'
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

@@ -1,0 +1,61 @@
+id: enrol-participant-alternation-001
+name: Enrolling and enrolling someone else
+pattern: NPᵢ + enrol + in + NP ↔ registrar or sponsor + enrol + NPᵢ + in + NP.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the person entering a course or programme, with an option to name someone who registers
+      that person.
+    details: The in-phrase identifies the course or programme in both frames. A child can enrol through a parent.
+      Making the child the subject leaves open who filled in the forms. The spelling <i>enroll</i> is also used.
+    examples:
+      - form: let two male students [enroll in her Boston College introductory course on feminist ethics].
+        note: The students are the prospective participants.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20517.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[enroll my 5-year-old son in kindergarten]'
+        note: The parent would arrange entry for the son.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch7.txt
+            relation: attests
+            bears-on: attestation
+      - form: more Texas children to [enroll in Medicaid]
+        note: Children are named as prospective participants in a programme.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3874.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Mina enrolled in the class].'
+        note: Constructed illustration.
+      - form: '[Her father enrolled Mina in the class].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: directed-march-alternation-001
+    relationship: related-to
+    notes: With march the people directed still perform the physical action. Enrolling a child can involve doing
+      the paperwork for them.
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: The programme retains its in-phrase as the participant changes function.
+grounds:
+  - source: cobuild-f10-animate
+    locator: Chapter 7, animate doer and causer, enrol
+    relation: discusses
+    bears-on: projection
+    note: The source pairs a pupil enrolling with a tutor enrolling a pupil.
+kind:
+  provisional: true
+  projection:
+    target: The same course or programme is available with the entrant as subject or object.
+    evidence: OANC illustrates both patterns with courses or educational levels and the subject pattern with a benefit
+      programme.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,54 @@
+id: evaluative-predicate-indefinite-001
+name: Assessing an experience with <i>a breeze</i> or <i>a delight</i>
+pattern: Subject naming an activity or experience + be + a + evaluative noun
+type: mixed
+meanings:
+  '1':
+    definition: Evaluates an experience by characterizing its ease, pleasure or effect on an experiencer.
+    details: >-
+      Calling a climb <i>a breeze</i> presents it as easy. Calling it <i>a delight</i> presents it as
+      enjoyable. An enjoyable climb may still be hard. The article belongs with the evaluative noun even when
+      several activities are evaluated together.
+    examples:
+      - form: '[Defeating it is a breeze]'
+        note: An action is rated easy.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/24/ArticleIP_1279.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the movie is still a delight]'
+        note: The movie is evaluated through the experience of watching it.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3244.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[They were a breeze to enter]'
+        note: A plural subject occurs with a singular evaluation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3327.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: subject-ascriptive-001
+    relationship: related-to
+  - id: np-indef-001
+    relationship: related-to
+  - id: evaluative-read-buy-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Substituting <i>a delight</i> for <i>a breeze</i> allows the continuation <i>though it was hard work</i>
+      without tension.
+    evidence: >-
+      OANC shows these conventional evaluations. The range of nouns admitting similar inferences requires
+      lexical evidence.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

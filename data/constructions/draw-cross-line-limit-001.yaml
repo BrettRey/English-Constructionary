@@ -1,0 +1,39 @@
+id: draw-cross-line-limit-001
+name: Setting or passing a limit with <i>draw/cross the line</i>
+pattern: <i>Draw</i> or <i>cross</i> + <i>the line</i> in a judgement of acceptability.
+type: mixed
+meanings:
+  '1':
+    definition: Treats acceptable behaviour as having a boundary someone can set or go beyond.
+    details: With <i>draw</i>, a phrase with <i>at</i> can name the limit. With <i>cross</i>, the subject typically
+      incurs criticism for violating a limit already understood. Compare the finish of a race.
+    examples:
+      - form: that's where i [draw the line] i just hang up immediately
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2713-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: you [crossed the line] you broke the rule
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/25/sw2589-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: By reading my diary you [crossed the line].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: standard-the-bar-001
+    relationship: related-to
+    notes: The bar sets a level to reach. A line can mark a boundary to respect.
+kind:
+  provisional: true
+  projection:
+    target: A person setting a limit and a person violating it can have different roles in a single dispute.
+    evidence: Compare the constructed illustration with <i>By finishing first you crossed the line ahead of me.</i>
+      Compare the finish of a race.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,50 @@
+id: catch-genitive-fancy-001
+name: Appeal with <i>catch</i>, <i>strike</i> or <i>take someone’s fancy</i>
+pattern: Subject + catch / strike / take + genitive NP + fancy
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as something that attracts a particular person’s interest.
+    details: The genitive identifies the person who feels drawn to the subject. The orientation can be easy to miss
+      with <i>take</i>, which also occurs in <i>take a liking to</i>.
+    examples:
+      - form: whatever [catches his fancy]
+        note: The appealing thing is left open with <i>whatever</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2988.txt
+            relation: attests
+            bears-on: attestation
+      - form: The word discubitory [took my fancy]
+        note: The word appeals to the writer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: whatever [strikes her fancy]
+        note: The strike variant has the same participant alignment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/53/ArticleIP_56051.txt
+            relation: attests
+            bears-on: attestation
+      - form: A red kite [caught my fancy].
+        note: Constructed illustration.
+      - form: I [took a liking to the red kite].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: take-liking-to-001
+    relationship: related-to
+    notes: The person with the new preference is the subject of <i>take a liking to</i>.
+kind:
+  provisional: true
+  projection:
+    target: If a new object attracts a group, expect the object as subject and the group represented by <i>their</i>.
+    evidence: The appealing thing is left open with <i>whatever</i>. The word appeals to the writer. The strike
+      variant has the same participant alignment. The range of substitutions beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

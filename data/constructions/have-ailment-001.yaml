@@ -1,0 +1,45 @@
+id: have-ailment-001
+name: Reporting an ailment with <i>have</i>
+pattern: Affected subject + <i>have</i> + NP naming a condition or symptom.
+type: mixed
+meanings:
+  '1':
+    definition: Attributes a health condition or symptom to the subject.
+    details: Choice of article depends on the noun and its use. A headache or a cold can be treated as one episode.
+      Asthma and diabetes can occur as bare disease names even for one patient. Compare having a remedy available.
+    examples:
+      - form: I [had a headache]
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/ReidSandra.txt
+            relation: attests
+            bears-on: attestation
+      - form: my youngest daughter [has asthma]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2381-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [have diabetes].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3552.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mina [has a headache].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: n-non-count-001
+    relationship: related-to
+    notes: The bare use of a disease name illustrates a non-count construal.
+kind:
+  provisional: true
+  projection:
+    target: Naming one patient does not predict use of the indefinite article.
+    evidence: Compare the constructed illustration with <i>Mina has a headache tablet.</i> Compare having a remedy
+      available.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

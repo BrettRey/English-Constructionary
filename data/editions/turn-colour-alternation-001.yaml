@@ -1,0 +1,39 @@
+id: turn-colour-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Where does the blue end up?
+  summary: The paper ends up blue either way. The second sentence identifies the cause.
+  body: Try putting <i>blue</i> before <i>paper</i> in <i>Lee turned the paper blue</i>. Now Lee could simply have
+    flipped a blue sheet over.
+  examples:
+    - text: '[The paper turned blue].'
+      from: entry
+    - text: '[The ink turned the paper blue].'
+      from: entry
+  try: Use a light and a wall. Describe the colour change twice.
+teacher:
+  summary: Track the participant described by the colour across the two clauses.
+  explain: Compare <i>turned the paper blue</i> with <i>turned the blue paper</i>. Draw a before picture for each
+    and ask which leaves the starting colour open.
+  examples:
+    - text: '[The paper turned blue].'
+      from: entry
+  contrasts:
+    - text: '[The ink turned the paper blue].'
+      from: entry
+  activity: Give groups a sheet, a lamp and a coloured filter. Ask for one sentence beginning with the sheet and
+    another beginning with the filter.
+child:
+  hook: What turned blue?
+  explain: The paper changed colour. The ink made that happen.
+  examples:
+    - text: '[The paper turned blue].'
+      from: entry
+  play: Imagine a drop of green paint in white water. Say what turned green, then say what made it happen.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

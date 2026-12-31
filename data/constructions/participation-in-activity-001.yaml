@@ -1,0 +1,43 @@
+id: participation-in-activity-001
+name: Taking part with <i>participate</i> or <i>engage in</i>
+pattern: <i>Participate</i> or <i>engage</i> + <i>in</i> + NP naming an activity.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as actively involved in an event or practice.
+    details: The activity and its location can both follow <i>in</i>. A place alone does not establish which activity
+      the subject took part in.
+    examples:
+      - form: '[participated in U.S. military action] in Grenada, Panama, Iraq, and Somalia'
+        note: The action is followed by a list of places.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/12/Article247_3524.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[engage in real debate]'
+        note: Debate names the activity.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3361.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [participated in a race] in Leeds.
+        note: Constructed illustration.
+      - form: We watched a race in Leeds.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: together-joint-action-001
+    relationship: related-to
+    notes: Two people can participate in the same debate while arguing on opposite sides.
+kind:
+  provisional: true
+  projection:
+    target: The activity and its location can both follow <i>in</i>.
+    evidence: The OANC excerpts illustrate the frame. The action is followed by a list of places. Debate names the
+      activity. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

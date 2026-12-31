@@ -1,0 +1,48 @@
+id: afraid-of-source-001
+name: The source of fear in <i>afraid of</i>
+pattern: AdjP[adjective of fear + PP[<i>of</i> + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: The expression identifies what someone fears or dreads doing.
+    details: The feared thing can be a person, a situation or a possible action by the fearful person. Compare <i>afraid
+      for</i>, which can identify someone whose welfare matters.
+    examples:
+      - form: I am not [afraid of the burden].
+        note: A responsibility is denied as a source of fear.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35581.txt
+            relation: attests
+            bears-on: attestation
+      - form: Congress is [terrified of scrimping on it].
+        note: The possible action is attributed to those who fear it.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2323.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m afraid of the dog.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: afraid-for-welfare-001
+    relationship: related-to
+    notes: The same person can prompt fear or be the person whose safety is in doubt.
+kind:
+  provisional: true
+  projection:
+    target: Check how the interpretation of a personal noun changes with the preposition. A possible action leaves
+      room for reluctance as well as fear.
+    evidence: A responsibility is denied as a source of fear. The possible action is attributed to those who fear
+      it.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-afraid
+    locator: ADJ of n / The 'afraid' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

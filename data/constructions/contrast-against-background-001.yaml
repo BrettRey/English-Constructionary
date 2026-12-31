@@ -1,0 +1,46 @@
+id: contrast-against-background-001
+name: Appearance against a background
+pattern: Visual AdjP + PP[<i>against</i> + NP identifying a backdrop]
+type: mixed
+meanings:
+  '1':
+    definition: A property stands out through the relation between a figure and the field behind it.
+    details: The backdrop supplies a visual reference. Contrast can arise from colour or brightness without physical
+      contact. The phrase may attach to the wider description.
+    examples:
+      - form: starkly [white against the black of the sky]
+        note: A colour is striking beside a dark field.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_6285.txt
+            relation: attests
+            bears-on: attestation
+      - form: a plain white cross that sits [bright and stark against the azure-blue ocean]
+        note: The ocean supplies a visual background.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bahamas-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: The sail looked white against the dark clouds.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: effective-against-threat-001
+    relationship: related-to
+    notes: The background plays a different role from a threat to be overcome.
+kind:
+  provisional: true
+  projection:
+    target: Test whether changing only the background affects how the figure looks. Complement status remains open.
+    evidence: A colour is striking beside a dark field. The ocean supplies a visual background.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-visible
+    locator: ADJ against n / The 'visible' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

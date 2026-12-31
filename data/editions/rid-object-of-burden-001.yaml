@@ -1,0 +1,37 @@
+id: rid-object-of-burden-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Rid a room of something
+  summary: Identifies what someone or something is freed from.
+  body: Imagine leaving the room and coming back. In the first story the smoke is gone. In the second it’s Jo
+    who leaves.
+  examples:
+    - text: The fan [rid the room of smoke].
+      from: constructed
+    - text: Jo left the smoky room.
+      from: constructed
+teacher:
+  summary: Identifies what someone or something is freed from.
+  explain: Identify what stays and what goes. Compare <i>relieved Jo of the duty</i> to see how a responsibility
+    can be removed.
+  examples:
+    - text: The fan [rid the room of smoke].
+      from: constructed
+  contrasts:
+    - text: Jo left the smoky room.
+      from: constructed
+  activity: Give groups a place and an unwanted visitor or smell. Ask how they would rid the place of the problem.
+child:
+  hook: What went away?
+  explain: The room is still there. The fan helped the smoke go away.
+  examples:
+    - text: The fan [rid the room of smoke].
+      from: constructed
+  play: Imagine a garden full of weeds. Tell a friend how you rid it of weeds.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

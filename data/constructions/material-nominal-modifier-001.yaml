@@ -1,0 +1,43 @@
+id: material-nominal-modifier-001
+name: Material in <i>a paper cup</i>
+pattern: Pre-head nominal identifying material + noun naming an object
+type: mixed
+meanings:
+  '1':
+    definition: Classifies an object by a material used to make it.
+    details: >-
+      The paper in <i>a paper cup</i> forms part of the cup itself. In <i>a coffee cup</i>, coffee indicates
+      what the cup is for. Both descriptions can apply to the same empty cup. The material reading does not
+      specify every part of an object.
+    examples:
+      - form: in a [paper cup] for you
+        note: Paper identifies a material.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2289-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: a double-arched [stone bridge] across the Nakajima River
+        note: Stone identifies what the bridge is built from.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToJapan.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: nom-n-mod-001
+    relationship: related-to
+  - id: contents-container-modifier-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Filling a paper cup with tea changes the contents while leaving <i>paper cup</i> apt. A replacement cup
+      made of glass may serve the same purpose without the same label.
+    evidence: OANC supplies a container and a structure. The change of contents is a constructed test.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

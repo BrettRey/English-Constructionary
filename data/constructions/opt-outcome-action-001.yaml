@@ -1,0 +1,49 @@
+id: opt-outcome-action-001
+name: Choice with <i>opt for</i> and <i>opt to</i>
+pattern: <i>Opt</i> + <i>for</i> PP naming an option or to-infinitival clause naming an action.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a selected alternative as an option or as a course of action for the chooser.
+    details: With an NP the connection to an action can depend on circumstances. Opting for a train might mean
+      travelling on one or selecting one for display. In an active infinitive like <i>to travel</i> the chooser
+      is understood to perform the action.
+    examples:
+      - form: seniors [opted for the private plans].
+        note: The plans identify the option.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2082.txt
+            relation: attests
+            bears-on: attestation
+      - form: Many [opted to grow tobacco]
+        note: The growers are the choosers.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3884.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [opted for the train].
+        note: Constructed illustration.
+      - form: We [opted to take the train].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: hope-complement-alternation-001
+    relationship: related-to
+    notes: Hoping for a result leaves the choice unsettled.
+grounds:
+  - source: cobuild-f11-3106
+    locator: Examples of opt after hope
+    relation: discusses
+    bears-on: projection
+    note: Pairs an option and a course of action.
+kind:
+  provisional: true
+  projection:
+    target: A selected item can suggest several courses of action while an infinitive identifies one.
+    evidence: The corpus supports both forms. The action associated with a selected item needs contextual support.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

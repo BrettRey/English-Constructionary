@@ -1,0 +1,44 @@
+id: change-of-bare-attribute-001
+name: A new value with <i>a change of address</i>
+pattern: change + of + bare singular count nominal identifying a replaceable attribute
+type: mixed
+meanings:
+  '1':
+    definition: Names what gets replaced while leaving both the old and the new value open.
+    details: >-
+      In <i>a change of address</i>, one address replaces another. In <i>a change to the address</i>, someone
+      may simply correct a letter in an address already on file. The wording highlights different
+      possibilities that can overlap. Fixed expressions such as <i>a change of heart</i> may need their own
+      treatment.
+    examples:
+      - form: a [change of venue]
+        note: A different venue is under discussion.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/41/sw4152-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: the unfortunate [change of name]
+        note: The text assesses the replacement of a name.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2946.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: np-bare-001
+    relationship: related-to
+  - id: kind-of-bare-class-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      For an event that moves from the hall to the library, <i>a change of venue</i> identifies the dimension
+      of the change without naming either building.
+    evidence: OANC provides two replaceable attributes. The contrast with an edit to an address is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: work-about-topic-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A book about Jo
+  summary: The person a book is about can be different from the writer.
+  body: >-
+    A librarian asks who wrote the book. Only the second description answers that question. The first tells
+    you whom you’ll read about.
+  examples:
+    - text: We found [a book about Jo].
+      from: constructed
+    - text: We found [a book by Jo].
+      from: constructed
+teacher:
+  summary: The person a book is about can be different from the writer.
+  explain: Contrast subject matter with authorship. Ask whether a single book could fit both descriptions.
+  examples:
+    - text: We found [a book about Jo].
+      from: constructed
+  contrasts:
+    - text: We found [a book by Jo].
+      from: constructed
+  activity: >-
+    Write a catalogue entry with the same name after <i>by</i> and <i>about</i>. Explain how that could
+    happen.
+child:
+  hook: Who wrote it?
+  explain: "Jo is the person the book is about. You could have written the book, or Jo could have written it."
+  examples:
+    - text: We found [a book about Jo].
+      from: constructed
+  play: Invent a title for a story about a friend. Add your name after <i>by</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

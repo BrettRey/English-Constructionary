@@ -1,0 +1,45 @@
+id: stand-chance-prospect-001
+name: Likelihood with <i>stand a chance of</i>
+pattern: <i>Stand a chance</i> with optional <i>of</i> + gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Attributes a real possibility of some outcome to the subject.
+    details: The subject is understood in relation to the outcome, including as the affected party in a passive.
+      The prospect can be good or bad. It can stay implicit in a contest with an obvious goal.
+    examples:
+      - form: they [stand a chance of being turned in]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2459-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: he [stood a chance of winning a judgment]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3871.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lowey wouldn't [stand a chance].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3416.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [stand a chance of winning].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-the-cards-prospect-001
+    relationship: related-to
+    notes: Compare assessing the prospects of an event with identifying the party whose chances are at issue.
+kind:
+  provisional: true
+  projection:
+    target: A possibility can exist without a decision to take a risk.
+    evidence: Compare the constructed illustration with <i>We decided to take a chance.</i> It can stay implicit
+      in a contest with an obvious goal.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

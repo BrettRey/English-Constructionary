@@ -1,0 +1,36 @@
+id: sick-tired-of-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Time for a change?
+  summary: You can be tired of walking even when your legs feel fine.
+  body: "Someone tired <i>of</i> walking might welcome a change of activity. Someone tired <i>from</i> walking might welcome a rest. In the second example the walk explains the physical tiredness."
+  examples:
+    - text: I’m tired of walking.
+      from: entry
+    - text: I’m tired from walking.
+      from: constructed
+teacher:
+  summary: You can be tired of walking even when your legs feel fine.
+  explain: Imagine an energetic child who would happily run but dislikes the long walk.
+  examples:
+    - text: I’m tired of walking.
+      from: entry
+  contrasts:
+    - text: I’m tired from walking.
+      from: constructed
+  activity: Offer a new game and a seat on a bench. Which reply would suit each complaint?
+child:
+  hook: Do you need a rest?
+  explain: Maybe you have plenty of energy and just want to do something different.
+  examples:
+    - text: I’m tired of walking.
+      from: entry
+  play: Say what you’re tired of doing and pick a new game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

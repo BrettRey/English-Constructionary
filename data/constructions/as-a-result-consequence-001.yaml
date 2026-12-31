@@ -1,0 +1,41 @@
+id: as-a-result-consequence-001
+name: Linking cause and outcome with <i>as a result</i>
+pattern: <i>As a result</i>, optionally followed by <i>of</i> + NP naming a cause, accompanying an outcome.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as a consequence of a stated or recoverable cause.
+    details: When <i>of</i> introduces the cause, both parts can fit into one sentence. Without that phrase the
+      reader usually looks back for the cause. A result may have been entirely unintended.
+    examples:
+      - form: '[As a result] of his participation, he was nominated'
+        note: The reason follows <i>of</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/119CWL043.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[As a result], 60% of our budget comes from United Way'
+        note: The explanation comes earlier.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/120CUL044.txt
+            relation: attests
+            bears-on: attestation
+      - form: It snowed. [As a result], the game was cancelled.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: so-finite-consequence-001
+    relationship: related-to
+    notes: A clause with <i>so</i> can present a consequence directly after the cause.
+kind:
+  provisional: true
+  projection:
+    target: How the cause is recovered across sentence boundaries.
+    evidence: Both explicit and contextual causes occur. The connection reflects the writer’s analysis and need
+      not prove causation.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

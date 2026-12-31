@@ -1,0 +1,42 @@
+id: do-object-proud-001
+name: Credit with <i>do someone proud</i>
+pattern: VP[do + object NP + proud]
+type: mixed
+meanings:
+  '1':
+    definition: Praises a performance as worthy of someone associated with it.
+    details: A named predecessor can supply a standard even when unable to react. A reflexive object can credit
+      the performer directly. The wording need make no claim about actual feelings.
+    examples:
+      - form: would have [done Whitman proud]
+        note: A writer supplies an imagined standard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1852.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[does himself proud]'
+        note: A reflexive gives credit to the performer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: That speech would [do our founder proud].
+        note: Constructed illustration.
+      - form: That speech [made our founder proud].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: Making someone proud can describe an emotional result. Doing them proud can assess a performance alone.
+kind:
+  provisional: true
+  projection:
+    target: A historical figure can supply a standard after <i>do</i> without being present to feel pride.
+    evidence: A writer supplies an imagined standard. A reflexive gives credit to the performer.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

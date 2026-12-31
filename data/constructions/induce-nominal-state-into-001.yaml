@@ -1,0 +1,44 @@
+id: induce-nominal-state-into-001
+name: Inducing a State with <i>force X into Y</i> or <i>talk X into Y</i>
+pattern: VP[causing or influencing verb + affected NP + into-PP naming condition]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as being brought into a condition through pressure or persuasion.
+    details: In <i>The rule forced Jo into retirement</i>, retirement is the state Jo enters. Jo remains the same
+      person. Compare <i>The spell turned Jo into a frog</i>, where the result describes what Jo becomes. Some
+      nouns allow both state and event readings.
+    examples:
+      - form: '[forced the group into exile] in Zambia'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1062.txt
+            relation: attests
+            bears-on: attestation
+      - form: we [talk the Iraqis into compliance]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1660.txt
+            relation: attests
+            bears-on: attestation
+      - form: The new rule [forced Jo into retirement].
+        note: Constructed illustration.
+      - form: The club suggested retirement to Jo.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: into-causative-001
+    relationship: related-to
+    notes: Compare <i>talk Jo into agreeing</i>. With <i>into agreement</i> the complement of the preposition
+      is nominal.
+kind:
+  provisional: true
+  projection:
+    target: A state named after <i>into</i> can describe a consequence for the object referent without identifying
+      a new kind of entity. A suggestion alone need not bring about that state.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

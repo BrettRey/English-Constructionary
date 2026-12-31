@@ -1,0 +1,38 @@
+id: top-of-line-quality-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How good is the printer?
+  summary: Ranks something among the best of its kind or at the premium end of a range.
+  body: Both descriptions praise the printer. Look where the hyphens appear when the description comes before
+    the word <i>printer</i>.
+  examples:
+    - text: We bought a [top-of-the-line] printer.
+      from: entry
+    - text: Our printer is top of the line.
+      from: constructed
+teacher:
+  summary: Ranks something among the best of its kind or at the premium end of a range.
+  explain: A manufacturer’s range supplies one natural scale. A service can also be rated this way without anyone
+    listing alternatives. Compare the literal top of a line on a page.
+  examples:
+    - text: We bought a [top-of-the-line] printer.
+      from: entry
+  contrasts:
+    - text: Our printer is top of the line.
+      from: constructed
+  activity: Move the description from before the noun to after <i>is</i>. Mark what changes in the written examples
+    and what stays the same in meaning.
+child:
+  hook: How good is the printer?
+  explain: The printer is one of the best you can get.
+  examples:
+    - text: We bought a [top-of-the-line] printer.
+      from: entry
+  play: Describe a top-of-the-line bicycle. What makes it so good?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

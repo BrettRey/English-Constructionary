@@ -1,0 +1,37 @@
+id: change-name-to-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Change a name to something new
+  summary: Identifies the new name adopted by a person or organization.
+  body: Look for the club’s new name after <i>to</i>. If you want to find out its old name, you need another clue.
+  examples:
+    - text: Jo [changed the club’s name to Sunrise].
+      from: constructed
+    - text: Jo changed her own name to Sunny.
+      from: constructed
+teacher:
+  summary: Identifies the new name adopted by a person or organization.
+  explain: Identify who makes each change and who bears the new name. Compare the two possessors.
+  examples:
+    - text: Jo [changed the club’s name to Sunrise].
+      from: constructed
+  contrasts:
+    - text: Jo changed her own name to Sunny.
+      from: constructed
+  activity: Give one pupil the job of changing a team’s name. Ask the others who made the change and what the
+    team is called now.
+child:
+  hook: Who is called Sunrise now?
+  explain: Jo made Sunrise the new name of the club. Jo is still Jo.
+  examples:
+    - text: Jo [changed the club’s name to Sunrise].
+      from: constructed
+  play: Name a toy club. Ask a friend to change the club’s name to something funny.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

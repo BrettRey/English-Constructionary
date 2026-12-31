@@ -1,0 +1,39 @@
+id: question-person-as-to-001
+name: Questioning someone with <i>as to whether</i>
+pattern: <i>ask</i> or <i>question</i> + addressee NP + <i>as to whether</i> + finite clause.
+type: mixed
+meanings:
+  '1':
+    definition: Names the person questioned and spells out the issue put to that person.
+    details: In <i>Jo asked Lee as to whether the gate was locked</i>, Lee is the addressee. The question concerns
+      the gate. Compare <i>Jo asked Lee whether the gate was locked</i>. The examples come from legal reports. They
+      do not settle which speakers accept the longer version in conversation.
+    examples:
+      - form: He called out to him and [asked him as to whether he was on duty].
+        grounds:
+          - source: chewe-people
+            locator: p. 2, report of a call
+            relation: attests
+            bears-on: attestation
+      - form: the trial judge [questioned him as to whether he had ever worked for the deceased].
+        grounds:
+          - source: banda-people
+            locator: p. 5, account of cross-examination
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: verb-as-to-question-001
+    relationship: related-to
+    notes: In <i>They disagreed as to whether it was locked</i>, there need be no question addressed to another person.
+kind:
+  provisional: true
+  projection:
+    target: The addressee can be different from the subject of the question. The report can identify the issue while
+      leaving the answer unknown.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

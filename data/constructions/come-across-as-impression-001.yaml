@@ -1,0 +1,43 @@
+id: come-across-as-impression-001
+name: An impression with <i>come across as</i> or <i>come off as</i>
+pattern: <i>Come across</i> or <i>come off</i> + <i>as</i> + AdjP describing the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Reports how someone or something strikes an observer.
+    details: The observer can remain implicit. The description can conflict with the subject’s actual character or
+      intentions. Compare <i>She struck me as shy</i>, where <i>me</i> identifies the observer.
+    examples:
+      - form: in a suit he [comes across as withheld and static].
+        note: The impression depends on presentation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3091.txt
+            relation: attests
+            bears-on: attestation
+      - form: does [come off as weirdly timid].
+        note: The description concerns the impression made.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3785.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [came across as shy].
+        note: Constructed illustration.
+      - form: Jo was shy.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: strike-experiencer-as-001
+    relationship: related-to
+    notes: An object before <i>as</i> can name the observer with <i>strike</i>.
+kind:
+  provisional: true
+  projection:
+    target: The observer can remain implicit.
+    evidence: The OANC excerpts illustrate the frame. The impression depends on presentation. The description concerns
+      the impression made. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

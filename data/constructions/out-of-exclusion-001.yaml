@@ -1,0 +1,42 @@
+id: out-of-exclusion-001
+name: Excluding a possibility with <i>out of the question</i> or a contender with <i>out of the running</i>
+pattern: Option + <i>be out of the question</i>, or contender + <i>be out of the running</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Rules out a course of action or removes a candidate from consideration.
+    details: The question expression can convey impossibility or refusal. The running expression presupposes some
+      selection or competition. A speaker who rules out an entire trip need have no particular rival option in
+      mind.
+    examples:
+      - form: Paying lawyers for pro bono work is [out of the question].
+        note: The writer rejects an arrangement.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/pro_bono_efforts.txt
+            relation: attests
+            bears-on: attestation
+      - form: Bob Barr is [out of the running].
+        note: An individual is excluded from contention.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18605.txt
+            relation: attests
+            bears-on: attestation
+      - form: A holiday abroad is [out of the question].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: out-of-supply-001
+    relationship: related-to
+    notes: Exhaustion of a supply allows different complements from these fixed definite NPs.
+kind:
+  provisional: true
+  projection:
+    target: Whether the two exclusion readings support a restricted family.
+    evidence: The different subject preferences motivate separate subpatterns. The evidence supplies no open slot
+      for arbitrary definite NPs.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

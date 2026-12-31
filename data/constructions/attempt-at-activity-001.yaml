@@ -1,0 +1,45 @@
+id: attempt-at-activity-001
+name: <i>An attempt at baking bread</i>
+pattern: Nom[attempt or stab + PP[at + gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Specifies an activity someone tries to carry out.
+    details: >-
+      In <i>an attempt at writing a song</i>, <i>writing</i> has the object <i>a song</i>. Compare <i>an
+      attempt to write a song</i>. The <i>at</i> pattern also works with informal <i>stab</i> in this sense.
+      Neither wording guarantees success.
+    examples:
+      - form: unsuccessful [attempt at running an Internet startup].
+        note: The attempt failed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1342.txt
+            relation: attests
+            bears-on: attestation
+      - form: a [stab at writing an entry]
+        note: An informal expression for a try.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_3.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: attempt-noun-infinitival-001
+    relationship: related-to
+  - id: objection-to-activity-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      A speaker can report <i>a stab at drawing a map</i> and then explain why the attempt failed. The
+      infinitival found after <i>attempt</i> is not thereby licensed after every near-synonym.
+    evidence: >-
+      OANC shows both heads followed by transitive verbs in gerund-participial form. No frequency preference
+      is inferred.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

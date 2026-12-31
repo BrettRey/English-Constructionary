@@ -1,0 +1,48 @@
+id: at-genitive-disposal-001
+name: Availability with <i>at your disposal</i> or <i>at your service</i>
+pattern: <i>At</i> + genitive determiner + <i>disposal</i> or <i>service</i>, characterizing a resource or helper.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies who can draw on a resource or call for assistance.
+    details: The genitive identifies the potential user. <i>The records at my disposal</i> are records I can consult.
+      Someone saying <i>I’m at your service</i> offers to help. The expressions differ in how naturally they describe
+      voluntary assistance.
+    examples:
+      - form: use the tools [at his disposal].
+        note: The potential user has access to tools.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28415.txt
+            relation: attests
+            bears-on: attestation
+      - form: he tells Karen he is [at her service].
+        note: A person offers assistance.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: tools formidable in their own right [at my service]
+        note: The writer extends service to tools.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_19914.txt
+            relation: attests
+            bears-on: attestation
+      - form: The workshop is [at your disposal].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-request-availability-001
+    relationship: related-to
+    notes: <i>On request</i> specifies a condition for getting access.
+kind:
+  provisional: true
+  projection:
+    target: Where availability of resources and offers of service overlap.
+    evidence: Tools occur with both nouns. The personal offer has additional interpersonal force.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

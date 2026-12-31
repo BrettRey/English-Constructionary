@@ -1,0 +1,37 @@
+id: take-lead-initiative-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did Kim run?
+  summary: Assumes a guiding or principal role in an activity.
+  body: Kim might spend the race checking names at the start. A lead in the race itself would put Kim ahead of
+    the other runners.
+  examples:
+    - text: Kim [took the lead in organizing the race].
+      from: entry
+    - text: Kim took the lead in the race.
+      from: constructed
+teacher:
+  summary: Assumes a guiding or principal role in an activity.
+  explain: The subject can direct the work or be foremost in carrying it out. An <i>in</i> phrase naming a contest
+    can instead locate a change in score.
+  examples:
+    - text: Kim [took the lead in organizing the race].
+      from: entry
+  contrasts:
+    - text: Kim took the lead in the race.
+      from: constructed
+  activity: Draw a racecourse and place Kim in two possible locations. Give a reason for each choice.
+child:
+  hook: Did Kim run?
+  explain: Kim helped everyone get the race ready. Someone else could be the fastest runner.
+  examples:
+    - text: Kim [took the lead in organizing the race].
+      from: entry
+  play: Pick who organizes your race and who runs.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

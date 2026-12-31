@@ -1,0 +1,39 @@
+id: interrogative-in-the-world-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is anyone asking about geography?
+  summary: Expresses surprise or difficulty in imagining a possible answer.
+  body: <i>Why in the world</i> still asks for a reason. The extra words can make the question sound incredulous
+    or challenging. In <i>Where in the world is it warmest?</i> they can instead specify the area under consideration.
+  examples:
+    - text: Why [in the world] did you bring a ladder?
+      from: constructed
+    - text: Where in the world do penguins live?
+      from: constructed
+      note: The second question can ask about geographical distribution.
+teacher:
+  summary: Expresses surprise or difficulty in imagining a possible answer.
+  explain: Interrogative word + <i>in the world</i> in a main or subordinate interrogative. Compare <i>on earth</i>
+    and other emphatic expressions after interrogatives.
+  examples:
+    - text: Why [in the world] did you bring a ladder?
+      from: constructed
+  contrasts:
+    - text: Where in the world do penguins live?
+      from: constructed
+      note: The second question can ask about geographical distribution.
+  activity: Remove the phrase from each question. Discuss what a good answer would still have to supply.
+child:
+  hook: Was it a magic trick?
+  explain: You want to know how, and you sound amazed.
+  examples:
+    - text: How [in the world] did you do that?
+      from: constructed
+  play: Ask about a surprising noise using <i>what in the world</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

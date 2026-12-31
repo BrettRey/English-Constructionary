@@ -1,0 +1,37 @@
+id: progress-toward-goal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Progress toward a goal
+  summary: You can get closer to a goal and still have work left.
+  body: Making progress on a story might mean writing another page. Finishing it means you reached the end.
+  examples:
+    - text: We made [progress toward finishing the story].
+      from: constructed
+    - text: We finished the story.
+      from: constructed
+teacher:
+  summary: You can get closer to a goal and still have work left.
+  explain: >-
+    Compare the first statement with the direct assertion of completion. Ask which one allows a further
+    chapter to remain unfinished.
+  examples:
+    - text: We made [progress toward finishing the story].
+      from: constructed
+  contrasts:
+    - text: We finished the story.
+      from: constructed
+  activity: List steps toward a class goal. Tick the steps completed so far and report progress.
+child:
+  hook: Did we finish the story?
+  explain: We wrote more of it. There might still be another page to write.
+  examples:
+    - text: We made [progress toward finishing the story].
+      from: constructed
+  play: Draw a path to a goal. Mark a step toward it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

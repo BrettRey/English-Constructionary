@@ -1,0 +1,39 @@
+id: what-of-it-dismissal-001
+name: Challenging relevance with <i>What of it?</i>
+pattern: Independent <i>what of it?</i> following an assertion or concession.
+type: mixed
+meanings:
+  '1':
+    definition: Challenges the listener to show why an acknowledged or supposed fact matters.
+    details: A speaker can accept a criticism for the sake of argument while resisting the conclusion someone
+      draws from it. The pronoun points to the prior claim.
+    examples:
+      - form: Yes, that is all I know about Korea. [What of it?]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31032.txt
+            relation: attests
+            bears-on: attestation
+      - form: going on up in the balcony, [what of it?]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2974.txt
+            relation: attests
+            bears-on: attestation
+      - form: Yes, I came alone. [What of it?]
+        note: Constructed illustration.
+relatedConstructions:
+  - id: what-of-topic-001
+    relationship: related-to
+    notes: With a new name the question can shift attention to a further participant.
+kind:
+  provisional: true
+  projection:
+    target: The challenge can leave the previous claim intact while dismissing its importance.
+    evidence: Compare the constructed illustration with <i>Everyone else has arrived. What of Jo?</i> The pronoun
+      points to the prior claim.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

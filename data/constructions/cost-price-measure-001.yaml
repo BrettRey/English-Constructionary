@@ -1,0 +1,43 @@
+id: cost-price-measure-001
+name: Giving a price with <i>cost</i>
+pattern: Subject naming a purchase, service or undertaking + <i>cost</i> + monetary amount.
+type: mixed
+meanings:
+  '1':
+    definition: Gives the price or expense associated with the subject.
+    details: In <i>The ticket costs ten dollars</i> the ticket carries a price even if nobody buys it. In <i>Jo paid
+      ten dollars for the ticket</i> Jo made a payment. An extra participant can specify whose expense is at issue,
+      as in <i>The ticket cost Jo ten dollars</i>.
+    examples:
+      - form: Each plane [cost $200 million]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/9/Article247_3277.txt
+            relation: attests
+            bears-on: attestation
+      - form: one that [costs $90].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3568.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: weigh-measure-value-001
+    relationship: related-to
+    notes: A price and a weight can each answer <i>How much?</i>. The verb selects the scale.
+grounds:
+  - source: cobuild-s0-v-amount
+    locator: V amount pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: A price can be quoted in the simple present with no buyer identified and no completed sale.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

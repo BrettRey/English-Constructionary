@@ -1,0 +1,37 @@
+id: draw-cross-line-limit-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Where do you draw the line?
+  summary: Treats acceptable behaviour as having a boundary someone can set or go beyond.
+  body: I might lend you my books but draw the line at my diary. If you read it anyway, you’ve crossed that line.
+  examples:
+    - text: By reading my diary you [crossed the line].
+      from: entry
+    - text: By finishing first you crossed the line ahead of me.
+      from: constructed
+teacher:
+  summary: Treats acceptable behaviour as having a boundary someone can set or go beyond.
+  explain: With <i>draw</i>, a phrase with <i>at</i> can name the limit. With <i>cross</i>, the subject typically
+    incurs criticism for violating a limit already understood. Compare the finish of a race.
+  examples:
+    - text: By reading my diary you [crossed the line].
+      from: entry
+  contrasts:
+    - text: By finishing first you crossed the line ahead of me.
+      from: constructed
+  activity: Give one partner a house rule to set and the other an action to evaluate. Swap the two verbs and discuss
+    the roles.
+child:
+  hook: Where do you draw the line?
+  explain: You can borrow my crayons. I draw the line at drawing on my desk.
+  examples:
+    - text: By reading my diary you [crossed the line].
+      from: entry
+  play: Make up a silly rule and a way to cross the line.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,43 @@
+id: keep-eyes-open-001
+name: Vigilance with <i>keep one’s eyes open</i> or <i>keep one’s ears open</i>
+pattern: VP[keep + subject-linked genitive + eyes / ears + open (for + NP)]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as alert to opportunities, signs or information.
+    details: A <i>for</i> phrase can name what to notice. Eyes can also stay physically open when a person struggles
+      to stay awake. Ears suggest listening for information.
+    examples:
+      - form: '[Keep your eyes open for Renaissance details]'
+        note: Directions identify what visitors should notice.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFrance.txt
+            relation: attests
+            bears-on: attestation
+      - form: by [keeping your ears open]
+        note: Listening is a way to collect information.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL23_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Keep your eyes open for frogs].'
+        note: Constructed illustration.
+      - form: I could barely [keep my eyes open].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: keep-eye-watch-001
+    relationship: related-to
+    notes: Compare the target in <i>keep an eye out for</i> with the plural body part here.
+kind:
+  provisional: true
+  projection:
+    target: A new sound source after <i>for</i> should allow <i>ears</i> without any change to physical ear position.
+    evidence: Directions identify what visitors should notice. Listening is a way to collect information. The range
+      of substitutions beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

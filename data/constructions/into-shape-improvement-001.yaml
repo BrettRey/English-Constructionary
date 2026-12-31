@@ -1,0 +1,45 @@
+id: into-shape-improvement-001
+name: Improvement with <i>get into shape</i> and <i>whip X into shape</i>
+pattern: <i>Get into shape</i> or <i>whip</i> + object + <i>into shape</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a change towards fitness or effective functioning as reaching a desired form.
+    details: With <i>get</i> a person may improve their own fitness. With <i>whip</i> another participant imposes
+      discipline or order, sometimes on an entire organization. No particular outline is specified.
+    examples:
+      - form: it's hard to [get back into shape]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/39/sw3952-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[whip Russia into shape].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68250.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[whipping corporate America into shape].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2646.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our coach [whipped the team into shape].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: Compare other predicates that assign an achieved state to an object.
+kind:
+  provisional: true
+  projection:
+    target: The version with an object makes an agent of the improvement explicit.
+    evidence: Compare the constructed illustration with <i>Our team got into shape.</i> No particular outline
+      is specified.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

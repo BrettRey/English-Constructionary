@@ -1,0 +1,43 @@
+id: discovery-across-001
+name: Chance discovery with <i>come</i> or <i>stumble across</i>
+pattern: <i>Come</i> or <i>stumble</i> + <i>across</i> + NP naming a discovery.
+type: mixed
+meanings:
+  '1':
+    definition: Reports encountering something without presenting it as the intended result of a search.
+    details: The discovery can be an object or an opportunity. A route after the same words instead identifies the
+      space traversed. Context can resolve an ambiguous case such as <i>came across a bridge</i>.
+    examples:
+      - form: I [came across a trunk full of letters] from college and high-school days
+        note: The find is a physical object.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3427.txt
+            relation: attests
+            bears-on: attestation
+      - form: he [stumbled across a sale by a film collector]
+        note: The find is an event.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/8/Article247_913.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [came across a bridge] in an old map book.
+        note: Constructed illustration.
+      - form: We came across a bridge to reach the island.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: path-complement-001
+    relationship: related-to
+    notes: The route reading can answer a question about how someone got from one side to the other.
+kind:
+  provisional: true
+  projection:
+    target: The discovery can be an object or an opportunity.
+    evidence: The OANC excerpts illustrate the frame. The find is a physical object. The find is an event. The comparison
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,38 @@
+id: for-life-urgency-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How fast did the rabbit run?
+  summary: A rabbit escaping a fox has a reason to run as fast as it can.
+  body: The first report makes us picture danger. The second gives the rabbit a goal but leaves us guessing about
+    the pace.
+  examples:
+    - text: The rabbit [ran for its life].
+      from: entry
+    - text: The rabbit [ran for its dinner].
+      from: entry
+teacher:
+  summary: Presents a person as acting urgently to survive or as if survival were at stake.
+  explain: The first report makes us picture danger. The second gives the rabbit a goal but leaves us guessing about
+    the pace.
+  examples:
+    - text: The rabbit [ran for its life].
+      from: entry
+  contrasts:
+    - text: The rabbit [ran for its dinner].
+      from: entry
+  activity: Imagine someone shouting <i>Run for your life!</i> during a game of tag. Is anyone in real danger?
+child:
+  hook: "Was the rabbit in danger?"
+  explain: "The rabbit ran as if its life depended on getting away."
+  examples:
+    - text: The rabbit [ran for its life].
+      from: entry
+  play: Imagine someone shouting <i>Run for your life!</i> during a game of tag. Is anyone in real danger?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

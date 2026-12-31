@@ -1,0 +1,63 @@
+id: convert-result-alternation-001
+name: Converting something <i>to</i> or <i>into</i> a new use
+pattern: convert + object NP + to or into + NP naming the resulting type, also in the passive
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what an existing thing becomes when its use or form changes.
+    details: A hotel can become a school. In the active, the old building is object. In the passive, it can
+      be subject. Compare <i>sent the plans to a school</i>, where a school can receive the plans without anything
+      changing into a school.
+    examples:
+      - form: it was [converted to a museum]
+        note: The building takes on a new use.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIstanbul.txt
+            relation: attests
+            bears-on: attestation
+      - form: home [converted into a museum]
+        note: The museum is what the home became.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToMadeira.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[converted rubles into dollars]'
+        note: An active example from currency exchange. The extent of the parallel with changing a building’s
+          use is open.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/31/ArticleIP_1938.txt
+            relation: attests
+            bears-on: attestation
+      - form: They [converted the mill to a museum].
+        note: Constructed illustration.
+      - form: They [converted the mill into a museum].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: transformation-into-alternation-001
+    relationship: related-to
+    notes: The result after into can name a new type. Whether the verb can also occur intransitively is a different
+      question.
+  - id: goal-complement-001
+    relationship: related-to
+    notes: A physical destination can already exist independently. In the conversion example the result describes
+      the old building in its new use.
+grounds:
+  - source: cobuild-f12-convert
+    locator: V n into n; V n to n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With a building and a new use, switching between to and into can preserve which entity changes
+      and what it becomes.
+    evidence: The two museum descriptions attest both prepositions in passive uses. COBUILD lists convert with
+      both. The active building comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

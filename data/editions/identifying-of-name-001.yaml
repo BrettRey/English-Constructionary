@@ -1,0 +1,39 @@
+id: identifying-of-name-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The city of Guelph
+  summary: The name after <i>of</i> can tell you which city or month someone means.
+  body: >-
+    Guelph is a city. Its mayor is a person. Only in the first example do the words on either side of
+    <i>of</i> pick out the same place.
+  examples:
+    - text: We visited [the city of Guelph].
+      from: constructed
+    - text: We visited [the mayor of Guelph].
+      from: constructed
+teacher:
+  summary: The name after <i>of</i> can tell you which city or month someone means.
+  explain: >-
+    Replace each bracketed expression with <i>Guelph</i>. Ask which sentence keeps its original destination or
+    visitor relationship.
+  examples:
+    - text: We visited [the city of Guelph].
+      from: constructed
+  contrasts:
+    - text: We visited [the mayor of Guelph].
+      from: constructed
+  activity: Compare <i>the month of April</i> and <i>the middle of April</i>. Which is the whole month?
+child:
+  hook: Did we visit more than one place?
+  explain: Guelph and the city of Guelph are two ways to name the same place.
+  examples:
+    - text: We visited [the city of Guelph].
+      from: constructed
+  play: Choose a town and add its name after <i>the town of</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

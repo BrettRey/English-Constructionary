@@ -1,0 +1,45 @@
+id: reason-behind-explanation-001
+name: <i>The reason behind the move</i>
+pattern: Nom[reason or motive + PP[behind + NP denoting an action or decision]]
+type: mixed
+meanings:
+  '1':
+    definition: Names an action or decision whose explanation or motivation is at issue.
+    details: >-
+      The words after <i>behind</i> identify what needs explaining. In <i>the reason behind the move was a new
+      job</i>, the move is the event and the job supplies the explanation. A motive suggests an actor’s
+      purpose more strongly than a reason does.
+    examples:
+      - form: the [reason behind the publication of a book]
+        note: The publication is what calls for explanation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: dubious [motive behind Al Gore's offer]
+        note: The writer questions the motivation for an offer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_67377.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: how-come-explanation-001
+    relationship: related-to
+  - id: content-clause-in-np-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      A speaker can know that a move occurred yet ask <i>What was the reason behind the move?</i> without
+      knowing why it occurred.
+    evidence: >-
+      OANC shows reason and motive with action-denoting NPs. Spatial uses of <i>behind</i> have different
+      interpretations.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

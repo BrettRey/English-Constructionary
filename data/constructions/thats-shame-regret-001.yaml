@@ -1,0 +1,39 @@
+id: thats-shame-regret-001
+name: Regret with <i>That’s a shame</i>
+pattern: <i>That’s a shame</i> as a response to unwelcome news.
+type: mixed
+meanings:
+  '1':
+    definition: Expresses regret or sympathy about what has just been reported.
+    details: The speaker need not think anyone behaved badly. Compare attributing shame to a person, which can
+      describe embarrassment or guilt.
+    examples:
+      - form: yeah exactly well [that's a shame] yeah
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/25/sw2566-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: oh well [that's a shame] so
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2690-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: “The picnic was rained out.” “[That’s a shame.]”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: ill-be-darned-surprise-001
+    relationship: related-to
+    notes: Compare registering surprise with evaluating the news as unfortunate.
+kind:
+  provisional: true
+  projection:
+    target: A response of sympathy can fit when nobody is to blame.
+    evidence: Compare the constructed illustration with <i>The organizer felt ashamed.</i> Compare attributing
+      shame to a person, which can describe embarrassment or guilt.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

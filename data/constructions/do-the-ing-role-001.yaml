@@ -1,0 +1,43 @@
+id: do-the-ing-role-001
+name: Task allocation with <i>do the</i> and an activity noun in <i>-ing</i>
+pattern: VP[do + NP[the + activity nominal in -ing]]
+type: mixed
+meanings:
+  '1':
+    definition: Presents an activity as an identifiable task assigned to or performed by the subject.
+    details: The nominal can name just one share of a joint effort. The definite article helps identify the task
+      in context even when no particular performance has occurred.
+    examples:
+      - form: I was responsible for [doing the cooking]
+        note: The task is a responsibility.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/GillardSylvia.txt
+            relation: attests
+            bears-on: attestation
+      - form: She'll be [doing the talking] today
+        note: A person is singled out to speak.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_834.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’ll [do the cooking] tonight.
+        note: Constructed illustration.
+      - form: I’ll [cook] tonight.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The object names the activity, with a definite task particularly salient here.
+kind:
+  provisional: true
+  projection:
+    target: When a new task is shared out, a nominal such as <i>the sorting</i> should allow identification of the
+      responsible person.
+    evidence: The task is a responsibility. A person is singled out to speak.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

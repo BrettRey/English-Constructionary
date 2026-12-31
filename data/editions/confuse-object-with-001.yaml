@@ -1,0 +1,39 @@
+id: confuse-object-with-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Confuse someone with somebody else
+  summary: Reports a failure to keep two people, things or ideas distinct.
+  body: Which person made the mistake? In the first example Jo did. In the second Jo gave Lee a puzzle that left
+    Lee wondering.
+  examples:
+    - text: Jo [confused Lee with Sam].
+      from: constructed
+    - text: Jo confused Lee with a riddle.
+      from: constructed
+teacher:
+  summary: Reports a failure to keep two people, things or ideas distinct.
+  explain: Compare the role of Lee in each example. Try replacing Sam with a different person and the riddle with
+    a complicated map.
+  examples:
+    - text: Jo [confused Lee with Sam].
+      from: constructed
+  contrasts:
+    - text: Jo confused Lee with a riddle.
+      from: constructed
+  activity: Write two short scenes beginning <i>Jo confused Lee with…</i> and ask partners who was confused in
+    each.
+child:
+  hook: Who got Lee and Sam mixed up?
+  explain: Jo mixed them up. Lee might never know that Jo made a mistake.
+  examples:
+    - text: Jo [confused Lee with Sam].
+      from: constructed
+  play: Give two toy animals similar names. Tell a friend which one you confused with the other.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

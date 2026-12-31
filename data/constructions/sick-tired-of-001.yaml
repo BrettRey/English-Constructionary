@@ -1,0 +1,40 @@
+id: sick-tired-of-001
+name: Running out of patience with <i>tired of</i> or <i>sick of</i>
+pattern: AdjP[<i>tired</i> / <i>sick</i> + PP[<i>of</i> + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Someone has had enough of an experience, activity or recurring presence.
+    details: Waiting can become unwelcome even for someone who has plenty of energy. Compare <i>tired from walking</i>
+      for physical fatigue. With a personal object the source of irritation may be left implicit.
+    examples:
+      - form: Everyone seems [tired of waiting].
+        note: A continuing activity has worn down patience.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/28/ArticleIP_1692.txt
+            relation: attests
+            bears-on: attestation
+      - form: People are just [sick of the Clintons].
+        note: A named family is the target of discontent.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3449.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m tired of walking.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: fond-of-liking-001
+    relationship: related-to
+    notes: The same activity can attract liking or provoke impatience.
+kind:
+  provisional: true
+  projection:
+    target: Test whether a wish for a change fits better than a need for rest or medical care.
+    evidence: A continuing activity has worn down patience. A named family is the target of discontent.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

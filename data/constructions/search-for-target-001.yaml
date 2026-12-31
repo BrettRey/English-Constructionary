@@ -1,0 +1,43 @@
+id: search-for-target-001
+name: A search target with <i>look</i> or <i>search for</i>
+pattern: <i>Look</i> or <i>search</i> + <i>for</i> + NP giving the target.
+type: mixed
+meanings:
+  '1':
+    definition: Names what someone is trying to find.
+    details: A search can fail. Even a successful search may take place somewhere quite different from what the target
+      phrase names. Compare the place in <i>search the shed</i> with the target in <i>search for the shed</i>.
+    examples:
+      - form: he's [looking for his new friend]
+        note: A person is sought.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[searching for the paper with the phone number]'
+        note: A particular document is sought.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [looked for the key] in the shed.
+        note: Constructed illustration.
+      - form: We found the key in the shed.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: discovery-across-001
+    relationship: related-to
+    notes: Coming across a missing object reports a find without requiring a search.
+kind:
+  provisional: true
+  projection:
+    target: A search can fail.
+    evidence: The OANC excerpts illustrate the frame. A person is sought. A particular document is sought. The comparison
+      is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

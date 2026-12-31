@@ -1,0 +1,42 @@
+id: for-life-urgency-001
+name: Survival and urgency with <i>run</i> or <i>fight for one’s life</i>
+pattern: VP[run / fight + for + subject-linked genitive + life]
+type: mixed
+meanings:
+  '1':
+    definition: Presents a person as acting urgently to survive or as if survival were at stake.
+    details: The genitive identifies the actor as the person at risk. A warning can exaggerate the danger for effect.
+      A different genitive can identify someone the actor seeks to save.
+    examples:
+      - form: Mr. Bookstaver [ran for his life]
+        note: The runner is also the person at risk.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Terrorist_Attack.txt
+            relation: attests
+            bears-on: attestation
+      - form: everybody's [fighting for their life]
+        note: The genitive picks up <i>everybody</i>.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/48/sw4879-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: The rabbit [ran for its life].
+        note: Constructed illustration.
+      - form: The rabbit [ran for its dinner].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: for-the-life-of-001
+    relationship: related-to
+    notes: The same noun appears in a separate expression of emphatic inability.
+kind:
+  provisional: true
+  projection:
+    target: A new chase can be described with the life of the runner expressed by a matching genitive.
+    evidence: The runner is also the person at risk. The genitive picks up <i>everybody</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

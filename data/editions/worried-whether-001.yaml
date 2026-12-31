@@ -1,0 +1,35 @@
+id: worried-whether-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which answer are you hoping for?
+  summary: A positive question can hide a fear that the answer is no.
+  body: The first speaker hopes the cat got home. The second could simply be missing a piece of information.
+  examples:
+    - text: I’m worried whether the cat got home.
+      from: entry
+    - text: I’m unsure whether the cat got home.
+      from: constructed
+teacher:
+  summary: A positive question can hide a fear that the answer is no.
+  explain: Hold the question fixed. Ask which adjective supplies the anxiety.
+  examples:
+    - text: I’m worried whether the cat got home.
+      from: entry
+  contrasts:
+    - text: I’m unsure whether the cat got home.
+      from: constructed
+  activity: Supply a reassuring reply and explain which possibility it rules out.
+child:
+  hook: Is the cat home yet?
+  explain: You hope the answer is yes and feel uneasy while you wait.
+  examples:
+    - text: I’m worried whether the cat got home.
+      from: entry
+  play: Give the worried speaker some good news.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

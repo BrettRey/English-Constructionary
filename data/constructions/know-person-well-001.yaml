@@ -1,0 +1,43 @@
+id: know-person-well-001
+name: Personal Familiarity with <i>know someone well</i>
+pattern: VP[know + NP denoting person + degree expression headed by well]
+type: mixed
+meanings:
+  '1':
+    definition: Describes the extent of someone’s personal familiarity with another person.
+    details: In <i>Jo knows Lee well</i>, <i>well</i> describes the degree of familiarity. Knowing a great deal
+      about a public figure can come entirely from reading. This distinction is most useful where acquaintance
+      matters. Other senses of <i>know</i> can describe familiarity with someone’s work or public image.
+    examples:
+      - form: '[knew her roommates well].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4086.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [know her well].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1713.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [knows Lee well].
+        note: Constructed illustration.
+      - form: Jo knows a lot about Lee.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: knowledge-amount-about-001
+    relationship: related-to
+    notes: A biography can supply detailed information about someone the reader has never met.
+kind:
+  provisional: true
+  projection:
+    target: A claim to know a person well invites an inference of acquaintance that a claim to know a lot about
+      them can leave open.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

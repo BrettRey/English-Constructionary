@@ -1,0 +1,40 @@
+id: it-gives-pleasure-to-001
+name: An announcement with <i>it gives me great pleasure to</i>
+pattern: Introductory <i>it</i> + <i>gives</i> + experiencer NP + <i>great pleasure</i> + <i>to</i>-infinitival.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an act or circumstance as a source of pleasure for the person named after the verb.
+    details: In <i>It gives me great pleasure to welcome you</i> the speaker can perform the welcome by saying these
+      words. In <i>It gives me great pleasure to be here</i> the speaker assesses the occasion. Changing <i>me</i>
+      to <i>us</i> lets a spokesperson speak for a group.
+    examples:
+      - form: '[It gives me great pleasure to extend to you this invitation]'
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/714C-L270.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It gives me great pleasure to be here today] as the Chief Guest'
+        grounds:
+          - source: ud-gum
+            locator: GUM_speech_school-2
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: it-pleasure-doing-001
+    relationship: related-to
+    notes: Compare a parting courtesy such as <i>It was a pleasure meeting you</i>. The person experiencing the pleasure
+      need not be named there.
+kind:
+  provisional: true
+  projection:
+    target: A listener can identify whose pleasure is at issue before hearing what occasions it. An infinitival naming
+      a speech act can also perform it.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: it-nonsense-to-001
+name: Rejecting an idea with <i>it is nonsense to</i>
+pattern: Introductory <i>it</i> + finite <i>be</i> + bare <i>nonsense</i> + <i>to</i>-infinitival clause.
+type: mixed
+meanings:
+  '1':
+    definition: Dismisses an action or suggestion as absurd.
+    details: With <i>ask</i>, the objection can be to the assumptions behind the question. With <i>suggest</i>,
+      it can be to the content of a claim. No earlier noun phrase need supply a referent for <i>it</i>.
+    examples:
+      - form: '[It is nonsense to ask an illiterate person if he''s reading a book].'
+        note: The writer challenges the point of asking.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3862.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it is nonsense to suggest he needed a cruise missile strike]'
+        note: The writer dismisses a suggestion. The excerpt ends before a purpose phrase.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1769.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It’s nonsense to suggest that a fence will keep out the rain].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: it-mistake-to-001
+    relationship: related-to
+    notes: Calling a proposal a mistake can allow that it was reasonable. Calling it nonsense is more dismissive.
+kind:
+  provisional: true
+  projection:
+    target: An absurd question can receive this assessment even when no answer has been offered.
+    evidence: The <i>ask</i> example evaluates the question itself. The <i>suggest</i> example targets a proposal.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

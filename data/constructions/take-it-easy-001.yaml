@@ -1,0 +1,42 @@
+id: take-it-easy-001
+name: Advice and farewell with <i>take it easy</i>
+pattern: VP[take it easy], including an independent imperative
+type: mixed
+meanings:
+  '1':
+    definition: Recommends reducing effort or serves as a friendly parting wish.
+    details: A duration can identify how long to rest. At the end of a conversation the formula can accompany another
+      farewell even when there is no reason to advise rest.
+    examples:
+      - form: you just [take it easy for two more weeks]
+        note: A duration makes advice salient.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/31/sw3144-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[take it easy] now good night okay thanks bye'
+        note: The expression joins a series of leave-taking turns.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/20/sw2015-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Take it easy] on the steep climb.'
+        note: Constructed illustration.
+      - form: '[Take it easy]! See you tomorrow.'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: have-good-wish-001
+    relationship: related-to
+    notes: Both use imperative wording for a friendly wish.
+kind:
+  provisional: true
+  projection:
+    target: At the end of a new exchange, expect a reciprocal farewell to be possible without discussion of effort.
+    evidence: A duration makes advice salient. The expression joins a series of leave-taking turns.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

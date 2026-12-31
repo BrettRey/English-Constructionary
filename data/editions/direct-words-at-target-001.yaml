@@ -1,0 +1,39 @@
+id: direct-words-at-target-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Hurl questions at someone
+  summary: Pictures a question, accusation or insult as something thrown at its target.
+  body: The reporters might make the coach feel as if questions are flying from every side. We get a picture of the
+    interview without learning the exact words.
+  examples:
+    - text: Reporters [hurled questions at the coach].
+      from: constructed
+    - text: Reporters asked the coach questions.
+      from: constructed
+teacher:
+  summary: Pictures a question, accusation or insult as something thrown at its target.
+  explain: Ask which version makes the reporters sound more forceful. Compare a thrown ball and a question in the
+    same position.
+  examples:
+    - text: Reporters [hurled questions at the coach].
+      from: constructed
+  contrasts:
+    - text: Reporters asked the coach questions.
+      from: constructed
+  activity: Describe the same interview twice. Let the second report convey how it felt to be on the receiving end
+    of the questions.
+child:
+  hook: Was anything flying through the air?
+  explain: People flung questions at the coach. Nobody needed a ball.
+  examples:
+    - text: Reporters [hurled questions at the coach].
+      from: constructed
+  play: Draw a coach surrounded by speech bubbles. Put a different question in each one.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

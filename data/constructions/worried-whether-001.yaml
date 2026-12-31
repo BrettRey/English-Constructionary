@@ -1,0 +1,47 @@
+id: worried-whether-001
+name: An unsettling open question with <i>worried whether</i>
+pattern: AdjP[<i>worried</i> + finite <i>whether</i> interrogative clause]
+type: mixed
+meanings:
+  '1':
+    definition: The prospect of an unwelcome answer makes an unresolved question a source of anxiety.
+    details: The feared answer can be negative even when the clause is positive. <i>Worried whether she is safe</i>
+      can express fear that she is unsafe. Both tokens occur inside larger utterances and give little basis for a
+      register claim.
+    examples:
+      - form: you're [worried whether he will figure out how the Republicans can occupy the center of American politics]?
+        note: The inner question concerns future success.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/9/Article247_3269.txt
+            relation: attests
+            bears-on: attestation
+      - form: I'm [worried whether you are fine or not]
+        note: The alternative is spelled out in personal correspondence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m worried whether the cat got home.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: uncertainty-adjective-question-001
+    relationship: related-to
+    notes: Uncertainty alone need involve no distress.
+kind:
+  provisional: true
+  projection:
+    target: Test whether both possible answers remain live. Allow for speaker preference for an intervening <i>about</i>.
+    evidence: The inner question concerns future success. The alternative is spelled out in personal correspondence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-afraid
+    locator: ADJ wh / The 'afraid' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

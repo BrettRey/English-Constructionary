@@ -1,0 +1,45 @@
+id: out-on-abandon-001
+name: Abandonment with <i>walk, run</i> or <i>bail out on X</i>
+pattern: <i>Walk/run/bail out on</i> + NP naming someone or something left without expected support.
+type: mixed
+meanings:
+  '1':
+    definition: Presents leaving as abandoning a person or failing to honour a commitment.
+    details: The NP after <i>on</i> can name a person relying on the subject or an obligation left unmet. A physical
+      location after <i>on</i> can instead specify the surface traversed.
+    examples:
+      - form: she [walked out on him],
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/20/Article247_4363.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[bailing out on him]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/52/ArticleIP_45690.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[running out on loans] that they couldn''t pay for'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/24/sw2454-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our singer [walked out on the band].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: take-bullet-for-protect-001
+    relationship: related-to
+    notes: Compare abandoning someone who counted on support with accepting a cost to protect them.
+kind:
+  provisional: true
+  projection:
+    target: Withdrawal can occur by phone, without a literal walk.
+    evidence: Compare the constructed illustration with <i>Our singer walked out on the stage.</i> A physical
+      location after <i>on</i> can instead specify the surface traversed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

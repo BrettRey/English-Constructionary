@@ -1,0 +1,47 @@
+id: more-most-important-transition-001
+name: Ranking the next point with <i>more important</i> or <i>most important</i>
+pattern: Supplementary comparative or superlative AdjP + clause
+type: mixed
+meanings:
+  '1':
+    definition: The speaker ranks the point about to be made against prior or other relevant points.
+    details: Initial <i>more important</i> upgrades the next consideration. <i>Most important</i> gives it top rank.
+      Compare <i>the most important change</i>, where a noun supplies the things to rank.
+    examples:
+      - form: '[More important], we could consult each other and collect candid advice.'
+        note: The writer gives the following advantage extra weight.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20543.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Most important], e-books will get cheaper.'
+        note: A prediction receives top billing.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_27741.txt
+            relation: attests
+            bears-on: attestation
+      - form: Most important, the roof is safe.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: superlative-grade-001
+    relationship: related-to
+    notes: A proposition can be ranked alongside other considerations.
+kind:
+  provisional: true
+  projection:
+    target: Look for an independent following clause and a paraphrase about the importance of the point. The source
+      heading concerns the superlative.
+    evidence: The writer gives the following advantage extra weight. A prediction receives top billing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-ranking
+    locator: 'Superlative adjectives / Function 3: Indicating a break'
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

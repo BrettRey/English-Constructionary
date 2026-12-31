@@ -1,0 +1,38 @@
+id: on-guard-vigilance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What made us alert?
+  summary: A warning can make you watch out for trouble.
+  body: One report gives our state after hearing the warning. The other names the warning as the cause. Both use
+    <i>our</i>.
+  examples:
+    - text: We were [on our guard] after the warning.
+      from: entry
+    - text: The warning [put us on our guard].
+      from: entry
+teacher:
+  summary: Presents someone as alert to a possible threat.
+  explain: One report gives our state after hearing the warning. The other names the warning as the cause. Both
+    use <i>our</i>.
+  examples:
+    - text: We were [on our guard] after the warning.
+      from: entry
+  contrasts:
+    - text: The warning [put us on our guard].
+      from: entry
+  activity: Replace <i>we</i> with <i>the hikers</i>. Retell both versions and change the little word before <i>guard</i>.
+child:
+  hook: What made us alert?
+  explain: We were ready to spot trouble after someone warned us.
+  examples:
+    - text: We were [on our guard] after the warning.
+      from: entry
+  play: Pretend you hear a warning about a bear. Show how you would look around while you’re on your guard.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

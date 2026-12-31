@@ -1,0 +1,37 @@
+id: heres-thing-deal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What do we need to know?
+  summary: Directs attention to what the speaker regards as essential in the explanation that follows.
+  body: The speaker makes you wait a moment for the detail that matters. One key may be a problem if two people
+    arrive at different times.
+  examples:
+    - text: '[Here’s the thing.] We only have one key.'
+      from: entry
+    - text: Here’s the key. Take it.
+      from: constructed
+teacher:
+  summary: Directs attention to what the speaker regards as essential in the explanation that follows.
+  explain: The next sentence can identify an obstacle or explain an arrangement. An actual object handed over
+    or a business offer can support a more literal interpretation.
+  examples:
+    - text: '[Here’s the thing.] We only have one key.'
+      from: entry
+  contrasts:
+    - text: Here’s the key. Take it.
+      from: constructed
+  activity: Replace <i>thing</i> with <i>deal</i> and continue with a proposed arrangement for sharing the key.
+child:
+  hook: What do we need to know?
+  explain: Listen closely. The next words tell you the important bit.
+  examples:
+    - text: '[Here’s the thing.] We only have one key.'
+      from: entry
+  play: Start with <i>Here’s the thing</i> and tell a friend why you need help.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

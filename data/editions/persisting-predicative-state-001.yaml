@@ -1,0 +1,40 @@
+id: persisting-predicative-state-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: The gate stayed open
+  summary: One word can tell you the gate was open to begin with.
+  body: In the first story the gate was already open. In the second something changes. Both stories can end with an
+    open gate.
+  examples:
+    - &id001
+      text: The gate [stayed open].
+      from: constructed
+    - &id002
+      text: The gate swung open.
+      from: constructed
+teacher:
+  summary: One word can tell you the gate was open to begin with.
+  explain: Compare continuing in a state with reaching it. Repeat the comparison with <i>remained open</i>.
+  examples:
+    - text: The gate [stayed open].
+      from: constructed
+  contrasts:
+    - text: The gate swung open.
+      from: constructed
+  activity: Draw a before picture and an after picture for each sentence.
+child:
+  hook: Which gate moved?
+  explain: In the first story the gate was already open. In the second something changes. Both stories can end with
+    an open gate.
+  examples:
+    - *id001
+    - *id002
+  play: Act out both stories with a book. Say whether it stayed open or swung open.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

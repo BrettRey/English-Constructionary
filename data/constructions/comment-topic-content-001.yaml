@@ -1,0 +1,63 @@
+id: comment-topic-content-001
+name: Commenting <i>on</i> a topic or commenting <i>that</i> something is so
+pattern: comment + on + topic NP or comment + declarative content clause
+type: mixed
+meanings:
+  '1':
+    definition: Reports the subject of a remark or gives the point the speaker made.
+    details: A topic can be named without giving a position on it. A clause introduced by <i>that</i> can state
+      an assessment or observation. A direct quotation can present the words of the comment. A topic and quoted
+      words can occur in the same report.
+    examples:
+      - form: '[commented on the deal]'
+        note: The expression identifies the subject of the remarks.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2654.txt
+            relation: attests
+            bears-on: attestation
+      - form: Participants [commented that there are good solid audits being performed]
+        note: The report gives an assessment.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d03419sp.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[commented on the nature of art criticism]'
+        note: The topic comes before a second reporting verb and a quotation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3951.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [commented on the soup].
+        note: Constructed illustration.
+      - form: Jo [commented that the soup was salty].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: inform-topic-content-001
+    relationship: related-to
+    notes: Inform normally names the audience as object. Comment needs no such object here.
+  - id: indirect-report-001
+    relationship: related-to
+    notes: A declarative clause can supply the remark’s content.
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: A topic description need not prevent quotation of the words as well.
+grounds:
+  - source: cobuild-f12-comment
+    locator: V on n; V that; V with quote, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: A report with a topic alone can be consistent with opposing opinions. A that clause can attribute
+      a particular opinion without claiming to quote it.
+    evidence: COBUILD lists the three reporting forms. OANC gives the topic and content variants and a topic
+      followed in the source by a separate speech report.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

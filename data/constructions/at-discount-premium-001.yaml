@@ -1,0 +1,41 @@
+id: at-discount-premium-001
+name: Pricing relative to a benchmark with <i>at a discount</i> or <i>at a premium</i>
+pattern: Transaction expression + <i>at a discount</i> or <i>at a premium</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Places a transaction price below or above an understood reference price.
+    details: The benchmark might be a ticket’s face value or the usual shop price. The difference can be specified,
+      as in <i>at a discount of ten per cent</i>. Space being at a premium can instead signal scarcity.
+    examples:
+      - form: buy additional shares [at a discount].
+        note: The buyer pays less than a benchmark.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3987.txt
+            relation: attests
+            bears-on: attestation
+      - form: offering to buy tickets [at a premium]
+        note: The offer exceeds a reference price.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28017.txt
+            relation: attests
+            bears-on: attestation
+      - form: We sold tickets [at a discount].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: scalar-change-by-measure-001
+    relationship: related-to
+    notes: A change measured with <i>by</i> need not compare a sale with a benchmark.
+kind:
+  provisional: true
+  projection:
+    target: How the benchmark and amount are supplied.
+    evidence: Both expressions accompany buying. The evidence does not require an earlier transaction at the reference
+      price.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

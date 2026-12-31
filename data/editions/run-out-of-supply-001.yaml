@@ -1,0 +1,39 @@
+id: run-out-of-supply-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Ran out of room
+  summary: Did anyone move?
+  body: We might still be sitting at a desk with a full page. In the second sentence <i>the room</i> names the place
+    we left.
+  examples:
+    - text: We [ran out of room] on the page.
+      from: entry
+    - text: We ran out of the room.
+      from: entry
+teacher:
+  summary: Did anyone move?
+  explain: The supply can be fuel, time or space. In the supply reading the subject need not move. A place after <i>out
+    of</i> can instead give the starting point of a run.
+  examples:
+    - text: We [ran out of room] on the page.
+      from: entry
+  contrasts:
+    - text: We ran out of the room.
+      from: entry
+  activity: Ask learners to supply a drawing for each sentence. Discuss how <i>room</i> can mean space for something
+    or one part of a building.
+child:
+  hook: Did anyone move?
+  explain: There was no space left for another word. Nobody had to run anywhere.
+  examples:
+    - text: We [ran out of room] on the page.
+      from: entry
+  play: Fill a page with stars. Say when you run out of room.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

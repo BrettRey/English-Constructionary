@@ -1,0 +1,37 @@
+id: material-nominal-modifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A paper cup
+  summary: A word before an object’s name can tell you what it’s made of.
+  body: >-
+    Imagine a stack of empty cups. Pick one made of paper. If someone designed it for coffee, you could call
+    the very same cup a coffee cup.
+  examples:
+    - text: I picked up a [paper cup].
+      from: constructed
+    - text: I picked up a [coffee cup].
+      from: constructed
+teacher:
+  summary: A word before an object’s name can tell you what it’s made of.
+  explain: Ask what the cup is made of and what it is for. Only one question has an answer in each label.
+  examples:
+    - text: I picked up a [paper cup].
+      from: constructed
+  contrasts:
+    - text: I picked up a [coffee cup].
+      from: constructed
+  activity: Sort classroom objects by material. Then regroup them by use. Make labels for each grouping.
+child:
+  hook: Can an empty cup be a paper cup?
+  explain: Yes. The paper is part of the cup. Filling it with water won’t change that.
+  examples:
+    - text: I picked up a [paper cup].
+      from: constructed
+  play: Find two things made of paper and give each a name starting with <i>paper</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

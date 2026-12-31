@@ -1,0 +1,45 @@
+id: take-chance-risk-001
+name: Accepting risk with <i>take a chance on</i>
+pattern: <i>Take a chance</i>, optionally with <i>on</i> + NP identifying a choice.
+type: mixed
+meanings:
+  '1':
+    definition: Chooses to proceed despite uncertainty about the outcome.
+    details: The object of <i>on</i> can name a person, place or proposal being tried. The speaker can leave the
+      choice implicit. Taking the chance says little about the odds of success.
+    examples:
+      - form: we [took a chance on it] and started following the billboards.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/BorelRaymondHydeII.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[taking a chance on a place]'
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2661-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: i'll [take a chance] if i don't like it i'll go someplace else
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2645-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [took a chance on a new singer].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: stand-chance-prospect-001
+    relationship: related-to
+    notes: Contrast the decision with an assessment of likelihood.
+kind:
+  provisional: true
+  projection:
+    target: The risk taker and the person with a prospect of success can be different participants.
+    evidence: Compare the constructed illustration with <i>The singer stood a chance of winning.</i> Taking the
+      chance says little about the odds of success.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

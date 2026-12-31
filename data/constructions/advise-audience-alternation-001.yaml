@@ -1,0 +1,57 @@
+id: advise-audience-alternation-001
+name: Advising someone <i>on</i> a topic or advising <i>on</i> it
+pattern: advise + optional addressee NP + on + topic
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the subject of advice while allowing the adviser’s audience to be named or left
+      open.
+    details: In <i>Jo advises the club on safety</i>, the club receives advice. In <i>Jo advises on safety</i>,
+      the topic stays fixed and one can leave the client unspecified. Even when the audience goes unnamed,
+      the context can identify it.
+    examples:
+      - form: '[advise the candidate on his wardrobe]'
+        note: The candidate receives the advice.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3917.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[advise on policy]'
+        note: Policy names the field of advice without a separate object for the client.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2292.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [advises the club on safety].
+        note: Constructed illustration.
+      - form: Jo [advises on safety].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: implicit-object-use-001
+    relationship: related-to
+    notes: The audience can be understood from context or left open.
+  - id: warning-addressee-alternation-001
+    relationship: related-to
+    notes: A similar audience choice occurs with warnings against an action.
+  - id: brief-topic-alternation-001
+    relationship: related-to
+    notes: Brief and advise can both take an audience followed by a topic. Their options for leaving the audience
+      unexpressed need separate checks.
+grounds:
+  - source: cobuild-f12-advise
+    locator: V n on n; V on n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Omitting a client NP can preserve the advisory topic. The topic itself need never denote a client.
+    evidence: COBUILD contrasts advising with and without an explicit object. OANC illustrates both options
+      with different topics.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,47 @@
+id: plural-name-singular-agreement-001
+name: Singular agreement with a plural-looking name
+pattern: Subject NP naming one entity with a final plural noun + singular verb
+type: mixed
+meanings:
+  '1':
+    definition: Treats a named organization or country as one entity for agreement.
+    details: >-
+      The common noun in <i>the United Nations</i> has plural form. In a report on the work of the
+      organization, the name can take <i>is</i>. A description such as <i>the nations in the region</i> can
+      instead pick out several countries, each acting separately.
+    examples:
+      - form: '[the United Nations is] better at peacekeeping'
+        note: One organization is being evaluated.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3481.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the United States has] got too many problems'
+        note: The name identifies a country.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/23/sw2335-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: proper-name-001
+    relationship: related-to
+  - id: weak-proper-name-article-001
+    relationship: related-to
+  - id: verb-number-agreement-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      For <i>the United Nations has issued a report</i>, replacing the name by <i>several nations</i> invites
+      <i>have</i>.
+    evidence: >-
+      OANC shows singular agreement with two particular names. Team names, names of events and variety
+      differences require separate evidence.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

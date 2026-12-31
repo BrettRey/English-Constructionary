@@ -1,0 +1,72 @@
+id: emission-source-alternation-001
+name: What pours out and what pours it out
+pattern: Emission + verb + from + source ↔ source + verb + emission (+ path), with verbs such as <i>pour</i> and
+  <i>spout</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Describes a flow by naming what comes out first or by making its source the subject.
+    details: The source in the second frame already has a place in the first, inside a phrase with <i>from</i>.
+      A third participant who causes the flow need never enter the picture. Compare <i>Jo poured water from the
+      jug</i>, where Jo handles the jug and the jug remains the source.
+    examples:
+      - form: water [pouring down from the mountains]
+        note: The water is in motion and the mountains give its source.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryMadeira.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[poured red-hot lava down its slopes]'
+        note: The subject is the volcano. The lava flows and the slopes supply its path.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Bali-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: Flames began [spouting from the mountain’s peak].
+        note: The flames come first and the source follows from.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFWI.txt
+            relation: attests
+            bears-on: attestation
+      - form: Mount Pelée began [belching smoke and cinders]
+        note: Another emission verb presents the mountain as subject and the material as object.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFWI.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Water spouted from the fountain].'
+        note: Constructed illustration.
+      - form: '[The fountain spouted water].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: The from-phrase locates the origin of the flow.
+  - id: content-container-alternation-001
+    relationship: related-to
+    notes: A place can likewise become the subject with swarm. There the other participant appears in a with-phrase.
+  - id: caused-motion-001
+    relationship: related-to
+    notes: A separate person can also cause the flow, as in pouring water from a jug.
+grounds:
+  - source: cobuild-f10-source
+    locator: Chapter 7, pattern combination 8, gush
+    relation: discusses
+    bears-on: projection
+    note: The source illustrates a flow and its outlet with gush. The proposed extension to pour and spout is assessed
+      separately here.
+kind:
+  provisional: true
+  projection:
+    target: An emission and its source exchange prominence without introducing a separate agent.
+    evidence: Water and lava illustrate the two arrangements with pour. The examples with other verbs support individual
+      frames. The matching fountain pair is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

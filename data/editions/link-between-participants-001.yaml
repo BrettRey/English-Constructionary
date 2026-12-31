@@ -1,0 +1,38 @@
+id: link-between-participants-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Create a link between two places
+  summary: Presents a connection as linking the participants named after <i>between</i>.
+  body: The railway links the towns. If you leave out the railway, the phrase <i>a link between the towns</i>
+    still names both ends.
+  examples:
+    - text: The railway [created a link between the towns].
+      from: constructed
+    - text: The council divided the money between the towns.
+      from: constructed
+teacher:
+  summary: Presents a connection as linking the participants named after <i>between</i>.
+  explain: Ask which object can be shared out in portions. Compare the phrases beginning with <i>between</i> and
+    mark the parties they identify.
+  examples:
+    - text: The railway [created a link between the towns].
+      from: constructed
+  contrasts:
+    - text: The council divided the money between the towns.
+      from: constructed
+  activity: Draw two islands and invent something that creates a link between them. State the link without naming
+    its cause.
+child:
+  hook: What does the railway join?
+  explain: The towns are at the ends of the link. The train can go from one to the other.
+  examples:
+    - text: The railway [created a link between the towns].
+      from: constructed
+  play: Draw two towns. Add another link between them besides the railway.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,36 @@
+id: surface-appearance-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Do the twins agree?
+  summary: Distinguishes an initial impression from what closer attention might reveal.
+  body: Both signed the letter. Talk to them separately and you might discover that one had doubts.
+  examples:
+    - text: '[On the surface], the twins agree.'
+      from: entry
+    - text: Beneath the surface, the twins disagree.
+      from: constructed
+teacher:
+  summary: Distinguishes an initial impression from what closer attention might reveal.
+  explain: The initial judgement can be correct. Using the phrase can still prepare a listener for a qualification.
+    A concealed motive or feeling can be said to lie under the surface.
+  examples:
+    - text: '[On the surface], the twins agree.'
+      from: entry
+  contrasts:
+    - text: Beneath the surface, the twins disagree.
+      from: constructed
+  activity: Invent a public gesture and a private reservation. Connect the sentences with <i>but</i>.
+child:
+  hook: Do the twins agree?
+  explain: Both twins smiled. One was hiding a worry.
+  examples:
+    - text: '[On the surface], the twins agree.'
+      from: entry
+  play: Draw a thought bubble for each twin.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

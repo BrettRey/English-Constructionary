@@ -1,0 +1,37 @@
+id: more-most-important-transition-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which point matters most?
+  summary: "The opening words tell us how much weight to give the next point."
+  body: A speaker can move up from a previous point with <i>more important</i> or give the next one first place with
+    <i>most important</i>.
+  examples:
+    - text: Most important, the roof is safe.
+      from: entry
+    - text: More important, the roof is safe.
+      from: constructed
+teacher:
+  summary: "The opening words tell us how much weight to give the next point."
+  explain: Supply a previous remark about fresh paint. Ask how the speaker ranks safety against appearance.
+  examples:
+    - text: Most important, the roof is safe.
+      from: entry
+  contrasts:
+    - text: More important, the roof is safe.
+      from: constructed
+  activity: Add a later point of even greater importance. Which opening fits the sequence better?
+child:
+  hook: What comes first?
+  explain: The speaker puts a safe roof at the top of the list.
+  examples:
+    - text: Most important, the roof is safe.
+      from: entry
+  play: Name something else you like about a house. Put the biggest reason last and introduce it with <i>most important</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

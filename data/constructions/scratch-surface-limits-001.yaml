@@ -1,0 +1,39 @@
+id: scratch-surface-limits-001
+name: Limited coverage with <i>scratch the surface</i>
+pattern: <i>Scratch the surface</i>, often with <i>only</i> and an <i>of</i> phrase naming a topic.
+type: mixed
+meanings:
+  '1':
+    definition: Presents what has been done or discovered as touching only a small part of a larger subject.
+    details: The surface belongs to the subject under investigation. The claim concerns the limited extent of
+      coverage and leaves the value of the work open.
+    examples:
+      - form: that only [scratches the surface of possible educational programming].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2564.txt
+            relation: attests
+            bears-on: attestation
+      - form: only [scratches the surface of this issue]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3851.txt
+            relation: attests
+            bears-on: attestation
+      - form: We’ve barely [scratched the surface of local history].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: surface-appearance-001
+    relationship: related-to
+    notes: Both suggest depth. The verb phrase emphasizes the limits of an investigation.
+kind:
+  provisional: true
+  projection:
+    target: A request to go deeper fits even when the speaker approves of the findings.
+    evidence: Compare the constructed illustration with <i>We’ve scratched the surface of the desk.</i> The claim
+      concerns the limited extent of coverage and leaves the value of the work open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

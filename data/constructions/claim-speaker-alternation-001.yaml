@@ -1,0 +1,63 @@
+id: claim-speaker-alternation-001
+name: Claiming <i>to be</i> something and claiming <i>that</i> something is so
+pattern: claim + subject-controlled to-infinitival or declarative content clause
+type: mixed
+meanings:
+  '1':
+    definition: Reports a claim about the claimant or gives a proposition with its own subject.
+    details: With <i>Jo claims to be the owner</i>, Jo presents Jo as the owner. A clause with <i>that</i>
+      can name an entirely different owner or refer back to Jo. Both reports leave the reader free to doubt
+      the claim.
+    examples:
+      - form: '[claimed to be in charge]'
+        note: The claimant lays claim to authority.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/19/Article247_4254.txt
+            relation: attests
+            bears-on: attestation
+      - form: Barbour [claimed that the transaction was completely legal]
+        note: The subject of the content clause is the transaction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/2/Article247_363.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[claimed that she had done nothing wrong]'
+        note: A finite clause can concern the claimant too.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/29/ArticleIP_1785.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee [claims to own the boat].
+        note: Constructed illustration.
+      - form: Lee [claims that Sam owns the boat].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: The claimant supplies the understood subject in claims to be ready.
+  - id: indirect-report-001
+    relationship: related-to
+    notes: A finite clause can state what the claim amounts to.
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: One can also present the actual words attributed to the claimant.
+grounds:
+  - source: cobuild-f12-claim
+    locator: V that; V to-inf; V with quote, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Changing the claimant in the infinitival pattern changes whose status is at issue. Keeping an independent
+      name after that can hold the person described constant.
+    evidence: COBUILD lists the alternatives. OANC includes self-description and claims about other matters.
+      The substitution of a new claimant is a constructed test.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

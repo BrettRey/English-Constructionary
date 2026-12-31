@@ -1,0 +1,39 @@
+id: on-evaluative-ground-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How safe is that claim?
+  summary: Evaluates the strength of the basis for a claim or course of action.
+  body: A speaker on solid ground has good support for taking a position. The same speaker may be on shaky ground
+    when moving beyond the evidence. The surface underfoot need never change.
+  examples:
+    - text: We’re [on shaky ground] with that estimate.
+      from: constructed
+    - text: We’re on familiar ground with this topic.
+      from: constructed
+      note: Familiarity with a topic does not guarantee evidence for a particular estimate.
+teacher:
+  summary: Evaluates the strength of the basis for a claim or course of action.
+  explain: <i>On</i> + evaluative adjective + <i>ground</i>, describing someone or something in an argument. A
+    phrase with <i>on the basis of</i> can name the evidence directly.
+  examples:
+    - text: We’re [on shaky ground] with that estimate.
+      from: constructed
+  contrasts:
+    - text: We’re on familiar ground with this topic.
+      from: constructed
+      note: Familiarity with a topic does not guarantee evidence for a particular estimate.
+  activity: Supply the estimate with stronger evidence. Change the adjective to match.
+child:
+  hook: Why trust your answer?
+  explain: You have a good reason for it. You counted the toys twice.
+  examples:
+    - text: You’re [on solid ground] with that answer.
+      from: constructed
+  play: Make up a guess that puts you on shaky ground.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

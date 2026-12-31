@@ -1,0 +1,51 @@
+id: from-to-journey-001
+name: Giving both ends of a journey with <i>from X to Y</i>
+pattern: Motion predicate + <i>from</i> + origin NP + <i>to</i> + destination NP.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the departure and destination of the same journey in that order.
+    details: The two locations need not be adjacent. Another phrase can identify an intermediate stop. With a
+      planned trip, the destination can be given before anyone has arrived. The entry leaves the grouping of the
+      two PPs open.
+    examples:
+      - form: my family moved [from London to Buenos Aires].
+        note: The paired names identify two homes in sequence.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Atta flew [from Boston to Las Vegas] via San Francisco
+        note: A third city is on the route.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-7.txt
+            relation: attests
+            bears-on: attestation
+      - form: We travelled [from London to Edinburgh] via York.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: source-complement-001
+    relationship: related-to
+    notes: The point of departure can be specified alone.
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The destination can be specified alone.
+  - id: path-complement-001
+    relationship: related-to
+    notes: The intermediate route can be given separately.
+  - id: matched-bare-endpoints-001
+    relationship: related-to
+    notes: A journey can link two fully specified places without matching two bare common nouns.
+kind:
+  provisional: true
+  projection:
+    target: Exchanging the names changes the direction but can leave an intermediate stop unchanged.
+    evidence: A route phrase occurs alongside the pair. Neither example requires a claim that the pair forms a
+      single constituent.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

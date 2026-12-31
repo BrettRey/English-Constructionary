@@ -1,0 +1,37 @@
+id: project-attitude-onto-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Project your fears onto someone
+  summary: Presents someone as reading their own concerns or views into another person or situation.
+  body: Jo is nervous about the trip. She imagines Lee must be nervous too. Lee could be looking forward to it.
+  examples:
+    - text: Jo [projected her fears onto Lee].
+      from: constructed
+    - text: Lee told Jo about his fears.
+      from: constructed
+teacher:
+  summary: Presents someone as reading their own concerns or views into another person or situation.
+  explain: Track whose fears are named in each example. Ask whether the first sentence supplies evidence from
+    Lee himself.
+  examples:
+    - text: Jo [projected her fears onto Lee].
+      from: constructed
+  contrasts:
+    - text: Lee told Jo about his fears.
+      from: constructed
+  activity: Describe a character who assumes a teammate feels the same way. Give the teammate a line that challenges
+    the assumption.
+child:
+  hook: Is Lee worried too?
+  explain: Jo thinks Lee is worried because she is worried herself. We could ask Lee.
+  examples:
+    - text: Jo [projected her fears onto Lee].
+      from: constructed
+  play: Draw two friends waiting for a trip. Give each a different thought bubble.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

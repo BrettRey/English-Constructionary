@@ -1,0 +1,43 @@
+id: restriction-on-target-001
+name: <i>A ban on parking</i>
+pattern: Nom[ban or restriction + PP[on + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Names the activity or domain to which a prohibition or limit applies.
+    details: >-
+      In <i>a ban on parking near the gate</i>, parking near the gate is prohibited. <i>Restrictions on
+      parking</i> could instead allow parking at selected times. The phrase can name the regulated activity
+      even when the authority is unmentioned.
+    examples:
+      - form: the [ban on smoking in the federal workplace].
+        note: An activity is prohibited in a specified setting.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/2/Article247_372.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[restrictions on exports of encryption technology]'
+        note: The NP identifies the exports subject to limits.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_22102.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: impose-burden-on-001
+    relationship: related-to
+  - id: precaution-against-risk-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>The ban on parking ends today</i>, the parking phrase belongs with <i>ban</i> even though the verb
+      does not impose anything.
+    evidence: OANC shows both restriction nouns with post-head phrases. The independent subject test is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

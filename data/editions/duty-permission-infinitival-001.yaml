@@ -1,0 +1,37 @@
+id: duty-permission-infinitival-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: A duty to help
+  summary: The word before <i>to</i> can make the same action a requirement or a choice.
+  body: >-
+    Read both notices. Which could you follow by doing nothing? Permission lets you help. A duty calls on you
+    to help.
+  examples:
+    - text: We have [a duty to help].
+      from: constructed
+    - text: We have [permission to help].
+      from: constructed
+teacher:
+  summary: The word before <i>to</i> can make the same action a requirement or a choice.
+  explain: Keep the infinitival constant. Ask who would do the helping and whether that person can decline.
+  examples:
+    - text: We have [a duty to help].
+      from: constructed
+  contrasts:
+    - text: We have [permission to help].
+      from: constructed
+  activity: Write instructions for a club with a duty and a right. Underline the action in each.
+child:
+  hook: Must we help?
+  explain: A duty is something you are expected to do. Permission means someone says you may do it.
+  examples:
+    - text: We have [a duty to help].
+      from: constructed
+  play: Make up a duty for the captain of a team. Start with <i>a duty to</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

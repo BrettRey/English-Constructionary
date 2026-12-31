@@ -1,0 +1,36 @@
+id: with-manner-quality-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How did you do it?
+  summary: The phrase tells us about the way someone acted.
+  body: You can carry a cup carefully even when it’s easy to carry. Care and ease tell us different things about
+    the trip.
+  examples:
+    - text: Jo carried the cup [with care].
+      from: constructed
+    - text: Jo carried the cup [with ease].
+      from: constructed
+teacher:
+  summary: The phrase tells us about the way someone acted.
+  explain: Try <i>carefully</i> and <i>easily</i>. Which describes the effort required?
+  examples:
+    - text: Jo carried the cup [with care].
+      from: constructed
+  contrasts:
+    - text: Jo carried the cup [with ease].
+      from: constructed
+  activity: Add <i>great</i> before each noun. Find a way to strengthen the matching adverbs.
+child:
+  hook: Did Jo take care?
+  explain: Jo carried the cup carefully. It might have been full.
+  examples:
+    - text: Jo carried the cup [with care].
+      from: constructed
+  play: Show how to carry a pretend cup filled right to the top.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

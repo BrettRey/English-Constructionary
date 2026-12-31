@@ -1,0 +1,43 @@
+id: call-person-by-name-001
+name: Forms of Address with <i>call X by name</i>
+pattern: VP[call + person NP + by-PP naming a form of address]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the kind of name used to address or refer to someone.
+    details: In <i>Jo called Lee by his first name</i>, the description of the name can stand in for the actual
+      words used. A genitive determiner can refer back to the person named.
+    examples:
+      - form: '[call me by my first name].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_8050.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[call my wife and me by our first names].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_21813.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [called the teacher by her first name].
+        note: Constructed illustration.
+      - form: Jo called the teacher Mia.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: known-as-alias-001
+    relationship: related-to
+    notes: A known-as expression supplies a name. A by-phrase here can specify a naming convention without supplying
+      the name itself.
+kind:
+  provisional: true
+  projection:
+    target: A change from a single addressee to a group can change the form of the genitive while leaving the
+      choice of address constant.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,45 @@
+id: help-object-plain-001
+name: Assistance with <i>help someone do something</i>
+pattern: VP[help + NP denoting participant + bare infinitival clause]
+type: mixed
+meanings:
+  '1':
+    definition: Names someone who gets help with an activity and says what they do or try to do.
+    details: In <i>Jo helped Lee pack</i>, Lee is understood as a participant in packing. Jo might pack too or
+      might help by finding boxes. An outcome can remain open when the activity has no built-in endpoint.
+    examples:
+      - form: That may [help us understand why people keep gambling].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3329.txt
+            relation: attests
+            bears-on: attestation
+      - form: we should [help them find another line of work]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3698.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [helped Lee pack].
+        note: Constructed illustration.
+      - form: Jo packed for Lee.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: help-plain-complement-001
+    relationship: related-to
+    notes: Compare <i>Jo helped pack</i>, which leaves unnamed the person receiving help.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: Compare <i>encouraged Lee to pack</i>. With <i>help</i> the plain verb can follow the participant immediately.
+kind:
+  provisional: true
+  projection:
+    target: The helper can facilitate the activity without doing the same work. A change in the intervening NP
+      changes who is helped.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

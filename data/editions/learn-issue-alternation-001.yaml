@@ -1,0 +1,40 @@
+id: learn-issue-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Could you sail the boat?
+  summary: Learning about sailing might mean finding out its history. Learning how to sail suggests you know what
+    to do.
+  body: You could also say <i>I learned how my aunt sails alone</i>. That gives you an answer about your aunt without
+    promising you could copy her.
+  examples:
+    - text: I [learned about sailing].
+      from: entry
+    - text: I [learned how to sail].
+      from: entry
+teacher:
+  summary: Learning about sailing might mean finding out its history. Learning how to sail suggests you know what
+    to do.
+  explain: Try a finite question with a different subject, as in <i>Jo learned how Lee sailed the boat</i>.
+  examples:
+    - text: I [learned about sailing].
+      from: entry
+  contrasts:
+    - text: I [learned how to sail].
+      from: entry
+  activity: Write three reports after a swimming lesson. Name a topic, describe how a classmate swims and name a skill
+    you acquired.
+child:
+  hook: Ready for the boat?
+  explain: You might know lots of stories about boats and still need a sailing lesson.
+  examples:
+    - text: I [learned about sailing].
+      from: entry
+  play: Name something you know about and something you know how to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

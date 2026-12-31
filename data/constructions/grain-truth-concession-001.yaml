@@ -1,0 +1,39 @@
+id: grain-truth-concession-001
+name: A little truth with <i>a grain/kernel of truth</i>
+pattern: <i>A grain/kernel of truth</i>, often with <i>in</i> or <i>to</i> + claim NP.
+type: mixed
+meanings:
+  '1':
+    definition: Concedes a limited true element in a claim.
+    details: The rest can be disputed or exaggerated. Compare <i>a ring of truth</i>, which concerns how convincing
+      something sounds even when the facts remain unknown.
+    examples:
+      - form: there is [a grain of truth] in it.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4077.txt
+            relation: attests
+            bears-on: attestation
+      - form: Each of these criticisms contains [a kernel of truth].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2300.txt
+            relation: attests
+            bears-on: attestation
+      - form: There’s [a grain of truth] in that story.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: piece-of-item-001
+    relationship: related-to
+    notes: Compare dividing information into units with conceding a small true component.
+kind:
+  provisional: true
+  projection:
+    target: Only the first wording commits the speaker to some true content.
+    evidence: Compare the constructed illustration with <i>That story has a ring of truth.</i> Compare <i>a ring
+      of truth</i>, which concerns how convincing something sounds even when the facts remain unknown.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

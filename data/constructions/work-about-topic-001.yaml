@@ -1,0 +1,40 @@
+id: work-about-topic-001
+name: <i>A book about Jo</i>
+pattern: Nom[noun denoting a text or narrative + PP[about + topic NP]]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a person, event or subject discussed in a work.
+    details: >-
+      A name after <i>about</i> identifies the subject matter. A writer can also name the creator separately
+      in a <i>by</i>-phrase. In <i>a book by Jo about Jo</i>, one person fills both roles.
+    examples:
+      - form: a [book about George Washington Carver].
+        note: The name supplies the subject.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/GregoryAvis.txt
+            relation: attests
+            bears-on: attestation
+      - form: this [story about her brother], Joe.
+        note: The subject is a family member.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/FlonoFannie.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: work-by-creator-001
+    relationship: related-to
+  - id: knowledge-amount-about-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: Exchanging the names in <i>a book by Jo about Lee</i> changes both the credited author and the subject.
+    evidence: OANC gives a book and a story. The combined attribution and topic example is constructed.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: typical-of-person-that-001
+name: Recognizing a trait with <i>typical of Jo that</i>
+pattern: Introductory <i>it</i> + <i>be typical of</i> + NP + finite <i>that</i>-clause.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a particular circumstance as characteristic of someone.
+    details: <i>It was typical of Jo that she brought a spare</i> invites us to see the spare as evidence of what
+      Jo is like. <i>It was kind of Jo to bring a spare</i> praises the action without presenting it as a habit. The
+      first description can express affection or irritation.
+    examples:
+      - form: '[It was typical of Alistair that he wasted nothing]'
+        grounds:
+          - source: guardian-skinner
+            locator: Retrospective on Skinner’s work
+            relation: attests
+            bears-on: attestation
+      - form: '[It was typical of Sebastian that he should die at the peak of his success].'
+        grounds:
+          - source: guardian-horsley
+            locator: Comment on the timing of Horsley’s death
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: evaluation-of-person-001
+    relationship: related-to
+    notes: The finite clause has an overt subject. Compare the understood subject in <i>kind of Jo to help</i>.
+kind:
+  provisional: true
+  projection:
+    target: A single reported incident can be presented as revealing a trait without saying how many times that very
+      thing has happened.
+    evidence: The two excerpts establish the attested wording. The proposed contrast in the constructed illustrations
+      needs testing across speakers and contexts.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

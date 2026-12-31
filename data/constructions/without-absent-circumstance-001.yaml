@@ -1,0 +1,53 @@
+id: without-absent-circumstance-001
+name: An absent circumstance with <i>without warning</i> or <i>without a hitch</i>
+pattern: Adjunct <i>without</i> + NP naming a circumstance that might accompany or precede the event.
+type: mixed
+meanings:
+  '1':
+    definition: Presents an event as taking place in the absence of something relevant to it.
+    details: The missing circumstance might have helped, hindered or prepared someone for the event. The NP can
+      have a determiner, as in <i>without a hitch</i>, or occur bare, as in <i>without permission</i>. The focus
+      here is on circumstances of an event.
+    examples:
+      - form: the event went off [without a hitch].
+        note: No difficulty arose.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31024.txt
+            relation: attests
+            bears-on: attestation
+      - form: They have entered my home wherever I have lived [without permission].
+        note: The speaker denies authorization for entry.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20817.txt
+            relation: attests
+            bears-on: attestation
+      - form: names often had to be chosen [without delay].
+        note: The requirement excludes waiting.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: The race began [without warning].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: without-gerund-adjunct-001
+    relationship: related-to
+    notes: Compare <i>without asking</i>, where the complement describes an action in a clause.
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: A phrase with <i>with</i> can specify a tool that was used.
+kind:
+  provisional: true
+  projection:
+    target: The same event can be described as happening without a hitch and without permission. The first description
+      can be welcome and the second unwelcome.
+    evidence: The examples exclude both possible difficulties and possible authorization. The evaluation varies
+      with what is missing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

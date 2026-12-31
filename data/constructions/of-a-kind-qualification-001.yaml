@@ -1,0 +1,42 @@
+id: of-a-kind-qualification-001
+name: Qualifying a label with <i>of a kind</i>
+pattern: Noun or NP + supplementary or integrated <i>of a kind</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Accepts a label with reservations about how well it fits.
+    details: A meal of a kind might consist of crackers and an apple. The speaker allows the name while suggesting
+      something falls short of expectations. In <i>a kind of meal</i>, the speaker starts by classifying a variety
+      of meal.
+    examples:
+      - form: Online polls are actually elections, [of a kind].
+        note: The afterthought qualifies the comparison.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_68660.txt
+            relation: attests
+            bears-on: attestation
+      - form: attributable to conspiracies [of a kind].
+        note: The qualification is adjacent to the noun.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2297.txt
+            relation: attests
+            bears-on: attestation
+      - form: We had lunch [of a kind].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-a-way-qualification-001
+    relationship: related-to
+    notes: <i>In a way</i> can limit a claim about a whole situation.
+kind:
+  provisional: true
+  projection:
+    target: How much qualification comes from the phrase itself.
+    evidence: The detachable reading is clearest after a pause. A following relative clause may instead identify
+      a subtype.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

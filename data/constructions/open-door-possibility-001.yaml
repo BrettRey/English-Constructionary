@@ -1,0 +1,39 @@
+id: open-door-possibility-001
+name: Creating possibilities with <i>open the door to</i>
+pattern: Enabling event or agent + <i>open the door to</i> + NP naming an outcome.
+type: mixed
+meanings:
+  '1':
+    definition: Makes a new development possible or easier.
+    details: The outcome may be welcome or feared. The expression leaves open whether anyone takes advantage of
+      the opportunity. Compare admitting a visitor at an actual door.
+    examples:
+      - form: Today's concessions [open the door to myriad partnerships]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4002.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[opening the door to theft and misuse].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_472.txt
+            relation: attests
+            bears-on: attestation
+      - form: The vote [opened the door to a merger].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: The outcome resembles a destination, though reaching it remains optional.
+kind:
+  provisional: true
+  projection:
+    target: A merger that later falls through fits the enabling claim.
+    evidence: Compare the constructed illustration with <i>The vote completed the merger.</i> Compare admitting
+      a visitor at an actual door.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: end-day-flat-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What ended up flat?
+  summary: The word just before <i>flat</i> can be a stretch of time.
+  body: The index finished close to the level used for comparison. It could have gone up and down along the way. What
+    would you expect the paper to look like after Jo pressed it?
+  examples:
+    - text: The index [ended the day flat].
+      from: constructed
+    - text: Jo pressed the paper flat.
+      from: constructed
+teacher:
+  summary: The word just before <i>flat</i> can be a stretch of time.
+  explain: Ask what <i>flat</i> describes. Which sentence gives a time period? In which one might you draw a picture
+    of a flat object?
+  examples:
+    - text: The index [ended the day flat].
+      from: constructed
+  contrasts:
+    - text: Jo pressed the paper flat.
+      from: constructed
+  activity: Draw two different lines on a chart that both finish where they began.
+child:
+  hook: Can a bumpy line finish flat?
+  explain: Imagine a number on a chart. That’s our index. Yesterday it was five. Today it went up to eight and back
+    to five. It ended flat even though the line has a bump.
+  examples:
+    - text: The index [ended the day flat].
+      from: constructed
+  play: Start a line at five, take it up to eight and back to five. Compare a line that stays at five.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

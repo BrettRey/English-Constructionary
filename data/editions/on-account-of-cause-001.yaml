@@ -1,0 +1,39 @@
+id: on-account-of-cause-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why leave early?
+  summary: Connects an outcome or decision with its cause or reason.
+  body: The reason can be a condition, an event or a person’s circumstances. In <i>We left early on account of
+    Lee</i>, the listener may need to know that Lee had a train to catch.
+  examples:
+    - text: We left early [on account of the storm].
+      from: constructed
+    - text: We spoke on behalf of the whole team.
+      from: constructed
+      note: The team is represented in the second account. A reason for speaking is still open.
+teacher:
+  summary: Connects an outcome or decision with its cause or reason.
+  explain: <i>On account of</i> + NP identifying the circumstance offered as an explanation. A clause with <i>because</i>
+    can spell out what happened.
+  examples:
+    - text: We left early [on account of the storm].
+      from: constructed
+  contrasts:
+    - text: We spoke on behalf of the whole team.
+      from: constructed
+      note: The team is represented in the second account. A reason for speaking is still open.
+  activity: Substitute a person for the storm. Supply a plausible story about why that person mattered.
+child:
+  hook: What kept us indoors?
+  explain: The last words tell you why we stayed in.
+  examples:
+    - text: We stayed inside [on account of the snow].
+      from: constructed
+  play: Change the weather and give a different reason.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

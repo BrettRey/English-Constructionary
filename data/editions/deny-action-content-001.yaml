@@ -1,0 +1,37 @@
+id: deny-action-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who was accused?
+  summary: Kim speaks in both reports. The person accused of signing the letter changes.
+  body: The first report concerns Kim’s own signature. In the second Kim speaks up about Lee. Neither tells
+    us who actually signed.
+  examples:
+    - text: Kim [denied signing the letter].
+      from: entry
+    - text: Kim [denied that Lee signed the letter].
+      from: entry
+teacher:
+  summary: Kim speaks in both reports. The person accused of signing the letter changes.
+  explain: Track the speaker and alleged signer separately. Add <i>Kim denied that she had signed</i> with Kim
+    as the intended antecedent.
+  examples:
+    - text: Kim [denied signing the letter].
+      from: entry
+  contrasts:
+    - text: Kim [denied that Lee signed the letter].
+      from: entry
+  activity: Change only the signer and ask which report needs an explicit subject.
+child:
+  hook: A mystery letter
+  explain: Kim said it wasn’t Kim who signed. We still have a mystery.
+  examples:
+    - text: Kim [denied signing the letter].
+      from: entry
+  play: Have Kim say that Lee didn’t sign it either.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

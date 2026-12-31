@@ -1,0 +1,54 @@
+id: existential-advantage-to-001
+name: Weighing an option with <i>there are advantages to doing X</i>
+pattern: Existential <i>there</i> + <i>be</i> + NP naming advantages, disadvantages or risks + preposition <i>to</i>
+  + gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Introduces considerations for or against an option or situation.
+    details: The clause identifies the option being assessed. An advantage can be counted and listed. Both favourable
+      and unfavourable considerations can be assigned to the very same option. The entry leaves the PP’s precise
+      attachment open.
+    examples:
+      - form: '[There are two evolutionary advantages to looking average].'
+        note: A numeral announces how many benefits to expect.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3076.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There are also risks to going it alone].'
+        note: A risk weighs against the option.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Do-it-yourself_divorce.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There are both disadvantages and advantages to having a single government provider under these
+          conditions].'
+        note: Opposing considerations share the final phrase.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Post_Rate_Comm/Mitchell_RMVancouver.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[There are two advantages to eating outside].'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: existential-value-in-001
+    relationship: related-to
+    notes: An overall judgment of worth need not enumerate separate benefits.
+  - id: existential-quality-to-about-001
+    relationship: related-to
+    notes: An activity after <i>to</i> supplies the option to evaluate.
+kind:
+  provisional: true
+  projection:
+    target: An explicit number can lead a reader to expect that many independent reasons.
+    evidence: The example with <i>two</i> counts benefits. The coordinated example keeps the option constant across
+      opposed evaluations.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

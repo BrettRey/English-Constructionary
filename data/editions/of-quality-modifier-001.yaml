@@ -1,0 +1,37 @@
+id: of-quality-modifier-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What sort of person?
+  summary: A quality after <i>of</i> can describe the person you just named.
+  body: The two versions give the pilot the same quality. One uses a noun that can take <i>great</i>. The other uses
+    the adjective <i>courageous</i>.
+  examples:
+    - text: We met a pilot [of great courage].
+      from: constructed
+    - text: We met a [very courageous] pilot.
+      from: constructed
+teacher:
+  summary: A quality after <i>of</i> can describe the person you just named.
+  explain: Trace the difference between the noun <i>courage</i> and the adjective <i>courageous</i>.
+  examples:
+    - text: We met a pilot [of great courage].
+      from: constructed
+  contrasts:
+    - text: We met a [very courageous] pilot.
+      from: constructed
+  activity: Try the same two forms with <i>beauty</i> and <i>beautiful</i> in a description of a lake.
+child:
+  hook: What was the pilot like?
+  explain: The pilot was very brave.
+  examples:
+    - text: We met a pilot [of great courage].
+      from: constructed
+  play: Say it again with the word <i>brave</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

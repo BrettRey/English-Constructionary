@@ -1,0 +1,38 @@
+id: perception-past-participle-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Hear a song sung
+  summary: Reports noticing something being done to or said about someone or something.
+  body: One report tells us what music Jo heard. The other tells us who performed. Listen to how the ending of
+    the sentence changes.
+  examples:
+    - text: Jo [heard the song sung].
+      from: constructed
+    - text: Jo heard the choir sing.
+      from: constructed
+teacher:
+  summary: Reports noticing something being done to or said about someone or something.
+  explain: Compare <i>sung</i> with <i>sing</i>. In the first example the singer remains open. The second leaves
+    the choice of music open.
+  examples:
+    - text: Jo [heard the song sung].
+      from: constructed
+  contrasts:
+    - text: Jo heard the choir sing.
+      from: constructed
+  activity: Supply a singer and a song. Have partners describe the concert twice, each time leaving out different
+    information.
+child:
+  hook: Who sang the song?
+  explain: Jo heard it. The singer could be a friend or a whole choir.
+  examples:
+    - text: Jo [heard the song sung].
+      from: constructed
+  play: Pick an instrument. Tell a friend about hearing it played without naming the musician.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

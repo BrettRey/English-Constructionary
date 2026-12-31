@@ -1,0 +1,43 @@
+id: dispute-over-issue-001
+name: An issue with <i>argue</i> or <i>disagree over</i>
+pattern: <i>Argue</i> or <i>disagree</i> + <i>over</i> + NP naming the issue.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what divides the participants in a dispute.
+    details: An issue can be named without identifying either side’s position. A separate phrase with <i>with</i>
+      can identify the other party. A duration after <i>over</i> may instead indicate the time span.
+    examples:
+      - form: '[argued over strategy for 2001].'
+        note: Strategy is the issue.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-7.txt
+            relation: attests
+            bears-on: attestation
+      - form: we would probably [disagree over the specifics] as to how one does it.
+        note: The disagreement concerns details.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3697.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [argued over the price].
+        note: Constructed illustration.
+      - form: We argued with the seller.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: verb-as-to-question-001
+    relationship: related-to
+    notes: A question after <i>as to</i> can spell out a disputed issue left implicit by a noun such as <i>strategy</i>.
+kind:
+  provisional: true
+  projection:
+    target: An issue can be named without identifying either side’s position.
+    evidence: The OANC excerpts illustrate the frame. Strategy is the issue. The disagreement concerns details. The
+      comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

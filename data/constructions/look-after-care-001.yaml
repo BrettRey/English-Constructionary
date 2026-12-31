@@ -1,0 +1,44 @@
+id: look-after-care-001
+name: Care with <i>look after</i>
+pattern: <i>Look after</i> + NP identifying someone or something in one’s care.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as responsible for another’s welfare or for protecting an interest.
+    details: A person may look after a neighbour by shopping for them. Simply directing one’s eyes at the neighbour
+      does not entail care. A reflexive can make the carer and the person cared for identical.
+    examples:
+      - form: children who were expected to [look after themselves]
+        note: The children have responsibility for their own welfare.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1886.txt
+            relation: attests
+            bears-on: attestation
+      - form: they may be [looking after their own interests]
+        note: What gets protected can be abstract.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4056.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [looked after the rabbit].
+        note: Constructed illustration.
+      - form: I looked at the rabbit.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: gaze-at-target-001
+    relationship: related-to
+    notes: Looking at something directs visual attention to it. Looking after it can involve feeding or repairing
+      it.
+kind:
+  provisional: true
+  projection:
+    target: A person may look after a neighbour by shopping for them.
+    evidence: The OANC excerpts illustrate the frame. The children have responsibility for their own welfare. What
+      gets protected can be abstract. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

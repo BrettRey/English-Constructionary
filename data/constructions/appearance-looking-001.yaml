@@ -1,0 +1,45 @@
+id: appearance-looking-001
+name: Judging by appearance with <i>tired-looking</i>
+pattern: Adj[adjective + -looking]
+type: morphological
+meanings:
+  '1':
+    definition: Attributes an appearance while leaving open how well it reflects reality.
+    details: A tired-looking runner looks tired. We could learn later that the runner felt fine. Compare <i>forward-looking</i>
+      in the sense of planning for the future. There the first part gives a direction.
+    examples:
+      - form: '[rough-looking] youths'
+        note: The description rests on an impression.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[mysterious-looking] items'
+        note: The objects look puzzling to an observer.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToFWI.txt
+            relation: attests
+            bears-on: attestation
+      - form: A [tired-looking] runner waved.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: gerund-participle-compound-adjective-001
+    relationship: related-to
+    notes: Here an adjective supplies a description associated with <i>look</i>. In <i>thought-provoking</i> a noun
+      supplies what gets provoked.
+  - id: adjective-001
+    relationship: related-to
+    notes: The resulting expression can describe a referent as a modifier in a nominal.
+kind:
+  provisional: true
+  projection:
+    target: The description can survive an explicit denial that the apparent property actually holds.
+    evidence: Both extracts support a paraphrase with <i>look</i> plus a predicative adjective. The denial is a constructed
+      test.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

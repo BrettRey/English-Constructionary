@@ -1,0 +1,40 @@
+id: warn-action-quotation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What should Jo do?
+  summary: A warning can tell people what to do or leave them to work it out.
+  body: Thin ice sounds dangerous. Hearing Sam’s words, you might decide to stay on the bank. In the other
+    version the reporter tells you exactly what Sam wanted Jo to do.
+  examples:
+    - text: Sam [warned Jo to stay off the ice].
+      from: entry
+    - text: Sam [warned, “The ice is thin.”]
+      from: entry
+teacher:
+  summary: Presents a warning by naming the action recommended to someone or by giving the words used.
+  explain: Ask which report gives precise advice. Suggest different precautions prompted by the same quotation.
+    Discuss what extra information a reporter adds by choosing one.
+  examples:
+    - text: Sam [warned Jo to stay off the ice].
+      from: entry
+  contrasts:
+    - text: Sam [warned, “The ice is thin.”]
+      from: entry
+  activity: Choose a warning sign. Read its words aloud, then report what it warns visitors to do. Check whether
+    everyone infers the same action.
+child:
+  hook: Can Jo skate here?
+  explain: Sam tells Jo to stay off the ice. Saying that the ice is thin can warn someone too.
+  examples:
+    - text: Sam [warned Jo to stay off the ice].
+      from: entry
+    - text: Sam [warned, “The ice is thin.”]
+      from: entry
+  play: Give a warning about a slippery floor. Then say what you want people to do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

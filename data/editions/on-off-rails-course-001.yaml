@@ -1,0 +1,36 @@
+id: on-off-rails-course-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can they keep talking?
+  summary: Describes departure from an expected course or a return to orderly progress.
+  body: The meeting started well. Then people began shouting. A break might help everyone get back to the subject.
+  examples:
+    - text: The talks [went off the rails].
+      from: entry
+    - text: A mediator got the talks back on the rails.
+      from: constructed
+teacher:
+  summary: Describes departure from an expected course or a return to orderly progress.
+  explain: A film can lose coherence and an economy can run into serious trouble. The version with <i>back</i>
+    presents restoration as possible. A train can leave its actual track.
+  examples:
+    - text: The talks [went off the rails].
+      from: entry
+  contrasts:
+    - text: A mediator got the talks back on the rails.
+      from: constructed
+  activity: Describe a meeting in three stages. Give a different participant credit for restoring order.
+child:
+  hook: Can they keep talking?
+  explain: The meeting went wrong. Someone helped everyone get back to the plan.
+  examples:
+    - text: The talks [went off the rails].
+      from: entry
+  play: Pretend to help a noisy meeting get going again.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

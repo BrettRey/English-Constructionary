@@ -1,0 +1,46 @@
+id: angry-with-target-001
+name: Who the anger is directed at in <i>angry with</i>
+pattern: AdjP[<i>angry</i> + PP[<i>with</i> + personal NP]]
+type: mixed
+meanings:
+  '1':
+    definition: The person named after <i>with</i> is the target of someone’s anger.
+    details: The reason for the anger can be supplied separately with <i>about</i>. A target may be blamed unfairly.
+      Compare <i>with</i> for company in <i>walked home with Lee</i>.
+    examples:
+      - form: We are beginning to get [angry with Arthur].
+        note: A name identifies the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was not [angry with him personally].
+        note: The denial singles out an individual.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2058.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m angry with Lee.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: attitude-toward-001
+    relationship: related-to
+    notes: Compare the target of a broader stance or disposition.
+kind:
+  provisional: true
+  projection:
+    target: Test whether the target can be absent and whether a separate reason can be added.
+    evidence: A name identifies the target. The denial singles out an individual.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-anger
+    locator: ADJ with n / The 'angry' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

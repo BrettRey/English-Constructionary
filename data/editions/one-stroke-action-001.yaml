@@ -1,0 +1,40 @@
+id: one-stroke-action-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How many moves did it take?
+  summary: Presents a result or several results as coming about through a single move.
+  body: One decision can settle several disputes. The expression counts decisive moves even if preparing for the
+    move took years. A literal brushstroke can also be counted, without any suggestion of a decisive change.
+  examples:
+    - text: '[In one stroke], the vote settled both questions.'
+      from: constructed
+    - text: We discussed both questions in one sitting.
+      from: constructed
+      note: A meeting can contain several votes. The first account attributes both results to one vote.
+teacher:
+  summary: Presents a result or several results as coming about through a single move.
+  explain: <i>In</i> or <i>at</i> + <i>one stroke</i> with a consequential action or change. A single session
+    can contain a long sequence of separate moves.
+  examples:
+    - text: '[In one stroke], the vote settled both questions.'
+      from: constructed
+  contrasts:
+    - text: We discussed both questions in one sitting.
+      from: constructed
+      note: A meeting can contain several votes. The first account attributes both results to one vote.
+  activity: Invent one change to a school timetable that solves two problems. Explain how much preparation it
+    required.
+child:
+  hook: Two prizes for one move?
+  explain: A single move did two big things.
+  examples:
+    - text: '[In one stroke], I won the game and broke the record.'
+      from: constructed
+  play: Think of a choice that helps two people at once.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

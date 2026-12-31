@@ -6,7 +6,6 @@ const index = require(path.resolve(process.argv[2], 'search.json'));
 const cases = [
   ['V n by n', 'grasp-person-by-body-part'],
   ['N as to wh', 'noun-as-to-question'],
-  ['ADJ at n', 'good-at-skill'],
   ['subject auxiliary inversion', 'subject-auxiliary-inversion'],
   ['The gate needs painted', 'need-past-participle'],
   ['see you later', 'see-you-farewell'],
@@ -42,6 +41,10 @@ const cases = [
 ];
 for (const edition of ['curious', 'teacher', 'linguist', 'child']) {
   const rows = prepare(index, edition);
+  for (const gap of ['*', '...', '…']) {
+    const hits = find(rows, 'an ' + gap + ' and a half');
+    assert.ok(hits.some(hit => hit.r.id === 'mixed-measure-half-001' && /an hour and a half/i.test(hit.example)));
+  }
   // Distinct senses can have identical reader titles.
   for (const { r } of rows) {
     const title = r.t[edition] || r.name;
@@ -53,6 +56,9 @@ for (const edition of ['curious', 'teacher', 'linguist', 'child']) {
     continue;
   }
   assert.equal(find(rows, 'COBUILD').length, index.filter(r => r.cobuild?.length).length);
+  const atPatterns = find(rows, 'ADJ at n').map(hit => hit.r.id);
+  assert.ok(atPatterns.includes('good-at-skill-001'));
+  assert.ok(atPatterns.includes('comparative-at-value-001'));
   const infinitivals = find(rows, 'ADJ to-inf').map(hit => hit.r.id);
   assert.deepEqual(infinitivals.slice(0, 2).sort(),
     ['emotion-adjective-infinitival-001', 'response-quick-to-001']);
@@ -68,6 +74,11 @@ for (const edition of ['curious', 'teacher', 'linguist', 'child']) {
   assert.ok(find(rows, 'a').length);
   assert.equal(find(rows, '!!!').length, 0);
   assert.equal(find(rows, 'lone').some(hit => hit.r.id === 'let-alone-001'), false);
+}
+const sample = prepare([{ id: 'test', name: 'sample', x: 'a tall tree | a very tall green tree | beside the house' }], 'curious');
+assert.equal(find(sample, 'a … tall … tree').length, 1);
+for (const q of ['tree … house', 'green … tree', 'tall … tall', 'all … tree', 'tree … tall']) {
+  assert.equal(find(sample, q).length, 0, q);
 }
 const child = prepare(index, 'child');
 assert.equal(child.length, index.filter(row => row.u.child).length);

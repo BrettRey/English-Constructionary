@@ -1,0 +1,54 @@
+id: square-area-side-length-001
+name: Area and side length in <i>square feet</i> and <i>feet square</i>
+pattern: Cardinal + square + length unit for area, or length measure + square for the sides of a square
+type: mixed
+meanings:
+  '1':
+    definition: Distinguishes area in square units from the length of each side of a square.
+    details: >-
+      An area of <i>four square feet</i> could be a strip a foot wide and four feet long. A board <i>four feet
+      square</i> measures four feet on each side, giving sixteen square feet. The second pattern specifies
+      shape as well as size.
+    examples:
+      - form: a whopping [144 square feet]
+        note: The unit measures area.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_42.txt
+            relation: attests
+            bears-on: attestation
+      - form: a little barn, [twenty-six feet square]
+        note: The length before <i>square</i> gives the side measure.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Rybczynski/ch1.txt
+            relation: attests
+            bears-on: attestation
+      - form: it is [5 3/16 inches square]
+        note: The same side-length order with inches.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: measure-adjective-001
+    relationship: related-to
+  - id: dimension-by-001
+    relationship: related-to
+  - id: in-dimension-measure-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      A square two feet on each side is <i>two feet square</i> and covers <i>four square feet</i>. Moving
+      <i>square</i> without changing the numeral generally changes the measure.
+    evidence: >-
+      OANC supports both orders. The tile calculations illustrate their interpretations with constructed
+      dimensions.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

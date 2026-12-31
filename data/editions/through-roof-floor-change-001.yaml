@@ -1,0 +1,39 @@
+id: through-roof-floor-change-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How high is the roof?
+  summary: Portrays a rise or fall as breaking through an expected limit.
+  body: The roof marks a high extreme and the floor a low one. In <i>Shortages drove prices through the roof</i>,
+    prices change and shortages explain why. No particular percentage is implied.
+  examples:
+    - text: Rents went [through the roof].
+      from: constructed
+    - text: Rain came through the roof.
+      from: constructed
+      note: Rents have a level. Rain can pass through a physical opening.
+teacher:
+  summary: Portrays a rise or fall as breaking through an expected limit.
+  explain: Scalar subject + change verb + <i>through the roof</i> or <i>through the floor</i>, also with a cause
+    and a changing object. A rise can be reported without presenting it as extreme.
+  examples:
+    - text: Rents went [through the roof].
+      from: constructed
+  contrasts:
+    - text: Rain came through the roof.
+      from: constructed
+      note: Rents have a level. Rain can pass through a physical opening.
+  activity: Replace rents with demand and describe a crash using the opposite boundary.
+child:
+  hook: Did we damage the house?
+  explain: Our score went up by a huge amount.
+  examples:
+    - text: Our score shot [through the roof].
+      from: constructed
+  play: Tell a story about a price that went the other way.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

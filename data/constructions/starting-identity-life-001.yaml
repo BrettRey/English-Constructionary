@@ -1,0 +1,67 @@
+id: starting-identity-life-001
+name: Initial roles with <i>begin as</i> and <i>begin life as</i>
+pattern: <i>Begin</i> or <i>start</i> + optional bare <i>life</i> + <i>as</i> + NP giving an initial identity.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies an early role or form of the subject, often in an account of later change.
+    details: Even with <i>life</i> present, the role belongs to the subject. A building or a technical project
+      can have a life in this sense. The description invites a contrast with a later stage without specifying
+      what that stage is.
+    examples:
+      - form: the Internet [began life as a federal defense project].
+        note: The initial classification applies to the Internet.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2962.txt
+            relation: attests
+            bears-on: attestation
+      - form: The Chrysler Building [started life as a speculative office building].
+        note: The subject is a building.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Rybczynski/ch2.txt
+            relation: attests
+            bears-on: attestation
+      - form: all technological breakthroughs [begin as gimmicks].
+        note: The initial description follows the verb directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/54/ArticleIP_64618.txt
+            relation: attests
+            bears-on: attestation
+      - form: The Bushes [started as a noblesse oblige dynasty].
+        note: The initial role is predicated of a family.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_31470.txt
+            relation: attests
+            bears-on: attestation
+      - form: The library [began life as a church].
+        note: Constructed illustration.
+      - form: The library [began as a church].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: In regarding the building as a landmark, the classification applies to the object.
+  - id: change-into-result-001
+    relationship: related-to
+    notes: The into phrase instead gives the resulting form.
+grounds:
+  - source: cobuild-f11-3081
+    locator: Opening examples with begin and begin life
+    relation: discusses
+    bears-on: projection
+    note: Shows both ways to report the initial form.
+kind:
+  provisional: true
+  projection:
+    target: Adding bare life should preserve the identity of the entity classified by the as phrase.
+    evidence: The OANC examples span both verbs and inanimate subjects. The effect of life on expectations of
+      later change needs testing.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

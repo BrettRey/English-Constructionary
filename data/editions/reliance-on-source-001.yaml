@@ -1,0 +1,38 @@
+id: reliance-on-source-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Relied on Pat for directions
+  summary: Can you rely on someone and still get lost?
+  body: Pat was the person I counted on. Pat’s directions could have been wrong.
+  examples:
+    - text: I [relied on Pat for directions].
+      from: entry
+    - text: Pat gave me the wrong directions.
+      from: entry
+teacher:
+  summary: Can you rely on someone and still get lost?
+  explain: The source can be unreliable. An optional phrase with <i>for</i> can separate the resource needed from
+    the person or thing expected to supply it.
+  examples:
+    - text: I [relied on Pat for directions].
+      from: entry
+  contrasts:
+    - text: Pat gave me the wrong directions.
+      from: entry
+  activity: Have learners ask <i>Who did you rely on?</i> and <i>What did you rely on Pat for?</i> Match each answer
+    to a different phrase.
+child:
+  hook: Can you rely on someone and still get lost?
+  explain: I counted on Pat to show me the way. Pat might have mixed up left and right.
+  examples:
+    - text: I [relied on Pat for directions].
+      from: entry
+  play: Name someone you rely on and say what they help you do.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

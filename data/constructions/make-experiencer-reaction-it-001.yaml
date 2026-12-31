@@ -1,0 +1,56 @@
+id: make-experiencer-reaction-it-001
+name: A reaction with <i>it makes me happy that…</i> or <i>it made me proud to…</i>
+pattern: Dummy it + make + object NP + predicative AdjP of emotion + that-clause or to-infinitival
+type: mixed
+meanings:
+  '1':
+    definition: Reports someone’s emotional reaction and then identifies what prompts it.
+    details: The adjective describes the person in object position. The following clause supplies the trigger. With
+      <i>that</i>, someone else can be the subject of that clause. In <i>It made Jo proud to win</i>, Jo is naturally
+      understood to be the winner.
+    examples:
+      - form: '[It makes me happy that you feel comfortable calling me Massa Honey]'
+        note: The writer reacts to how the addressee feels.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4130.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it makes me damned angry to see my friend suffering and stressing out because of this caveman]'
+        note: The writer sees the suffering and feels the anger.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/45/ArticleIP_3554.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[it made me proud to be human], too.'
+        note: Being human is given as the occasion for pride.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/46/ArticleIP_3866.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[It made Jo proud to win the race.]'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: subject-extraposition-001
+    relationship: related-to
+    notes: The cause of the reaction can also come first, as in <i>Winning made Jo proud</i>.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The adjective attributes a state to the object participant.
+  - id: make-it-adjective-infinitival-001
+    relationship: related-to
+    notes: Compare object <i>it</i> in <i>The rain made it hard to run</i>.
+kind:
+  provisional: true
+  projection:
+    target: The person feeling proud can be distinguished from the winner by switching to a finite clause with its
+      own subject.
+    evidence: The happy example has different participants. In both infinitival examples the experiencer is also understood
+      as the subject of the infinitival.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

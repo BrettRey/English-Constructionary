@@ -1,0 +1,48 @@
+id: adjective-as-to-question-001
+name: Introducing a question with an adjective and <i>as to</i>
+pattern: Predicative adjective + <i>as to</i> + finite interrogative clause
+type: mixed
+meanings:
+  '1':
+    definition: The question specifies the issue to which curiosity, disagreement or another stance applies.
+    details: With <i>curious</i> someone wants an answer. With <i>divided</i> people differ over an answer. Direct
+      placement of the clause after the adjective varies in acceptability with the adjective.
+    examples:
+      - form: we are all [curious as to which appellations are technically correct].
+        note: The inquiry asks which names qualify.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_23354.txt
+            relation: attests
+            bears-on: attestation
+      - form: Scots nobles were [divided as to whether Scotland should draw closer to England or seek help from her
+          old ally, France].
+        note: Alternative courses of action divide a group.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/HistoryEdinburgh.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m curious as to who made the kite.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: noun-as-to-question-001
+    relationship: related-to
+    notes: A noun can introduce the issue in a parallel way.
+kind:
+  provisional: true
+  projection:
+    target: Test both open and closed questions. The participial status of <i>divided</i> leaves its precise category
+      open.
+    evidence: The inquiry asks which names qualify. Alternative courses of action divide a group.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-as-to
+    locator: ADJ as to wh
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

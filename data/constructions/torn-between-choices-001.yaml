@@ -1,0 +1,46 @@
+id: torn-between-choices-001
+name: Competing pulls in <i>torn between</i>
+pattern: <i>Torn</i> + PP[<i>between</i> + coordinated alternatives]
+type: mixed
+meanings:
+  '1':
+    definition: The subject experiences conflicting attractions or commitments.
+    details: The alternatives can be activities or people and interests that demand attention. No decision need have
+      been reached. A participial analysis remains possible alongside an adjectival one.
+    examples:
+      - form: Monet had been [torn between pleasing the crowds and taking risks] all his life.
+        note: Two activities compete.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2929.txt
+            relation: attests
+            bears-on: attestation
+      - form: a woman [torn between her career and new baby].
+        note: The conflict involves commitments.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_18562.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’m torn between swimming and skating.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: choose-between-from-001
+    relationship: related-to
+    notes: Choosing can end a conflict that <i>torn</i> leaves open.
+kind:
+  provisional: true
+  projection:
+    target: Test contexts where both options appeal. The broader adjective group supplies a comparison for indecision.
+    evidence: Two activities compete. The conflict involves commitments.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-choice
+    locator: ADJ between pl-n / The 'undecided' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

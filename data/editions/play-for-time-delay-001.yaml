@@ -1,0 +1,38 @@
+id: play-for-time-delay-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Why keep talking?
+  summary: Describes delaying action to gain an interval in which circumstances may change.
+  body: An answer is due. The negotiators hope another offer will arrive soon, so they ask to hear the figures
+    again.
+  examples:
+    - text: The negotiators [played for time].
+      from: entry
+    - text: The negotiators were pressed for time.
+      from: constructed
+teacher:
+  summary: Describes delaying action to gain an interval in which circumstances may change.
+  explain: An apparent step forward can serve the purpose of delay. The wording attributes a strategy. Someone
+    who is pressed for time may instead try to finish quickly. The evidence for <i>stall</i> here is a headline.
+  examples:
+    - text: The negotiators [played for time].
+      from: entry
+  contrasts:
+    - text: The negotiators were pressed for time.
+      from: constructed
+  activity: Give two groups the same deadline. Ask one to finish quickly and the other to delay. Choose a report
+    for each.
+child:
+  hook: Why keep talking?
+  explain: You want a little more time to think, so you ask to hear the question again.
+  examples:
+    - text: The negotiators [played for time].
+      from: entry
+  play: Pretend you’re on a quiz show and try to gain a few seconds.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

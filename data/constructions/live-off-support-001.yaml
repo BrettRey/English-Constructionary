@@ -1,0 +1,43 @@
+id: live-off-support-001
+name: A source of support with <i>live off</i>
+pattern: <i>Live off</i> + NP identifying a resource or provider.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what supplies a livelihood or sustains someone.
+    details: The resource may be money or something that yields food. Using savings need not attract criticism. An
+      implication of unfair dependence in <i>living off his friends</i> depends on context.
+    examples:
+      - form: Bush [lived off his savings]
+        note: Saved money supplies support.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_37596.txt
+            relation: attests
+            bears-on: attestation
+      - form: people still [live off the land].
+        note: Land supplies what people need.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/Algarve-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: They [live off the land].
+        note: Constructed illustration.
+      - form: They live on the land.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: residence-location-001
+    relationship: related-to
+    notes: Living on a farm locates a home. Living off a farm identifies a source of support.
+kind:
+  provisional: true
+  projection:
+    target: The resource may be money or something that yields food.
+    evidence: The OANC excerpts illustrate the frame. Saved money supplies support. Land supplies what people need.
+      The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

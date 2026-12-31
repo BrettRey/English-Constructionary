@@ -1,0 +1,56 @@
+id: help-task-participant-001
+name: Helping someone <i>with</i> a task or helping <i>with</i> it
+pattern: help + optional person or group NP + with + task NP
+type: mixed
+meanings:
+  '1':
+    definition: Names a job or problem that receives attention and optionally the person getting help.
+    details: In <i>help Lee with the packing</i>, Lee gets help and the packing is the task. The task can also
+      be named by itself. Compare <i>help Lee with a ladder</i>, which in the right setting could mean that
+      a ladder is the means of helping.
+    examples:
+      - form: '[help her with an annuity problem]'
+        note: The person and the problem are both explicit.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_37576.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[help with the financing]'
+        note: The work is named without a separate object for the person helped.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2363.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [helped Lee with the packing].
+        note: Constructed illustration.
+      - form: Jo [helped with the packing].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: implicit-object-use-001
+    relationship: related-to
+    notes: The missing participant can be an identifiable person or an unspecified group.
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: An instrument is what the helper uses. A task is what the helper works on.
+  - id: help-plain-complement-001
+    relationship: related-to
+    notes: The task can also be expressed by a verb, as in help Lee pack.
+grounds:
+  - source: cobuild-f12-help
+    locator: V n with n; V with n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The task can stay fixed while the person helped is left unexpressed. Naming a tool in the same
+      slot can instead invite an instrumental reading.
+    evidence: The COBUILD page lists help and illustrates the related pattern with assist. The OANC examples
+      support both choices with help.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

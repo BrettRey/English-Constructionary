@@ -1,0 +1,39 @@
+id: thank-you-very-much-001
+name: Acknowledging a contribution with <i>Thank you very much</i>
+pattern: Independent <i>thank you very much</i>, often after a final contribution.
+type: mixed
+meanings:
+  '1':
+    definition: Offers emphatic thanks and can help bring an exchange to a close.
+    details: The recipient of thanks is explicit. The helpful act can stay implicit when both people know what
+      has just been done. An answer acknowledging the thanks can complete the exchange.
+    examples:
+      - form: Well, [thank you very much]. You're welcome.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/CaseCullen.txt
+            relation: attests
+            bears-on: attestation
+      - form: Well [thank you very much] and thank you for sharing your story
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/AdamsElissa.txt
+            relation: attests
+            bears-on: attestation
+      - form: “[Thank you very much.]” “You’re welcome.”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: thanks-a-lot-response-001
+    relationship: related-to
+    notes: Compare intensifying <i>thanks</i> with a quantity expression.
+kind:
+  provisional: true
+  projection:
+    target: The independent formula performs the act that the past tense sentence reports.
+    evidence: Compare the constructed illustration with <i>I thanked you very much in my letter.</i> An answer
+      acknowledging the thanks can complete the exchange.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

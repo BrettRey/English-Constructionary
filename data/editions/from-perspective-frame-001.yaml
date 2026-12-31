@@ -1,0 +1,36 @@
+id: from-perspective-frame-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose view counts?
+  summary: The phrase can tell us who is judging or what matters for the judgment.
+  body: A tunnel can be a good shortcut for a driver but a poor route for someone walking. Everyone could agree
+    about its length.
+  examples:
+    - text: '[From my perspective], the tunnel is ideal.'
+      from: constructed
+    - text: '[From a safety standpoint], the tunnel is a poor choice.'
+      from: constructed
+teacher:
+  summary: The phrase can tell us who is judging or what matters for the judgment.
+  explain: One frame identifies a person. The other identifies a criterion.
+  examples:
+    - text: '[From my perspective], the tunnel is ideal.'
+      from: constructed
+  contrasts:
+    - text: '[From a safety standpoint], the tunnel is a poor choice.'
+      from: constructed
+  activity: Assess a new bridge from a cyclist’s perspective and from a financial standpoint.
+child:
+  hook: Who likes the shortcut?
+  explain: The speaker likes the tunnel. Someone else may prefer a different way.
+  examples:
+    - text: '[From my perspective], the tunnel is ideal.'
+      from: constructed
+  play: Explain how the tunnel might look to someone on foot.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

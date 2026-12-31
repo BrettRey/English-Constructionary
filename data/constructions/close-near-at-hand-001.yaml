@@ -1,0 +1,45 @@
+id: close-near-at-hand-001
+name: Proximity with <i>close/near at hand</i>
+pattern: <i>Close</i> or <i>near</i> + <i>at hand</i> with something accessible or approaching.
+type: mixed
+meanings:
+  '1':
+    definition: Presents something as within easy reach or likely to arrive soon.
+    details: A document can be kept ready for use and a café can be nearby. With an anticipated development, the
+      distance can be one of time.
+    examples:
+      - form: excerpts I keep [close at hand].
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/108CXL025.txt
+            relation: attests
+            bears-on: attestation
+      - form: cafés and restaurants for refreshments are also [near at hand].
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz2/PuertoRico-WhereToGo.txt
+            relation: attests
+            bears-on: attestation
+      - form: debt forgiveness is even [near at hand],
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Poverty_Lawyers.txt
+            relation: attests
+            bears-on: attestation
+      - form: I keep a map [close at hand].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: hands-on-access-001
+    relationship: related-to
+    notes: Compare readiness for use with actually getting access to an item.
+kind:
+  provisional: true
+  projection:
+    target: An approaching event can be near even when no physical location is specified.
+    evidence: Compare the constructed illustration with <i>The holidays are near at hand.</i> With an anticipated
+      development, the distance can be one of time.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

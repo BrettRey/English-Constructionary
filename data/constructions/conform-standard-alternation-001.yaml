@@ -1,0 +1,60 @@
+id: conform-standard-alternation-001
+name: Conforming <i>to</i> or <i>with</i> a standard
+pattern: conform + to or with + NP naming rules, requirements or a standard
+type: mixed
+meanings:
+  '1':
+    definition: Presents a practice, object or proposal as meeting a stated standard.
+    details: A rule or specification can follow either preposition in the compliance use. <i>Conform to</i>
+      also occurs with social expectations and models. The standards examples give no grounds for switching
+      the preposition across all those uses.
+    examples:
+      - form: '[conform to the voluntary standards]'
+        note: The phrase identifies the standards the products meet.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2073.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[conforms with the standards identified in FIPS Publications 65 and 73]'
+        note: The standards provide the test for a risk analysis.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/im814.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[conforms with the International Navigational Rules]'
+        note: The phrase names rules used to assess a change of direction.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36502.txt
+            relation: attests
+            bears-on: attestation
+      - form: The design [conforms to the rules].
+        note: Constructed illustration.
+      - form: The design [conforms with the rules].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: prepositional-verb-frame-001
+    relationship: related-to
+    notes: A verb can license more than one preposition for a particular complement role.
+  - id: brief-topic-alternation-001
+    relationship: related-to
+    notes: In both alternations, distinguishing the role of the following NP helps delimit the options.
+grounds:
+  - source: cobuild-f12-conform
+    locator: V to n; V with n, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: With an explicit standard, either phrase can identify the criterion being met. A counterpart after
+      an unrelated verb such as obey requires a separate check.
+    evidence: COBUILD lists both choices for conform. The OANC examples illustrate them with standards and
+      rules. No claim about their relative frequency follows.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

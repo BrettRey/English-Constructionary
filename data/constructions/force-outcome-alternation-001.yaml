@@ -1,0 +1,73 @@
+id: force-outcome-alternation-001
+name: Forcing someone <i>into</i> a situation or <i>to</i> act
+pattern: force + affected NP + (into + NP, into + gerund-participial clause, or to-infinitival)
+type: mixed
+meanings:
+  '1':
+    definition: Presents pressure as bringing about a situation or an action by the affected participant.
+    details: After <i>into</i> a noun can name a state, or a clause can say what the participant does. A to-infinitival
+      also names an action. Compare <i>forced the team out of the competition</i>, where the team ceases to
+      take part. A threat of pressure alone leaves the outcome open.
+    examples:
+      - form: '[forced a lot of seniors into managed care]'
+        note: The NP describes an arrangement the seniors would enter. The wider context is hypothetical.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2082.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[forced people into doing a lot of things unnecessarily]'
+        note: Switchboard t41 (A). People supplied as object are the ones doing things.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/36/sw3658-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[forced his son to work the family farm]'
+        note: The son is the worker.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3733.txt
+            relation: attests
+            bears-on: attestation
+      - form: a work-site injury [forced him out of his job] at a foundry
+        note: The contrasting phrase names what the worker loses.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/110CYL068.txt
+            relation: attests
+            bears-on: attestation
+      - form: The noise [forced the cats into hiding].
+        note: Constructed illustration.
+      - form: The noise [forced the cats to hide].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: induce-nominal-state-into-001
+    relationship: related-to
+    notes: The nominal outcome can correspond to an action described in a clause.
+  - id: into-causative-001
+    relationship: related-to
+    notes: The action after into is one option in the wider causative family.
+  - id: object-control-infinitival-001
+    relationship: related-to
+    notes: The affected participant is also the understood subject in the infinitival example.
+  - id: out-of-ing-causative-001
+    relationship: related-to
+    notes: Losing a position differs from being dissuaded from acting.
+grounds:
+  - source: cobuild-f12-pressure
+    locator: V n into -ing; V n into n; V n to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: An imposed state can be named without a verb after into. In an action reading both into plus an
+      ing clause and the infinitival can retain the same actor.
+    evidence: COBUILD includes force in the three-way comparison. The examples support the distinct complement
+      types. Their interchangeability across contexts is untested.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

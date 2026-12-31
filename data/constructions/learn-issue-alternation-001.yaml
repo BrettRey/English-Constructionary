@@ -1,0 +1,61 @@
+id: learn-issue-alternation-001
+name: Learning about a subject or finding an answer
+pattern: <i>Learn</i> + <i>about</i> PP, finite open interrogative or infinitival open interrogative.
+type: mixed
+meanings:
+  '1':
+    definition: Describes acquiring information on a topic or coming to know the answer to a question, including
+      how to act.
+    details: Learning about a skill can stop short of acquiring it. A finite clause can name someone else as
+      subject. In <i>learn how to swim</i> the learner is normally the prospective swimmer. The infinitival
+      form also allows practical decisions such as <i>where to wait</i>.
+    examples:
+      - form: '[learn about a rival academy in a later volume]'
+        note: An institution supplies the topic.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3482.txt
+            relation: attests
+            bears-on: attestation
+      - form: Read the book to [learn what he's thinking and feeling]
+        note: The reader learns something about another person's thoughts.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3245.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[learn how to drink espressos like we do]'
+        note: An infinitival clause gives a technique.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3696.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [learned about sailing].
+        note: Constructed illustration.
+      - form: I [learned how to sail].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: infinitival-open-interrogative-001
+    relationship: related-to
+    notes: The answer can guide what to do.
+  - id: knowledge-amount-about-001
+    relationship: related-to
+    notes: That pattern measures the information acquired about a topic.
+grounds:
+  - source: cobuild-f11-3062
+    locator: Knowledge examples and verb list including learn
+    relation: discusses
+    bears-on: projection
+    note: Associates topic and interrogative patterns with knowledge verbs.
+kind:
+  provisional: true
+  projection:
+    target: Someone may learn about sailing and still have no idea how to sail.
+    evidence: OANC supports topic, finite question and practical how-to forms. The skill inference is particularly
+      plausible with a learnable activity.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

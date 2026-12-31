@@ -1,0 +1,41 @@
+id: one-stroke-action-001
+name: One decisive action with <i>in one stroke</i> or <i>at one stroke</i>
+pattern: <i>In</i> or <i>at</i> + <i>one stroke</i> with a consequential action or change.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a result or several results as coming about through a single move.
+    details: One decision can settle several disputes. The expression counts decisive moves even if preparing
+      for the move took years. A literal brushstroke can also be counted, without any suggestion of a decisive
+      change.
+    examples:
+      - form: clarifies and nullifies them [in one stroke].
+        note: Two effects are attributed to one move.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3073.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[At one stroke], the Dow Jones industrial average posted'
+        note: A change in a market index is treated as a single event.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_444.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In one stroke], the vote settled both questions.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: in-one-session-001
+    relationship: related-to
+    notes: A single session can contain a long sequence of separate moves.
+kind:
+  provisional: true
+  projection:
+    target: How far <i>in</i> and <i>at</i> overlap in presenting decisive events.
+    evidence: Both occur with a reported effect. Their distribution with particular verbs remains uncertain.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

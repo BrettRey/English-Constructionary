@@ -1,0 +1,38 @@
+id: take-it-easy-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is the conversation over?
+  summary: Friends can say these words as they part.
+  body: The steep climb gives us a reason to slow down. In the second example <i>See you tomorrow</i> helps us
+    hear <i>Take it easy</i> as a friendly goodbye.
+  examples:
+    - text: '[Take it easy] on the steep climb.'
+      from: entry
+    - text: '[Take it easy]! See you tomorrow.'
+      from: entry
+teacher:
+  summary: Recommends reducing effort or serves as a friendly parting wish.
+  explain: The steep climb gives us a reason to slow down. In the second example <i>See you tomorrow</i> helps
+    us hear <i>Take it easy</i> as a friendly goodbye.
+  examples:
+    - text: '[Take it easy] on the steep climb.'
+      from: entry
+  contrasts:
+    - text: '[Take it easy]! See you tomorrow.'
+      from: entry
+  activity: Act out the first line halfway up a hill. Try the second at the school gate. How does your voice change?
+child:
+  hook: How fast should we climb?
+  explain: Go slowly up the hill and take breaks if you need them.
+  examples:
+    - text: '[Take it easy] on the steep climb.'
+      from: entry
+  play: Pretend a friend is rushing up a steep hill. Ask them to take it easy and show them a slower pace.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

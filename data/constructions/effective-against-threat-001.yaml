@@ -1,0 +1,47 @@
+id: effective-against-threat-001
+name: Testing a defence with <i>effective against</i>
+pattern: AdjP[<i>effective</i> + PP[<i>against</i> + NP]]
+type: mixed
+meanings:
+  '1':
+    definition: Effectiveness is assessed in relation to a particular threat or problem.
+    details: A method can work well against one target and poorly against another. Compare <i>effective at blocking
+      light</i>, which identifies the task performed.
+    examples:
+      - form: This response, however, is rarely [effective against the disease].
+        note: A disease supplies the problem.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/pmed.0010050.txt
+            relation: attests
+            bears-on: attestation
+      - form: He thought his air defense would be [effective against our aircraft].
+        note: An opposing force supplies the threat.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_26422.txt
+            relation: attests
+            bears-on: attestation
+      - form: The coat is effective against rain.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: contrast-against-background-001
+    relationship: related-to
+    notes: A threat can be resisted. A visual background supplies a reference field.
+kind:
+  provisional: true
+  projection:
+    target: Try varying the threat while keeping the method fixed. Successful prevention and counteraction may both
+      qualify.
+    evidence: A disease supplies the problem. An opposing force supplies the threat.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-effective
+    locator: ADJ against n / The 'effective' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

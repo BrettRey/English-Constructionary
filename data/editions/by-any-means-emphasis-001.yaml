@@ -1,0 +1,40 @@
+id: by-any-means-emphasis-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What gets denied?
+  summary: Makes a denial more emphatic.
+  body: In <i>It isn’t by any means clear</i>, the speaker rejects the description <i>clear</i>. With an action
+    such as escape, the same words can refer to whatever method works. A question about how to escape then makes
+    sense.
+  examples:
+    - text: The puzzle isn’t [by any means] easy.
+      from: constructed
+    - text: Solve the puzzle [by any means] you like.
+      from: constructed
+      note: The second speaker allows any method.
+teacher:
+  summary: Makes a denial more emphatic.
+  explain: Negative expression + <i>by any means</i>, adjacent to the negator or later in its scope. The negative
+    can instead occur within the phrase itself, as in <i>It is by no means clear</i>.
+  examples:
+    - text: The puzzle isn’t [by any means] easy.
+      from: constructed
+  contrasts:
+    - text: Solve the puzzle [by any means] you like.
+      from: constructed
+      note: The second speaker allows any method.
+  activity: Move the first phrase to the end. Then express the denial using <i>no means</i>.
+child:
+  hook: Can we still catch up?
+  explain: Someone is insisting there is still time to race.
+  examples:
+    - text: The race isn’t over [by any means].
+      from: constructed
+  play: Say that a game is far from finished using the same ending.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,43 @@
+id: put-resource-to-use-001
+name: Deploying a resource with <i>put to use</i> or <i>put to work</i>
+pattern: VP[put + NP + to + use / work]
+type: mixed
+meanings:
+  '1':
+    definition: Describes putting a resource into active service.
+    details: A skill or tool can occur with either noun. People can be assigned tasks with <i>to work</i>. A following
+      clause in <i>-ing</i> can specify their task.
+    examples:
+      - form: A fashion designer can [put old imagery to use].
+        note: The resource is old imagery.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28432.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[puts prisoners to work building homes for the elderly and disabled]'
+        note: People are assigned a building task.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/3/Article247_483.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [put the old maps to use].
+        note: Constructed illustration.
+      - form: We [put the old maps in a drawer].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: object-resultative-001
+    relationship: related-to
+    notes: The object comes to be in active service. The endpoint is expressed with a preposition.
+kind:
+  provisional: true
+  projection:
+    target: A newly acquired skill should work as object with either <i>to work</i> or <i>to use</i>.
+    evidence: The resource is old imagery. People are assigned a building task. The range of substitutions beyond
+      the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,40 @@
+id: to-demonstrative-end-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which goal does that mean?
+  summary: Points back to an aim and connects it to a means of pursuing it.
+  body: The listener must recover the aim from the discussion. The new information tells us what someone proposes
+    or has done. The goal may still be a long way off.
+  examples:
+    - text: We need shade. [To that end], we planted trees.
+      from: constructed
+    - text: We planted trees at that end of the street.
+      from: constructed
+      note: The second <i>end</i> picks out a location.
+teacher:
+  summary: Points back to an aim and connects it to a means of pursuing it.
+  explain: <i>To this end</i> or <i>to that end</i> introducing or accompanying a step towards an established
+    goal. An explicit purpose clause can state the goal directly.
+  examples:
+    - text: We need shade. [To that end], we planted trees.
+      from: constructed
+  contrasts:
+    - text: We planted trees at that end of the street.
+      from: constructed
+      note: The second <i>end</i> picks out a location.
+  activity: Hide the first sentence and ask for three possible goals. Restore it to see which goal the writer
+    chose.
+child:
+  hook: What is the feeder for?
+  explain: Look back one sentence to find our wish.
+  examples:
+    - text: We want more birds. [To this end], we put up a feeder.
+      from: constructed
+  play: Think of another thing we could do to bring birds.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

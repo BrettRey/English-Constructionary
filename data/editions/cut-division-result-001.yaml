@@ -1,0 +1,40 @@
+id: cut-division-result-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How did Sam cut the apple?
+  summary: The words after the thing you cut can describe the pieces you get.
+  body: If Sam cuts the apple in half, you have a good idea how many pieces to expect. If Sam cuts it into
+    slices, you know more about their shape.
+  examples:
+    - text: Sam [cut the apple in half].
+      from: entry
+    - text: Sam [cut the apple into slices].
+      from: entry
+teacher:
+  summary: Gives the result of a cut by naming a division or describing the pieces produced.
+  explain: Ask which instruction gives a share and which describes a shape. Try <i>into halves</i> to show
+    that a fraction is also possible with <i>into</i>.
+  examples:
+    - text: Sam [cut the apple in half].
+      from: entry
+  contrasts:
+    - text: Sam [cut the apple into slices].
+      from: entry
+  activity: Draw the results of cutting a paper circle in half, into strips and into quarters. Compare what
+    each instruction specifies.
+child:
+  hook: What shape are the pieces?
+  explain: Sam can make halves or slices. The end of the sentence gives you a clue about the pieces.
+  examples:
+    - text: Sam [cut the apple in half].
+      from: entry
+    - text: Sam [cut the apple into slices].
+      from: entry
+  play: Draw an apple cut in half. Now draw one cut into slices.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

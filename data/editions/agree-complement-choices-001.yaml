@@ -1,0 +1,41 @@
+id: agree-complement-choices-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who will clean the park?
+  summary: You can agree that a job needs doing or agree to do it yourself.
+  body: Jo thinks the park needs work. Does that put Jo on the cleaning team? The second sentence gives you a reason
+    to count on Jo. The first leaves the job open.
+  examples:
+    - text: Jo [agreed that the park needed cleaning].
+      from: entry
+    - text: Jo [agreed to clean the park].
+      from: entry
+teacher:
+  summary: Identifies a person or view supported, an issue settled, a proposition accepted or an action undertaken.
+  explain: Try <i>Jo agreed with Sam on the date</i>. Mark the person and the issue. Then compare accepting a need
+    with making a commitment.
+  examples:
+    - text: Jo [agreed that the park needed cleaning].
+      from: entry
+  contrasts:
+    - text: Jo [agreed to clean the park].
+      from: entry
+  activity: Plan a class project. Record the people you agreed with, the date you agreed on and what each person agreed
+    to do.
+child:
+  hook: Has Jo promised to help?
+  explain: Jo can agree that the park is a mess. Listen for <i>agreed to clean</i> if you need someone to help.
+  examples:
+    - text: Jo [agreed that the park needed cleaning].
+      from: entry
+    - text: Jo [agreed to clean the park].
+      from: entry
+  play: Choose a job for your team. Tell a friend what you think needs doing and what you agree to do yourself.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

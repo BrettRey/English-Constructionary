@@ -1,0 +1,47 @@
+id: midway-between-001
+name: Locating a midpoint with <i>halfway between</i> or <i>midway between</i>
+pattern: <i>Halfway</i> / <i>midway</i> + PP[<i>between</i> + paired reference points]
+type: mixed
+meanings:
+  '1':
+    definition: The expression places something at or near the middle of an interval defined by two landmarks.
+    details: Bare <i>between</i> allows positions much nearer either landmark. An approximator such as <i>about</i>
+      relaxes the midpoint requirement. The words before the preposition also occur outside predicative uses.
+    examples:
+      - form: her right arm bent [midway between the elbow and the wrist]
+        note: Body parts define the interval.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2679.txt
+            relation: attests
+            bears-on: attestation
+      - form: the viewing benches are about [halfway between the mosque and Haghia Sophia]
+        note: Two buildings anchor an approximate position.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToIstanbul.txt
+            relation: attests
+            bears-on: attestation
+      - form: The bench is halfway between the gate and the pond.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: range-between-from-to-001
+    relationship: related-to
+    notes: A range spans the interval while a midpoint picks out a location inside it.
+kind:
+  provisional: true
+  projection:
+    target: Compare predicative location with location within a larger description. Leave the category of the midpoint
+      expression open. The cited adjective group is a semantic neighbour.
+    evidence: Body parts define the interval. Two buildings anchor an approximate position.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f2-midpoint
+    locator: ADJ between pl-n / The 'equidistant' group
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

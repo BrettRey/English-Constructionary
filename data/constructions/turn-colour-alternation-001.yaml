@@ -1,0 +1,63 @@
+id: turn-colour-alternation-001
+name: Turning a colour and making something turn that colour
+pattern: NPᵢ + turn + colour AdjP ↔ cause + turn + NPᵢ + colour AdjP.
+type: mixed
+meanings:
+  '1':
+    definition: Describes a change in colour, optionally naming what brings it about.
+    details: The colour describes the outcome for the same participant in both frames. The change may be in a physical
+      object or in how an image appears. Compare <i>turned the red card</i>, which can describe moving a card that
+      was already red.
+    examples:
+      - form: the tall trees [turn brown] and drop their needles.
+        note: Brown describes the trees as the change takes place.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/30/ArticleIP_1890.txt
+            relation: attests
+            bears-on: attestation
+      - form: the ad [turns it black and white]
+        note: The object refers to footage originally in colour.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1581.txt
+            relation: attests
+            bears-on: attestation
+      - form: users' computer screens will [turn screaming blue]
+        note: The subject names the surfaces that display the new colour.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2552.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[The paper turned blue].'
+        note: Constructed illustration.
+      - form: '[The ink turned the paper blue].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: subject-resultative-001
+    relationship: related-to
+    notes: Without an object the result describes the subject.
+  - id: object-resultative-001
+    relationship: related-to
+    notes: In the causative frame the result describes the object.
+  - id: transformation-into-alternation-001
+    relationship: related-to
+    notes: An into-phrase can identify a new kind of thing. A colour description can leave its identity intact.
+grounds:
+  - source: cobuild-f10-colour
+    locator: Chapter 7, ergative link verbs, turn
+    relation: discusses
+    bears-on: projection
+    note: The discussion pairs a colour change with bringing about that change.
+kind:
+  provisional: true
+  projection:
+    target: The colour complement stays in place when the changing participant becomes the object.
+    evidence: OANC illustrates colour changes with trees and screens and a caused change in footage. The pair with
+      paper controls the material and the colour.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

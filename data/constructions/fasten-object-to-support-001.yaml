@@ -1,0 +1,41 @@
+id: fasten-object-to-support-001
+name: Attachment with <i>fasten</i> or <i>tie X to Y</i>
+pattern: VP[attachment verb + item NP + to-PP naming support]
+type: mixed
+meanings:
+  '1':
+    definition: Names the thing secured and what it is secured to.
+    details: In <i>Jo tied the boat to a post</i>, the post serves as an anchor. The boat may already be beside
+      it. Physical attachment is more specific than reaching a destination.
+    examples:
+      - form: '[fasten the cinch to a Western saddle]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[tie the fly to the leader tippet]'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL21_3.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [fastened the sign to the gate].
+        note: Constructed illustration.
+      - form: Jo carried the sign to the gate.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: goal-complement-001
+    relationship: related-to
+    notes: Taking a boat to a post gets it there. Fastening it to the post establishes a connection.
+kind:
+  provisional: true
+  projection:
+    target: The support can remain in place while the attachment is made. The construction need not imply travel.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

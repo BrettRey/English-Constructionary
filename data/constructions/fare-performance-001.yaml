@@ -1,0 +1,43 @@
+id: fare-performance-001
+name: An outcome with <i>fare well</i> or <i>fare badly</i>
+pattern: <i>Fare</i> + AdvP evaluating how things go for the subject.
+type: mixed
+meanings:
+  '1':
+    definition: Rates the success or fortunes of someone or something in a situation.
+    details: The evaluation supplies an answer to <i>How did they fare?</i> The subject need not control the outcome.
+      Compare <i>behave well</i>, which evaluates conduct.
+    examples:
+      - form: Bush [fared well]
+        note: A candidate is assessed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4177.txt
+            relation: attests
+            bears-on: attestation
+      - form: children who [fared well]
+        note: The same assessment applies to children.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/ch1.txt
+            relation: attests
+            bears-on: attestation
+      - form: The team [fared badly] in the final.
+        note: Constructed illustration.
+      - form: The team behaved badly in the final.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: vp-001
+    relationship: related-to
+    notes: The adverb supplies the evaluation in this verb phrase.
+kind:
+  provisional: true
+  projection:
+    target: The evaluation supplies an answer to <i>How did they fare?</i> The subject need not control the outcome.
+    evidence: The OANC excerpts illustrate the frame. A candidate is assessed. The same assessment applies to children.
+      The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

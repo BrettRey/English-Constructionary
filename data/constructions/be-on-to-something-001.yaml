@@ -1,0 +1,42 @@
+id: be-on-to-something-001
+name: Promising insight with <i>be on to something</i>
+pattern: Subject + be on to something (with + NP)
+type: mixed
+meanings:
+  '1':
+    definition: Credits a person with a potentially fruitful idea or discovery.
+    details: The indefinite pronoun leaves the insight partly unspecified. A following <i>with</i> phrase can indicate
+      the line of thought. A modal can make the endorsement tentative.
+    examples:
+      - form: maybe Chris Rock [is on to something].
+        note: The writer tentatively endorses an idea.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/17/Article247_4083.txt
+            relation: attests
+            bears-on: attestation
+      - form: Gordon may [be on to something with the issue of sexual jealousy]
+        note: A phrase identifies the line of thought.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/49/ArticleIP_11281.txt
+            relation: attests
+            bears-on: attestation
+      - form: You might [be on to something] with that map.
+        note: Constructed illustration.
+      - form: You’ve [solved the mystery].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: come-bring-to-light-001
+    relationship: related-to
+    notes: A promising clue may precede an actual discovery.
+kind:
+  provisional: true
+  projection:
+    target: A new suggestion can receive tentative endorsement with <i>might be on to something</i> before verification.
+    evidence: The writer tentatively endorses an idea. A phrase identifies the line of thought.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

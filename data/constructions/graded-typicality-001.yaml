@@ -1,0 +1,47 @@
+id: graded-typicality-001
+name: Reading a category as typical under <i>very</i>
+pattern: AdjP[<i>very</i> + adjective of affiliation or origin]
+type: mixed
+meanings:
+  '1':
+    definition: The speaker treats something as a striking example of traits associated with a category.
+    details: A nationality term can evoke a style or custom. The degree assessment need entail neither actual origin
+      nor shared agreement about which traits count. The association belongs to the speaker.
+    examples:
+      - form: This is a [very American] story
+        note: A story is presented as especially typical.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4103.txt
+            relation: attests
+            bears-on: attestation
+      - form: Yung Shue Wan is still a [very British] residential enclave
+        note: The characterization applies to a neighbourhood.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToHongKong.txt
+            relation: attests
+            bears-on: attestation
+      - form: It feels like a very British story.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: adjective-category-scope-001
+    relationship: related-to
+    notes: Typicality can vary even where a strict classification has a yes or no answer.
+kind:
+  provisional: true
+  projection:
+    target: Test contexts where actual origin and perceived style diverge. The examples support selected nationality
+      terms, leaving broader extension open.
+    evidence: A story is presented as especially typical. The characterization applies to a neighbourhood.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
+grounds:
+  - source: cobuild-f1-senses
+    locator: 'Graded and ungraded adjectives / Part 5: Adjectives with both graded and ungraded senses'
+    relation: discusses
+    note: Background for the frame. The proposed limits here depend on the corpus examples.
+    bears-on: projection

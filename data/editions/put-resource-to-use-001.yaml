@@ -1,0 +1,37 @@
+id: put-resource-to-use-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the maps help?
+  summary: A stored map can become a useful tool again.
+  body: After <i>put</i> you can name a destination. Here <i>to use</i> tells us what changed about the maps’ role,
+    leaving their location open.
+  examples:
+    - text: We [put the old maps to use].
+      from: entry
+    - text: We [put the old maps in a drawer].
+      from: entry
+teacher:
+  summary: Describes putting a resource into active service.
+  explain: After <i>put</i> you can name a destination. Here <i>to use</i> tells us what changed about the maps’
+    role, leaving their location open.
+  examples:
+    - text: We [put the old maps to use].
+      from: entry
+  contrasts:
+    - text: We [put the old maps in a drawer].
+      from: entry
+  activity: Find a new job for an old box. Explain how you put it to work.
+child:
+  hook: Did the maps help?
+  explain: We found a job for the old maps.
+  examples:
+    - text: We [put the old maps to use].
+      from: entry
+  play: Find a new job for an old box. Explain how you put it to work.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

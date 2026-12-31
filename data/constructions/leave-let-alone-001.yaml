@@ -1,0 +1,50 @@
+id: leave-let-alone-001
+name: Noninterference with <i>leave</i> or <i>let someone alone</i>
+pattern: VP[leave / let + object NP + alone]
+type: mixed
+meanings:
+  '1':
+    definition: Asks for or describes freedom from disturbance or intervention.
+    details: The object can be a person, a living thing or an issue. Physical separation is another possible reading
+      with <i>leave</i>. The intervening object distinguishes this pattern from scalar <i>let alone</i>.
+    examples:
+      - form: '[Leave me alone], now.'
+        note: A speaker demands an end to disturbance.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/MillsJanie.txt
+            relation: attests
+            bears-on: attestation
+      - form: if you [let them alone]
+        note: The conversation concerns growing onions.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/38/sw3832-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: That's reason enough to [leave it alone].
+        note: The target can be a matter under discussion.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2522.txt
+            relation: attests
+            bears-on: attestation
+      - form: Please [leave me alone] while I draw.
+        note: Constructed illustration.
+      - form: They [left me alone] in the studio.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: let-alone-001
+    relationship: related-to
+    notes: Scalar <i>let alone</i> introduces an additional alternative without an intervening object.
+kind:
+  provisional: true
+  projection:
+    target: With a new plant as object, either verb can counsel nonintervention even if people stay nearby.
+    evidence: A speaker demands an end to disturbance. The conversation concerns growing onions. The target can
+      be a matter under discussion. The range of substitutions beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

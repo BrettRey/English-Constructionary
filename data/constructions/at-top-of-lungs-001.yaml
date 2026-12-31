@@ -1,0 +1,41 @@
+id: at-top-of-lungs-001
+name: Maximum volume with <i>at the top of your lungs</i>
+pattern: Vocal activity + <i>at the top of</i> + genitive determiner identifying the producer + <i>lungs</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Portrays someone as using all the volume they can muster.
+    details: The expression can accompany shouting, singing or even complaining. It describes how loudly someone
+      acts. It leaves open whether the intended listener can hear or understand anything.
+    examples:
+      - form: shouting at one another [at the top of their lungs], no dialogue was audible.
+        note: The shouting fails to reach the listener clearly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/43/ArticleIP_3207.txt
+            relation: attests
+            bears-on: attestation
+      - form: presumably [at the top of his lungs], though the ad is silent
+        note: Volume is inferred from a picture.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3653.txt
+            relation: attests
+            bears-on: attestation
+      - form: I sang [at the top of my lungs].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: with-all-heart-commitment-001
+    relationship: related-to
+    notes: Both phrases align the genitive with the actor. Only the lungs expression specifies volume.
+kind:
+  provisional: true
+  projection:
+    target: How far this intensifier extends across vocal activities.
+    evidence: Shouting and an inferred complaint occur. The written evidence here does not confirm the variant
+      with <i>voice</i>.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

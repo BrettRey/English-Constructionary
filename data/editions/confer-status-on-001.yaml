@@ -1,0 +1,36 @@
+id: confer-status-on-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Confer a power on someone
+  summary: Identifies an honour, power or status and the party receiving it.
+  body: The charter gives the council the right to act. It might be years before anyone uses that right.
+  examples:
+    - text: The charter [conferred new powers on the council].
+      from: constructed
+    - text: The council used its new powers.
+      from: constructed
+teacher:
+  summary: Identifies an honour, power or status and the party receiving it.
+  explain: Identify the authority, grant and recipient. Ask which sentence reports an action taken under the new
+    authority.
+  examples:
+    - text: The charter [conferred new powers on the council].
+      from: constructed
+  contrasts:
+    - text: The council used its new powers.
+      from: constructed
+  activity: Design a club charter. Decide what powers it confers on the captain and what limits it imposes.
+child:
+  hook: Can the council act now?
+  explain: It has new powers. It might decide to wait before using them.
+  examples:
+    - text: The charter [conferred new powers on the council].
+      from: constructed
+  play: Imagine your class has a council. What power would you give it?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

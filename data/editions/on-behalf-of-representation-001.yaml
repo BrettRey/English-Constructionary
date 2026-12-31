@@ -1,0 +1,39 @@
+id: on-behalf-of-representation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Whose thanks are these?
+  summary: Links someone’s action to a person, group or cause whose interests it serves.
+  body: A spokesperson may speak for a group with its authority. Someone working on behalf of a cause can support
+    it without being appointed by anyone. The action helps distinguish these readings.
+  examples:
+    - text: '[On behalf of the team], I thank you.'
+      from: constructed
+    - text: I thanked the team.
+      from: constructed
+      note: In the second sentence the team receives the thanks.
+teacher:
+  summary: Links someone’s action to a person, group or cause whose interests it serves.
+  explain: <i>On behalf of</i> + NP identifying a party represented or supported. A person named after <i>on account
+    of</i> may supply the reason for an action.
+  examples:
+    - text: '[On behalf of the team], I thank you.'
+      from: constructed
+  contrasts:
+    - text: I thanked the team.
+      from: constructed
+      note: In the second sentence the team receives the thanks.
+  activity: Write a thank-you note from a whole class. Identify the writer, the group and the recipient.
+child:
+  hook: Whose message did I give?
+  explain: One person can carry a message from everyone.
+  examples:
+    - text: I spoke [on behalf of my class].
+      from: constructed
+  play: Tell your teacher what the whole class would like to try.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

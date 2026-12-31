@@ -1,0 +1,62 @@
+id: complaint-topic-content-001
+name: The topic and content of a complaint
+pattern: <i>Complain</i> + <i>about</i> PP or declarative content clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the subject of a grievance or reports what the complainant says is wrong.
+    details: An ordinary name like <i>the lift</i> leaves the precise complaint open. A clause can state the
+      objection, though an elaborate NP can do so too. Either form can follow a recipient phrase such as <i>to
+      the manager</i>.
+    examples:
+      - form: Christopher Hitchens has [complained about the annoying, cloying quality of the modern babble
+          about "role models."]
+        note: A detailed topic already conveys an evaluation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_80.txt
+            relation: attests
+            bears-on: attestation
+      - form: Opponents [complain that it upends tradition].
+        note: A reported objection has its own subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1069.txt
+            relation: attests
+            bears-on: attestation
+      - form: Some critics [complain that Banks sermonizes].
+        note: The clause specifies a fault.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/25/ArticleIP_1319.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [complained about the lift].
+        note: Constructed illustration.
+      - form: We [complained that the lift was too slow].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: indirect-report-001
+    relationship: related-to
+    notes: The clause can paraphrase the complaint.
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: A quotation can independently supply the speaker's words.
+grounds:
+  - source: cobuild-f11-3058
+    locator: Opening pair with complain
+    relation: discusses
+    bears-on: projection
+    note: Pairs about and a report of the objection.
+kind:
+  provisional: true
+  projection:
+    target: A complaint about a lift can concern speed, noise or cost without committing to any one of those
+      claims.
+    evidence: OANC supports the two forms, including a detailed topic. How much information a shorter NP leaves
+      open depends on common knowledge.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

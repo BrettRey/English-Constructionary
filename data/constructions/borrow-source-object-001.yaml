@@ -1,0 +1,59 @@
+id: borrow-source-object-001
+name: Lender and borrowed item with <i>borrow from</i>
+pattern: <i>Borrow</i> + optional object NP + <i>from</i> + source NP.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies where something comes from, optionally naming what is taken on loan or adopted.
+    details: Without an object a financial context commonly supplies money. The source can also be a text or
+      an institution whose ideas or language someone adopts. That use need not imply repayment.
+    examples:
+      - form: The federal government [borrows from the public] to finance a deficit.
+        note: The purpose suggests funds.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d01591sp.txt
+            relation: attests
+            bears-on: attestation
+      - form: Advocates also might [borrow ideas from other states].
+        note: Ideas are the object and the other states supply them.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Weak_economy.txt
+            relation: attests
+            bears-on: attestation
+      - form: Indeed, the screenwriters [borrowed lines from the court transcript].
+        note: A document supplies wording.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3451.txt
+            relation: attests
+            bears-on: attestation
+      - form: We [borrowed from the bank].
+        note: Constructed illustration.
+      - form: We [borrowed fifty dollars from the bank].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: implicit-object-use-001
+    relationship: related-to
+    notes: The object can be inferred without identifying a specific sum.
+  - id: source-complement-001
+    relationship: related-to
+    notes: The source can be a lender or the origin of adopted material.
+grounds:
+  - source: cobuild-f11-3112
+    locator: Opening pair with borrow
+    relation: discusses
+    bears-on: projection
+    note: Pairs borrowing from banks with borrowing a stated resource.
+kind:
+  provisional: true
+  projection:
+    target: A financial institution can remain the source whether or not the amount appears as object.
+    evidence: The corpus shows an implicit resource in finance and explicit objects in figurative borrowing.
+      The amount pair is a constructed probe.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

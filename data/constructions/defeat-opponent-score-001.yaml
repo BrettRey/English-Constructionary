@@ -1,0 +1,43 @@
+id: defeat-opponent-score-001
+name: Opponent and Score after <i>beat</i> or <i>defeat</i>
+pattern: VP[beat or defeat + opponent NP + paired score]
+type: mixed
+meanings:
+  '1':
+    definition: Names the opponent and gives the winning side’s score first.
+    details: In <i>Rovers beat City 3–1</i>, City is the opponent. The paired score specifies the result of the
+      contest. The units can be goals in a match or games in a series. A score gives more information than the
+      margin alone.
+    examples:
+      - form: Iran [beat the United States 2-1] in World Cup soccer.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1554.txt
+            relation: attests
+            bears-on: attestation
+      - form: The Chicago Bulls [defeated the Utah Jazz 4-2]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/26/ArticleIP_1441.txt
+            relation: attests
+            bears-on: attestation
+      - form: Rovers [beat City 3–1].
+        note: Constructed illustration.
+      - form: Rovers beat City by two goals.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: ditransitive-vp-001
+    relationship: related-to
+    notes: The score reports how the contest ended. The opponent receives no second object.
+kind:
+  provisional: true
+  projection:
+    target: With the winner as subject, the first score belongs to that subject even though the opponent is closer.
+      The margin alone cannot reconstruct both scores.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

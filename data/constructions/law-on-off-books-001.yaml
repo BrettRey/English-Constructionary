@@ -1,0 +1,39 @@
+id: law-on-off-books-001
+name: A rule <i>on the books</i> or <i>off the books</i>
+pattern: Rule or law with <i>on/off the books</i>, including <i>take X off the books</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Marks a rule as officially recorded or removed from the rules in force.
+    details: A rule can remain on the books for years without anyone enforcing it. Taking it off the books changes
+      its official status. In a discussion of wages, off the books can instead mean unrecorded.
+    examples:
+      - form: do they have a law [on the books]
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2674-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: they um [took it off the books] they repealed it
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/22/sw2231-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: The ban is still [on the books].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-off-the-record-001
+    relationship: related-to
+    notes: Compare permission to report a remark with the official standing of a rule.
+kind:
+  provisional: true
+  projection:
+    target: A change in enforcement alone need not change what is on the books.
+    evidence: Compare the constructed illustration with <i>The ban is still enforced.</i> In a discussion of wages,
+      off the books can instead mean unrecorded.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

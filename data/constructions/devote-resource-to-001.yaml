@@ -1,0 +1,43 @@
+id: devote-resource-to-001
+name: Allocating Time or Space with <i>devote X to Y</i>
+pattern: VP[devote + resource NP + to-PP specifying purpose, activity or topic]
+type: mixed
+meanings:
+  '1':
+    definition: Identifies the time, attention or space set aside for a particular use.
+    details: In <i>Jo devoted a chapter to birds</i>, the chapter is a portion of the book and birds are its subject
+      matter. An activity after <i>to</i> can be expressed with a gerund-participial clause, as in <i>devoted
+      an hour to watching birds</i>.
+    examples:
+      - form: I [devote a chapter to talking about Celebration]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3636.txt
+            relation: attests
+            bears-on: attestation
+      - form: She [devoted years of her life to the undertaking].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3796.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [devoted a chapter to her grandfather’s travels].
+        note: Constructed illustration.
+      - form: Jo sent a chapter to her grandfather.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: spend-resource-on-001
+    relationship: related-to
+    notes: Compare <i>spent the morning on the report</i> with <i>devoted the morning to the report</i>.
+kind:
+  provisional: true
+  projection:
+    target: A topic can follow <i>to</i> when space in a text is allocated. A person named there need not receive
+      a copy.
+    evidence: The OANC passages attest the wording in context. The constructed comparison illustrates the proposed
+      limits of the reading.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

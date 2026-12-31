@@ -1,0 +1,72 @@
+id: count-as-alternation-001
+name: What counts and who counts it that way
+pattern: NPᵢ + count + as + description ↔ assessor + count + NPᵢ + as + description.
+type: mixed
+meanings:
+  '1':
+    definition: States that a description applies by some standard or identifies someone who accepts it as applying.
+    details: The description after <i>as</i> applies to the subject in one frame and to the object in the other.
+      Naming a judge makes it easy to dispute the classification. Their decision may have no standing under the
+      rules. Either an adjective phrase or a noun phrase can give the classification.
+    examples:
+      - form: Still, for an economics theorem, that [counts as profound].
+        note: The kind of theorem sets the standard.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/41/ArticleIP_3068.txt
+            relation: attests
+            bears-on: attestation
+      - form: not [counting Steve Forbes as serious], that is
+        note: The writer excludes a candidate from a particular assessment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4183.txt
+            relation: attests
+            bears-on: attestation
+      - form: Advancing such a conflict automatically [counts as news].
+        note: A noun phrase gives the category.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3771.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[count the Social Security surplus as revenue]'
+        note: The object is assigned to an accounting category.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/36/ArticleIP_2405.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[A pencil mark counts as valid].'
+        note: Constructed illustration.
+      - form: '[I count a pencil mark as valid].'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: count-as-standard-001
+    relationship: related-to
+    notes: The subject frame can present a property as meeting a standard.
+  - id: regard-object-as-001
+    relationship: related-to
+    notes: Both allow a description of the object after as. Counting something as valid can be part of applying
+      a rule.
+  - id: rank-ordinal-alternation-001
+    relationship: related-to
+    notes: An assessor can likewise be named when assigning a position in a ranking.
+grounds:
+  - source: cobuild-f10-standard
+    locator: Chapter 7, pattern combination 4, count
+    relation: discusses
+    bears-on: projection
+    note: The adjective comparison is discussed under status and assessment. The nominal examples here come from
+      OANC.
+kind:
+  provisional: true
+  projection:
+    target: A change in whose assessment is made explicit while the classified item keeps its description.
+    evidence: The OANC pairs illustrate adjective and noun descriptions across the two frames. They do not show
+      that every judgement establishes official status.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

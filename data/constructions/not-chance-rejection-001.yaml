@@ -1,0 +1,39 @@
+id: not-chance-rejection-001
+name: Categorical rejection with <i>Not a chance</i>
+pattern: Independent <i>not a chance</i> answering a question or following an expectation.
+type: mixed
+meanings:
+  '1':
+    definition: Rejects a possibility outright.
+    details: The rejected proposition can come from another speaker or from the writer’s own set-up. Compare an
+      expression of low probability that still leaves room for hope.
+    examples:
+      - form: more circumspect this time around. [Not a chance.]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/13/Article247_3634.txt
+            relation: attests
+            bears-on: attestation
+      - form: more information than I have? [Not a chance.]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/48/ArticleIP_4013.txt
+            relation: attests
+            bears-on: attestation
+      - form: “Will the rain stop?” “[Not a chance.]”
+        note: Constructed illustration.
+relatedConstructions:
+  - id: stand-chance-prospect-001
+    relationship: related-to
+    notes: The reply can dismiss a prospect without naming the participant or repeating the outcome.
+kind:
+  provisional: true
+  projection:
+    target: A listener may treat further discussion as closed even if the prediction later proves wrong.
+    evidence: Compare the constructed illustration with <i>“Will the rain stop?” “There’s a small chance.”</i>
+      Compare an expression of low probability that still leaves room for hope.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

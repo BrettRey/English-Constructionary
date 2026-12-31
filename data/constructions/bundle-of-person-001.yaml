@@ -1,0 +1,39 @@
+id: bundle-of-person-001
+name: Characterizing someone as <i>a bundle of X</i>
+pattern: <i>Bundle of</i> + noun naming a salient emotional quality or state, referring to a person.
+type: mixed
+meanings:
+  '1':
+    definition: Portrays someone through a feeling they display or inspire.
+    details: A bundle of nerves is visibly anxious. A little bundle of joy can be a baby who brings others pleasure.
+      The person’s role in the feeling therefore varies.
+    examples:
+      - form: a pathetic [bundle of nerves]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36232.txt
+            relation: attests
+            bears-on: attestation
+      - form: the little [bundle of joy] requires a sitter.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35757.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was [a bundle of nerves] before the show.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: evaluative-binominal-001
+    relationship: related-to
+    notes: Compare a description in which both nouns can identify the person directly.
+kind:
+  provisional: true
+  projection:
+    target: The noun after <i>of</i> helps determine whose feeling is involved.
+    evidence: Compare the constructed illustration with <i>Our little bundle of joy was asleep.</i> The person’s
+      role in the feeling therefore varies.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

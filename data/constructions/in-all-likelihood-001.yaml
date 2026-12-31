@@ -1,0 +1,40 @@
+id: in-all-likelihood-001
+name: Judging probability with <i>in all likelihood</i> or <i>in all probability</i>
+pattern: <i>In all</i> + <i>likelihood</i> or <i>probability</i>, assessing a proposition.
+type: mixed
+meanings:
+  '1':
+    definition: Presents a conclusion as very likely while allowing for error.
+    details: The word <i>all</i> strengthens the assessment. The speaker can still admit there is a chance of
+      being wrong. The phrase can precede the whole claim or interrupt it.
+    examples:
+      - form: was [in all likelihood] written to a young man.
+        note: The assessment interrupts a passive.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_20987.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In all probability] we owe to the Coptic Christians'
+        note: The assessment precedes the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[In all likelihood], the keys are upstairs.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: without-a-doubt-certainty-001
+    relationship: related-to
+    notes: An assertion with <i>without a doubt</i> presents the speaker as certain.
+kind:
+  provisional: true
+  projection:
+    target: Whether the two probability nouns support the same range of positions.
+    evidence: Both signal confidence. The sample supplies no scale for ranking one above the other.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

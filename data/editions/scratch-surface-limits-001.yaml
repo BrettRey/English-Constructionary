@@ -1,0 +1,36 @@
+id: scratch-surface-limits-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: How far did we get?
+  summary: Presents what has been done or discovered as touching only a small part of a larger subject.
+  body: We spent a week on one street. Hundreds of streets still have stories to tell.
+  examples:
+    - text: We’ve barely [scratched the surface of local history].
+      from: entry
+    - text: We’ve scratched the surface of the desk.
+      from: constructed
+teacher:
+  summary: Presents what has been done or discovered as touching only a small part of a larger subject.
+  explain: The surface belongs to the subject under investigation. The claim concerns the limited extent of coverage
+    and leaves the value of the work open.
+  examples:
+    - text: We’ve barely [scratched the surface of local history].
+      from: entry
+  contrasts:
+    - text: We’ve scratched the surface of the desk.
+      from: constructed
+  activity: Keep the history example and add a compliment about the work. Ask whether the two claims fit together.
+child:
+  hook: How far did we get?
+  explain: You learned about one street. There’s still a whole town to explore.
+  examples:
+    - text: We’ve barely [scratched the surface of local history].
+      from: entry
+  play: Pick a huge topic and name just one tiny part of it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

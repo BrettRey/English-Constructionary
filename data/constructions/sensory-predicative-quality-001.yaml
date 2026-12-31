@@ -1,0 +1,48 @@
+id: sensory-predicative-quality-001
+name: Sensory qualities with <i>taste sweet</i> and <i>smell good</i>
+pattern: Subject naming what is perceived + <i>taste</i> or <i>smell</i> + predicative AdjP.
+type: mixed
+meanings:
+  '1':
+    definition: Attributes a quality to something as perceived through taste or smell.
+    details: In <i>The soup tastes sweet</i>, the soup has the perceived quality. In <i>The cook tastes the soup</i>,
+      the cook samples it. Changing what follows the verb goes along with a change in the role of the subject.
+    examples:
+      - form: Coke does [taste different]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/38/ArticleIP_2638.txt
+            relation: attests
+            bears-on: attestation
+      - form: if something [smells bad]
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_28306.txt
+            relation: attests
+            bears-on: attestation
+      - form: It [tasted bad].
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/15/Article247_3884.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: sensory-like-resemblance-001
+    relationship: related-to
+    notes: Compare a quality in <i>It smells sweet</i> with a model for comparison in <i>It smells like honey</i>.
+grounds:
+  - source: cobuild-f0-v-adj
+    locator: V adj pattern table
+    relation: discusses
+    bears-on: projection
+    note: The table gives the broader frame. The interpretation proposed here concerns a narrower use.
+kind:
+  provisional: true
+  projection:
+    target: The person doing the tasting or smelling can go unmentioned when the subject names what is perceived.
+    evidence: The corpus examples illustrate this use. The paired examples in the discussion are constructed tests.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

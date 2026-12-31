@@ -1,0 +1,41 @@
+id: to-the-inner-limit-001
+name: Intensity with <i>to the bone</i> and <i>to the core</i>
+pattern: Description of a state or effect + <i>to the bone</i> or <i>to the core</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Describes a quality or effect as reaching deep or affecting someone completely.
+    details: Cold can seem to penetrate all the way to the bones. A character described as rotten to the core
+      is corrupt throughout. The choice of endpoint depends partly on what is being described.
+    examples:
+      - form: Chatterbox was chilled [to the bone].
+        note: A chilling effect reaches an extreme.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4122.txt
+            relation: attests
+            bears-on: attestation
+      - form: Despite being rotten [to the core]
+        note: The criticism concerns character.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2261.txt
+            relation: attests
+            bears-on: attestation
+      - form: I was chilled [to the bone].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: to-a-fault-excess-001
+    relationship: related-to
+    notes: Intensity alone need not imply that someone has too much of a good quality.
+kind:
+  provisional: true
+  projection:
+    target: Which endpoint images serve to intensify a state.
+    evidence: The pair supports a depth comparison. Physical cutting to the bone or motion to the core of a planet
+      may specify a literal endpoint.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

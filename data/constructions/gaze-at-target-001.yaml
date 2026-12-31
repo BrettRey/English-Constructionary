@@ -1,0 +1,43 @@
+id: gaze-at-target-001
+name: Direction of gaze with <i>look</i>, <i>stare</i> or <i>gaze at</i>
+pattern: Verb of looking + <i>at</i> + NP giving a visual target.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies where someone directs their eyes.
+    details: Looking at a page does not guarantee noticing a mistake on it. The verb can specify the manner of looking
+      while the PP fixes the target.
+    examples:
+      - form: Gates [stared at her] briefly
+        note: A pronoun identifies the person watched.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2220.txt
+            relation: attests
+            bears-on: attestation
+      - form: the president [gazed at her]
+        note: A second verb introduces the person watched.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2520.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [stared at the page].
+        note: Constructed illustration.
+      - form: I spotted the mistake.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: conative-at-001
+    relationship: related-to
+    notes: A kick directed at a ball may miss it. Staring at the ball involves no attempt at contact.
+kind:
+  provisional: true
+  projection:
+    target: Looking at a page does not guarantee noticing a mistake on it.
+    evidence: The OANC excerpts illustrate the frame. A pronoun identifies the person watched. A second verb introduces
+      the person watched. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

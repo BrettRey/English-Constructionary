@@ -1,0 +1,41 @@
+id: by-winning-margin-001
+name: The size of a victory or defeat with <i>by</i>
+pattern: <i>Win</i> or <i>lose</i> + <i>by</i> + NP expressing the difference between results.
+type: mixed
+meanings:
+  '1':
+    definition: Reports the gap separating contestants or outcomes.
+    details: The gap might be a number of votes, a distance or a rough judgement like a narrow margin. The winning
+      side and the losing side can report the very same difference. Neither has to state the final score.
+    examples:
+      - form: lost the Belmont Stakes to Victory Gallop [by a nose].
+        note: The horse race is decided by a small distance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/27/ArticleIP_1552.txt
+            relation: attests
+            bears-on: attestation
+      - form: winning [by a narrow margin]
+        note: The size of a victory is described without a number.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/6/Article247_773.txt
+            relation: attests
+            bears-on: attestation
+      - form: We won [by a narrow margin].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: scalar-change-by-measure-001
+    relationship: related-to
+    notes: A change compares earlier and later values. A victory margin compares competing results.
+kind:
+  provisional: true
+  projection:
+    target: Whether conventional small distances extend beyond literal races.
+    evidence: A nose is attested in racing and a narrow margin in voting. Other miniature measures need their
+      own evidence.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

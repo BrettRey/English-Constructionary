@@ -1,0 +1,37 @@
+id: take-chance-risk-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who took the risk?
+  summary: Chooses to proceed despite uncertainty about the outcome.
+  body: We hired someone we’d never heard perform. The singer might be brilliant, but we couldn’t be sure.
+  examples:
+    - text: We [took a chance on a new singer].
+      from: entry
+    - text: The singer stood a chance of winning.
+      from: constructed
+teacher:
+  summary: Chooses to proceed despite uncertainty about the outcome.
+  explain: The object of <i>on</i> can name a person, place or proposal being tried. The speaker can leave the
+    choice implicit. Taking the chance says little about the odds of success.
+  examples:
+    - text: We [took a chance on a new singer].
+      from: entry
+  contrasts:
+    - text: The singer stood a chance of winning.
+      from: constructed
+  activity: Rewrite the decision with the singer as the person taking a chance on the band. What uncertainty has
+    changed?
+child:
+  hook: Who took the risk?
+  explain: We picked a new singer before hearing her sing. We hoped it would work out.
+  examples:
+    - text: We [took a chance on a new singer].
+      from: entry
+  play: Think of a time you took a chance on a new game.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

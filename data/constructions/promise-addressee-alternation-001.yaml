@@ -1,0 +1,53 @@
+id: promise-addressee-alternation-001
+name: Making a promise with or without naming the listener
+pattern: promise + optional recipient NP + declarative content clause
+type: mixed
+meanings:
+  '1':
+    definition: Reports what a person commits to and optionally identifies the person or group given the assurance.
+    details: The NP before <i>that</i> can identify the recipient. The subject inside the clause identifies
+      who is to do something. A promise to a group need not be a promise about that group.
+    examples:
+      - form: '[promised the Senate that they would question Lewinsky]'
+        note: The Senate receives the promise. The intended questioners are identified by they.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/7/Article247_837.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[promised that as president he would uphold the dignity of that office]'
+        note: The reported commitment does not separately name a recipient.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/11/Article247_3459.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [promised Lee that the bus would wait].
+        note: Constructed illustration.
+      - form: Jo [promised that the bus would wait].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: indirect-report-001
+    relationship: related-to
+    notes: The commitment can be given in a reporting clause followed by its content.
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: In a simple promise to act the person making the promise can be the intended actor without a separate
+      subject in the complement.
+grounds:
+  - source: cobuild-f12-promise
+    locator: V n that; V that, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: The recipient can disappear from the wording while the commitment and the actor inside the content
+      clause stay constant.
+    evidence: COBUILD pairs both uses of promise. OANC shows the two ways of reporting a commitment. The matched
+      example holds the words of the promise steady.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

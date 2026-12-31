@@ -1,0 +1,39 @@
+id: to-a-fault-excess-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can praise carry a warning?
+  summary: Suggests that a quality is so pronounced that it becomes a drawback.
+  body: The criticism may be wrapped in praise. If a generous friend gives away the rent money, the trouble lies
+    in how far the generosity goes. A pause can make the criticism sound like a second thought.
+  examples:
+    - text: Lee is generous [to a fault].
+      from: constructed
+    - text: Lee is generous to a degree.
+      from: constructed
+      note: Only the first account suggests trouble from too much generosity.
+teacher:
+  summary: Suggests that a quality is so pronounced that it becomes a drawback.
+  explain: Description of a quality or performance + <i>to a fault</i>. <i>To a degree</i> limits an assessment
+    without saying that a quality has gone too far.
+  examples:
+    - text: Lee is generous [to a fault].
+      from: constructed
+  contrasts:
+    - text: Lee is generous to a degree.
+      from: constructed
+      note: Only the first account suggests trouble from too much generosity.
+  activity: Choose a virtue and invent a situation where it causes a problem.
+child:
+  hook: Can you help too much?
+  explain: Mia does your whole puzzle for you, even the part you wanted to try.
+  examples:
+    - text: Mia is helpful [to a fault].
+      from: constructed
+  play: Tell Mia how much help you want.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

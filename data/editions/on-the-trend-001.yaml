@@ -1,0 +1,39 @@
+id: on-the-trend-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Which way is it going?
+  summary: Says which way a quantity or level is changing.
+  body: The noun identifies the direction. What changes may be a number, a frequency or even the popularity of
+    a custom. A small number can be rising and a large one falling.
+  examples:
+    - text: Ticket sales are [on the rise].
+      from: constructed
+    - text: Ticket sales are high.
+      from: constructed
+      note: High sales might already be falling. Ask whether either sentence gives the number sold.
+teacher:
+  summary: Says which way a quantity or level is changing.
+  explain: <i>On the</i> + trend noun such as <i>rise</i>, <i>increase</i> or <i>decline</i>, describing a changing
+    phenomenon. A phrase with <i>by</i> can give the size of a change.
+  examples:
+    - text: Ticket sales are [on the rise].
+      from: constructed
+  contrasts:
+    - text: Ticket sales are high.
+      from: constructed
+      note: High sales might already be falling. Ask whether either sentence gives the number sold.
+  activity: Draw a line that is low but rising. Describe it both ways.
+child:
+  hook: Are we winning yet?
+  explain: Our score keeps going up. The other team could still be ahead.
+  examples:
+    - text: Our score is [on the rise].
+      from: constructed
+  play: Make up two scores that show what happened.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

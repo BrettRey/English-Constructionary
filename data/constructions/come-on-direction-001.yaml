@@ -1,0 +1,43 @@
+id: come-on-direction-001
+name: Invitations with <i>come on over</i> or <i>come on down</i>
+pattern: Imperative VP[come on + over / down (here)]
+type: mixed
+meanings:
+  '1':
+    definition: Invites the addressee to approach or join the speaker.
+    details: A directional expression follows <i>on</i>. The invitation can stand on its own when the meeting place
+      is clear. <i>Come on strong</i> instead concerns intensity.
+    examples:
+      - form: '[come on over here]'
+        note: The speaker includes an explicit place word.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2686-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Come on down], y''all'
+        note: A group is invited directly.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL18_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Come on over] after school!'
+        note: Constructed illustration.
+      - form: '[Come on], we’re late!'
+        note: Constructed comparison.
+relatedConstructions:
+  - id: imperative-clause-001
+    relationship: related-to
+    notes: An imperative can welcome visitors as well as direct movement.
+kind:
+  provisional: true
+  projection:
+    target: In a new invitation both directions should allow the destination to remain implicit when obvious to
+      the listener.
+    evidence: The speaker includes an explicit place word. A group is invited directly.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,39 @@
+id: as-a-whole-collective-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Must every singer be good?
+  summary: Invites a judgement about the combined unit that may differ from judgements about its parts.
+  body: A choir as a whole can sound good even if a few singers miss notes. The phrase directs attention to the
+    combined effect. It leaves room for different judgements about individuals.
+  examples:
+    - text: The choir [as a whole] sounded splendid.
+      from: constructed
+    - text: Every singer sounded splendid.
+      from: constructed
+      note: The second judgement applies to each person separately.
+teacher:
+  summary: Invites a judgement about the combined unit that may differ from judgements about its parts.
+  explain: NP + <i>as a whole</i>, directing an assessment towards the entire entity or group. <i>In its own right</i>
+    can single out one component for independent assessment.
+  examples:
+    - text: The choir [as a whole] sounded splendid.
+      from: constructed
+  contrasts:
+    - text: Every singer sounded splendid.
+      from: constructed
+      note: The second judgement applies to each person separately.
+  activity: Describe a team that did well despite one player having a difficult day.
+child:
+  hook: What about the crooked tree?
+  explain: One tree can look funny and the whole picture can still look lovely.
+  examples:
+    - text: The picture [as a whole] looks great.
+      from: constructed
+  play: Choose a drawing. Say something about one part and then about the whole thing.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

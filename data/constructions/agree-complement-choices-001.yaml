@@ -1,0 +1,82 @@
+id: agree-complement-choices-001
+name: Agreeing <i>with</i> someone, <i>on</i> a point, <i>that</i> something holds or <i>to</i> act
+pattern: agree + with NP, on NP, declarative content clause or to-infinitival
+type: mixed
+meanings:
+  '1':
+    definition: Identifies a person or view supported, an issue settled, a proposition accepted or an action
+      undertaken.
+    details: The person and the issue can both appear in <i>Jo agreed with Sam on a date</i>. A view can itself
+      follow <i>with</i>. Compare <i>agreed that a visit was needed</i> with <i>agreed to visit</i>. Someone
+      can accept the need and still leave the visit to somebody else.
+    examples:
+      - form: I [agreed with him].
+        note: The pronoun identifies someone whose view the writer shared.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[agreed with the theory]'
+        note: Here with introduces a view.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_32438.txt
+            relation: attests
+            bears-on: attestation
+      - form: GAO and the requester [agree on the terms]
+        note: The terms are the matter settled.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Gen_Account_Office/d01145g.txt
+            relation: attests
+            bears-on: attestation
+      - form: Everyone [agreed that this was not a serious risk]
+        note: The clause gives the judgment.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/18/Article247_4170.txt
+            relation: attests
+            bears-on: attestation
+      - form: We all [agreed to meet at the club at six o'clock].
+        note: Those agreeing are to attend the meeting.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/LowranceHugh.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo [agreed that the park needed cleaning].
+        note: Constructed illustration.
+      - form: Jo [agreed to clean the park].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: reciprocal-agreement-alternation-001
+    relationship: related-to
+    notes: Compare reaching agreement with someone on an issue. A partner and a topic can be named together.
+  - id: subject-control-infinitival-001
+    relationship: related-to
+    notes: With agreed to meet, the people agreeing are understood to be the ones meeting.
+  - id: declarative-content-clause-001
+    relationship: related-to
+    notes: The accepted proposition can involve other people entirely.
+grounds:
+  - source: cobuild-f12-agree
+    locator: V on n; V to-inf, examples and verb list
+    relation: discusses
+    bears-on: projection
+  - source: cobuild-f12-agreement
+    locator: V that; V with n; V with quote, examples and verb list
+    relation: discusses
+    bears-on: projection
+kind:
+  provisional: true
+  projection:
+    target: Acceptance of a proposition about a needed action does not by itself commit the subject to performing
+      it. An agreement to act normally does.
+    evidence: The COBUILD comparisons include on and to, and with and that. The OANC examples attest the four
+      options, including two roles after with. Their meanings need not be mutually exclusive.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

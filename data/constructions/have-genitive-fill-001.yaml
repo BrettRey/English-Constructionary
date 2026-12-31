@@ -1,0 +1,42 @@
+id: have-genitive-fill-001
+name: Saturation with <i>have</i> or <i>get one’s fill of</i>
+pattern: VP[have / get + subject-linked genitive + fill (of + NP)]
+type: mixed
+meanings:
+  '1':
+    definition: Presents the subject as reaching a personal limit of satisfaction or tolerance.
+    details: The amount depends on the person. With entertaining activities the limit can be welcome. With repeated
+      demands, <i>I’ve had my fill</i> can reject any more.
+    examples:
+      - form: the public has [had its fill of interviews]
+        note: The public may tolerate no more interviews.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/47/ArticleIP_3924.txt
+            relation: attests
+            bears-on: attestation
+      - form: kids [get their fill of good food, love and attention]
+        note: The children receive as much as they need.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/108CXL024.txt
+            relation: attests
+            bears-on: attestation
+      - form: I’ve [had my fill of puzzles].
+        note: Constructed illustration.
+      - form: I can’t [get my fill of puzzles].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: earn-genitive-keep-001
+    relationship: related-to
+    notes: The genitive tracks the subject and the noun names a context-dependent amount.
+kind:
+  provisional: true
+  projection:
+    target: A new leisure activity should allow both satisfied and weary readings according to context.
+    evidence: The public may tolerate no more interviews. The children receive as much as they need.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,37 @@
+id: let-you-go-closing-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is the call ending?
+  summary: One extra word can give someone a turn instead of ending the conversation.
+  body: Picture two people on the phone in the first scene. In the second they might both be waiting to board. <i>First</i>
+    gives us a reason to expect a turn.
+  examples:
+    - text: My bus is here. [I’ll let you go].
+      from: entry
+    - text: My bus is here. [I’ll let you go first].
+      from: entry
+teacher:
+  summary: Signals readiness to end an exchange by presenting the other person as free to leave.
+  explain: Picture two people on the phone in the first scene. In the second they might both be waiting to board.
+    <i>First</i> gives us a reason to expect a turn.
+  examples:
+    - text: My bus is here. [I’ll let you go].
+      from: entry
+  contrasts:
+    - text: My bus is here. [I’ll let you go first].
+      from: entry
+  activity: Pretend to finish a call with a friend. What could the friend say after <i>I’ll let you go</i>?
+child:
+  hook: Is the call ending?
+  explain: My bus has arrived, so it’s time to say goodbye.
+  examples:
+    - text: My bus is here. [I’ll let you go].
+      from: entry
+  play: Pretend to finish a call with a friend. What could the friend say after <i>I’ll let you go</i>?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

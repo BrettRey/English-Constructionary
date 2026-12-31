@@ -1,0 +1,50 @@
+id: with-manner-quality-001
+name: Describing performance with <i>with care</i> or <i>with ease</i>
+pattern: <i>With</i> + NP naming a quality of the performance, as a manner adjunct.
+type: mixed
+meanings:
+  '1':
+    definition: Describes how an action is carried out or how readily something is achieved.
+    details: An expression of degree can modify the quality in <i>with great care</i>. A related adverb sometimes
+      gives a close paraphrase. <i>With ease</i> can describe success even when there is no deliberate effort
+      by an agent.
+    examples:
+      - form: proceed [with care].
+        note: The writer recommends careful action.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL19_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: meets that standard [with ease].
+        note: The standard is readily met.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/32/ArticleIP_2030.txt
+            relation: attests
+            bears-on: attestation
+      - form: the results should be interpreted [with caution].
+        note: A passive leaves the person doing the interpreting unnamed.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/biomed/1471-2431-3-4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Jo carried the cup [with care].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: instrumental-with-np-001
+    relationship: related-to
+    notes: A knife can be a tool for opening a parcel. Care describes the opening and can be combined with the
+      tool.
+kind:
+  provisional: true
+  projection:
+    target: A phrase describing the tool and another describing the care taken can both apply to one action.
+    evidence: The imperative and passive suggest that the relevant property belongs to the performance. The examples
+      do not test all combinations with instruments.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

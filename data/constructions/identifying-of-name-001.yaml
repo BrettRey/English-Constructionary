@@ -1,0 +1,53 @@
+id: identifying-of-name-001
+name: <i>The city of Guelph</i>
+pattern: Nom[class noun + PP[of + proper name identifying the same entity]]
+type: mixed
+meanings:
+  '1':
+    definition: Places a name after a description of the kind of entity it names.
+    details: >-
+      The city of Guelph and Guelph can refer to the same place. In <i>the mayor of Guelph</i>, the mayor and
+      the city are distinct. This identifying use extends to expressions such as <i>the month of April</i>.
+    examples:
+      - form: moved into [the city of Guelph]
+        note: The place name identifies the city.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/JamiesonSean.txt
+            relation: attests
+            bears-on: attestation
+      - form: for [the town of Matthews]
+        note: The name identifies the town.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/JenkinsJoe.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[the month of April]'
+        note: The calendar name identifies the month.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2667-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: restrictive-appositive-name-001
+    relationship: related-to
+  - id: proper-name-001
+    relationship: related-to
+  - id: waterway-name-article-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      In <i>We visited the city of Guelph</i>, shortening the object to <i>Guelph</i> preserves the
+      destination. The same substitution after <i>mayor</i> changes who or what was visited.
+    evidence: >-
+      OANC gives two geographic heads and a calendar head. The choice of <i>of</i> cannot be freely extended
+      to all class nouns.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

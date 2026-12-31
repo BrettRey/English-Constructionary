@@ -1,0 +1,41 @@
+id: guess-answer-issue-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What was Lee’s guess?
+  summary: You can report the puzzle someone solved or the answer they tried.
+  body: The first sentence can suggest that Lee got the answer right, but it leaves you wondering who it was.
+    A sentence with <i>that Jo rang the bell</i> names a possible answer. You still need to check whether Jo
+    was there.
+  examples:
+    - text: Lee [guessed who rang the bell].
+      from: entry
+    - text: Lee [guessed that Jo rang the bell].
+      from: entry
+teacher:
+  summary: Gives the answer someone proposes or identifies the question they are trying to resolve.
+  explain: Ask which report supplies a name as the proposed answer. A guess can be wrong. The form of the report
+    affects what information you get about it.
+  examples:
+    - text: Lee [guessed who rang the bell].
+      from: entry
+  contrasts:
+    - text: Lee [guessed that Jo rang the bell].
+      from: entry
+  activity: Hide a picture of a person. Ask who it shows, then report a partner’s answer using <i>guessed that</i>.
+child:
+  hook: Who rang the bell?
+  explain: You can name the puzzle or give your guess. Hearing Jo’s name tells you one possible answer.
+  examples:
+    - text: Lee [guessed who rang the bell].
+      from: entry
+    - text: Lee [guessed that Jo rang the bell].
+      from: entry
+  play: Pick a secret visitor and ask a friend to guess who came. Tell someone else which person your friend
+    guessed.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

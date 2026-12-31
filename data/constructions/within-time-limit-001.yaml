@@ -1,0 +1,55 @@
+id: within-time-limit-001
+name: Bounding elapsed time with <i>within two days</i>
+pattern: Temporal <i>within</i> + duration NP, optionally followed by an anchor introduced by <i>of</i> or <i>after</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Locates an event inside a specified time limit relative to a reference point.
+    details: A requirement can set a deadline. A past report can measure how soon something happened. Context
+      often supplies the starting point. <i>After</i> fixes the direction. With <i>of</i>, the order can depend
+      on the events described.
+    examples:
+      - form: His mother died [within a week of his birth].
+        note: The birth supplies a reference date.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/40/ArticleIP_2925.txt
+            relation: attests
+            bears-on: attestation
+      - form: a custody order must be established [within 30 days after a PFA is filed].
+        note: The filing starts a required interval.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/government/Media/Abuse_penalties.txt
+            relation: attests
+            bears-on: attestation
+      - form: The wines were received in Seattle [within a week of ordering].
+        note: The order precedes receipt.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_35790.txt
+            relation: attests
+            bears-on: attestation
+      - form: Your ticket will arrive [within two days of ordering].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: by-time-limit-001
+    relationship: related-to
+    notes: A clock time after <i>by</i> can give the deadline directly.
+  - id: within-distance-of-001
+    relationship: related-to
+    notes: A spatial limit measures distance from a landmark.
+  - id: in-duration-completion-001
+    relationship: related-to
+    notes: A report giving the time taken can be more precise than an upper limit.
+kind:
+  provisional: true
+  projection:
+    target: A reply after one day can meet a requirement for action within two days.
+    evidence: The examples give limits without fixing the exact elapsed time. They leave counting conventions
+      at the endpoint open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

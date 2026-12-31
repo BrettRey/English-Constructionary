@@ -1,0 +1,38 @@
+id: rule-outcome-content-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who won in court?
+  summary: A ruling can name the losing side or tell us exactly what the judge decided.
+  body: Did the club want the gate open? Until we know that, we cannot tell whether the second decision went against
+    the club.
+  examples:
+    - text: The judge [ruled against the club].
+      from: entry
+    - text: The judge [ruled that the gate must stay open].
+      from: entry
+teacher:
+  summary: A ruling can name the losing side or tell us exactly what the judge decided.
+  explain: Compare reports about parties with reports about requests. Ruling against a request means refusing it.
+  examples:
+    - text: The judge [ruled against the club].
+      from: entry
+  contrasts:
+    - text: The judge [ruled that the gate must stay open].
+      from: entry
+  activity: Assign the club two different positions on the gate. Retell the same decision with <i>against</i> or <i>in
+    favour of</i>.
+child:
+  hook: Who wanted the gate shut?
+  explain: The judge decided this point against the club. We still need to find out what the club wanted.
+  examples:
+    - text: The judge [ruled against the club].
+      from: entry
+  play: Pretend the club wanted the gate shut. What did the judge decide?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

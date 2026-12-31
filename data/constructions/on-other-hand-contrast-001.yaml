@@ -1,0 +1,42 @@
+id: on-other-hand-contrast-001
+name: Balancing considerations with <i>on the one hand</i> and <i>on the other hand</i>
+pattern: Optional <i>on the one hand</i> with one consideration, then <i>on the other hand</i> or paired <i>on
+  the other</i> with a contrasting one.
+type: mixed
+meanings:
+  '1':
+    definition: Invites the listener to weigh two sides of a comparison or decision.
+    details: The first side may already be obvious. The second marker can then appear alone. Neither side has
+      to win, and the two claims can both be true.
+    examples:
+      - form: it can [on the one hand] bolster and on the other break down attitudes
+        note: A shortened second marker contrasts two effects.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL17_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Grass, [on the other hand], might make sense for Chanel
+        note: The marker follows the subject.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL15_1.txt
+            relation: attests
+            bears-on: attestation
+      - form: The rent is low. [On the other hand], the commute is long.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: that-said-concession-001
+    relationship: related-to
+    notes: <i>That said</i> acknowledges a previous point before qualifying it.
+kind:
+  provisional: true
+  projection:
+    target: How freely the second marker can occur without the first.
+    evidence: The paired example supports shortening after an explicit first marker. The same freedom in isolation
+      is uncertain.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

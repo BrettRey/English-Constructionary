@@ -1,0 +1,38 @@
+id: go-toward-allocation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Went toward a new piano
+  summary: Did the prize pay for the whole piano?
+  body: We might have raised the rest at a concert. The first sentence leaves that open. The second says the prize
+    was enough.
+  examples:
+    - text: Our prize money [went toward a new piano].
+      from: entry
+    - text: Our prize money covered the cost of a new piano.
+      from: entry
+teacher:
+  summary: Did the prize pay for the whole piano?
+  explain: The contribution can fall short of covering the cost. A project after <i>toward</i> answers a question
+    about the use of the money even if the eventual recipient is unknown.
+  examples:
+    - text: Our prize money [went toward a new piano].
+      from: entry
+  contrasts:
+    - text: Our prize money covered the cost of a new piano.
+      from: entry
+  activity: Give a class a prize of £100 and two possible piano prices. Ask which sentence could be used for each
+    price and why.
+child:
+  hook: Did the prize pay for the whole piano?
+  explain: Our prize helped us buy a piano. We might still have needed more money.
+  examples:
+    - text: Our prize money [went toward a new piano].
+      from: entry
+  play: Draw a bike with a price tag. Decide how much of your pretend prize will go toward it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

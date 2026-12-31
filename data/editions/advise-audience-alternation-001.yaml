@@ -1,0 +1,40 @@
+id: advise-audience-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who gets the advice?
+  summary: You can say what someone gives advice about without naming the person they help.
+  body: You know Jo gives safety advice either way. In the first example, <i>the club</i> names the group Jo advises.
+  examples:
+    - text: Jo [advises the club on safety].
+      from: entry
+    - text: Jo [advises on safety].
+      from: entry
+teacher:
+  summary: Identifies the subject of advice while allowing the adviser’s audience to be named or left open.
+  explain: Ask who gives advice, who gets it and what the advice concerns. Try changing just the topic and then just
+    the audience.
+  examples:
+    - text: Jo [advises the club on safety].
+      from: entry
+  contrasts:
+    - text: Jo [advises on safety].
+      from: entry
+  activity: Invent a service for a school club. Write a short description of the adviser’s work, then add who gets
+    the advice.
+child:
+  hook: Who gets the safety tips?
+  explain: Jo gives safety tips. Add <i>the club</i> to tell us who gets them.
+  examples:
+    - text: Jo [advises the club on safety].
+      from: entry
+    - text: Jo [advises on safety].
+      from: entry
+  play: Choose a team and something it needs help with. Name the topic first and add the team after <i>advises</i>.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

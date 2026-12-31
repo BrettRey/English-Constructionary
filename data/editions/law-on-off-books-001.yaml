@@ -1,0 +1,36 @@
+id: law-on-off-books-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Does the old ban still count?
+  summary: Marks a rule as officially recorded or removed from the rules in force.
+  body: The town has stopped fining people. Someone who checks the rules can still find the ban there.
+  examples:
+    - text: The ban is still [on the books].
+      from: entry
+    - text: The ban is still enforced.
+      from: constructed
+teacher:
+  summary: Marks a rule as officially recorded or removed from the rules in force.
+  explain: A rule can remain on the books for years without anyone enforcing it. Taking it off the books changes
+    its official status. In a discussion of wages, off the books can instead mean unrecorded.
+  examples:
+    - text: The ban is still [on the books].
+      from: entry
+  contrasts:
+    - text: The ban is still enforced.
+      from: constructed
+  activity: Describe a ban the mayor ignores and one the council repeals. Decide which one remains on the books.
+child:
+  hook: Does the old ban still count?
+  explain: Imagine your school still has a rule about hats. Nobody checks, but the rule is still there.
+  examples:
+    - text: The ban is still [on the books].
+      from: entry
+  play: Name a rule you would take off the books.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

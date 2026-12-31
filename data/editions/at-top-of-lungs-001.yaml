@@ -1,0 +1,39 @@
+id: at-top-of-lungs-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Could anyone hear me?
+  summary: Portrays someone as using all the volume they can muster.
+  body: The expression can accompany shouting, singing or even complaining. It describes how loudly someone acts.
+    It leaves open whether the intended listener can hear or understand anything.
+  examples:
+    - text: I sang [at the top of my lungs].
+      from: constructed
+    - text: I sang at the top of the stairs.
+      from: constructed
+      note: The second version places the singer somewhere. Volume remains open.
+teacher:
+  summary: Portrays someone as using all the volume they can muster.
+  explain: "In <i>at the top of my lungs</i>, <i>my</i> identifies the singer. Change <i>I</i> to <i>we</i> and listen for the change to <i>our</i>."
+  examples:
+    - text: I sang [at the top of my lungs].
+      from: constructed
+  contrasts:
+    - text: I sang at the top of the stairs.
+      from: constructed
+      note: The second version places the singer somewhere. Volume remains open.
+  activity: Change the singer to a group and adjust the genitive. Invent a reason nobody heard them.
+child:
+  hook: How loud was that?
+  explain: We made the biggest noise we could.
+  examples:
+    - text: We cheered [at the top of our lungs].
+      from: constructed
+  play: Tell us about a time you had a reason to cheer.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

@@ -1,0 +1,44 @@
+id: fresh-recent-participle-001
+name: Recent action in <i>fresh-cut</i>
+pattern: Adj[fresh + past participle]
+type: morphological
+meanings:
+  '1':
+    definition: Describes something as having recently undergone the action named by the participle.
+    details: A <i>fresh-cut flower</i> has recently been cut. The first part tells us when the cutting took place.
+      Compare <i>hand-cut</i>, which tells us how it was done.
+    examples:
+      - form: '[fresh-cut] flowers'
+        note: The cutting is recent.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToLosAngeles.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[Fresh-squeezed] orange juice'
+        note: The juice has recently been squeezed.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL16_2.txt
+            relation: attests
+            bears-on: attestation
+      - form: We bought [fresh-cut] flowers.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: past-participle-compound-adjective-001
+    relationship: related-to
+    notes: The first element here concerns recency. A noun can instead specify a means or source.
+  - id: adjective-001
+    relationship: related-to
+    notes: The resulting expression can describe a referent as a modifier in a nominal.
+kind:
+  provisional: true
+  projection:
+    target: A paraphrase with <i>freshly</i> or <i>recently</i> can retain the time information.
+    evidence: The examples concern cutting and squeezing. They leave open how far this extends beyond products offered
+      for sale.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

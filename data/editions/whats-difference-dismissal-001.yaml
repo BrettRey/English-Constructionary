@@ -1,0 +1,37 @@
+id: whats-difference-dismissal-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Does it matter which bus?
+  summary: Challenges the practical importance of a distinction.
+  body: One bus stops twice and the other runs straight through. If arrival time is all you care about, the routes
+    may seem equally good.
+  examples:
+    - text: Both buses get there at six. [What’s the difference?]
+      from: entry
+    - text: I’ve never used either pass. What’s the difference?
+      from: constructed
+teacher:
+  summary: Challenges the practical importance of a distinction.
+  explain: The speaker may already know exactly how the options differ. A shared outcome makes the challenge intelligible.
+    In a straightforward inquiry the speaker wants the distinction explained.
+  examples:
+    - text: Both buses get there at six. [What’s the difference?]
+      from: entry
+  contrasts:
+    - text: I’ve never used either pass. What’s the difference?
+      from: constructed
+  activity: Have one passenger ask for information and another brush a choice aside. Keep the last question identical.
+child:
+  hook: Does it matter which bus?
+  explain: Both buses arrive together. You might be happy on either one.
+  examples:
+    - text: Both buses get there at six. [What’s the difference?]
+      from: entry
+  play: Think of a reason to prefer one bus after all.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

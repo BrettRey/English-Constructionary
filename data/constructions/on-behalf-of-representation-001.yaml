@@ -1,0 +1,41 @@
+id: on-behalf-of-representation-001
+name: Representation or support with <i>on behalf of</i>
+pattern: <i>On behalf of</i> + NP identifying a party represented or supported.
+type: mixed
+meanings:
+  '1':
+    definition: Links someone’s action to a person, group or cause whose interests it serves.
+    details: A spokesperson may speak for a group with its authority. Someone working on behalf of a cause can
+      support it without being appointed by anyone. The action helps distinguish these readings.
+    examples:
+      - form: '[On behalf of] all IUSD students, I would like to personally'
+        note: The writer speaks for a group.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/513C-L166.txt
+            relation: attests
+            bears-on: attestation
+      - form: Your efforts [on behalf of] IUPUI
+        note: The institution benefits from the work.
+        grounds:
+          - source: oanc
+            locator: written_1/letters/icic/516CZL212.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[On behalf of the team], I thank you.'
+        note: Constructed illustration.
+relatedConstructions:
+  - id: on-account-of-cause-001
+    relationship: related-to
+    notes: A person named after <i>on account of</i> may supply the reason for an action.
+kind:
+  provisional: true
+  projection:
+    target: How representation shades into acting in someone’s interests.
+    evidence: The phrases attach to acts of speaking and descriptions of work. Formal authorization cannot be
+      inferred from the phrase alone.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

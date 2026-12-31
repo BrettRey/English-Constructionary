@@ -1,0 +1,39 @@
+id: keep-object-state-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Was my neck cold to start with?
+  summary: A scarf can hold in warmth you already have.
+  body: With <i>keeps</i>, imagine setting out warm and staying that way. With <i>makes</i>, imagine getting warmer.
+    In both versions it is the neck that feels warm.
+  examples:
+    - text: This scarf [keeps my neck warm].
+      from: entry
+    - text: This scarf [makes my neck warm].
+      from: entry
+teacher:
+  summary: Presents the subject as sustaining a condition of the object.
+  explain: With <i>keeps</i>, imagine setting out warm and staying that way. With <i>makes</i>, imagine getting
+    warmer. In both versions it is the neck that feels warm.
+  examples:
+    - text: This scarf [keeps my neck warm].
+      from: entry
+  contrasts:
+    - text: This scarf [makes my neck warm].
+      from: entry
+  activity: Replace the scarf with a lid and the neck with soup. Which sentence would you use to explain why you
+    covered the bowl?
+child:
+  hook: Was my neck cold to start with?
+  explain: My neck stays warm when I wear this scarf.
+  examples:
+    - text: This scarf [keeps my neck warm].
+      from: entry
+  play: Imagine you put a lid on a bowl of warm soup. Finish <i>The lid keeps the soup…</i>
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

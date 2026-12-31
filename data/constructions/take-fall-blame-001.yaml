@@ -1,0 +1,42 @@
+id: take-fall-blame-001
+name: Bearing blame with <i>take the fall</i>
+pattern: VP[take the fall (for + NP)]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as bearing the blame or punishment for a failure.
+    details: The complement of <i>for</i> may name what went wrong or the person shielded. Responsibility for the
+      act need not coincide with bearing its consequences.
+    examples:
+      - form: Klain was about to [take the fall for the snafus that have bedeviled Gore's campaign].
+        note: The problems follow <i>for</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/10/Article247_3325.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[took the fall], and has said he will resign.'
+        note: The consequence follows without a <i>for</i> phrase.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/26/ArticleIP_1433.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lena [took the fall for her brother].
+        note: Constructed illustration.
+      - form: Lena [took a fall] on the ice.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: light-verb-event-001
+    relationship: related-to
+    notes: The object identifies an event, but substituting the indefinite article makes a physical tumble salient.
+kind:
+  provisional: true
+  projection:
+    target: A new personal name after <i>for</i> should allow the person protected to differ from the one blamed.
+    evidence: The problems follow <i>for</i>. The consequence follows without a <i>for</i> phrase.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

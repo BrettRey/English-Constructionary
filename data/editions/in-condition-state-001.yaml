@@ -1,0 +1,39 @@
+id: in-condition-state-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is anyone fixing it?
+  summary: Assesses how well something is functioning or has been maintained.
+  body: <i>Repair</i> suits things people maintain, such as buildings. <i>Shape</i> extends to the prospects of
+    a proposal or the health of a market. After <i>keep</i>, the phrase describes the state someone maintains.
+  examples:
+    - text: The bridge is [in good shape].
+      from: constructed
+    - text: The bridge is under repair.
+      from: constructed
+      note: Work is going on in the second sentence. Its success remains open.
+teacher:
+  summary: Assesses how well something is functioning or has been maintained.
+  explain: <i>In</i> + adjective assessing condition + <i>shape</i>, <i>repair</i> or <i>condition</i>. A bridge
+    <i>under repair</i> is undergoing work. A bridge <i>in good repair</i> is assessed for condition.
+  examples:
+    - text: The bridge is [in good shape].
+      from: constructed
+  contrasts:
+    - text: The bridge is under repair.
+      from: constructed
+      note: Work is going on in the second sentence. Its success remains open.
+  activity: Describe a bridge before, during and after restoration. Then try the same descriptions with a language.
+child:
+  hook: Can we ride it?
+  explain: The bike works well. The wheels still go round and the brakes work.
+  examples:
+    - text: My bike is [in good shape].
+      from: constructed
+  play: Change one word to describe a bike with broken brakes.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

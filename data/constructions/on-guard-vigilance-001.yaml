@@ -1,0 +1,44 @@
+id: on-guard-vigilance-001
+name: Readiness with <i>on one’s guard</i>
+pattern: PP[on + genitive NP + guard (against / about + NP)]
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as alert to a possible threat.
+    details: The vigilant person can be the subject with <i>be</i> or the object with <i>put</i>. The genitive tracks
+      that person. A following phrase can identify the risk.
+    examples:
+      - form: '[put us on our guard about a man]'
+        note: The object and genitive refer to the same people.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/34/ArticleIP_2253.txt
+            relation: attests
+            bears-on: attestation
+      - form: be [on our guard against a domestic temptation]
+        note: The risk follows <i>against</i>.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/37/ArticleIP_2509.txt
+            relation: attests
+            bears-on: attestation
+      - form: We were [on our guard] after the warning.
+        note: Constructed illustration.
+      - form: The warning [put us on our guard].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: keep-eye-watch-001
+    relationship: related-to
+    notes: Watching something need involve no threat. Being on guard anticipates one.
+kind:
+  provisional: true
+  projection:
+    target: A new threat can put a group <i>on their guard</i> and the group can then be described as <i>on their
+      guard</i>.
+    evidence: The object and genitive refer to the same people. The risk follows <i>against</i>. The range of substitutions
+      beyond the examples remains open.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

@@ -1,0 +1,57 @@
+id: laugh-target-companion-001
+name: Target and companion with <i>laugh at</i> and <i>laugh with</i>
+pattern: <i>Laugh</i> + <i>at</i> or <i>with</i> + NP identifying a person.
+type: mixed
+meanings:
+  '1':
+    definition: Presents someone as the focus of amusement or as a fellow participant in laughter.
+    details: Laughing at a performer can be appreciative or mocking. Laughing with someone suggests shared amusement.
+      A with phrase expressing an emotion, as in <i>laugh with delight</i>, has no companion role.
+    examples:
+      - form: I swear that they were [laughing at us].
+        note: People are the focus of the laughter.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/verbatim/VOL22_4.txt
+            relation: attests
+            bears-on: attestation
+      - form: her parents continued to talk and [laugh with their guests].
+        note: The guests are companions in the activities.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Berk/CH4.txt
+            relation: attests
+            bears-on: attestation
+      - form: Some [laugh at colonic humor], some don't.
+        note: A stimulus need not be a person.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_29478.txt
+            relation: attests
+            bears-on: attestation
+      - form: I [laughed at Sam].
+        note: Constructed illustration.
+      - form: I [laughed with Sam].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: together-joint-action-001
+    relationship: related-to
+    notes: A companion can participate in a shared activity.
+grounds:
+  - source: cobuild-f11-3093
+    locator: Examples of laugh
+    relation: discusses
+    bears-on: projection
+    note: The grammar's with example expresses pleasure. The companion use here rests on the OANC passage.
+kind:
+  provisional: true
+  projection:
+    target: A person named after at need not be laughing. A person named after with on the companion reading
+      normally is.
+    evidence: The companion attestation coordinates talk and laugh. An isolated paired test would strengthen
+      the proposed contrast.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

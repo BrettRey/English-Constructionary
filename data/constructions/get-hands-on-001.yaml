@@ -1,0 +1,42 @@
+id: get-hands-on-001
+name: Gaining access with <i>get one’s hands on</i>
+pattern: VP[get + subject-linked genitive + hands on + NP]
+type: mixed
+meanings:
+  '1':
+    definition: Presents gaining access to something as a practical achievement.
+    details: The target can be something to use or read. In a relative clause it may be understood after <i>on</i>.
+      Physical handling and gaining access can coincide.
+    examples:
+      - form: I read everything I could [get my hands on].
+        note: The reading material is understood after <i>on</i>.
+        grounds:
+          - source: oanc
+            locator: spoken/face-to-face/charlotte/AdinolfiDavidandGail.txt
+            relation: attests
+            bears-on: attestation
+      - form: allows children to [get their hands on over half of its 500 exhibits]
+        note: Exhibits allow actual handling.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhatToHongKong.txt
+            relation: attests
+            bears-on: attestation
+      - form: I finally [got my hands on the recipe].
+        note: Constructed illustration.
+      - form: I finally [put my hands on the dough].
+        note: Constructed comparison.
+relatedConstructions:
+  - id: get-foot-in-door-001
+    relationship: related-to
+    notes: Both suggest gaining access. With hands the target can be something acquired.
+kind:
+  provisional: true
+  projection:
+    target: A digital resource can be the target even without physical handling.
+    evidence: The reading material is understood after <i>on</i>. Exhibits allow actual handling.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

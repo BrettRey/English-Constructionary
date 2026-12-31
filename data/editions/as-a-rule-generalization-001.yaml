@@ -1,0 +1,39 @@
+id: as-a-rule-generalization-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Who made the rule?
+  summary: Presents a regular tendency while leaving room for exceptions.
+  body: A speaker who says <i>As a rule, I walk</i> may take the bus in bad weather. No authority has to have
+    prescribed the habit. The same expression can describe an observed pattern outside anyone’s control.
+  examples:
+    - text: '[As a rule], we walk to school.'
+      from: constructed
+    - text: Our school has a rule about walking.
+      from: constructed
+      note: A school rule may require something. The first statement describes a habit.
+teacher:
+  summary: Presents a regular tendency while leaving room for exceptions.
+  explain: <i>As a rule</i> accompanying a statement of typical behaviour or circumstances. Probability can concern
+    a single occasion. A generalization concerns what typically happens.
+  examples:
+    - text: '[As a rule], we walk to school.'
+      from: constructed
+  contrasts:
+    - text: Our school has a rule about walking.
+      from: constructed
+      note: A school rule may require something. The first statement describes a habit.
+  activity: Add an exception to the walking habit. Then write an actual school instruction.
+child:
+  hook: What if it rains?
+  explain: This is what we usually do. Today we might do something else.
+  examples:
+    - text: '[As a rule], we eat outside.'
+      from: constructed
+  play: Say where you usually eat and when that changes.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

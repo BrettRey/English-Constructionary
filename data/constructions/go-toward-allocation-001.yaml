@@ -1,0 +1,43 @@
+id: go-toward-allocation-001
+name: Funding a purpose with <i>go toward</i> or <i>go towards</i>
+pattern: Resource as subject + <i>go toward</i> or <i>go towards</i> + NP or gerund-participial clause.
+type: mixed
+meanings:
+  '1':
+    definition: Identifies what a sum or share is used or intended to pay for.
+    details: The contribution can fall short of covering the cost. A project after <i>toward</i> answers a question
+      about the use of the money even if the eventual recipient is unknown.
+    examples:
+      - form: a budget surplus [go toward paying down the debt]
+        note: A clause identifies the proposed use.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3949.txt
+            relation: attests
+            bears-on: attestation
+      - form: only about 10% of drug sales [go towards R&D on new products].
+        note: A share of sales is assigned to a purpose.
+        grounds:
+          - source: oanc
+            locator: written_2/technical/plos/journal.pbio.0020052.txt
+            relation: attests
+            bears-on: attestation
+      - form: Our prize money [went toward a new piano].
+        note: Constructed illustration.
+      - form: Our prize money covered the cost of a new piano.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: spend-resource-on-001
+    relationship: related-to
+    notes: Spending names the spender as subject in an active clause. Here the funds are the subject.
+kind:
+  provisional: true
+  projection:
+    target: The contribution can fall short of covering the cost.
+    evidence: The OANC excerpts illustrate the frame. A clause identifies the proposed use. A share of sales is assigned
+      to a purpose. The comparison is constructed.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

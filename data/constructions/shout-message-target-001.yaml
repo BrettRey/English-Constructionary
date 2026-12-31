@@ -1,0 +1,64 @@
+id: shout-message-target-001
+name: Message and target with <i>shout at</i>
+pattern: <i>Shout</i> + optional message NP + <i>at</i> + target NP.
+type: mixed
+meanings:
+  '1':
+    definition: Directs a loud utterance at a target, optionally specifying the kind of thing shouted.
+    details: An object such as <i>questions</i> identifies what was uttered. The target stays in the PP. Without
+      a message NP, shouting at a person can suggest anger. Exact words can appear separately in a quotation.
+    examples:
+      - form: '[shouting questions at the Republican]'
+        note: An object names the kind of utterance.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/1/Article247_96.txt
+            relation: attests
+            bears-on: attestation
+      - form: people would all [shout at him].
+        note: The target appears without a message object.
+        grounds:
+          - source: oanc
+            locator: written_1/fiction/eggan/TheStory.txt
+            relation: attests
+            bears-on: attestation
+      - form: '"THINK ABOUT IT," he [shouted at the audience].'
+        note: Quoted words coexist with the target.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/16/Article247_3905.txt
+            relation: attests
+            bears-on: attestation
+      - form: Fans [shouted questions at the coach].
+        note: Constructed illustration.
+      - form: Fans [shouted at the coach].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: direct-quotation-001
+    relationship: related-to
+    notes: The reporting clause can retain the target.
+  - id: conative-at-001
+    relationship: related-to
+    notes: The utterance object and the target can both occur here. The target is not a displaced message object.
+grounds:
+  - source: cobuild-f11-3083
+    locator: Pair illustrating shout after aim
+    relation: discusses
+    bears-on: projection
+    note: Shows a target with and without an object.
+  - source: cobuild-f11-3095
+    locator: List including shout
+    relation: discusses
+    bears-on: projection
+    note: The quotation example in OANC retains the target.
+kind:
+  provisional: true
+  projection:
+    target: Shouting at someone does not determine what was shouted or whether the person heard it.
+    evidence: The corpus shows a named message, an unspecified one and a quotation. The angry reading depends
+      on context.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

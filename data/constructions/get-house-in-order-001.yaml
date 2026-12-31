@@ -1,0 +1,43 @@
+id: get-house-in-order-001
+name: Organization with <i>get one’s house in order</i> and <i>put one’s affairs in order</i>
+pattern: VP[get / put + subject-linked genitive + house / affairs + in order]
+type: mixed
+meanings:
+  '1':
+    definition: Describes bringing responsibilities or arrangements under control.
+    details: A figurative house can include the finances and practices of a whole group. With <i>affairs</i> the
+      arrangements are named more directly. The two examples leave the full range of verb and noun combinations
+      open.
+    examples:
+      - form: we never seem to be able to [get our house in order]
+        note: The conversation turns to economic arrangements.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/27/sw2732-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: They are [putting their affairs in order]
+        note: The object names matters to be organized.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/55/ArticleIP_73373.txt
+            relation: attests
+            bears-on: attestation
+      - form: The club [got its house in order] before the audit.
+        note: Constructed illustration.
+      - form: The club [got its clubhouse in order] before the party.
+        note: Constructed comparison.
+relatedConstructions:
+  - id: get-act-together-001
+    relationship: related-to
+    notes: Both can describe organizational recovery. The house expression highlights internal arrangements.
+kind:
+  provisional: true
+  projection:
+    target: An institution can get its house in order by changing internal rules even if its offices are untouched.
+    evidence: The conversation turns to economic arrangements. The object names matters to be organized.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

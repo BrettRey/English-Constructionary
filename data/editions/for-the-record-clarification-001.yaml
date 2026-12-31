@@ -1,0 +1,41 @@
+id: for-the-record-clarification-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Is anyone taking notes?
+  summary: Signals that the speaker wants a particular point explicitly acknowledged.
+  body: The point might correct a rumour, add a missing fact or clarify the speaker’s position. Nobody needs to be
+    writing anything down. The phrase can also interrupt the introduction to a statement.
+  examples:
+    - text: '[For the record], I voted against the plan.'
+      from: constructed
+    - text: I spoke [on the record].
+      from: constructed
+      note: The second speaker marks the remarks as available for attribution.
+teacher:
+  summary: Signals that the speaker wants a particular point explicitly acknowledged.
+  explain: Supplementary <i>for the record</i> accompanying an assertion or a verb of saying. Speaking <i>on the record</i>
+    concerns the public status of the remarks.
+  examples:
+    - text: '[For the record], I voted against the plan.'
+      from: constructed
+  contrasts:
+    - text: I spoke [on the record].
+      from: constructed
+      note: The second speaker marks the remarks as available for attribution.
+  activity: Imagine a friend says everyone voted yes. Reply with a correction and then discuss whether a journalist
+    could quote you.
+child:
+  hook: Who forgot the rabbit?
+  explain: You want everyone to know your side of the story.
+  examples:
+    - text: '[For the record], I did feed the rabbit.'
+      from: constructed
+  play: Correct a story someone got wrong about you.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

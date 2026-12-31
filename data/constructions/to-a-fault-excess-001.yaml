@@ -1,0 +1,41 @@
+id: to-a-fault-excess-001
+name: A quality carried too far with <i>to a fault</i>
+pattern: Description of a quality or performance + <i>to a fault</i>.
+type: mixed
+meanings:
+  '1':
+    definition: Suggests that a quality is so pronounced that it becomes a drawback.
+    details: The criticism may be wrapped in praise. If a generous friend gives away the rent money, the trouble
+      lies in how far the generosity goes. A pause can make the criticism sound like a second thought.
+    examples:
+      - form: She is upbeat and forgiving, often [to a fault].
+        note: The phrase qualifies praise.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/50/ArticleIP_29811.txt
+            relation: attests
+            bears-on: attestation
+      - form: unvarnished [to a fault]
+        note: A quality of the music is assessed as excessive.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/44/ArticleIP_3465.txt
+            relation: attests
+            bears-on: attestation
+      - form: Lee is generous [to a fault].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: to-extent-degree-001
+    relationship: related-to
+    notes: <i>To a degree</i> limits an assessment without saying that a quality has gone too far.
+kind:
+  provisional: true
+  projection:
+    target: How far a quality can be supplied by the preceding context.
+    evidence: Both citations involve adjectival descriptions. Clear limits on the kinds of qualities remain to
+      be established.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

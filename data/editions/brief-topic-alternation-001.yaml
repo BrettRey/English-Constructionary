@@ -1,0 +1,41 @@
+id: brief-topic-alternation-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Brief the crew on the storm
+  summary: You can brief a team on a subject or about it.
+  body: The crew hears the update. The storm is what they hear about. If you hear <i>on Monday</i> instead,
+    that might tell you when Jo spoke.
+  examples:
+    - text: Jo [briefed the crew on the storm].
+      from: entry
+    - text: Jo [briefed the crew about the storm].
+      from: entry
+teacher:
+  summary: Names the people given an update and the subject they are brought up to date on.
+  explain: Have learners answer <i>Who got the news?</i> and <i>What was it about?</i> with each version. Test
+    a day in the same position.
+  examples:
+    - text: Jo [briefed the crew on the storm].
+      from: entry
+  contrasts:
+    - text: Jo [briefed the crew about the storm].
+      from: entry
+  activity: Give the team a topic and a day. Add both after <i>briefed the crew</i> and find a wording that
+    keeps their roles clear.
+child:
+  hook: Who got the news?
+  explain: Jo tells the crew about the storm. You can say <i>on the storm</i> or <i>about the storm</i> after
+    <i>briefed the crew</i>.
+  examples:
+    - text: Jo [briefed the crew on the storm].
+      from: entry
+    - text: Jo [briefed the crew about the storm].
+      from: entry
+  play: Pretend to give your team an update. Name the team and the topic.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

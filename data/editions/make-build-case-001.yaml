@@ -1,0 +1,36 @@
+id: make-build-case-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Did the starting time change?
+  summary: Assembles or presents reasons supporting a position.
+  body: Jo explained why the later time would suit more people. The committee still has to vote.
+  examples:
+    - text: Jo [made a case for a later start].
+      from: entry
+    - text: Jo announced a later start.
+      from: constructed
+teacher:
+  summary: Assembles or presents reasons supporting a position.
+  explain: <i>Build</i> highlights gathering support and <i>make</i> can highlight presenting it. A phrase with
+    <i>for</i> or <i>against</i> identifies the target and orientation. A clause can give the proposition directly.
+  examples:
+    - text: Jo [made a case for a later start].
+      from: entry
+  contrasts:
+    - text: Jo announced a later start.
+      from: constructed
+  activity: Build a case against the change and then report it using <i>that</i>. Identify which claim needs support.
+child:
+  hook: Did the starting time change?
+  explain: Jo gave reasons for starting later. The group can still say no.
+  examples:
+    - text: Jo [made a case for a later start].
+      from: entry
+  play: Give two reasons for a longer lunch break.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

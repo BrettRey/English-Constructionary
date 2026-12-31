@@ -1,0 +1,36 @@
+id: good-with-skill-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Good with what?
+  summary: A single noun can give a clue to someone’s skill.
+  body: Being good with words could involve finding a rhyme or explaining a tricky idea. The second example gives
+    a particular skill.
+  examples:
+    - text: Sam is good with words.
+      from: entry
+    - text: Sam is good at writing poems.
+      from: constructed
+teacher:
+  summary: A single noun can give a clue to someone’s skill.
+  explain: Ask for different activities suggested by the same noun. Check which version commits the speaker to poetry.
+  examples:
+    - text: Sam is good with words.
+      from: entry
+  contrasts:
+    - text: Sam is good at writing poems.
+      from: constructed
+  activity: Replace <i>words</i> with <i>numbers</i> and propose two possible skills.
+child:
+  hook: What can Sam do?
+  explain: Sam might pick just the right words to tell a story.
+  examples:
+    - text: Sam is good with words.
+      from: entry
+  play: Name someone good with colours. What do they do well?
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

@@ -1,0 +1,39 @@
+id: take-lead-initiative-001
+name: Initiative with <i>take the lead in doing X</i>
+pattern: <i>Take the lead in</i> + gerund-participial clause specifying a shared undertaking.
+type: mixed
+meanings:
+  '1':
+    definition: Assumes a guiding or principal role in an activity.
+    details: The subject can direct the work or be foremost in carrying it out. An <i>in</i> phrase naming a contest
+      can instead locate a change in score.
+    examples:
+      - form: '[take the lead in handling China].'
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_36820.txt
+            relation: attests
+            bears-on: attestation
+      - form: '[take the lead in preparing long-term offensive plans]'
+        grounds:
+          - source: oanc
+            locator: written_2/technical/911report/chapter-11.txt
+            relation: attests
+            bears-on: attestation
+      - form: Kim [took the lead in organizing the race].
+        note: Constructed illustration.
+relatedConstructions:
+  - id: bare-role-001
+    relationship: related-to
+    notes: Compare naming a role with describing someone’s assumption of a responsibility.
+kind:
+  provisional: true
+  projection:
+    target: Someone who never competes can still take the lead in organizing the event.
+    evidence: Compare the constructed illustration with <i>Kim took the lead in the race.</i> An <i>in</i> phrase
+      naming a contest can instead locate a change in score.
+    confidence: low
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

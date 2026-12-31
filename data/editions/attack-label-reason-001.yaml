@@ -1,0 +1,41 @@
+id: attack-label-reason-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: What did the fans object to?
+  summary: A report of criticism can tell you what people call someone or why they object.
+  body: The fans call the coach a poor planner in one account. In the other, you find out which decision upset
+    them. Both accounts could concern the same complaint.
+  examples:
+    - text: The fans [attacked the coach as a poor planner].
+      from: entry
+    - text: The fans [attacked the coach for changing the team].
+      from: entry
+teacher:
+  summary: Reports criticism by giving the label applied to its target or the reason given for the criticism.
+  explain: Establish the verbal criticism reading of <i>attack</i>. Ask which version gives a description of
+    the coach and which names a decision.
+  examples:
+    - text: The fans [attacked the coach as a poor planner].
+      from: entry
+  contrasts:
+    - text: The fans [attacked the coach for changing the team].
+      from: entry
+  activity: Replace the label with a new one. Give a reason that might lead fans to use that label.
+child:
+  hook: Why are the fans upset?
+  explain: The fans use words to complain. One sentence tells you what they call the coach. The other tells
+    you what the coach did.
+  examples:
+    - text: The fans [attacked the coach as a poor planner].
+      from: entry
+    - text: The fans [attacked the coach for changing the team].
+      from: entry
+  play: Imagine a different complaint about a game. Start with what happened and try to give a fair description
+    of it.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: pass

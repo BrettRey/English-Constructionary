@@ -1,0 +1,45 @@
+id: progress-toward-goal-001
+name: <i>Progress toward a goal</i>
+pattern: Nom[progress or step + PP[toward or towards + NP or gerund-participial clause]]
+type: mixed
+meanings:
+  '1':
+    definition: Names the outcome someone is approaching without asserting that it has been reached.
+    details: >-
+      In <i>a step toward finishing the book</i>, finishing is the goal. The step itself could be as small as
+      drawing up a plan. Compare an attitude towards the book, which need not involve movement toward any
+      goal.
+    examples:
+      - form: tentative [steps toward invading the local residential-telephone market].
+        note: The projected outcome is entry into a market.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/22/ArticleIP_1065.txt
+            relation: attests
+            bears-on: attestation
+      - form: their [progress toward getting on the state ballots].
+        note: A prospective achievement is named.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/14/Article247_3701.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: attitude-toward-target-001
+    relationship: related-to
+  - id: goal-complement-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Adding <i>but we never finished</i> after <i>we made progress toward finishing</i> leaves a coherent
+      report.
+    evidence: >-
+      The examples contain activity clauses. The goal NP and the explicit denial of success are constructed
+      extensions.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

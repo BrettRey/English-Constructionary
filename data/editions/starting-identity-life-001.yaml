@@ -1,0 +1,38 @@
+id: starting-identity-life-001
+status: draft
+drafted:
+  date: '2026-12-31'
+  model: OpenAI Codex
+curious:
+  title: Can a building have a life?
+  summary: A building’s life can mean its history. Both sentences tell us its first use.
+  body: The word <i>life</i> can disappear and the church is still the same building. Its present name gives away
+    what happened later.
+  examples:
+    - text: The library [began life as a church].
+      from: entry
+    - text: The library [began as a church].
+      from: entry
+teacher:
+  summary: A building’s life can mean its history. Both sentences tell us its first use.
+  explain: Trace the same building through the two descriptions. Ask which words identify the earlier use and which
+    identify the later one.
+  examples:
+    - text: The library [began life as a church].
+      from: entry
+  contrasts:
+    - text: The library [began as a church].
+      from: entry
+  activity: Ask learners to write a building history backwards from the current name.
+child:
+  hook: A library with a past
+  explain: Before people borrowed books there, the building was a church.
+  examples:
+    - text: The library [began life as a church].
+      from: entry
+  play: Invent a new job for an old train station.
+checked:
+  date: '2026-12-31'
+  model: Codex (gpt-6.3-astra)
+  result: fixed
+  note: Revised after a separate Codex check against the construction entry and checked again.

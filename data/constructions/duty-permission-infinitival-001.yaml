@@ -1,0 +1,61 @@
+id: duty-permission-infinitival-001
+name: <i>A duty to help</i>
+pattern: Nom[duty, obligation, right or permission + to-infinitival complement]
+type: mixed
+meanings:
+  '1':
+    definition: Specifies which action a duty requires or an entitlement or permission allows.
+    details: >-
+      In <i>Jo’s duty to help</i> and <i>Jo’s right to help</i>, Jo is the understood helper. In <i>They gave
+      Jo permission to help</i>, the recipient is the prospective helper. The noun determines the force of the
+      requirement or authorization.
+    examples:
+      - form: its [duty to protect the weak]
+        note: An action is required.
+        grounds:
+          - source: oanc
+            locator: written_2/non-fiction/OUP/Fletcher/ch9.txt
+            relation: attests
+            bears-on: attestation
+      - form: A reporter has an [obligation to protect his sources].
+        note: The reporter has the obligation.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/35/ArticleIP_2302.txt
+            relation: attests
+            bears-on: attestation
+      - form: you have the [right to vote]
+        note: An entitlement.
+        grounds:
+          - source: oanc
+            locator: spoken/telephone/switchboard/26/sw2609-ms98-a-trans.txt
+            relation: attests
+            bears-on: attestation
+      - form: gave the campaign [permission to use it].
+        note: The recipient is authorized to act.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/39/ArticleIP_2891.txt
+            relation: attests
+            bears-on: attestation
+relatedConstructions:
+  - id: duty-noun-be-to-001
+    relationship: related-to
+  - id: attempt-noun-infinitival-001
+    relationship: related-to
+  - id: can-may-i-permission-001
+    relationship: related-to
+kind:
+  provisional: true
+  projection:
+    target: >-
+      Switching from <i>permission to enter</i> to <i>a duty to enter</i> leaves the action unchanged but
+      makes mere permission an inadequate paraphrase.
+    evidence: >-
+      OANC shows the two readings across four heads. The source of the understood subject depends on the
+      larger construction.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex

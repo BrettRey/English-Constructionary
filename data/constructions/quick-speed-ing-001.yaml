@@ -1,0 +1,44 @@
+id: quick-speed-ing-001
+name: Speed in <i>quick-acting</i>
+pattern: Adj[quick + gerund-participle]
+type: morphological
+meanings:
+  '1':
+    definition: Characterizes something by the speed of what it does or how promptly it responds.
+    details: A <i>quick-acting remedy</i> starts working soon. A <i>quick-moving animal</i> moves fast. The noun being
+      described supplies the subject in a paraphrase with the verb.
+    examples:
+      - form: a [quick-acting] remedy
+        note: The effect comes promptly.
+        grounds:
+          - source: oanc
+            locator: written_2/travel_guides/berlitz1/WhereToIndia.txt
+            relation: attests
+            bears-on: attestation
+      - form: the [quick-thinking] paparazzo
+        note: The photographer thinks fast.
+        grounds:
+          - source: oanc
+            locator: written_1/journal/slate/51/ArticleIP_30038.txt
+            relation: attests
+            bears-on: attestation
+      - form: A [quick-thinking] driver spotted the gap.
+        note: Constructed illustration.
+relatedConstructions:
+  - id: ever-continuing-001
+    relationship: related-to
+    notes: Speed differs from the continuation of a process.
+  - id: adjective-001
+    relationship: related-to
+    notes: The resulting expression can describe a referent as a modifier in a nominal.
+kind:
+  provisional: true
+  projection:
+    target: The modifier allows a paraphrase with <i>quickly</i> modifying a verb whose subject corresponds to the
+      noun being described.
+    evidence: The two examples include an inanimate subject and a person. Only the latter is thinking deliberately.
+    confidence: medium
+review:
+  status: unreviewed
+  drafted: '2026-12-31'
+  model: OpenAI Codex
