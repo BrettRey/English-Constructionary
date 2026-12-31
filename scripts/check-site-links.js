@@ -38,7 +38,7 @@ for (const page of pages) {
     if (/^(https?:|mailto:|data:)/.test(url)) continue;
     checked += 1;
     if (url.startsWith('#')) {
-      if (url.length > 1 && !ids.has(url.slice(1))) { broken += 1; console.error(`${path.relative(root, page)}: missing anchor ${url}`); }
+      if (url.length > 1 && !ids.has(decodeURIComponent(url.slice(1)))) { broken += 1; console.error(`${path.relative(root, page)}: missing anchor ${url}`); }
       continue;
     }
     const abs = url.startsWith('/') ? url : path.posix.join(path.posix.dirname('/' + path.relative(root, page).split(path.sep).join('/')), url);
