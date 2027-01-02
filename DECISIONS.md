@@ -181,3 +181,7 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
 
 - **Public links.** Record citations from English in Detail as section links. Mark selected commentary connections as suggestions independently of the review status of the commentary claim. A shared page or section alone supplies a lead. Check against the published commentary for withdrawals and replacements.
 - **Graph builds.** Both site builds now generate the graph directly from current data. The previous website build copied an older graph with 498 constructions. Validate graph membership against the complete record set.
+
+## 2027-01-02
+
+- **Relative *whose*.** At Brett's request, `independent-genitive-pronoun-001` now covers *whose* standing alone in relative clauses. It gives two web examples from Reynolds (2024), of structures that CGEL (p. 472) stars, and CGEL's own *a friend of whose*. CGEL is recorded as contradicting the analysis on that point. The curious-reader and teacher editions each gain a short passage. Drafted by Claude Opus 5.6.

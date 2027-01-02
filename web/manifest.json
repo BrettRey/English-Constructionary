@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:11:54.811Z",
+  "generatedAt": "2027-01-02T17:32:01.508Z",
   "sources": {
     "reynolds-proform-gender": {
       "type": "paper",
@@ -28,6 +28,11 @@
     "cgel-2002": {
       "type": "reference-grammar",
       "citation": "Huddleston, Rodney & Geoffrey K. Pullum (2002), The Cambridge Grammar of the English Language. Cambridge: CUP"
+    },
+    "reynolds-2024-whose": {
+      "type": "paper",
+      "citation": "Reynolds, Brett (2024), Not every whose down in Who-ville likes appearing a lot: Pragmatic constraints on independent relative whose. LingBuzz 008313",
+      "url": "https://ling.auf.net/lingbuzz/008313"
     },
     "reynolds-2026-numerals": {
       "type": "paper",
@@ -26334,6 +26339,10 @@
             {
               "id": "np-pron-interrog-gen-indep-001",
               "relationship": "related-to"
+            },
+            {
+              "id": "possessive-relative-whose-001",
+              "relationship": "related-to"
             }
           ],
           "incomingRelations": [
@@ -41744,6 +41753,11 @@
             }
           ],
           "incomingRelations": [
+            {
+              "id": "independent-genitive-pronoun-001",
+              "title": "independent-genitive-pronoun-001",
+              "relationship": "related-to"
+            },
             {
               "id": "relative-word-001",
               "title": "relative-word-001",
@@ -116980,6 +116994,27 @@
               {
                 "id": "lex:or:conj",
                 "name": "or (coordinator)"
+              }
+            ]
+          },
+          "relations": [],
+          "incomingRelations": []
+        },
+        {
+          "id": null,
+          "title": "reynolds-2024-whose",
+          "subtitle": "paper",
+          "path": "/data/sources.yaml",
+          "kind": "source",
+          "source": {
+            "id": "reynolds-2024-whose",
+            "type": "paper",
+            "citation": "Reynolds, Brett (2024), Not every whose down in Who-ville likes appearing a lot: Pragmatic constraints on independent relative whose. LingBuzz 008313",
+            "url": "https://ling.auf.net/lingbuzz/008313",
+            "grounded": [
+              {
+                "id": "independent-genitive-pronoun-001",
+                "name": "Independent Genitive Pronoun"
               }
             ]
           },
